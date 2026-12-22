@@ -24,7 +24,7 @@
       topic: 'Dạng 1: Cấu Hình Electron & Biện Luận Vị Trí Bảng Tuần Hoàn',
       shortTitle: 'Cấu Hình Electron & Biện Luận Vị Trí Bảng Tuần Hoàn',
       title: 'Biện Luận Phi Kim Qua Oxit Cao Nhất & Hợp Chất Khí Với Hiđro',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & Chuyên KHTN',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & Chuyên KHTN / IJSO Quốc Tế',
       stars: 3,
       vizId: 'chem_201_period',
       vizTitle: 'Trình Dựng Phân Lớp Orbital Electron & Ô Vị Trí Bảng Tuần Hoàn',
@@ -42,43 +42,79 @@
         'Dùng tỉ lệ khối lượng <code>m(R) : m(H) = 16 : 1</code> tìm nguyên tử khối <code>M(R)</code>, nhận diện nguyên tố và viết cấu hình electron suy ra <code>Z</code>.'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Phi kim thuộc nhóm <code>x</code>A có <code>x</code> electron lớp ngoài cùng: khi tạo oxit cao nhất nó dùng tối đa cả <code>x</code> electron để đạt hóa trị <code>x</code>, còn khi tạo hợp chất khí với hiđro nó chỉ cần nhận/góp chung thêm <code>8 − x</code> electron để đạt bát tử (octet) bền vững!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Một nguyên tố phi kim <code>R</code> thuộc nhóm <code>x</code>A (từ nhóm <code>IVA</code> đến <code>VIIA</code>, trừ Oxi và Flo) sở hữu <code>x</code> electron hóa trị ở lớp ngoài cùng. Khi kết hợp với oxi tạo oxit cao nhất, nó huy động tối đa cả <code>x</code> electron này để đạt mức oxi hóa dương cực đại <code>+x</code>. Ngược lại, khi kết hợp với hiđro tạo hợp chất khí bền vững, nguyên tử <code>R</code> chỉ cần góp chung thêm <code>8 − x</code> electron để hoàn tất vỏ bát tử (octet, <code>8</code> electron). Nếu thay công thức mò mẫm mà không xác lập quan hệ bù hóa trị <code>a + b = 8</code> của Mendeleev, học sinh sẽ không biết hợp chất khí chứa bao nhiêu nguyên tử <code>H</code> để lập tỉ lệ khối lượng!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> <code>RO₃</code> ⇒ Hóa trị cao nhất với oxi bằng <code>6</code> (nhóm <code>VIA</code>) ⇒ Hóa trị với hiđro bằng <code>8 − 6 = 2</code> ⇒ Công thức <code>RH₂</code> (hay <code>H₂R</code>).</li>
-          <li><b>Bước mở khóa 2:</b> Từ <code>M(R) ÷ 2 = 16 ÷ 1 ⟹ M(R) = 32</code> (Lưu huỳnh <code>S</code>, chu kỳ 3, nhóm <code>VIA</code>) ⇒ <code>Z = 16</code>.</li>
+          <li><b>Mở khóa 1 (Giải mã hóa trị và nhóm từ oxit cao nhất):</b> Trong <code>RO₃</code>, mỗi nguyên tử oxi mang hóa trị <code>II</code> nên tổng đơn vị hóa trị của 3 nguyên tử oxi là <code>3 × 2 = 6</code> ⇒ <code>R</code> có hóa trị cao nhất với oxi là <code>a = 6</code>, thuộc nhóm <code>VIA</code>.</li>
+          <li><b>Mở khóa 2 (Suy ra công thức hợp chất khí với hiđro &amp; Tìm M(R)):</b> Áp dụng quy tắc bù bát tử <code>b = 8 − a = 8 − 6 = 2</code> ⇒ Hợp chất khí với hiđro là <code>H₂R</code>; kết hợp tỉ lệ <code>m(R) : m(H) = 16 : 1</code> tìm ra nguyên tử khối <code>M(R) = 32 g/mol</code> (Lưu huỳnh <code>S</code>).</li>
+          <li><b>Mở khóa 3 (Dựng cấu hình electron phân lớp chốt số hiệu Z):</b> Từ vị trí của Lưu huỳnh (chu kỳ 3, nhóm <code>VIA</code>) hoặc từ mối quan hệ hạt nhân <code>M = 32</code> của đồng vị bền phổ biến <code>³²S</code>, viết cấu hình phân lớp đầy đủ <code>1s² 2s² 2p⁶ 3s² 3p⁴</code> để cộng tổng số electron ra <code>Z = 16</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Quy tắc bù hóa trị 8 ★',
-          title: 'Suy luận công thức hợp chất khí từ nhóm VIA và viết cấu hình electron',
+          tab: 'Cách 1: Quy tắc bù hóa trị 8 & Cấu hình phân lớp ★',
+          title: 'Xác lập công thức hiđrua từ nhóm VIA, giải nguyên tử khối và điền phân lớp Klechkowski',
           bodyHtml: `
-            <p><b>Bước 1 (Xác định nhóm và công thức hợp chất khí với hiđro):</b> Oxit cao nhất có dạng <code>RO₃</code> chứng tỏ <code>R</code> có hóa trị cao nhất với oxi là <code>6</code> (thuộc nhóm <code>VIA</code>). Theo quy tắc bát tử, hóa trị của <code>R</code> với hiđro là <code>8 − 6 = 2</code>, nên hợp chất khí với hiđro có công thức <code>H₂R</code>.</p>
-            <p><b>Bước 2 (Tìm nguyên tử khối của R):</b> Trong <code>H₂R</code>, tỉ lệ khối lượng <code>m(R) : m(H) = 16 : 1</code>:</p>
-            <div class="math-block">${H.frac('M(R)', '2 × 1')} = ${H.frac('16', '1')} ⟹ M(R) = 32 g/mol</div>
-            <p>Đối chiếu nguyên tử khối suy ra <code>R</code> là Lưu huỳnh (<code>S</code>).</p>
-            <p><b>Bước 3 (Viết cấu hình electron chốt số hiệu Z):</b> Lưu huỳnh thuộc chu kỳ 3 (có 3 lớp electron), nhóm <code>VIA</code> (có 6 electron lớp ngoài cùng <code>3s²3p⁴</code>):</p>
-            <div class="math-block">1s² 2s² 2p⁶ 3s² 3p⁴ ⟹ Z = 2 + 2 + 6 + 2 + 4 = 16</div>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị chuẩn SI &amp; Thiết lập mô hình hóa trị gốc):</b></p>
+            <ul>
+              <li>Công thức oxit cao nhất của phi kim <code>R</code>: <code>RO₃</code> (trong đó nguyên tố Oxi luôn mang hóa trị <code>II</code>, nguyên tử khối <code>M(O) = 16 g/mol</code>).</li>
+              <li>Tỉ lệ khối lượng hai nguyên tố trong hợp chất khí với hiđro: <code>m(R) : m(H) = 16 : 1</code> (tương đương phần trăm khối lượng hiđro <code>%m(H) = [1 ÷ (16 + 1)] × 100% ≈ 5.882%</code>, với <code>M(H) = 1 g/mol</code>).</li>
+              <li>Bảng nguyên tử khối tham chiếu chuẩn: <code>S = 32 g/mol</code>, <code>Se = 79 g/mol</code>. Gọi <code>a</code> là hóa trị cao nhất của <code>R</code> với oxi và <code>b</code> là hóa trị của <code>R</code> trong hợp chất khí với hiđro <code>H<sub>b</sub>R</code>.</li>
+              <li>Xác định hóa trị <code>a</code> từ quy tắc hóa trị trong <code>R₁O₃</code>: <code>1 × a = 3 × II ⟹ a = VI (6)</code>. Suy ra <code>R</code> thuộc nhóm <code>VIA</code> của bảng tuần hoàn (loại trừ Oxi vì Oxi không tạo được oxit <code>OO₃</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Phi kim <code>R</code> thuộc nhóm <code>VIA</code> (từ chu kỳ 3 trở đi), có hóa trị cao nhất với oxi là <code>a = 6</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng quy tắc bù hóa trị 8 Mendeleev &amp; Lập hệ thức chữ tường minh):</b></p>
+            <p>Với mọi phi kim thuộc các nhóm từ <code>IVA</code> đến <code>VIIA</code> tạo được đồng thời cả oxit cao nhất lẫn hợp chất khí với hiđro, tổng hóa trị cao nhất với oxi (<code>a</code>) và hóa trị với hiđro (<code>b</code>) luôn tuân theo định luật bát tử:</p>
+            <div class="math-block">a + b = 8 &nbsp;⟹&nbsp; b = 8 − a = 8 − 6 = 2 &nbsp;⟹&nbsp; Công thức hợp chất khí là H₂R</div>
+            <p>Áp dụng Định luật Thành phần không đổi (Proust) cho <code>1 mol</code> phân tử <code>H₂R</code> (chứa <code>1 mol</code> nguyên tử <code>R</code> nặng <code>M(R)</code> gam và <code>2 mol</code> nguyên tử <code>H</code> nặng <code>2 × M(H)</code> gam), ta thiết lập hệ thức tỉ lệ khối lượng:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">m(R)</span><span class="den">m(H)</span></span> = <span class="m-frac"><span class="num">1 × M(R)</span><span class="den">b × M(H)</span></span> = <span class="m-frac"><span class="num">M(R)</span><span class="den">2 × 1</span></span></div>
+            <ul>
+              <li><code>M(R)</code> (<code>g/mol</code>): khối lượng mol nguyên tử (nguyên tử khối) của phi kim <code>R</code> cần xác định.</li>
+              <li><code>b × M(H) = 2 × 1 = 2 g/mol</code>: tổng khối lượng của <code>2 mol</code> nguyên tử hiđro liên kết với <code>1 mol</code> nguyên tử <code>R</code> trong <code>H₂R</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Hợp chất khí với hiđro có công thức <code>H₂R</code> và thỏa mãn phương trình chữ <code>M(R) ÷ 2 = m(R) ÷ m(H)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Viết cấu hình electron tìm Z):</b></p>
+            <p>Thay tỉ số khối lượng thực nghiệm <code>m(R) : m(H) = 16 : 1</code> vào phương trình vừa lập và giải tìm <code>M(R)</code>:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">M(R)</span><span class="den">2</span></span> = <span class="m-frac"><span class="num">16</span><span class="den">1</span></span> &nbsp;⟺&nbsp; M(R) = 2 × 16 = 32 g/mol</div>
+            <p>Đối chiếu với dữ kiện nguyên tử khối (<code>H = 1, O = 16, S = 32, Se = 79</code>), ta nhận diện chính xác <code>R</code> là nguyên tố <b>Lưu huỳnh (<code>S</code>)</b>. Lưu huỳnh nằm ở <b>chu kỳ 3</b> (có 3 lớp electron: <code>K, L, M</code>) và thuộc <b>nhóm <code>VIA</code></b> (lớp ngoài cùng thứ 3 có <code>6</code> electron hóa trị phân bố dạng <code>3s² 3p⁴</code>, hai lớp trong <code>n = 1</code> và <code>n = 2</code> đã bão hòa tối đa). Phân bố electron theo trật tự mức năng lượng Klechkowski ở trạng thái cơ bản:</p>
+            <div class="math-block">Cấu hình S: &nbsp; 1s² 2s² 2p⁶ 3s² 3p⁴ &nbsp;⟹&nbsp; Z = 2 + 2 + 6 + 2 + 4 = 16</div>
+            <p>✅ <b>Chốt Bước 3:</b> Nguyên tố <code>R</code> là Lưu huỳnh (<code>S</code>) có cấu hình <code>[Ne] 3s² 3p⁴</code> và số hiệu nguyên tử <code>Z = 16</code>.</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra phần trăm khối lượng &amp; Kết luận):</b></p>
+            <p>Ta kiểm chứng ngược toàn bộ các tính chất hóa học và định lượng của <code>S (Z = 16, M = 32 g/mol)</code> với đề bài:</p>
+            <ul>
+              <li><b>Kiểm tra oxit cao nhất:</b> Cấu hình lớp ngoài cùng <code>3s² 3p⁴</code> có <code>6</code> electron hóa trị ⇒ Số oxi hóa dương cao nhất là <code>+6</code> trong lưu huỳnh trioxit <code>SO₃</code> (khớp dạng <code>RO₃</code>).</li>
+              <li><b>Kiểm tra hợp chất khí với hiđro:</b> Khí hiđro sunfua <code>H₂S</code> có phân tử khối <code>M(H₂S) = 2 × 1 + 32 = 34 g/mol</code>; tỉ lệ <code>m(S) : m(H) = 32 : 2 = 16 : 1</code> và <code>%m(H) = (2 ÷ 34) × 100% ≈ 5.8824%</code> (khớp tuyệt đối con số <code>5.882%</code> trong đề gốc!).</li>
+            </ul>
+            <p>Vậy số hiệu nguyên tử của nguyên tố <code>R</code> là <code>Z = 16</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Quét theo cột nhóm VIA',
-          title: 'Kiểm chứng trực tiếp qua chuỗi cấu hình ns²np⁴ của nhóm Chalcogen',
+          tab: 'Cách 2: Quét chuỗi cấu hình ns²np⁴ nhóm Chalcogen',
+          title: 'Khảo sát tính đơn điệu hàm phần trăm khối lượng hiđro dọc theo cột nhóm VIA',
           bodyHtml: `
-            <p><b>Bước 1 (Liệt kê phi kim nhóm VIA tạo được RO₃):</b> Oxi (<code>Z = 8</code>) không tạo <code>OO₃</code>; các nguyên tố nhóm <code>VIA</code> tạo được <code>RO₃</code> từ chu kỳ 3 trở đi có cấu hình ngoài cùng <code>ns²np⁴</code> gồm: <code>S</code> (<code>Z = 16, M = 32</code>), <code>Se</code> (<code>Z = 34, M = 79</code>), <code>Te</code> (<code>Z = 52</code>).</p>
-            <p><b>Bước 2 (Đối chiếu tỉ lệ khối lượng hiđrua H₂R):</b> Thử với <code>H₂S</code>: <code>m(S) : m(H) = 32 : 2 = 16 : 1</code> khớp chính xác giả thiết (trong khi <code>H₂Se</code> có <code>79 : 2 = 39.5 : 1</code>, loại). Vậy <code>Z = 16</code>.</p>
+            <p><b>Bước 1 (Thiết lập họ cấu hình tổng quát của các phi kim tạo được oxit RO₃):</b></p>
+            <p>Mọi nguyên tố nhóm <code>VIA</code> (họ Chalcogen) đều có cấu hình electron lớp ngoài cùng dạng <code>ns² np⁴</code> (<code>6</code> electron hóa trị). Tuy nhiên, nguyên tố đầu nhóm ở chu kỳ 2 là Oxi (<code>n = 2, Z = 8: 1s² 2s² 2p⁴</code>) có độ âm điện rất lớn (<code>3.44</code>) và không có phân lớp <code>2d</code> trống để kích thích electron nên không thể tạo oxit <code>OO₃</code>. Do đó <code>R</code> bắt buộc thuộc nhóm <code>VIA</code> từ chu kỳ <code>n ≥ 3</code> trở đi, tạo hợp chất khí với hiđro dạng <code>H₂R</code>.</p>
+
+            <p><b>Bước 2 (Khảo sát hàm phần trăm khối lượng hiđro dọc theo số chu kỳ n):</b></p>
+            <p>Biểu diễn phần trăm khối lượng của hiđro trong phân tử <code>H₂R</code> như một hàm nghịch biến nghiêm ngặt theo nguyên tử khối <code>M(R)</code> rồi thử trực tiếp các ứng viên nhóm <code>VIA</code> (<code>S</code> ở <code>n = 3, Z = 16</code>; <code>Se</code> ở <code>n = 4, Z = 34</code>):</p>
+            <div class="math-block">%m(H) = <span class="m-frac"><span class="num">2</span><span class="den">M(R) + 2</span></span> × 100% &nbsp;⟹&nbsp; Với S (M = 32): <span class="m-frac"><span class="num">2</span><span class="den">32 + 2</span></span> × 100% ≈ 5.882% &nbsp;;&nbsp; Với Se (M = 79): <span class="m-frac"><span class="num">2</span><span class="den">79 + 2</span></span> × 100% ≈ 2.469%</div>
+            <p>Vì khi đi từ trên xuống dưới trong nhóm <code>VIA</code> (<code>Z</code> tăng từ <code>16 → 34 → 52</code>), nguyên tử khối <code>M(R)</code> tăng mạnh làm <code>%m(H)</code> giảm đơn điệu từ <code>5.882%</code> xuống <code>2.469%</code> rồi <code>1.538%</code> (<code>H₂Te</code>), phương trình chỉ có nghiệm duy nhất tại <code>n = 3</code> ứng với Lưu huỳnh (<code>1s² 2s² 2p⁶ 3s² 3p⁴</code>, <code>Z = 16</code>).</p>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cách 1 là chuẩn mực trình bày tự luận tuyển sinh vào 10 Chuyên Hóa khi cần biến đổi đại số tường minh. Ngược lại, Cách 2 (quét trực tiếp họ <code>ns² np⁴</code> với <code>n ≥ 3</code>) cực kỳ lợi hại trong các bài thi trắc nghiệm tốc độ IJSO / SJChO hoặc trong các bài toán nâng cao chỉ cho <b>bất đẳng thức kẹp khoảng</b> (ví dụ: <i>"tìm phi kim tạo <code>RO₃</code> mà hợp chất khí với hiđro có <code>3% &lt; %m(H) &lt; 8%</code>"</i> — quét hàm đơn điệu chốt ngay <code>Z = 16</code> trong 5 giây!).</p>
           `
         }
       ],
       finalAnswerHtml: 'Nguyên tố <code>R</code> là lưu huỳnh (<code>S</code>) có số hiệu nguyên tử <code>Z = 16</code>.',
-      answerCalcHtml: '<code>RO₃ ⟹ H₂R ⟹ M(R) = 2 × 16 = 32 (S) ⟹ 1s²2s²2p⁶3s²3p⁴ ⟹ Z = 16</code>.',
-      answerVerifyHtml: 'Trong <code>H₂S</code> (<code>M = 34</code>), <code>%H = (2 ÷ 34) × 100% ≈ 5.882%</code> và oxit cao nhất là <code>SO₃</code> (khớp 100%).',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>Nhiều bạn nhìn thấy <code>RO₃</code> có chỉ số <code>3</code> liền ngộ nhận hóa trị của <code>R</code> bằng <code>3</code> (thuộc nhóm <code>IIIA</code>)! Đừng quên oxi mang hóa trị <code>II</code> nên <code>RO₃</code> đã được rút gọn từ <code>R₂O₆</code> (hóa trị <code>VI</code>, nhóm <code>VIA</code>); còn nhóm <code>IIIA</code> phải có oxit dạng <code>R₂O₃</code>!</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Bốn cặp đối xứng "Oxit cao nhất ↔ Hợp chất khí với H" cần thuộc nằm lòng cho kỳ thi Chuyên Hóa: Nhóm <code>IVA</code> (<code>RO₂ ↔ RH₄</code>), Nhóm <code>VA</code> (<code>R₂O₅ ↔ RH₃</code>), Nhóm <code>VIA</code> (<code>RO₃ ↔ H₂R</code>), Nhóm <code>VIIA</code> (<code>R₂O₇ ↔ HR</code>).</p>`,
-
+      answerCalcHtml: '<code>RO₃ (O hóa trị II) ⟹ R nhóm VIA (a = 6) ⟹ b = 8 − 6 = 2 (H₂R) ⟹ M(R) = 2 × 16 = 32 g/mol (S) ⟹ 1s²2s²2p⁶3s²3p⁴ ⟹ Z = 16</code>.',
+      answerVerifyHtml: 'Thử lại với Lưu huỳnh (<code>Z = 16, M = 32</code>): oxit cao nhất là <code>SO₃</code>; hiđrua khí là <code>H₂S</code> (<code>M = 34 g/mol</code>) có <code>m(S) : m(H) = 32 : 2 = 16 : 1</code> và <code>%m(H) = (2 ÷ 34) × 100% ≈ 5.8824%</code>, trong khi Selen (<code>Z = 34, M = 79</code>) cho <code>m(Se) : m(H) = 39.5 : 1</code> (loại).',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Chuyên Hóa – IJSO thường gặp</div><ul><li><b>Bẫy 1 (Nhầm chỉ số oxi thành hóa trị của R):</b> Nhìn thấy chữ số <code>3</code> trong <code>RO₃</code> liền ngộ nhận <code>R</code> có hóa trị <code>III</code> (nhóm <code>IIIA</code>), rồi viết sai công thức với hiđro thành <code>RH₅</code> hoặc <code>RH₃</code> (dẫn tới đáp số sai <code>M = 80</code> hoặc <code>M = 48</code> là Titan!). Luôn nhớ Oxi có hóa trị <code>II</code> nên <code>RO₃</code> là dạng rút gọn của <code>R₂O₆</code> (hóa trị <code>VI</code>).</li><li><b>Bẫy 2 (Điền nhầm nguyên tử khối M thay vì số hiệu nguyên tử Z):</b> Sau khi giải đúng <code>M(R) = 32</code> (Lưu huỳnh), nhiều thí sinh vội vàng điền ngay đáp số sai <code>32</code> vào ô kết quả thay vì tính tổng số electron <code>Z = 16</code>!</li><li><b>Bẫy 3 (Quên ngoại lệ của Oxi và Flo trong bài toán tổng quát):</b> Quy tắc <code>a + b = 8</code> không áp dụng cho Oxi (<code>Z = 8</code>, nhóm <code>VIA</code> nhưng không tạo <code>OO₃</code>) và Flo (<code>Z = 9</code>, nhóm <code>VIIA</code> nhưng chỉ có số oxi hóa <code>−1</code> trong hợp chất, không tạo <code>F₂O₇</code>).</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Bốn cặp đối xứng "Oxit cao nhất ↔ Hợp chất khí với H" cần thuộc nằm lòng cho kỳ thi Chuyên Hóa: Nhóm <code>IVA</code> (<code>RO₂ ↔ RH₄</code>), Nhóm <code>VA</code> (<code>R₂O₅ ↔ RH₃</code>), Nhóm <code>VIA</code> (<code>RO₃ ↔ H₂R</code>), Nhóm <code>VIIA</code> (<code>R₂O₇ ↔ HR</code>).</p>',
       exam2: {
         title: 'Hai Nguyên Tố Đứng Kế Tiếp Cùng Chu Kỳ & Tổng Electron Phân Lớp p',
-        exam: 'Đề HSG Hóa 9 Cấp Tỉnh & Chuyên Hà Nội – Amsterdam',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hà Nội – Amsterdam & HSG Hóa 9 Cấp Tỉnh',
         twistSummary: 'Tìm cặp Z kế tiếp nhau trong cùng chu kỳ rồi đếm chọn lọc tổng số electron thuộc các phân lớp p.',
         answerUnit: 'electron',
         answerPlaceholder: 'Nhập tổng số electron phân lớp p của nguyên tử B...',
@@ -93,32 +129,66 @@
           'Viết đầy đủ cấu hình electron theo phân lớp của <code>B</code> rồi cộng riêng số mũ của tất cả các phân lớp chữ <code>p</code> (gồm cả <code>2p</code> và <code>3p</code>)!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Dọc theo một hàng ngang (chu kỳ), mỗi bước dịch sang phải điện tích hạt nhân tăng thêm đúng <code>+1</code>. Sau khi tìm ra <code>Z<sub>B</sub> = 13</code>, cần phân biệt thật kỹ ba khái niệm: <i>tổng electron lớp ngoài cùng</i> (<code>3</code>), <i>electron ở phân lớp ngoài cùng <code>3p</code></i> (<code>1</code>), và <i>tổng electron trên tất cả các phân lớp <code>p</code></i> (<code>2p⁶ + 3p¹ = 7</code>)!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Trong bảng tuần hoàn Mendeleev, các nguyên tố được sắp xếp theo chiều tăng dần từng đơn vị của điện tích hạt nhân <code>Z</code> dọc theo mỗi hàng ngang (chu kỳ). Vì thế, hai nguyên tố <code>A</code> và <code>B</code> đứng kế tiếp nhau trong cùng một chu kỳ luôn hơn kém nhau đúng <code>1</code> proton (<code>Z<sub>B</sub> − Z<sub>A</sub> = 1</code>). Tuy nhiên, sau khi giải ra <code>Z<sub>B</sub> = 13</code>, cái bẫy phân loại học sinh giỏi nằm ở việc đọc chính xác câu hỏi: đề không hỏi số electron lớp ngoài cùng (<code>3</code>), cũng không hỏi số electron ở phân lớp ngoài cùng <code>3p</code> (<code>1</code>), mà hỏi <b>tổng số electron thuộc tất cả các phân lớp <code>p</code></b> xuyên suốt từ lớp trong ra lớp ngoài!</p>
           <ol>
-            <li><b>Giải hệ điện tích hạt nhân:</b> <code>Z<sub>A</sub> = 12</code> (<code>Mg</code>) và <code>Z<sub>B</sub> = 13</code> (<code>Al</code>) — cả hai cùng thuộc chu kỳ 3.</li>
-            <li><b>Cộng số electron phân lớp p:</b> Từ <code>1s² 2s² 2p⁶ 3s² 3p¹</code> thu được <code>6 + 1 = 7</code> electron <code>p</code>.</li>
+            <li><b>Mở khóa 1 (Thiết lập hệ phương trình hạt nhân kế tiếp):</b> Ghép tổng điện tích hạt nhân <code>Z<sub>A</sub> + Z<sub>B</sub> = 25</code> với hiệu số kế tiếp cùng chu kỳ <code>Z<sub>B</sub> − Z<sub>A</sub> = 1</code> (với <code>Z<sub>B</sub> &gt; Z<sub>A</sub></code>) để giải tìm <code>Z<sub>A</sub> = 12</code> và <code>Z<sub>B</sub> = 13</code>.</li>
+            <li><b>Mở khóa 2 (Kiểm định điều kiện cùng chu kỳ &amp; Phân bố Klechkowski):</b> Xác nhận <code>Z = 12 (Mg)</code> và <code>Z = 13 (Al)</code> đều có 3 lớp electron (cùng thuộc chu kỳ 3, không bị cắt ngang qua khí hiếm!), rồi điền <code>13</code> electron lần lượt vào <code>1s, 2s, 2p, 3s, 3p</code>.</li>
+            <li><b>Mở khóa 3 (Lọc và cộng toàn bộ các phân lớp họ p):</b> Thu nhặt số mũ electron trên cả phân lớp <code>2p⁶</code> (lớp L bên trong) lẫn phân lớp <code>3p¹</code> (lớp M ngoài cùng) để chốt kết quả <code>6 + 1 = 7</code> electron.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tìm số hiệu nguyên tử của A và B):</b> Vì <code>A, B</code> đứng kế tiếp nhau trong cùng một chu kỳ và <code>Z<sub>B</sub> &gt; Z<sub>A</sub></code> nên:</p>
-          <div class="math-block">Z<sub>A</sub> + Z<sub>B</sub> = 25 &nbsp;&nbsp;và&nbsp;&nbsp; Z<sub>B</sub> − Z<sub>A</sub> = 1 ⟹ Z<sub>A</sub> = 12 (Mg), &nbsp; Z<sub>B</sub> = 13 (Al)</div>
-          <p>(Kiểm tra: <code>Z = 12</code> và <code>Z = 13</code> đều có 3 lớp electron nên đúng là cùng thuộc chu kỳ 3).</p>
-          <p><b>Bước 2 (Viết cấu hình electron phân lớp của nguyên tử B ở trạng thái cơ bản):</b></p>
-          <div class="math-block">B (Z = 13): &nbsp; 1s² 2s² 2p⁶ 3s² 3p¹</div>
-          <p><b>Bước 3 (Cộng tổng số electron trên các phân lớp p):</b> Nguyên tử <code>B</code> có hai phân lớp <code>p</code> là <code>2p⁶</code> và <code>3p¹</code>, nên tổng số electron thuộc các phân lớp <code>p</code> là <code>6 + 1 = 7</code> electron.</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Thiết lập ẩn số &amp; Điều kiện biên bảng tuần hoàn):</b></p>
+          <ul>
+            <li>Gọi <code>Z<sub>A</sub></code> và <code>Z<sub>B</sub></code> (<code>Z<sub>A</sub>, Z<sub>B</sub> ∈ ℕ*</code>) lần lượt là số đơn vị điện tích hạt nhân (cũng là số hiệu nguyên tử và tổng số electron trong nguyên tử trung hòa) của hai nguyên tố <code>A</code> và <code>B</code>.</li>
+            <li>Theo giả thiết, tổng số đơn vị điện tích hạt nhân của hai nguyên tử bằng <code>25</code>: <code>Z<sub>A</sub> + Z<sub>B</sub> = 25</code>, với thứ tự <code>Z<sub>B</sub> &gt; Z<sub>A</sub></code>.</li>
+            <li>Vì <code>A</code> và <code>B</code> đứng kế tiếp nhau trong <b>cùng một chu kỳ</b>, số hiệu nguyên tử của chúng hơn kém nhau đúng <code>1</code> đơn vị: <code>Z<sub>B</sub> − Z<sub>A</sub> = 1</code> (đồng thời <code>Z<sub>A</sub></code> không được rơi vào cột khí hiếm <code>Z ∈ {2, 10, 18, 36...}</code> vì nguyên tố kế tiếp sau khí hiếm sẽ nhảy sang chu kỳ mới!).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Bài toán quy về hệ hai phương trình bậc nhất <code>Z<sub>A</sub> + Z<sub>B</sub> = 25</code> và <code>Z<sub>B</sub> − Z<sub>A</sub> = 1</code> kèm điều kiện cùng số lớp electron.</p>
+
+          <p><b>Bước 2 (Giải hệ phương trình hạt nhân &amp; Thiết lập quy tắc điền phân lớp năng lượng):</b></p>
+          <p>Ta thiết lập hệ phương trình đại số xác định <code>Z<sub>A</sub>, Z<sub>B</sub></code> và kiểm tra dung lượng bão hòa của từng phân lớp theo nguyên lý vững bền Klechkowski – Pauli:</p>
+          <div class="math-block">Z<sub>A</sub> + Z<sub>B</sub> = 25 &nbsp;&nbsp;và&nbsp;&nbsp; Z<sub>B</sub> − Z<sub>A</sub> = 1 &nbsp;⟹&nbsp; Z<sub>B</sub> = <span class="m-frac"><span class="num">25 + 1</span><span class="den">2</span></span> &nbsp;;&nbsp; Z<sub>A</sub> = <span class="m-frac"><span class="num">25 − 1</span><span class="den">2</span></span></div>
+          <ul>
+            <li>Trật tự mức năng lượng tăng dần cho các nguyên tố đầu bảng tuần hoàn (<code>Z ≤ 18</code>): <code>1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p</code>.</li>
+            <li>Số electron tối đa trên mỗi loại phân lớp: phân lớp <code>s</code> chứa tối đa <code>2</code> electron (<code>1</code> orbital); phân lớp <code>p</code> chứa tối đa <code>6</code> electron (<code>3</code> orbital).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Công thức nghiệm là <code>Z<sub>B</sub> = (25 + 1) ÷ 2</code> và <code>Z<sub>A</sub> = (25 − 1) ÷ 2</code>, phân bố electron theo dãy <code>1s → 2s → 2p → 3s → 3p</code>.</p>
+
+          <p><b>Bước 3 (Tính toán tường minh cấu hình electron của B &amp; Cộng tổng electron phân lớp p):</b></p>
+          <p>Thực hiện phép tính số học tìm số hiệu nguyên tử của hai nguyên tố:</p>
+          <div class="math-block">Z<sub>B</sub> = <span class="m-frac"><span class="num">26</span><span class="den">2</span></span> = 13 &nbsp;(Nhôm, Al) &nbsp;&nbsp;;&nbsp;&nbsp; Z<sub>A</sub> = <span class="m-frac"><span class="num">24</span><span class="den">2</span></span> = 12 &nbsp;(Magie, Mg)</div>
+          <p>Điền lần lượt <code>13</code> electron của nguyên tử <code>B (Al)</code> ở trạng thái cơ bản vào các phân lớp từ mức năng lượng thấp lên cao: <code>1s</code> nhận <code>2e</code> (còn <code>11e</code>) → <code>2s</code> nhận <code>2e</code> (còn <code>9e</code>) → <code>2p</code> nhận tối đa <code>6e</code> (còn <code>3e</code>) → <code>3s</code> nhận <code>2e</code> (còn <code>1e</code>) → <code>3p</code> nhận nốt <code>1e</code> cuối cùng:</p>
+          <div class="math-block">B (Z = 13): &nbsp; 1s² 2s² 2p⁶ 3s² 3p¹ &nbsp;⟹&nbsp; ∑e<sub>p</sub> = e(2p) + e(3p) = 6 + 1 = 7 electron</div>
+          <p>(Đối chiếu nguyên tử <code>A</code> có <code>Z<sub>A</sub> = 12: 1s² 2s² 2p⁶ 3s²</code> cũng có 3 lớp electron ⇒ Cả <code>Mg</code> nhóm <code>IIA</code> và <code>Al</code> nhóm <code>IIIA</code> đều thuộc <b>chu kỳ 3</b>, mà ở chu kỳ 3 chưa có kim loại chuyển tiếp họ <code>d</code> xen giữa nhóm <code>IIA</code> và <code>IIIA</code> nên chúng thực sự đứng sát cạnh nhau!).</p>
+          <p>✅ <b>Chốt Bước 3:</b> Nguyên tử <code>B (Al, Z = 13)</code> có hai phân lớp họ <code>p</code> là <code>2p⁶</code> và <code>3p¹</code> với tổng cộng <code>7</code> electron.</p>
+
+          <p><b>Bước 4 (Thử lại tổng bảo toàn hạt electron &amp; Kết luận):</b></p>
+          <p>Kiểm tra tổng số electron trên toàn bộ các phân lớp của <code>A</code> và <code>B</code>:</p>
+          <ul>
+            <li>Tổng electron họ <code>s</code> của <code>B</code>: <code>e(1s) + e(2s) + e(3s) = 2 + 2 + 2 = 6</code> electron.</li>
+            <li>Cộng với tổng electron họ <code>p</code> vừa tìm được: <code>∑e<sub>s</sub> + ∑e<sub>p</sub> = 6 + 7 = 13 = Z<sub>B</sub></code> (bảo toàn hạt chính xác 100%, đồng thời <code>Z<sub>A</sub> + Z<sub>B</sub> = 12 + 13 = 25</code>).</li>
+          </ul>
+          <p>Vậy tổng số electron thuộc các phân lớp <code>p</code> trong một nguyên tử <code>B</code> ở trạng thái cơ bản là <code>7 electron</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Trừ phần bù các phân lớp s):</b> Với <code>Z<sub>B</sub> = 13</code> (chưa tới <code>3d</code> nên chỉ có các phân lớp <code>s</code> và <code>p</code>), ba phân lớp <code>1s², 2s², 3s²</code> đều đã bão hòa chiếm <code>2 + 2 + 2 = 6</code> electron <code>s</code>. Vậy tổng số electron <code>p</code> bằng <code>13 − 6 = 7</code> electron!</p>
+          <p><b>Bước 1 (Khoanh vùng họ phân lớp cho nguyên tử có Z = 13):</b></p>
+          <p>Sau khi tìm nhanh <code>Z<sub>B</sub> = (25 + 1) ÷ 2 = 13</code>, ta nhận xét <code>13 &lt; 19</code> (chưa bước sang chu kỳ 4 và hoàn toàn chưa có electron nào điền vào phân lớp <code>3d</code>). Do đó, mọi electron trong vỏ nguyên tử <code>B</code> chỉ thuộc một trong hai họ phân lớp duy nhất là họ <code>s</code> hoặc họ <code>p</code>: <code>Z<sub>B</sub> = ∑e<sub>s</sub> + ∑e<sub>p</sub></code>.</p>
+
+          <p><b>Bước 2 (Tính nhanh bằng phép trừ phần bù của 3 phân lớp s đã bão hòa):</b></p>
+          <p>Vì <code>12 &lt; Z<sub>B</sub> = 13 ≤ 18</code>, nguyên tử <code>B</code> thuộc chu kỳ 3 và đã vượt qua nhóm <code>IIA</code> (<code>Z = 12</code>), nghĩa là cả ba phân lớp <code>1s, 2s, 3s</code> đều đã bão hòa trọn vẹn <code>2</code> electron mỗi phân lớp:</p>
+          <div class="math-block">∑e<sub>s</sub> = 3 × 2 = 6 electron &nbsp;⟹&nbsp; ∑e<sub>p</sub> = Z<sub>B</sub> − ∑e<sub>s</sub> = 13 − 6 = 7 electron</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Kết quả <code>7 electron</code> trùng khớp tuyệt đối với Cách 1. Phép trừ phần bù của Cách 2 tỏ ra siêu tốc và chống nhầm lẫn cực tốt khi gặp các nguyên tố có số hiệu nguyên tử lớn (ví dụ tìm tổng electron phân lớp <code>p</code> của Brom <code>Z = 35</code>: trừ đi <code>4 × 2 = 8</code> electron họ <code>s</code> của <code>1s..4s</code> và <code>10</code> electron của <code>3d¹⁰</code> ra ngay <code>35 − 8 − 10 = 17</code> electron <code>p</code> mà không sợ đếm sót lớp trong!).</p>
         `,
         finalAnswerHtml: 'Nguyên tử <code>B</code> (<code>Al, Z = 13</code>) có tổng cộng <code>7</code> electron thuộc các phân lớp <code>p</code>.',
-        answerCalcHtml: '<code>Z<sub>B</sub> = (25 + 1) ÷ 2 = 13 (1s²2s²2p⁶3s²3p¹) ⟹ e<sub>p</sub> = 6 + 1 = 7</code>.',
-        answerVerifyHtml: 'Tổng số electron các phân lớp: <code>e<sub>s</sub> (2 + 2 + 2 = 6) + e<sub>p</sub> (6 + 1 = 7) = 13 = Z<sub>B</sub></code> (khớp 100%).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Quên cộng 6 electron ở phân lớp 2p⁶ bên trong (nhập nhầm 1)</div><p>Rất nhiều thí sinh chỉ nhìn phân lớp ngoài cùng <code>3p¹</code> rồi trả lời là <code>1</code>! Đề hỏi tổng số electron thuộc <b>các phân lớp p</b> trong nguyên tử nên bắt buộc phải tính cả <code>2p⁶</code> lẫn <code>3p¹</code> (<code>6 + 1 = 7</code>). Ngoài ra với các đề nâng cao khác, luôn kiểm tra điều kiện "cùng chu kỳ": ví dụ <code>Z = 10 (Ne)</code> và <code>Z = 11 (Na)</code> hơn nhau 1 đơn vị nhưng nằm ở hai chu kỳ khác nhau!</p>`
+        answerCalcHtml: '<code>Z<sub>B</sub> = (25 + 1) ÷ 2 = 13 (Al, chu kỳ 3); Z<sub>A</sub> = 12 (Mg, chu kỳ 3) ⟹ Cấu hình B: 1s² 2s² 2p⁶ 3s² 3p¹ ⟹ ∑e<sub>p</sub> = 6 + 1 = 7 electron</code>.',
+        answerVerifyHtml: 'Kiểm chứng phân bố vỏ nguyên tử Al (<code>Z = 13</code>): tổng electron họ <code>s</code> là <code>2 + 2 + 2 = 6</code>, tổng electron họ <code>p</code> là <code>6 + 1 = 7</code>; cộng lại <code>6 + 7 = 13 = Z<sub>B</sub></code>, và <code>Mg (12) – Al (13)</code> đứng kế tiếp nhau ở chu kỳ 3 có <code>12 + 13 = 25</code> (khớp 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển trong đề Chuyên Hà Nội – Ams &amp; HSG Hóa 9</div><ul><li><b>Bẫy 1 (Quên cộng 6 electron ở phân lớp 2p⁶ bên trong):</b> Thí sinh chỉ nhìn vào phân lớp cuối cùng <code>3p¹</code> rồi vội vàng trả lời đáp số sai <code>1</code>, hoặc cộng electron lớp ngoài cùng <code>3s² 3p¹</code> trả lời đáp số sai <code>3</code>! Đề hỏi tổng electron thuộc <b>các phân lớp p</b> nên phải cộng đủ mọi lớp (<code>2p⁶ + 3p¹ = 7</code>).</li><li><b>Bẫy 2 (Bẫy nghiệm ngoại lai khác chu kỳ trong bài toán tổng quát):</b> Luôn phải kiểm tra lại hai nghiệm <code>Z<sub>A</sub>, Z<sub>B</sub></code> có thực sự nằm <b>cùng một chu kỳ</b> hay không! Ví dụ nếu đề bẫy cho <code>Z<sub>A</sub> + Z<sub>B</sub> = 21</code> hoặc <code>37</code>, giải máy móc ra <code>(10, 11)</code> là <code>Ne</code> (chu kỳ 2) và <code>Na</code> (chu kỳ 3) — không cùng chu kỳ, phải kết luận vô nghiệm; hoặc ở chu kỳ 4 nếu ra <code>Z = 12</code> và <code>13</code> thì đúng, nhưng ở chu kỳ 4 giữa nhóm <code>IIA (Ca = 20)</code> và nhóm <code>IIIA (Ga = 31)</code> có tới 10 kim loại chuyển tiếp họ <code>3d</code> xen vào!</li></ul>'
       },
-
       exam3: {
         title: 'Biện Luận Cặp Ion Đẳng Electron X²⁺ và Y⁻ Có Cấu Hình Khí Hiếm Argon',
-        exam: 'Đề Vào 10 Chuyên KHTN & Olympic Mendeleev Junior',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên KHTN & Olympic Mendeleev Junior / SJChO',
         twistSummary: 'Khôi phục số hiệu nguyên tử gốc từ cấu hình ion: cation dương đã nhường bớt e còn anion âm đã nhận thêm e.',
         answerUnit: 'g/mol',
         answerTolerance: { value: 111, relTol: 0.005, absTol: 0.1 },
@@ -134,33 +204,66 @@
           'Xác định đúng hai nguyên tố <code>X, Y</code> từ bảng nguyên tử khối đã cho rồi tính <code>M(XY₂) = M(X) + 2 × M(Y)</code>.'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Các ion đẳng electron (<code>S²⁻, Cl⁻, K⁺, Ca²⁺</code>) đều có chung lớp vỏ <code>18</code> electron của <code>Ar</code>, nhưng số proton <code>Z</code> trong hạt nhân không hề thay đổi khi tạo ion! Mối liên hệ tổng quát với điện tích ion <code>q</code> là: <code>e<sub>ion</sub> = Z − q ⟹ Z = e<sub>ion</sub> + q</code>.</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi các nguyên tử kim loại và phi kim trao đổi electron để tạo liên kết ion, chỉ có <b>lớp vỏ electron ngoài cùng</b> biến đổi để đạt cấu hình bền vững <code>18</code> electron của khí hiếm Argon (<code>1s² 2s² 2p⁶ 3s² 3p⁶</code>), còn <b>điện tích hạt nhân <code>+Z</code> (số hạt proton)</b> tuyệt đối bất biến! Nhiều học sinh nhẩm vội trong đầu rất dễ bị đánh lừa bởi dấu cộng <code>(+)</code> và dấu trừ <code>(−)</code> trên ký hiệu ion vì quên mất rằng mỗi hạt electron mang điện tích âm (<code>−1</code>): mất hạt mang điện âm thì mới thành ion dương, còn nhận thêm hạt mang điện âm thì biến thành ion âm!</p>
           <ol>
-            <li><b>Với cation X²⁺ (q = +2):</b> <code>Z<sub>X</sub> = 18 + 2 = 20</code> ⇒ Canxi (<code>Ca, M = 40</code>).</li>
-            <li><b>Với anion Y⁻ (q = −1):</b> <code>Z<sub>Y</sub> = 18 + (−1) = 17</code> ⇒ Clo (<code>Cl, M = 35.5</code>) ⇒ <code>CaCl₂</code>.</li>
+            <li><b>Mở khóa 1 (Đếm tổng số electron của vỏ khí hiếm Argon):</b> Cộng toàn bộ số mũ trên cấu hình <code>1s² 2s² 2p⁶ 3s² 3p⁶</code> xác nhận cả cation <code>X²⁺</code> lẫn anion <code>Y⁻</code> đều là các hạt đẳng electron chứa đúng <code>e<sub>ion</sub> = 18</code> electron.</li>
+            <li><b>Mở khóa 2 (Truy ngược số hiệu nguyên tử Z từ bán phản ứng nhường – nhận e):</b> Nguyên tử <code>X</code> đã nhường đi <code>2e</code> để còn <code>18e</code> nên lúc trung hòa có <code>Z<sub>X</sub> = 18 + 2 = 20 (Ca)</code>; nguyên tử <code>Y</code> đã nhận thêm <code>1e</code> để đạt <code>18e</code> nên lúc trung hòa có <code>Z<sub>Y</sub> = 18 − 1 = 17 (Cl)</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm tra công thức hợp chất ion XY₂ &amp; Cộng phân tử khối):</b> Đối chiếu hóa trị điện tích <code>Ca²⁺</code> ghép với <code>2 Cl⁻</code> tạo <code>CaCl₂</code> hoàn toàn khớp dạng <code>XY₂</code>, từ đó tính <code>M(CaCl₂) = 40 + 2 × 35.5 = 111 g/mol</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Khôi phục số hiệu nguyên tử Z của X và Y từ 18 electron của Ar):</b></p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm đếm số electron vỏ Argon &amp; Định nghĩa kí hiệu hạt):</b></p>
           <ul>
-            <li>Quá trình tạo cation: <code>X ⟶ X²⁺ + 2e</code>. Vì <code>X²⁺</code> còn <code>18</code> electron nên <code>Z<sub>X</sub> = 18 + 2 = 20</code> ⇒ <code>X</code> là Canxi (<code>Ca</code>, chu kỳ 4, nhóm <code>IIA</code>, <code>M = 40</code>).</li>
-            <li>Quá trình tạo anion: <code>Y + 1e ⟶ Y⁻</code>. Vì <code>Y⁻</code> có <code>18</code> electron nên <code>Z<sub>Y</sub> = 18 − 1 = 17</code> ⇒ <code>Y</code> là Clo (<code>Cl</code>, chu kỳ 3, nhóm <code>VIIA</code>, <code>M = 35.5</code>).</li>
+            <li>Công thức phân tử hợp chất ion bền vững: <code>XY₂</code>, cấu tạo từ <code>1</code> cation kim loại <code>X²⁺</code> (điện tích <code>q<sub>X</sub> = +2</code>) và <code>2</code> anion phi kim <code>Y⁻</code> (điện tích <code>q<sub>Y</sub> = −1</code>).</li>
+            <li>Cấu hình electron chung của cả hai ion <code>X²⁺</code> và <code>Y⁻</code> giống khí hiếm Argon: <code>1s² 2s² 2p⁶ 3s² 3p⁶</code> ⇒ Tổng số electron trong mỗi ion là <code>e(X²⁺) = e(Y⁻) = 2 + 2 + 6 + 2 + 6 = 18</code> electron.</li>
+            <li>Bảng nguyên tử khối chuẩn theo đề: <code>S = 32 g/mol, Cl = 35.5 g/mol, K = 39 g/mol, Ca = 40 g/mol</code>.</li>
           </ul>
-          <p><b>Bước 2 (Tính phân tử khối hợp chất ion CaCl₂):</b></p>
-          <div class="math-block">M(CaCl₂) = 40 + 2 × 35.5 = 111 g/mol</div>
+          <p>✅ <b>Chốt Bước 1:</b> Cả hai ion <code>X²⁺</code> và <code>Y⁻</code> đều thuộc dãy đẳng electron <code>18e</code> của Argon, tạo phân tử trung hòa <code>XY₂</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình bảo toàn hạt electron qua quá trình ion hóa):</b></p>
+          <p>Trong nguyên tử trung hòa bất kỳ, số electron ban đầu bằng đúng số proton trong hạt nhân (<code>e<sub>nguyên tử</sub> = Z</code>). Khi chuyển thành ion mang điện tích đại số <code>q</code> (với mỗi electron mang điện tích <code>−1</code>), ta có các bán phản ứng và hệ thức bảo toàn điện tích:</p>
+          <div class="math-block">X <span class="chem-arrow"><span class="arr">⟶</span></span> X²⁺ + 2e &nbsp;⟹&nbsp; Z<sub>X</sub> − 2 = e(X²⁺) &nbsp;&nbsp;;&nbsp;&nbsp; Y + 1e <span class="chem-arrow"><span class="arr">⟶</span></span> Y⁻ &nbsp;⟹&nbsp; Z<sub>Y</sub> + 1 = e(Y⁻)</div>
+          <ul>
+            <li>Hệ thức tổng quát cho mọi ion đơn nguyên tử <code>M<sup>q</sup></code>: <code>e<sub>ion</sub> = Z − q ⟺ Z = e<sub>ion</sub> + q</code>.</li>
+            <li>Với cation dương (<code>q &gt; 0</code>) thì <code>Z &gt; e<sub>ion</sub></code>; với anion âm (<code>q &lt; 0</code>) thì <code>Z &lt; e<sub>ion</sub></code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Số hiệu nguyên tử gốc được xác định bởi <code>Z<sub>X</sub> = e(X²⁺) + 2</code> và <code>Z<sub>Y</sub> = e(Y⁻) − 1</code>.</p>
+
+          <p><b>Bước 3 (Thay số tìm nguyên tố X, Y &amp; Tính phân tử khối hợp chất XY₂):</b></p>
+          <p>Thay giá trị <code>e(X²⁺) = e(Y⁻) = 18</code> vào hai phương trình trên để khôi phục số hiệu nguyên tử:</p>
+          <div class="math-block">Z<sub>X</sub> = 18 + 2 = 20 &nbsp;⟹&nbsp; X là Canxi (Ca, M = 40 g/mol) &nbsp;;&nbsp; Z<sub>Y</sub> = 18 − 1 = 17 &nbsp;⟹&nbsp; Y là Clo (Cl, M = 35.5 g/mol)</div>
+          <p>Hợp chất ion <code>XY₂</code> tạo bởi cation <code>Ca²⁺</code> và anion <code>Cl⁻</code> chính là muối <b>canxi clorua (<code>CaCl₂</code>)</b>. Tính phân tử khối (khối lượng mol phân tử) của <code>CaCl₂</code> kèm đơn vị chuẩn:</p>
+          <div class="math-block">M(XY₂) = M(CaCl₂) = M(Ca) + 2 × M(Cl) = 40 + 2 × 35.5 = 40 + 71 = 111 g/mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Hợp chất <code>XY₂</code> là <code>CaCl₂</code> có phân tử khối bằng <code>111 g/mol</code>.</p>
+
+          <p><b>Bước 4 (Thử lại từ cấu hình nguyên tử trung hòa, Kiểm tra trung hòa điện &amp; Kết luận):</b></p>
+          <p>Kiểm chứng xuôi từ hai nguyên tử trung hòa về hai ion để đảm bảo không có bất kỳ sai sót nào về dấu:</p>
+          <ul>
+            <li>Canxi (<code>Z = 20</code>): cấu hình gốc <code>1s² 2s² 2p⁶ 3s² 3p⁶ 4s²</code> (chu kỳ 4, nhóm <code>IIA</code>) dễ nhường <code>2</code> electron lớp ngoài cùng <code>4s²</code> tạo cation bền <code>Ca²⁺ (1s² 2s² 2p⁶ 3s² 3p⁶)</code>.</li>
+            <li>Clo (<code>Z = 17</code>): cấu hình gốc <code>1s² 2s² 2p⁶ 3s² 3p⁵</code> (chu kỳ 3, nhóm <code>VIIA</code>) dễ nhận thêm <code>1</code> electron vào <code>3p⁵</code> tạo anion bền <code>Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶)</code>.</li>
+            <li>Tổng điện tích trong một đơn vị công thức <code>CaCl₂</code>: <code>(+2) + 2 × (−1) = 0</code> (trung hòa điện hoàn hảo).</li>
+          </ul>
+          <p>Vậy phân tử khối của hợp chất <code>XY₂</code> là <code>111 g/mol</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Kiểm tra trực tiếp tổng số hạt proton của phân tử XY₂):</b> Tổng điện tích của phân tử <code>XY₂</code> bằng <code>0 = (+2) + 2 × (−1)</code>, nên tổng số electron của phân tử trung hòa <code>XY₂</code> bằng tổng số electron của <code>1</code> ion <code>X²⁺</code> và <code>2</code> ion <code>Y⁻</code>: <code>∑Z = 18 + 2 × 18 = 54</code> proton! Kiểm tra <code>CaCl₂</code>: <code>20 + 2 × 17 = 54</code> proton ⇒ <code>M = 40 + 71 = 111 g/mol</code>!</p>
+          <p><b>Bước 1 (Bảo toàn tổng hạt electron – proton trên toàn phân tử trung hòa XY₂):</b></p>
+          <p>Ta nhìn trực tiếp vào cả phân tử trung hòa <code>XY₂</code> được ghép từ <code>1</code> ion <code>X²⁺</code> và <code>2</code> ion <code>Y⁻</code>. Vì tổng điện tích của chúng triệt tiêu nhau bằng <code>0</code> (<code>(+2) + 2 × (−1) = 0</code>, tức <code>2</code> electron mà nguyên tử <code>X</code> nhường đi đã chuyển trọn vẹn sang cho <code>2</code> nguyên tử <code>Y</code>!), tổng số proton (<code>∑Z</code>) của phân tử trung hòa <code>XY₂</code> bằng đúng tổng số electron của ba ion cộng lại:</p>
+          <div class="math-block">∑Z(XY₂) = Z<sub>X</sub> + 2Z<sub>Y</sub> = e(X²⁺) + 2 × e(Y⁻) = 18 + 2 × 18 = 54 proton</div>
+
+          <p><b>Bước 2 (Đối chiếu dãy đẳng electron quanh Argon Z = 18 để khóa cặp ion):</b></p>
+          <p>Dãy các ion đơn nguyên tử bền vững có vỏ <code>18e</code> của Argon chỉ gồm 4 hạt liền kề quanh <code>Z = 18</code>: <code>S²⁻ (Z = 16)</code>, <code>Cl⁻ (Z = 17)</code>, <code>K⁺ (Z = 19)</code>, <code>Ca²⁺ (Z = 20)</code>. Cặp duy nhất có điện tích <code>+2</code> và <code>−1</code> là <code>Ca²⁺ (Z = 20)</code> và <code>Cl⁻ (Z = 17)</code>, thỏa mãn <code>20 + 2 × 17 = 54</code> proton ⇒ <code>M(CaCl₂) = 40 + 2 × 35.5 = 111 g/mol</code>.</p>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Định lý bất biến <code>∑Z(M<sub>a</sub>X<sub>b</sub>) = a × e(cation) + b × e(anion)</code> ở Cách 2 là vũ khí bí mật giúp giải cực nhanh các bài toán hệ tổng hạt <code>(P + N + E)</code> của hợp chất ion trong đề thi vào 10 Chuyên KHTN và Olympic Mendeleev mà không cần loay hoay đặt ẩn electron nhường – nhận trung gian!</p>
         `,
         finalAnswerHtml: 'Hợp chất <code>XY₂</code> là <code>CaCl₂</code> có phân tử khối bằng <code>111 g/mol</code>.',
-        answerCalcHtml: '<code>Z<sub>X</sub> = 20 (Ca = 40); Z<sub>Y</sub> = 17 (Cl = 35.5) ⟹ M(CaCl₂) = 40 + 2 × 35.5 = 111 g/mol</code>.',
-        answerVerifyHtml: 'Cấu hình gốc: <code>Ca (1s²2s²2p⁶3s²3p⁶4s²)</code> nhường <code>2e</code> của <code>4s²</code> về <code>[Ar]</code>; <code>Cl ([Ne]3s²3p⁵)</code> nhận <code>1e</code> về <code>[Ar]</code> (khớp 100%).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Cộng trừ ngược dấu điện tích ion (tính nhầm Z<sub>X</sub> = 16 và Z<sub>Y</sub> = 19)</div><p>Đây là lỗi kinh điển nhất khi học cấu hình ion: thấy dấu cộng trong <code>X²⁺</code> lại đem trừ <code>18 − 2 = 16 (S)</code>, thấy dấu trừ trong <code>Y⁻</code> lại đem cộng <code>18 + 1 = 19 (K)</code>! Hãy nhớ electron mang điện <b>âm</b>: mất bớt điện âm mới thành ion dương (<code>Z &gt; 18</code>), nhận thêm điện âm mới thành ion âm (<code>Z &lt; 18</code>).</p>`
+        answerCalcHtml: '<code>e(Ar) = 18 ⟹ Z<sub>X</sub> = 18 + 2 = 20 (Ca, M = 40) &amp; Z<sub>Y</sub> = 18 − 1 = 17 (Cl, M = 35.5) ⟹ M(CaCl₂) = 40 + 2 × 35.5 = 111 g/mol</code>.',
+        answerVerifyHtml: 'Kiểm tra tổng hạt proton phân tử <code>CaCl₂</code>: <code>Z(Ca) + 2Z(Cl) = 20 + 2 × 17 = 54</code> bằng đúng tổng electron của 1 ion <code>Ca²⁺</code> và 2 ion <code>Cl⁻</code> (<code>18 + 2 × 18 = 54</code>); cấu hình <code>Ca ([Ar]4s²) − 2e ⟶ [Ar]</code> và <code>Cl ([Ne]3s²3p⁵) + 1e ⟶ [Ar]</code> khớp tuyệt đối.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Ion Đẳng Electron</div><ul><li><b>Bẫy 1 (Cộng trừ ngược dấu điện tích ion — sai lầm phổ biến số 1!):</b> Thấy dấu <code>+2</code> trên <code>X²⁺</code> lại đem trừ <code>18 − 2 = 16 (S, M = 32)</code>, thấy dấu <code>−1</code> trên <code>Y⁻</code> lại đem cộng <code>18 + 1 = 19 (K, M = 39)</code> rồi tính ra đáp số sai <code>32 + 2 × 39 = 110 g/mol</code> (chỉ lệch đáp số đúng <code>111</code> đúng 1 đơn vị nên cực dễ tưởng mình làm đúng!).</li><li><b>Bẫy 2 (Quên nhân chỉ số 2 của nguyên tử Y trong XY₂):</b> Xác định đúng <code>Ca (40)</code> và <code>Cl (35.5)</code> nhưng ở bước cuối lại cộng <code>40 + 35.5</code> (tưởng <code>CaCl</code>!), dẫn tới đáp số sai <code>75.5 g/mol</code>.</li></ul>'
       },
-
       exam4: {
         title: 'Bẫy Bán Bão Hòa – Bão Hòa Gấp Rút Phân Lớp 3d Ở Chu Kỳ 4 (4s¹)',
-        exam: 'IJSO Quốc Tế & Đề Vào 10 Chuyên Hóa PTNK / KHTN',
+        exam: 'Đề Thi IJSO Quốc Tế & Tuyển Sinh Vào 10 Chuyên Hóa PTNK / Chuyên KHTN',
         twistSummary: 'Tổng hợp đủ cả nguyên tố nhóm IA lẫn hai kim loại chuyển tiếp có bước nhảy electron bán bão hòa (3d⁵4s¹) và bão hòa (3d¹⁰4s¹).',
         answerUnit: '',
         answerPlaceholder: 'Nhập tổng số hiệu nguyên tử ∑Z của tất cả các nguyên tố thỏa mãn...',
@@ -175,30 +278,67 @@
           'Viết đầy đủ số electron của cả <b>3 nguyên tố</b> đó (nhớ <code>[Ar]</code> có <code>18</code> electron) rồi cộng ba giá trị <code>Z</code> lại với nhau!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Ở chu kỳ 4, phân lớp <code>4s</code> bắt đầu lấp trước <code>3d</code> nhưng năng lượng của <code>3d</code> và <code>4s</code> rất sát nhau. Khi phân lớp <code>3d</code> chỉ thiếu 1 electron nữa là đạt đối xứng cầu bán bão hòa (<code>3d⁵</code>) hoặc bão hòa hoàn toàn (<code>3d¹⁰</code>), năng lượng trao đổi lượng tử thắng lực đẩy làm 1 electron từ <code>4s</code> chuyển sang <code>3d</code>.</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Ở chu kỳ 4 (<code>19 ≤ Z ≤ 36</code>), theo quy tắc tổng <code>(n + l)</code> của Klechkowski, phân lớp <code>4s</code> (<code>4 + 0 = 4</code>) bắt đầu được điền electron trước phân lớp <code>3d</code> (<code>3 + 2 = 5</code>). Nếu điền máy móc theo khuôn cứng nhắc, chỉ có duy nhất kim loại kiềm mở đầu chu kỳ là Kali (<code>Z = 19: [Ar] 4s¹</code>) có cấu hình ngoài cùng <code>4s¹</code>, còn từ <code>Z = 20</code> trở đi phân lớp <code>4s</code> đã đầy <code>4s²</code>! Thế nhưng trong cơ học lượng tử nguyên tử, mức năng lượng của <code>3d</code> và <code>4s</code> nằm rất sát nhau: khi phân lớp <code>3d</code> tiến sát cấu hình đối xứng cầu bán bão hòa (<code>3d⁵</code>) hoặc bão hòa hoàn toàn (<code>3d¹⁰</code>), năng lượng trao đổi spin thắng lực đẩy Coulomb khiến <code>1</code> electron từ <code>4s²</code> tự động bước nhảy vào <code>3d</code>!</p>
           <ol>
-            <li><b>Quét toàn bộ chu kỳ 4 (Z = 19..36):</b> Có đúng <b>3</b> cấu hình kết thúc bằng <code>4s¹</code> (không có <code>4p</code>): <code>[Ar] 4s¹</code> (Kali), <code>[Ar] 3d⁵ 4s¹</code> (Crom) và <code>[Ar] 3d¹⁰ 4s¹</code> (Đồng).</li>
-            <li><b>Cộng tổng số hiệu nguyên tử:</b> <code>19 + 24 + 29 = 72</code>.</li>
+            <li><b>Mở khóa 1 (Thiết lập khuôn cấu hình tổng quát [Ar] 3d<sup>k</sup> 4s¹ 4p⁰):</b> Lõi Argon <code>[Ar]</code> giữ cố định <code>18</code> electron; điều kiện lớp ngoài cùng là <code>4s¹</code> và chưa có electron trên <code>4p</code> khóa chặt cấu hình các nguyên tố cần tìm ở dạng <code>[Ar] 3d<sup>k</sup> 4s¹</code> với <code>0 ≤ k ≤ 10</code>.</li>
+            <li><b>Mở khóa 2 (Lọc đúng 3 trạng thái lượng tử bền vững của k ở trạng thái cơ bản):</b> Quét <code>k</code> từ <code>0</code> đến <code>10</code> thu được đúng 3 trạng thái bền thực tế: <code>k = 0</code> (chưa điền <code>3d</code>, nhóm <code>IA</code>), <code>k = 5</code> (bán bão hòa <code>3d⁵</code>, nhóm <code>VIB</code>) và <code>k = 10</code> (bão hòa <code>3d¹⁰</code>, nhóm <code>IB</code>).</li>
+            <li><b>Mở khóa 3 (Tính từng số hiệu Z và kiểm tra loại trừ vùng 4p):</b> Cộng số electron tìm ra bộ ba kinh điển <code>K (19), Cr (24), Cu (29)</code>, kiểm tra loại trừ <code>Ga (31: [Ar] 3d¹⁰ 4s² 4p¹)</code> và chốt tổng <code>∑Z = 19 + 24 + 29 = 72</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Phân tích điều kiện lớp thứ 4 có dạng 4s¹4p⁰):</b> Trong chu kỳ 4 (<code>[Ar] = 1s²2s²2p⁶3s²3p⁶</code> gồm <code>18</code> electron lõi), để lớp ngoài cùng là <code>4s¹</code> thì phân lớp <code>4p</code> phải trống và phân lớp <code>3d</code> chỉ có thể nhận một trong ba trạng thái bền ở trạng thái cơ bản:</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân vùng chu kỳ 4 &amp; Biểu diễn cấu hình tổng quát):</b></p>
           <ul>
-            <li><b>Trạng thái 1 (<code>3d⁰ 4s¹</code> — Nhóm IA):</b> Kali (<code>K</code>), có <code>Z₁ = 18 + 1 = 19</code>.</li>
-            <li><b>Trạng thái 2 (<code>3d⁵ 4s¹</code> — Bán bão hòa 3d, Nhóm VIB):</b> Crom (<code>Cr</code>), có <code>Z₂ = 18 + 5 + 1 = 24</code>.</li>
-            <li><b>Trạng thái 3 (<code>3d¹⁰ 4s¹</code> — Bão hòa 3d, Nhóm IB):</b> Đồng (<code>Cu</code>), có <code>Z₃ = 18 + 10 + 1 = 29</code>.</li>
+            <li>Miền khảo sát: toàn bộ <code>18</code> nguyên tố thuộc <b>chu kỳ 4</b> của bảng tuần hoàn, có số hiệu nguyên tử thỏa mãn <code>19 ≤ Z ≤ 36</code> (bắt đầu từ Kali <code>Z = 19</code> và kết thúc tại khí hiếm Kripton <code>Z = 36</code>).</li>
+            <li>Cấu hình lõi khí hiếm đứng cuối chu kỳ 3 là Argon: <code>[Ar] = 1s² 2s² 2p⁶ 3s² 3p⁶</code> chứa đúng <code>18</code> electron bên trong.</li>
+            <li>Điều kiện ràng buộc ở trạng thái cơ bản: lớp electron ngoài cùng (lớp thứ 4, <code>n = 4</code>) chỉ có cấu hình <code>4s¹</code> và hoàn toàn chưa có electron nào trên phân lớp <code>4p</code> (tức <code>4p⁰</code>, loại bỏ ngay các nguyên tố khối <code>p</code> từ <code>Z = 31</code> đến <code>Z = 36</code> vì đều có dạng <code>[Ar] 3d¹⁰ 4s² 4p¹..⁶</code>).</li>
           </ul>
-          <p>(Từ <code>Z = 31</code> trở đi bắt đầu điền vào <code>4s² 4p¹..⁶</code> nên lớp ngoài cùng có từ 3 đến 8 electron, không còn dạng <code>4s¹</code>).</p>
-          <p><b>Bước 2 (Tính tổng số hiệu nguyên tử ∑Z):</b></p>
-          <div class="math-block">∑Z = Z(K) + Z(Cr) + Z(Cu) = 19 + 24 + 29 = 72</div>
+          <p>✅ <b>Chốt Bước 1:</b> Mọi nguyên tố thỏa mãn bài toán đều nằm trong đoạn <code>19 ≤ Z ≤ 30</code> và có cấu hình dạng <code>[Ar] 3d<sup>k</sup> 4s¹</code> với <code>k ∈ {0, 1, ..., 10}</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng nguyên lý vững bền &amp; Quy tắc bước nhảy bán bão hòa – bão hòa phân lớp 3d):</b></p>
+          <p>Khi điền electron từ <code>Z = 19</code> đến <code>Z = 30</code> ở trạng thái cơ bản, phân lớp <code>4s</code> nhận electron đầu tiên tại <code>Z = 19</code> rồi bão hòa <code>4s²</code> tại <code>Z = 20</code>; sau đó electron tiếp tục điền vào <code>3d¹..3d¹⁰</code>. Tuy nhiên, tại các vị trí dự kiến <code>3d⁴ 4s²</code> và <code>3d⁹ 4s²</code>, hiệu ứng bền vững hóa lượng tử của phân lớp bán bão hòa (<code>d⁵</code>) và bão hòa (<code>d¹⁰</code>) gây ra sự tái phân bố <code>1</code> electron từ <code>4s²</code> sang <code>3d</code>:</p>
+          <div class="math-block">[Ar] 3d⁴ 4s² (kém bền) <span class="chem-arrow"><span class="cond">tự chuyển bền hóa</span><span class="arr">⟶</span></span> [Ar] 3d⁵ 4s¹ &nbsp;&nbsp;;&nbsp;&nbsp; [Ar] 3d⁹ 4s² (kém bền) <span class="chem-arrow"><span class="cond">tự chuyển bền hóa</span><span class="arr">⟶</span></span> [Ar] 3d¹⁰ 4s¹</div>
+          <ul>
+            <li><b>Trường hợp <code>k = 0</code> (phân lớp <code>3d</code> còn trống hoàn toàn):</b> Cấu hình <code>[Ar] 4s¹</code> (nguyên tố mở đầu chu kỳ 4, thuộc nhóm <code>IA</code>).</li>
+            <li><b>Trường hợp <code>k = 5</code> (phân lớp <code>3d</code> bán bão hòa, 5 orbital mỗi orbital 1e độc thân):</b> Cấu hình <code>[Ar] 3d⁵ 4s¹</code> (nhóm <code>VIB</code>).</li>
+            <li><b>Trường hợp <code>k = 10</code> (phân lớp <code>3d</code> bão hòa hoàn toàn, 5 cặp electron ghép đôi):</b> Cấu hình <code>[Ar] 3d¹⁰ 4s¹</code> (nhóm <code>IB</code>).</li>
+            <li>Tất cả các giá trị <code>k</code> còn lại trong dãy chuyển tiếp (<code>Z ∈ {20, 21, 22, 23, 25, 26, 27, 28, 30}</code>) đều giữ nguyên phân lớp ngoài cùng là <code>4s²</code>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Trong toàn bộ chu kỳ 4 chỉ tồn tại đúng <b>3 giá trị</b> <code>k ∈ {0, 5, 10}</code> cho cấu hình cơ bản tận cùng bằng <code>4s¹</code>.</p>
+
+          <p><b>Bước 3 (Tính tường minh số hiệu nguyên tử Z của từng nguyên tố &amp; Cộng tổng ∑Z):</b></p>
+          <p>Áp dụng công thức bảo toàn electron <code>Z = 18 + k + 1 = 19 + k</code> cho từng trạng thái <code>k ∈ {0, 5, 10}</code>:</p>
+          <ul>
+            <li>Với <code>k = 0</code>: <code>Z₁ = 18 + 0 + 1 = 19</code> ⇒ Nguyên tố <b>Kali (<code>K</code>)</b>: <code>1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹</code>.</li>
+            <li>Với <code>k = 5</code>: <code>Z₂ = 18 + 5 + 1 = 24</code> ⇒ Nguyên tố <b>Crom (<code>Cr</code>)</b>: <code>1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹</code>.</li>
+            <li>Với <code>k = 10</code>: <code>Z₃ = 18 + 10 + 1 = 29</code> ⇒ Nguyên tố <b>Đồng (<code>Cu</code>)</b>: <code>1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹</code>.</li>
+          </ul>
+          <p>Cộng tổng số hiệu nguyên tử của cả 3 nguyên tố thỏa mãn:</p>
+          <div class="math-block">∑Z = Z₁ + Z₂ + Z₃ = 19 + 24 + 29 = 43 + 29 = 72</div>
+          <p>✅ <b>Chốt Bước 3:</b> Bộ ba nguyên tố chu kỳ 4 thỏa mãn là <code>K (19), Cr (24), Cu (29)</code> với tổng số hiệu nguyên tử <code>∑Z = 72</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng vét cạn các nguyên tố lân cận dễ gây nhiễu &amp; Kết luận):</b></p>
+          <p>Ta rà soát trực tiếp các nguyên tố nằm sát cạnh bộ ba vừa tìm để chứng minh không sót và không thừa bất kỳ nghiệm nào:</p>
+          <ul>
+            <li><code>Ca (Z = 20: [Ar] 4s²)</code>, <code>V (Z = 23: [Ar] 3d³ 4s²)</code>, <code>Mn (Z = 25: [Ar] 3d⁵ 4s²)</code>, <code>Ni (Z = 28: [Ar] 3d⁸ 4s²)</code>, <code>Zn (Z = 30: [Ar] 3d¹⁰ 4s²)</code> đều có lớp thứ 4 là <code>4s²</code> (<code>2</code> electron lớp ngoài cùng).</li>
+            <li><code>Ga (Z = 31: [Ar] 3d¹⁰ 4s² 4p¹)</code> có lớp thứ 4 là <code>4s² 4p¹</code> (<code>3</code> electron lớp ngoài cùng và đã có electron trên <code>4p</code>, loại!).</li>
+          </ul>
+          <p>Vậy tổng số hiệu nguyên tử của tất cả các nguyên tố thỏa mãn đề bài là <code>∑Z = 72</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Cấp số cộng theo độ lấp đầy phân lớp 3d):</b> Ba cấu hình <code>[Ar] 3d⁰4s¹</code>, <code>[Ar] 3d⁵4s¹</code>, <code>[Ar] 3d¹⁰4s¹</code> lập thành một cấp số cộng công sai <code>5</code> electron (<code>19, 24, 29</code>), nên tổng của chúng bằng <code>3 × Z<sub>giữa</sub> = 3 × 24 = 72</code>!</p>
+          <p><b>Bước 1 (Nhận diện quy luật đối xứng cầu của 5 orbital phân lớp 3d):</b></p>
+          <p>Phân lớp <code>3d</code> gồm đúng <code>5</code> orbital lượng tử (<code>d<sub>xy</sub>, d<sub>yz</sub>, d<sub>zx</sub>, d<sub>x²−y²</sub>, d<sub>z²</sub></code>). Một phân lớp <code>3d</code> đạt đối xứng cầu bền vững (không tạo mômen bất đối xứng gây nhiễu loạn <code>4s¹</code>) khi và chỉ khi mỗi một trong <code>5</code> orbital đó chứa một số electron như nhau: hoặc đều chứa <code>0</code> electron (trống <code>3d⁰</code>), hoặc mỗi orbital đều chứa <code>1</code> electron cùng spin (bán bão hòa <code>3d⁵</code> theo quy tắc Hund), hoặc mỗi orbital đều chứa <code>2</code> electron ghép đôi (bão hòa <code>3d¹⁰</code>).</p>
+
+          <p><b>Bước 2 (Tính nhanh tổng ∑Z bằng tính chất trung bình cộng của Cấp Số Cộng công sai 5):</b></p>
+          <p>Gọi <code>m ∈ {0, 1, 2}</code> là số electron trên mỗi orbital của phân lớp <code>3d</code> đối xứng cầu, khi đó <code>k = 5m ∈ {0, 5, 10}</code> và ba số hiệu nguyên tử <code>Z(m) = 19 + 5m</code> lập thành một <b>cấp số cộng 3 số hạng</b> có công sai <code>d = 5</code> nhận <code>Z(Cr) = 24</code> làm số hạng chính giữa:</p>
+          <div class="math-block">Z(m) ∈ {19 ; 24 ; 29} &nbsp;⟹&nbsp; ∑Z = 3 × Z<sub>giữa</sub> = 3 × (19 + 5 × 1) = 3 × 24 = 72</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Quy luật cấp số cộng công sai <code>5</code> (<code>19 → +5 → 24 → +5 → 29</code>) giúp học sinh ghi nhớ vĩnh viễn bộ ba <code>4s¹</code> của chu kỳ 4 không bao giờ nhầm sang <code>23</code> hay <code>28</code>, cực kỳ hữu ích khi làm các câu đếm nhanh tổng số nguyên tố có <code>1</code> electron lớp ngoài cùng trong 4 chu kỳ đầu tiên của đề thi IJSO (gồm <code>H(1), Li(3), Na(11), K(19), Cr(24), Cu(29)</code> — tổng cộng <code>6</code> nguyên tố chứ không phải <code>4</code>!).</p>
         `,
         finalAnswerHtml: 'Có đúng 3 nguyên tố chu kỳ 4 thỏa mãn là <code>K (19)</code>, <code>Cr (24)</code> và <code>Cu (29)</code> với tổng số hiệu nguyên tử <code>∑Z = 72</code>.',
-        answerCalcHtml: '<code>19 (K: [Ar]4s¹) + 24 (Cr: [Ar]3d⁵4s¹) + 29 (Cu: [Ar]3d¹⁰4s¹) = 72</code>.',
-        answerVerifyHtml: 'Kiểm tra các nguyên tố lân cận: <code>V (23: [Ar]3d³4s²)</code>, <code>Mn (25: [Ar]3d⁵4s²)</code>, <code>Ni (28: [Ar]3d⁸4s²)</code>, <code>Zn (30: [Ar]3d¹⁰4s²)</code> đều có ngoài cùng là <code>4s²</code>.',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Bỏ sót Cr (24) và Cu (29) hoặc kể nhầm Ga (Z = 31)</div><p>Học sinh mới học thường chỉ nhớ mỗi kim loại kiềm <code>K (Z = 19)</code>; học sinh khá nhớ thêm <code>Cu (29)</code> hoặc <code>Cr (24)</code>; còn một số bạn khác lại đếm nhầm <code>Ga (Z = 31: [Ar]3d¹⁰4s²4p¹)</code> vì có một phân lớp kết thúc bằng mũ <code>1</code> (nhưng đó là <code>4p¹</code> với lớp ngoài cùng <code>4s²4p¹</code> có 3e, không phải <code>4s¹</code>!).</p>`
+        answerCalcHtml: '<code>K (Z₁ = 18 + 1 = 19: [Ar]4s¹) + Cr (Z₂ = 18 + 5 + 1 = 24: [Ar]3d⁵4s¹) + Cu (Z₃ = 18 + 10 + 1 = 29: [Ar]3d¹⁰4s¹) ⟹ ∑Z = 19 + 24 + 29 = 72</code>.',
+        answerVerifyHtml: 'Kiểm chứng toàn dãy <code>Z = 19..36</code>: chỉ có <code>19, 24, 29</code> mang lớp thứ tư <code>4s¹4p⁰</code> (lập thành cấp số cộng công sai <code>5</code> có tổng <code>3 × 24 = 72</code>), còn <code>20..23, 25..28, 30</code> đều có <code>4s²</code> và <code>31..36</code> đều có <code>4s²4p¹..⁶</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy chết người của câu phân loại Cấu Hình Chu Kỳ 4</div><ul><li><b>Bẫy 1 (Quên hiệu ứng bước nhảy bán bão hòa và bão hòa phân lớp 3d):</b> Học sinh điền cấu hình cơ học chỉ nhớ mỗi kim loại kiềm <code>K (Z = 19)</code> (trả lời sai <code>19</code>), hoặc chỉ nhớ <code>Cu (29)</code> mà quên <code>Cr (24)</code> (trả lời sai <code>19 + 29 = 48</code>), hoặc nhớ <code>Cr</code> quên <code>Cu</code> (trả lời sai <code>19 + 24 = 43</code>).</li><li><b>Bẫy 2 (Đếm thừa Gali Z = 31 hoặc Brom/Scandi):</b> Thấy <code>Ga (Z = 31: [Ar] 3d¹⁰ 4s² 4p¹)</code> cũng kết thúc bằng số mũ <code>1</code> nên cộng nhầm <code>72 + 31 = 103</code>! Chú ý <code>Ga</code> kết thúc bằng <code>4p¹</code> và lớp ngoài cùng là <code>4s² 4p¹</code> (có <code>3</code> electron), không phải <code>4s¹</code>.</li><li><b>Bẫy 3 (Ghi sai vị trí bước nhảy sang Z = 25 và Z = 30):</b> Nhớ mang máng chữ <code>3d⁵</code> và <code>3d¹⁰</code> nên lấy nhầm <code>Mn (Z = 25: 3d⁵ 4s²)</code> và <code>Zn (Z = 30: 3d¹⁰ 4s²)</code>, cộng ra đáp số sai <code>19 + 25 + 30 = 74</code>!</li></ul>'
       }
     },
 
@@ -214,7 +354,7 @@
       topic: 'Dạng 2: Phản Ứng Nhiệt Nhôm & Khử Oxit Kim Loại Bằng CO / H₂',
       shortTitle: 'Phản Ứng Nhiệt Nhôm & Khử Oxit Kim Loại Bằng CO / H₂',
       title: 'Khử Chọn Lọc Hỗn Hợp Oxit Bằng Luồng Khí CO Dư & Bẫy Oxit Bền MgO',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Hà Nội – Ams',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Chuyên Hà Nội – Amsterdam / SJChO',
       stars: 3,
       vizId: 'chem_202_thermite',
       vizTitle: 'Ống Sứ Khử Oxit Bằng Khí CO / Lò Nhiệt Nhôm & Bảo Toàn Nguyên Tố Oxi',
@@ -233,42 +373,78 @@
         'Khí <code>CO</code> còn dư không phản ứng với dung dịch <code>Ca(OH)₂</code>; chỉ có <code>CO₂</code> tạo kết tủa <code>CaCO₃</code> theo tỉ lệ <code>1 : 1</code> khi nước vôi trong dư.'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong phản ứng khử oxit kim loại bằng khí <code>CO</code>, kim loại luôn nằm lại trong ống sứ (dù bị khử về <code>Fe, Cu</code> hay không bị khử như <code>MgO</code>). Thứ duy nhất rời khỏi pha rắn chính là các nguyên tử oxi bị <code>CO</code> "gắp" đi theo sơ đồ bản chất <code>CO + O<sub>(oxit)</sub> ⟶ CO₂</code>!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi thổi khí <code>CO</code> dư đi qua hỗn hợp nhiều oxit kim loại nung nóng (<code>MgO, CuO, Fe₂O₃</code>), học sinh mới ôn thi thường hoảng hốt vì có tới <code>3</code> oxit mà đề bài chỉ cho đúng <code>2</code> con số khối lượng (<code>24.0 g</code> trước và <code>19.2 g</code> sau) — không thể nào giải tìm số mol của riêng từng oxit! Chìa khóa mở toang bài toán nằm ở bản chất chuyển dịch nguyên tử giữa hai pha: toàn bộ các nguyên tử kim loại (dù bị khử thành <code>Cu, Fe</code> hay nằm yên trong <code>MgO</code> không bị khử) đều ở lại <code>100%</code> trong ống sứ; thứ duy nhất rời bỏ pha rắn để bay theo luồng khí chính là <b>các nguyên tử Oxi bị khí <code>CO</code> cướp đi</b> theo sơ đồ <code>1 : 1</code> là <code>CO + O<sub>(oxit)</sub> ⟶ CO₂</code>!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> Độ giảm khối lượng chất rắn bằng khối lượng oxi bị tách: <code>m(O<sub>bị khử</sub>) = 24.0 − 19.2 = 4.8 g ⟹ n(O<sub>bị khử</sub>) = 0.30 mol</code>.</li>
-          <li><b>Bước mở khóa 2:</b> Nối dây chuyền bảo toàn: <code>n(CaCO₃) = n(CO₂) = n(O<sub>bị khử</sub>) = 0.30 mol ⟹ m = 30 g</code>.</li>
+          <li><b>Mở khóa 1 (Đo trực tiếp lượng nguyên tử O bị tách từ độ giảm khối lượng rắn):</b> Lấy khối lượng rắn ban đầu trừ khối lượng rắn sau nung: <code>m(O<sub>bị tách</sub>) = 24.0 − 19.2 = 4.8 g</code> ⇒ Chia cho nguyên tử khối <code>M(O) = 16 g/mol</code> được <code>n(O<sub>bị tách</sub>) = 0.30 mol</code>.</li>
+          <li><b>Mở khóa 2 (Nối cầu bảo toàn nguyên tố sang lượng khí CO₂ sinh ra):</b> Mỗi phân tử <code>CO</code> chỉ nhận thêm đúng <code>1</code> nguyên tử <code>O</code> để biến thành <code>1</code> phân tử <code>CO₂</code>, bất kể nguyên tử <code>O</code> đó xuất phát từ <code>CuO</code> hay từ <code>Fe₂O₃</code> ⇒ <code>n(CO₂) = n(O<sub>bị tách</sub>) = 0.30 mol</code>.</li>
+          <li><b>Mở khóa 3 (Hấp thụ chọn lọc vào nước vôi trong dư):</b> Trong hỗn hợp khí thoát ra (<code>CO₂</code> và <code>CO</code> dư), khí <code>CO</code> là oxit trung tính không tác dụng với kiềm, chỉ có <code>CO₂</code> kết tủa hoàn toàn với <code>Ca(OH)₂</code> dư tạo <code>0.30 mol CaCO₃↓</code> nặng <code>30 g</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Bảo toàn Oxi bị tách ★',
-          title: 'Dùng độ giảm khối lượng chất rắn suy thẳng số mol CO₂ và CaCO₃',
+          tab: 'Cách 1: Bảo toàn nguyên tố Oxi chuyển pha ★',
+          title: 'Xác định số mol nguyên tử O rời khỏi pha rắn và nối sang kết tủa CaCO₃',
           bodyHtml: `
-            <p><b>Bước 1 (Xác định số mol nguyên tử O bị khử khỏi ống sứ):</b> Khi <code>CO</code> đi qua ống sứ nung nóng, chỉ <code>CuO</code> và <code>Fe₂O₃</code> mất oxi tạo <code>Cu, Fe</code>, còn <code>MgO</code> giữ nguyên. Độ giảm khối lượng rắn chính là khối lượng oxi đã chuyển vào <code>CO</code> tạo <code>CO₂</code>:</p>
-            <div class="math-block">m(O<sub>bị tách</sub>) = m(X) − m(Y) = 24.0 − 19.2 = 4.8 g ⟹ n(O<sub>bị tách</sub>) = ${H.frac('4.8', '16')} = 0.30 mol</div>
-            <p><b>Bước 2 (Liên hệ số mol CO₂ và kết tủa CaCO₃):</b> Theo bản chất <code>CO + O<sub>(oxit)</sub> ${H.rxn('t°')} CO₂</code> và <code>CO₂ + Ca(OH)₂<sub>(dư)</sub> ${H.rxn('')} CaCO₃↓ + H₂O</code>:</p>
-            <div class="math-block">n(CaCO₃) = n(CO₂) = n(O<sub>bị tách</sub>) = 0.30 mol</div>
-            <p><b>Bước 3 (Tính khối lượng kết tủa):</b> Với <code>M(CaCO₃) = 100 g/mol</code>, ta có <code>m = 0.30 × 100 = 30 g</code>.</p>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Phân loại tính khử theo dãy điện hóa &amp; Mô hình pha rắn):</b></p>
+            <ul>
+              <li>Khối lượng hỗn hợp bột oxit ban đầu trong ống sứ: <code>m(X) = m(MgO) + m(CuO) + m(Fe₂O₃) = 24.0 g</code>.</li>
+              <li>Theo quy luật nhiệt động học dãy hoạt động hóa học của kim loại, ở nhiệt độ cao khí <code>CO</code> chỉ khử được oxit của các kim loại đứng <b>sau Nhôm (<code>Al</code>)</b>. Do đó <code>CuO</code> và <code>Fe₂O₃</code> bị <code>CO</code> dư khử hoàn toàn thành kim loại <code>Cu</code> và <code>Fe</code>, còn <code>MgO</code> (kim loại đứng trước <code>Al</code>) hoàn toàn không bị khử!</li>
+              <li>Khối lượng hỗn hợp rắn thu được sau phản ứng hoàn toàn: <code>m(Y) = m(MgO) + m(Cu) + m(Fe) = 19.2 g</code>.</li>
+              <li>Các hằng số khối lượng mol chuẩn: <code>M(O) = 16 g/mol</code>, <code>M(CaCO₃) = 40 + 12 + 3 × 16 = 100 g/mol</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Toàn bộ <code>MgO, Cu, Fe</code> nằm lại trong <code>19.2 g</code> chất rắn <code>Y</code>; sự hụt giảm khối lượng pha rắn chỉ do các nguyên tử Oxi trong <code>CuO</code> và <code>Fe₂O₃</code> tách ra.</p>
+
+            <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Khối lượng &amp; Bảo toàn Nguyên tố Oxi – Cacbon):</b></p>
+            <p>Các phản ứng khử xảy ra trong ống sứ (<code>CuO + CO <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> Cu + CO₂</code> và <code>Fe₂O₃ + 3CO <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> 2Fe + 3CO₂</code>) đều có chung bản chất thu gọn là một phân tử <code>CO</code> gắp đi đúng một nguyên tử oxi <code>O<sub>(oxit)</sub></code> để sinh ra một phân tử <code>CO₂</code>. Khi dẫn hỗn hợp khí thoát ra (<code>CO₂</code> và <code>CO</code> dư) vào dung dịch <code>Ca(OH)₂</code> lấy dư, <code>CO</code> không phản ứng, còn toàn bộ <code>CO₂</code> chuyển hết vào kết tủa:</p>
+            <div class="math-block">CO + O<sub>(oxit)</sub> <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> CO₂ &nbsp;&nbsp;;&nbsp;&nbsp; CO₂ + Ca(OH)₂<sub>(dư)</sub> <span class="chem-arrow"><span class="arr">⟶</span></span> CaCO₃↓ + H₂O</div>
+            <p>Từ đó ta thiết lập chuỗi đẳng thức chữ xuyên suốt từ độ giảm khối lượng ống sứ đến số mol kết tủa:</p>
+            <div class="math-block">m(O<sub>bị tách</sub>) = m(X) − m(Y) &nbsp;⟹&nbsp; n(CaCO₃↓) = n(CO₂) = n(O<sub>bị tách</sub>) = <span class="m-frac"><span class="num">m(X) − m(Y)</span><span class="den">16</span></span></div>
+            <ul>
+              <li><code>m(X) − m(Y)</code> (<code>g</code>): độ giảm khối lượng chất rắn trong ống sứ trước và sau khi nung.</li>
+              <li>Mẫu số <code>16</code> (<code>g/mol</code>): khối lượng mol của <b>nguyên tử</b> Oxi <code>O</code> (không phải phân tử <code>O₂</code>!).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Số mol kết tủa <code>CaCO₃</code> bằng đúng số mol nguyên tử Oxi bị tách khỏi hỗn hợp oxit: <code>n(CaCO₃↓) = [m(X) − m(Y)] ÷ 16</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi tuần tự &amp; Thay số kèm đơn vị chuẩn xác):</b></p>
+            <p>Thay các giá trị <code>m(X) = 24.0 g</code> và <code>m(Y) = 19.2 g</code> vào công thức vừa chứng minh để tính khối lượng oxi bị tách, số mol <code>CO₂</code> và khối lượng kết tủa <code>m</code>:</p>
+            <div class="math-block">m(O<sub>bị tách</sub>) = 24.0 − 19.2 = 4.8 g &nbsp;⟹&nbsp; n(O<sub>bị tách</sub>) = <span class="m-frac"><span class="num">4.8 g</span><span class="den">16 g/mol</span></span> = 0.30 mol</div>
+            <div class="math-block">n(CaCO₃↓) = n(CO₂) = 0.30 mol &nbsp;⟹&nbsp; m = 0.30 mol × 100 g/mol = 30.0 g</div>
+            <p>✅ <b>Chốt Bước 3:</b> Khối lượng kết tủa trắng <code>CaCO₃</code> tạo thành trong bình nước vôi trong dư là <code>m = 30 g</code>.</p>
+
+            <p><b>Bước 4 (Thử lại bằng mô hình thành phần cụ thể, Kiểm tra tính bất biến &amp; Kết luận):</b></p>
+            <p>Ta chọn một tổ hợp số mol thực tế bất kỳ thỏa mãn đề bài để kiểm tra tính đúng đắn độc lập với tỉ lệ các oxit:</p>
+            <ul>
+              <li>Xét hỗn hợp <code>X</code> gồm <code>0.12 mol MgO (4.80 g)</code>, <code>0.12 mol CuO (9.60 g)</code> và <code>0.06 mol Fe₂O₃ (9.60 g)</code> ⇒ Tổng <code>m(X) = 4.80 + 9.60 + 9.60 = 24.00 g</code>.</li>
+              <li>Sau khi khử hoàn toàn bằng <code>CO</code> dư, rắn <code>Y</code> gồm <code>0.12 mol MgO (4.80 g)</code>, <code>0.12 mol Cu (7.68 g)</code> và <code>0.12 mol Fe (6.72 g)</code> ⇒ Tổng <code>m(Y) = 4.80 + 7.68 + 6.72 = 19.20 g</code> (khớp!).</li>
+              <li>Tổng số mol <code>CO₂</code> sinh ra: <code>0.12 + 3 × 0.06 = 0.30 mol ⟹ m(CaCO₃) = 30.0 g</code> (khớp 100% dù thay đổi tỉ lệ giữa 3 oxit thế nào đi nữa miễn sao <code>Δm = 4.8 g</code>!).</li>
+            </ul>
+            <p>Vậy khối lượng kết tủa <code>CaCO₃</code> thu được là <code>30 g</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Bảo toàn khối lượng dòng khí',
-          title: 'Kiểm chứng qua độ tăng khối lượng từ CO (M = 28) lên CO₂ (M = 44)',
+          tab: 'Cách 2: Tăng – Giảm Khối Lượng dòng khí CO → CO₂',
+          title: 'Xét cân bằng khối lượng pha khí khi 1 mol CO (28 g) chuyển thành 1 mol CO₂ (44 g)',
           bodyHtml: `
-            <p><b>Bước 1 (Góc nhìn tăng – giảm khối lượng pha khí):</b> Cứ <code>1 mol CO</code> (<code>28 g</code>) biến thành <code>1 mol CO₂</code> (<code>44 g</code>) thì dòng khí tăng thêm đúng <code>44 − 28 = 16 g</code> (bằng đúng phần khối lượng pha rắn giảm đi!).</p>
-            <p><b>Bước 2 (Tính số mol phản ứng):</b> Pha rắn giảm <code>4.8 g</code> ⇒ Pha khí tăng <code>4.8 g</code> ⇒ Số mol <code>CO</code> đã chuyển hóa thành <code>CO₂</code> là <code>4.8 ÷ (44 − 28) = 0.30 mol ⟹ m(CaCO₃) = 30 g</code>.</p>
+            <p><b>Bước 1 (Thiết lập bất biến đối ngẫu giữa độ giảm pha rắn và độ tăng pha khí):</b></p>
+            <p>Xét toàn bộ ống sứ là một hệ trao đổi khối lượng giữa pha rắn và dòng khí chảy qua. Theo Định luật Bảo toàn Khối lượng tổng thể: <code>m(rắn X) + m(khí vào) = m(rắn Y) + m(khí ra)</code>, suy ra phần khối lượng mà pha rắn bị hụt đi bằng đúng phần khối lượng mà dòng khí đã nặng thêm lên: <code>Δm<sub>khí tăng</sub> = m(X) − m(Y) = 24.0 − 19.2 = 4.8 g</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng phương pháp Tăng – Giảm Khối Lượng mol trên pha khí):</b></p>
+            <p>Phần khí <code>CO</code> còn dư đi vào là <code>28 g/mol</code> và đi ra vẫn là <code>28 g/mol</code> (không gây biến thiên khối lượng). Chỉ có phần <code>CO</code> đã tham gia phản ứng chuyển hóa thành <code>CO₂</code> (<code>M = 44 g/mol</code>) làm mỗi mol khí phản ứng tăng thêm <code>ΔM = 44 − 28 = 16 g/mol</code>:</p>
+            <div class="math-block">n(CO₂) = n(CO<sub>pư</sub>) = <span class="m-frac"><span class="num">Δm<sub>khí tăng</sub></span><span class="den">M(CO₂) − M(CO)</span></span> = <span class="m-frac"><span class="num">4.8</span><span class="den">44 − 28</span></span> = <span class="m-frac"><span class="num">4.8</span><span class="den">16</span></span> = 0.30 mol &nbsp;⟹&nbsp; m(CaCO₃↓) = 0.30 × 100 = 30 g</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cả hai cách đều hội tụ về phép chia <code>4.8 ÷ 16 = 0.30 mol</code>, nhưng góc nhìn pha khí của Cách 2 đặc biệt mạnh khi đề bài nâng cao <b>giấu khối lượng chất rắn sau phản ứng <code>19.2 g</code></b> và thay bằng dữ kiện tỉ khối của hỗn hợp khí thoát ra (ví dụ cho số mol dòng khí và tỉ khối <code>d<sub>khí ra / H₂</sub></code> — dùng độ chênh <code>44 − 28 = 16</code> tính thẳng số mol <code>CO₂</code> rồi suy ngược ra <code>m(Y) = 24.0 − 16n(CO₂)</code> trong một dòng!).</p>
           `
         }
       ],
       finalAnswerHtml: 'Khối lượng kết tủa trắng <code>CaCO₃</code> thu được là <code>30 g</code>.',
-      answerCalcHtml: '<code>n(CO₂) = n(O<sub>bị tách</sub>) = (24.0 − 19.2) ÷ 16 = 0.30 mol ⟹ m(CaCO₃) = 0.30 × 100 = 30 g</code>.',
-      answerVerifyHtml: 'Ví dụ thực nghiệm thỏa mãn: <code>0.06 mol Fe₂O₃ (9.6 g) + 0.12 mol CuO (9.6 g) + 0.12 mol MgO (4.8 g) = 24.0 g</code>; sau khử còn <code>6.72 g Fe + 7.68 g Cu + 4.80 g MgO = 19.20 g</code> và sinh đúng <code>0.30 mol CO₂</code>!',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>(1) Chia nhầm <code>4.8 ÷ 32 = 0.15 mol</code> (nhầm nguyên tử <code>O</code> với phân tử <code>O₂</code>!).<br>(2) Trong bài toán ngược (cho hỗn hợp oxit tìm khối lượng rắn sau khi khử bằng <code>CO</code> dư), học sinh cực dễ quên quy tắc dãy điện hóa: <code>CO</code> và <code>H₂</code> <b>không khử được</b> các oxit từ <code>Al₂O₃</code> trở về trước (<code>K₂O, Na₂O, BaO, CaO, MgO, Al₂O₃</code> giữ nguyên không mất oxi!).</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Phương trình siêu rút gọn <code>n(CO<sub>pư</sub>) = n(CO₂<sub>sinh ra</sub>) = n(O<sub>bị tách</sub>) = Δm<sub>rắn giảm</sub> ÷ 16</code> vẫn đúng 100% ngay cả khi phản ứng khử xảy ra <b>chưa hoàn toàn</b> (tạo hỗn hợp 4–5 chất rắn trung gian)!</p>`,
-
+      answerCalcHtml: '<code>m(O<sub>bị tách</sub>) = 24.0 − 19.2 = 4.8 g ⟹ n(CO₂) = n(O<sub>bị tách</sub>) = 4.8 ÷ 16 = 0.30 mol ⟹ m(CaCO₃↓) = 0.30 × 100 = 30 g</code>.',
+      answerVerifyHtml: 'Bảo toàn khối lượng toàn ống sứ với <code>0.30 mol CO</code> phản ứng: <code>m(X) + m(CO<sub>pư</sub>) = 24.0 + 0.30 × 28 = 32.4 g</code> bằng đúng <code>m(Y) + m(CO₂) = 19.2 + 0.30 × 44 = 19.2 + 13.2 = 32.4 g</code>; hấp thụ <code>0.30 mol CO₂</code> vào <code>Ca(OH)₂</code> dư thu <code>0.30 × 100 = 30 g</code> kết tủa.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Chuyên Hóa – SJChO thường gặp</div><ul><li><b>Bẫy 1 (Chia nhầm cho phân tử khối O₂ = 32 thay vì nguyên tử khối O = 16):</b> Đây là lỗi sai nhiều học sinh mắc nhất — lấy <code>4.8 ÷ 32 = 0.15 mol</code> rồi nhân <code>100</code> dẫn tới đáp số sai <code>15 g</code>! Hãy nhớ trong công thức oxit và trong phản ứng <code>CO + O ⟶ CO₂</code>, oxi chuyển dịch theo từng <b>nguyên tử O (16)</b>.</li><li><b>Bẫy 2 (Bẫy nước vôi trong không dư trong các đề biến thể):</b> Ở bài này đề cho rõ <code>Ca(OH)₂</code> <b>lấy dư</b> nên <code>n(CaCO₃↓) = n(CO₂)</code>; nếu đề cho số mol <code>Ca(OH)₂</code> cụ thể nhỏ hơn <code>0.30 mol</code> thì phải xét sự hòa tan một phần kết tủa tạo <code>Ca(HCO₃)₂</code> (Chuyên đề 203)!</li><li><b>Bẫy 3 (Tưởng CO khử được MgO, Al₂O₃ trong bài toán tính xuôi):</b> Trong bài toán cho sẵn số mol <code>MgO, CuO, Fe₂O₃</code> hỏi khối lượng rắn <code>Y</code>, nhiều bạn trừ sạch oxi của cả <code>MgO</code>! Luôn khắc cốt ghi tâm: <code>CO</code> và <code>H₂</code> <b>không khử được</b> các oxit từ <code>Al₂O₃</code> trở về trước (<code>K₂O, Na₂O, BaO, CaO, MgO, Al₂O₃</code>).</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Phương trình siêu rút gọn <code>n(CO<sub>pư</sub>) = n(CO₂<sub>sinh ra</sub>) = n(O<sub>bị tách</sub>) = Δm<sub>rắn giảm</sub> ÷ 16</code> vẫn đúng 100% ngay cả khi phản ứng khử xảy ra <b>chưa hoàn toàn</b> (tạo hỗn hợp 4–5 chất rắn trung gian)!</p>',
       exam2: {
         title: 'Phản Ứng Nhiệt Nhôm Hoàn Toàn Chia Hai Phần Tác Dụng Với NaOH & HCl',
-        exam: 'Đề Vào 10 Chuyên Hóa ĐHSP & PTNK TP.HCM',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & Chuyên PTNK TP.HCM',
         twistSummary: 'Dùng thí nghiệm với dung dịch NaOH dư để nhận diện Al dư (suy ra Fe₂O₃ đã hết sạch) rồi tách lượng Fe từ thí nghiệm với HCl.',
         answerUnit: 'g',
         answerTolerance: { value: 24, relTol: 0.005, absTol: 0.1 },
@@ -289,38 +465,75 @@
           'Trừ đi <code>0.075 mol</code> để tìm số mol <code>H₂</code> do riêng <code>Fe</code> sinh ra ở Phần 2 ⇒ Tìm <code>n(Fe)</code> trong 1 phần, đừng quên <b>nhân đôi</b> lên cho cả 2 phần rồi bảo toàn nguyên tố <code>Fe</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Cặp thuốc thử <code>NaOH dư</code> và <code>HCl dư</code> trên hai phần bằng nhau là "kính hiển vi hóa học" kinh điển để bóc tách hỗn hợp sau nhiệt nhôm: <code>NaOH</code> đo riêng <code>Al</code> dư, còn hiệu số khí giữa <code>HCl</code> và <code>NaOH</code> đo riêng <code>Fe</code> kim loại mới sinh ra!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Hỗn hợp rắn <code>Y</code> sau phản ứng nhiệt nhôm là một "hộp đen" mà nếu chưa biện luận định tính xem chất nào còn dư, chất nào đã hết mà vội đặt ẩn giải hệ thì sẽ vướng tới 4 chất rắn có thể tồn tại (<code>Al, Fe₂O₃, Al₂O₃, Fe</code>)! Phép thử chia đôi hỗn hợp <code>Y</code> cho tác dụng riêng rẽ với dung dịch <code>NaOH</code> đặc dư (Phần 1) và dung dịch <code>HCl</code> dư (Phần 2) chính là phép giải phẫu hóa học chuẩn mực nhất: kiềm <code>NaOH</code> chỉ cho phép một mình kim loại lưỡng tính <code>Al</code> dư lên tiếng giải phóng khí <code>H₂</code>, từ đó chứng minh <code>Fe₂O₃</code> đã bị tiêu diệt hoàn toàn <code>100%</code> và mở đường bóc tách chính xác số mol <code>Fe</code> từ độ chênh lệch bọt khí <code>H₂</code> giữa hai phần!</p>
           <ol>
-            <li><b>Suy luận thành phần Y:</b> <code>Y</code> có <code>Al</code> dư + phản ứng hoàn toàn ⇒ <code>Y</code> chỉ gồm <code>Al<sub>dư</sub>, Fe, Al₂O₃</code> (không còn <code>Fe₂O₃</code>).</li>
-            <li><b>Tách khí H₂ ở một phần:</b> <code>n(Fe<sub>1 phần</sub>) = n(H₂<sub>HCl</sub>) − n(H₂<sub>NaOH</sub>) = 0.225 − 0.075 = 0.150 mol</code> ⇒ Cả hỗn hợp có <code>0.30 mol Fe ⟹ 0.15 mol Fe₂O₃</code>.</li>
+            <li><b>Mở khóa 1 (Biện luận thành phần rắn Y từ hiện tượng với kiềm):</b> Phần 1 + <code>NaOH</code> dư thoát khí <code>H₂</code> ⇒ Chắc chắn trong <code>Y</code> còn <code>Al</code> kim loại dư. Kết hợp giả thiết nhiệt nhôm xảy ra <b>hoàn toàn</b> ⇒ Chất còn lại là <code>Fe₂O₃</code> bắt buộc đã hết sạch, <code>Y</code> chỉ gồm <code>3</code> chất: <code>Al<sub>dư</sub>, Fe, Al₂O₃</code>.</li>
+            <li><b>Mở khóa 2 (Khai thác tính bất biến electron của Al dư trong kiềm và axit):</b> Trong cả <code>NaOH</code> dư lẫn <code>HCl</code> dư, cùng một lượng <code>Al</code> dư của mỗi phần đều nhường <code>3e</code> sinh đúng <code>0.075 mol H₂</code> ⇒ Toàn bộ phần khí <code>H₂</code> dôi thêm ở Phần 2 (<code>0.225 − 0.075 = 0.150 mol</code>) là do riêng <code>Fe</code> tác dụng với <code>HCl</code> tạo <code>FeCl₂ + H₂↑</code>!</li>
+            <li><b>Mở khóa 3 (Nhân đôi cho cả hai phần &amp; Bảo toàn nguyên tố Sắt):</b> Từ <code>0.150 mol Fe</code> trong 1 phần nhân đôi lên được <code>0.300 mol Fe</code> trong toàn bộ <code>Y</code>, bảo toàn nguyên tố <code>Fe</code> suy thẳng ra <code>0.150 mol Fe₂O₃</code> ban đầu (<code>24 g</code>).</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Biện luận thành phần rắn Y sau nhiệt nhôm):</b> Phương trình nhiệt nhôm: <code>2Al + Fe₂O₃ ${H.rxn('t°')} Al₂O₃ + 2Fe</code>. Vì Phần 1 tác dụng với dung dịch <code>NaOH</code> sinh khí <code>H₂</code> nên có <code>Al</code> dư; kết hợp giả thiết phản ứng hoàn toàn suy ra <code>Fe₂O₃</code> đã hết, <code>Y</code> gồm <code>Al</code> dư, <code>Fe</code> và <code>Al₂O₃</code>.</p>
-          <p><b>Bước 2 (Tìm số mol Fe trong mỗi phần từ chênh lệch khí H₂):</b> Cả trong dung dịch <code>NaOH</code> dư lẫn dung dịch <code>HCl</code> dư, <code>1 mol Al</code> dư đều luôn nhường <code>3e</code> sinh <code>1.5 mol H₂</code>, do đó lượng <code>H₂</code> do <code>Al</code> dư tạo ra ở Phần 2 bằng đúng ở Phần 1 (<code>0.075 mol</code>). Phần khí <code>H₂</code> chênh lệch ở Phần 2 là do <code>Fe + 2HCl ⟶ FeCl₂ + H₂↑</code>:</p>
-          <div class="math-block">n(Fe<sub>1 phần</sub>) = 0.225 − 0.075 = 0.150 mol ⟹ n(Fe<sub>cả Y</sub>) = 2 × 0.150 = 0.30 mol</div>
-          <p><b>Bước 3 (Bảo toàn nguyên tố Fe tìm khối lượng Fe₂O₃ ban đầu):</b></p>
-          <div class="math-block">n(Fe₂O₃) = ${H.frac('1', '2')} × n(Fe<sub>cả Y</sub>) = 0.15 mol ⟹ m(Fe₂O₃) = 0.15 × 160 = 24 g</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Biện luận định tính thành phần rắn Y &amp; Xác lập mô hình 2 phần):</b></p>
+          <ul>
+            <li>Phản ứng nhiệt nhôm trong bình kín không có không khí: <code>2Al + Fe₂O₃ <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> Al₂O₃ + 2Fe</code> (giả thiết xảy ra <b>hoàn toàn</b>, tức ít nhất một trong hai chất đầu phải hết).</li>
+            <li>Tổng khối lượng rắn sau nung <code>m(Y) = 34.8 g</code>, chia thành <b>2 phần bằng nhau</b> nên mỗi phần có khối lượng <code>m<sub>1 phần</sub> = 34.8 ÷ 2 = 17.4 g</code> và chứa số mol từng chất bằng nhau đôi một.</li>
+            <li>Phần 1 + dung dịch <code>NaOH</code> đặc dư → <code>n(H₂)₁ = 0.075 mol</code>. Trong các chất có thể có sau nhiệt nhôm, chỉ duy nhất kim loại <code>Al</code> còn dư mới phản ứng với dung dịch <code>NaOH</code> sinh khí <code>H₂</code> (<code>Al₂O₃</code> tan trong kiềm không sinh khí; <code>Fe</code> không tác dụng kiềm). Suy ra trong <code>Y</code> có <code>Al</code> dư ⇒ Vì phản ứng nhiệt nhôm hoàn toàn nên <b><code>Fe₂O₃</code> đã phản ứng hết 100%</b>!</li>
+            <li>Phần 2 + dung dịch <code>HCl</code> dư → <code>n(H₂)₂ = 0.225 mol</code>. Các hằng số mol: <code>M(Al) = 27, M(Fe) = 56, M(Al₂O₃) = 102, M(Fe₂O₃) = 160 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Hỗn hợp rắn <code>Y</code> chỉ gồm 3 chất <code>Al<sub>dư</sub>, Fe, Al₂O₃</code> (không còn <code>Fe₂O₃</code>); mỗi phần nặng <code>17.4 g</code>.</p>
+
+          <p><b>Bước 2 (Viết hệ phương trình giải phóng khí H₂ ở hai phần &amp; Lập hệ thức hiệu số khí):</b></p>
+          <p>Gọi <code>x = n(Al<sub>dư</sub>)</code> và <code>y = n(Fe)</code> có trong <b>mỗi phần</b> (<code>1/2</code> hỗn hợp <code>Y</code>). Xét các phản ứng sinh khí ở hai thí nghiệm (chú ý <code>Al₂O₃</code> tan tạo muối và nước, không sinh khí <code>H₂</code> ở cả hai phần):</p>
+          <ul>
+            <li><b>Ở Phần 1 (với <code>NaOH</code> đặc dư):</b> <code>2Al + 2NaOH + 2H₂O <span class="chem-arrow"><span class="arr">⟶</span></span> 2NaAlO₂ + 3H₂↑</code> ⇒ Số mol khí là <code>n(H₂)₁ = 1.5x</code>.</li>
+            <li><b>Ở Phần 2 (với <code>HCl</code> dư):</b> <code>2Al + 6HCl <span class="chem-arrow"><span class="arr">⟶</span></span> 2AlCl₃ + 3H₂↑</code> và <code>Fe + 2HCl <span class="chem-arrow"><span class="arr">⟶</span></span> FeCl₂ + H₂↑</code> (chú ý <code>HCl</code> chỉ oxi hóa <code>Fe</code> lên mức <code>Fe⁺²</code>, đồng thời không có <code>Fe₂O₃</code> dư nên không có <code>Fe³⁺</code> ăn mòn <code>Fe</code>!) ⇒ Tổng số mol khí là <code>n(H₂)₂ = 1.5x + y</code>.</li>
+          </ul>
+          <p>Trừ vế theo vế hai phương trình khí của hai phần bằng nhau và kết nối với Bảo toàn Nguyên tố Sắt cho toàn bộ hỗn hợp (gấp đôi 1 phần):</p>
+          <div class="math-block">y = n(Fe<sub>1 phần</sub>) = n(H₂)₂ − n(H₂)₁ &nbsp;&nbsp;;&nbsp;&nbsp; n(Fe₂O₃<sub>đầu</sub>) = <span class="m-frac"><span class="num">1</span><span class="den">2</span></span> × n(Fe<sub>cả Y</sub>) = <span class="m-frac"><span class="num">1</span><span class="den">2</span></span> × (2y) = y</div>
+          <p>✅ <b>Chốt Bước 2:</b> Số mol <code>Fe</code> trong 1 phần bằng hiệu số khí <code>n(H₂)₂ − n(H₂)₁</code>, và nhờ nhân đôi cho 2 phần rồi chia 2 nguyên tử Fe trong <code>Fe₂O₃</code>, ta có đẳng thức cực gọn <code>n(Fe₂O₃<sub>đầu</sub>) = y</code>.</p>
+
+          <p><b>Bước 3 (Thay số tường minh không nhảy bước &amp; Tính khối lượng Fe₂O₃ ban đầu):</b></p>
+          <p>Thay số mol khí thực nghiệm <code>n(H₂)₁ = 0.075 mol</code> và <code>n(H₂)₂ = 0.225 mol</code> vào biểu thức để tính tuần tự:</p>
+          <div class="math-block">n(Fe<sub>1 phần</sub>) = 0.225 − 0.075 = 0.150 mol &nbsp;⟹&nbsp; n(Fe<sub>cả Y</sub>) = 2 × 0.150 = 0.300 mol</div>
+          <div class="math-block">n(Fe₂O₃<sub>đầu</sub>) = <span class="m-frac"><span class="num">0.300</span><span class="den">2</span></span> = 0.150 mol &nbsp;⟹&nbsp; m(Fe₂O₃) = 0.150 mol × 160 g/mol = 24.0 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Khối lượng <code>Fe₂O₃</code> trong hỗn hợp bột ban đầu trước khi nung là <code>24 g</code>.</p>
+
+          <p><b>Bước 4 (Thử lại độc lập bằng dữ kiện tổng khối lượng 34.8 g của Y &amp; Kết luận):</b></p>
+          <p>Ở trên ta chưa hề dùng tới con số <code>34.8 g</code>! Bây giờ ta dùng chính <code>34.8 g</code> làm phép kiểm toán chéo khắt khe nhất:</p>
+          <ul>
+            <li>Trong 1 phần: từ <code>1.5x = 0.075 ⟹ x = n(Al<sub>dư</sub>) = 0.050 mol</code> ⇒ <code>m(Al<sub>dư</sub>) = 0.050 × 27 = 1.35 g</code>.</li>
+            <li>Khối lượng sắt trong 1 phần: <code>m(Fe) = 0.150 × 56 = 8.40 g</code>; số mol <code>Al₂O₃</code> sinh ra trong 1 phần là <code>0.150 ÷ 2 = 0.075 mol</code> ⇒ <code>m(Al₂O₃) = 0.075 × 102 = 7.65 g</code>.</li>
+            <li>Tổng khối lượng 1 phần tính được: <code>1.35 + 8.40 + 7.65 = 17.40 g</code> ⇒ Nhân 2 phần ra <code>2 × 17.40 = 34.80 g</code> (trùng khít <code>100%</code> với giả thiết <code>34.8 g</code> của đề gốc! Đồng thời <code>m(Al<sub>đầu</sub>) = 34.8 − 24.0 = 10.8 g = 0.40 mol</code>).</li>
+          </ul>
+          <p>Vậy khối lượng <code>Fe₂O₃</code> có trong hỗn hợp ban đầu là <code>24 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Kiểm chứng chéo qua khối lượng 34.8 g của hỗn hợp Y):</b> Trong 1 phần (<code>17.4 g</code>): từ <code>0.075 mol H₂</code> ở Phần 1 suy ra <code>n(Al<sub>dư</sub>) = (2/3) × 0.075 = 0.050 mol</code> (<code>1.35 g</code>); khối lượng <code>Fe</code> là <code>0.150 × 56 = 8.40 g</code> ⇒ Phần còn lại là <code>m(Al₂O₃) = 17.40 − 1.35 − 8.40 = 7.65 g ⟹ n(Al₂O₃) = 7.65 ÷ 102 = 0.075 mol</code>. Vậy cả 2 phần có <code>0.15 mol Al₂O₃</code>, suy ra <code>n(Fe₂O₃<sub>đầu</sub>) = n(Al₂O₃) = 0.15 mol ⟹ m = 24 g</code> (khớp 100%!).</p>
+          <p><b>Bước 1 (Tìm khối lượng Al dư từ Phần 1 và biểu diễn khối lượng 1 phần theo tiến độ nhiệt nhôm):</b></p>
+          <p>Không cần dùng tới dữ kiện khí ở Phần 2, ta có thể giải trực tiếp từ Phần 1 và khối lượng <code>34.8 g</code>! Bảo toàn electron ở Phần 1: <code>3 × n(Al<sub>dư, 1 phần</sub>) = 2 × n(H₂)₁ = 2 × 0.075 = 0.150 mol ⟹ n(Al<sub>dư, 1 phần</sub>) = 0.050 mol</code>, nặng <code>0.050 × 27 = 1.35 g</code>. Đặt <code>a</code> (<code>mol</code>) là số mol <code>Fe₂O₃</code> tương ứng với <b>1 phần</b> (đã phản ứng hết theo <code>2Al + Fe₂O₃ ⟶ Al₂O₃ + 2Fe</code>), suy ra trong 1 phần có <code>a mol Al₂O₃</code> và <code>2a mol Fe</code>.</p>
+
+          <p><b>Bước 2 (Giải phương trình khối lượng 17.4 g của một phần rồi nhân đôi):</b></p>
+          <p>Tổng khối lượng của <code>Al<sub>dư</sub>, Al₂O₃, Fe</code> trong 1 phần bằng <code>34.8 ÷ 2 = 17.40 g</code>:</p>
+          <div class="math-block">1.35 + 102a + 2 × 56a = 17.40 &nbsp;⟺&nbsp; 214a = 16.05 &nbsp;⟹&nbsp; a = <span class="m-frac"><span class="num">16.05</span><span class="den">214</span></span> = 0.075 mol &nbsp;⟹&nbsp; m(Fe₂O₃<sub>đầu</sub>) = 2 × 0.075 × 160 = 24 g</div>
+          <p>(Chú ý tổng hệ số khối lượng <code>102 + 112 = 214 g/mol</code> chính là <code>2 × 27 + 160 = 214 g/mol</code> theo đúng Bảo toàn Khối lượng phản ứng nhiệt nhôm!).</p>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Hai cách khai thác hai dữ kiện độc lập nhau và cùng cho <code>24 g</code>. Trong phòng thi Chuyên Hóa, nếu đề <b>không cho hoàn toàn</b> (hiệu suất <code>H &lt; 100%</code>, trong <code>Y</code> vẫn còn <code>Fe₂O₃</code> dư hòa tan tạo <code>Fe³⁺</code> ăn mòn một phần <code>Fe</code> khi gặp <code>HCl</code>!), Cách 1 sẽ phải hiệu chỉnh lượng <code>Fe³⁺</code>, trong khi tư duy Bảo toàn Khối lượng <code>m(Al<sub>đầu</sub>) + m(Fe₂O₃<sub>đầu</sub>) = 34.8 g</code> của Cách 2 luôn giữ nguyên tính đúng đắn bất biến!</p>
         `,
         finalAnswerHtml: 'Khối lượng <code>Fe₂O₃</code> có trong hỗn hợp bột ban đầu là <code>24 g</code> (cùng với <code>10.8 g Al</code>).',
-        answerCalcHtml: '<code>n(Fe<sub>tổng</sub>) = 2 × (0.225 − 0.075) = 0.30 mol ⟹ n(Fe₂O₃) = 0.15 mol ⟹ m = 0.15 × 160 = 24 g</code>.',
-        answerVerifyHtml: 'Bảo toàn khối lượng trước và sau nhiệt nhôm: <code>m(Al<sub>đầu</sub>) = 2 × (0.050 + 0.150) × 27 = 10.8 g</code>; cộng <code>24.0 g Fe₂O₃ = 34.8 g = m(Y)</code>!',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Quên nhân đôi khi đề chia Y thành hai phần bằng nhau</div><p>Sau khi tìm ra rất đẹp <code>n(Fe<sub>1 phần</sub>) = 0.150 mol ⟹ 0.075 mol Fe₂O₃</code>, ít nhất 30% thí sinh quên nhân <code>2</code> cho hai phần và kết luận nhầm <code>12 g</code>! Hãy khoanh tròn cụm từ <b>"chia thành hai phần bằng nhau"</b> ngay khi đọc đề.</p>`
+        answerCalcHtml: '<code>n(Fe<sub>1 phần</sub>) = 0.225 − 0.075 = 0.150 mol ⟹ n(Fe<sub>cả Y</sub>) = 2 × 0.150 = 0.300 mol ⟹ n(Fe₂O₃) = 0.150 mol ⟹ m(Fe₂O₃) = 0.150 × 160 = 24 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng tổng khối lượng hỗn hợp đầu: <code>n(Al<sub>đầu</sub>) = 2 × [0.050 (dư) + 0.150 (pư)] = 0.400 mol ⟹ m(Al) = 0.400 × 27 = 10.8 g</code>; cộng với <code>m(Fe₂O₃) = 24.0 g</code> thu được <code>10.8 + 24.0 = 34.8 g = m(Y)</code> (khớp tuyệt đối 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài Nhiệt Nhôm Chia Hai Phần</div><ul><li><b>Bẫy 1 (Quên nhân 2 khi đề chia Y thành hai phần bằng nhau — bẫy mất điểm đáng tiếc nhất!):</b> Tính ra <code>n(Fe<sub>1 phần</sub>) = 0.150 mol ⟹ 0.075 mol Fe₂O₃</code> rồi nhân luôn <code>160</code> dẫn tới đáp số sai <code>12 g</code> (bằng đúng một nửa đáp số đúng!).</li><li><b>Bẫy 2 (Viết nhầm Fe tác dụng HCl lên hóa trị III):</b> Tưởng <code>Fe + HCl</code> tạo <code>FeCl₃</code> (nhường <code>3e</code> sinh <code>1.5 H₂</code>), tính ra <code>n(Fe<sub>1 phần</sub>) = 0.150 ÷ 1.5 = 0.100 mol</code> dẫn tới đáp số sai <code>16 g</code>. Nhớ kỹ: axit <code>HCl</code> chỉ oxi hóa <code>Fe</code> bằng ion <code>H⁺</code> lên muối sắt(II) <code>FeCl₂</code>!</li><li><b>Bẫy 3 (Quên kiểm tra phản ứng hoàn toàn hay không hoàn toàn):</b> Chỉ khi đề nêu <b>phản ứng hoàn toàn</b> và có <code>Al</code> dư thì mới được kết luận <code>Fe₂O₃</code> đã hết; nếu đề nói "nung một thời gian" (không hoàn toàn) thì trong <code>Y</code> vẫn còn <code>Fe₂O₃</code> dư!</li></ul>'
       },
-
       exam3: {
         title: 'Tính Hiệu Suất Phản Ứng Nhiệt Nhôm Không Hoàn Toàn Giữa Al và Fe₃O₄',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN Hà Nội',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN Hà Nội & Olympic Hóa Học Nga',
         twistSummary: 'So sánh tỉ lệ mol đầu với hệ số phương trình 8Al + 3Fe₃O₄ để xác định đúng chất giới hạn làm chuẩn tính hiệu suất H%.',
         answerUnit: '%',
         answerTolerance: { value: 40, relTol: 0.005, absTol: 0.1 },
         answerPlaceholder: 'Nhập hiệu suất phản ứng nhiệt nhôm (%)...',
         acceptedAnswers: ['40', '40.0'],
         statementHtml: `
-          <p>Trộn đều <code>0.30 mol</code> bột nhôm (<code>Al</code>) với <code>0.12 mol</code> bột oxit sắt từ (<code>Fe₃O₄</code>) rồi nung nóng trong bình kín không có không khí một thời gian (phản ứng xảy ra theo phương trình <code>8Al + 3Fe₃O₄ ${H.rxn('t°')} 4Al₂O₃ + 9Fe</code> nhưng chưa hoàn toàn), thu được hỗn hợp rắn <code>Y</code>. Cho toàn bộ <code>Y</code> vào dung dịch <code>NaOH</code> đặc dư tới khi phản ứng kết thúc thấy thoát ra <code>0.27 mol</code> khí <code>H₂</code> (chỉ có <code>Al</code> kim loại còn dư sinh khí <code>H₂</code> với dung dịch <code>NaOH</code>). Cho nguyên tử khối: <code>H = 1, O = 16, Al = 27, Fe = 56</code>.</p>
+          <p>Trộn đều <code>0.30 mol</code> bột nhôm (<code>Al</code>) với <code>0.12 mol</code> bột oxit sắt từ (<code>Fe₃O₄</code>) rồi nung nóng trong bình kín không có không khí một thời gian (phản ứng xảy ra theo phương trình <code>8Al + 3Fe₃O₄ <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> 4Al₂O₃ + 9Fe</code> nhưng chưa hoàn toàn), thu được hỗn hợp rắn <code>Y</code>. Cho toàn bộ <code>Y</code> vào dung dịch <code>NaOH</code> đặc dư tới khi phản ứng kết thúc thấy thoát ra <code>0.27 mol</code> khí <code>H₂</code> (chỉ có <code>Al</code> kim loại còn dư sinh khí <code>H₂</code> với dung dịch <code>NaOH</code>). Cho nguyên tử khối: <code>H = 1, O = 16, Al = 27, Fe = 56</code>.</p>
           <p>Tính hiệu suất <code>H</code> (theo đơn vị <code>%</code>) của phản ứng nhiệt nhôm trên.</p>
         `,
         hints: [
@@ -329,35 +542,68 @@
           'So sánh <code>0.30 ÷ 8</code> với <code>0.12 ÷ 3</code>: thương số nào nhỏ hơn thì hiệu suất bắt buộc phải tính theo chất đó!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Hiệu suất phản ứng luôn được định nghĩa là tỉ số giữa lượng thực tế chuyển hóa chia cho lượng chuyển hóa <b>cực đại có thể đạt tới</b> (<code>100%</code>). Nếu tính theo chất lấy dư thì ngay cả khi chất kia hết sạch, hiệu suất tính nhầm cũng không bao giờ đạt được <code>100%</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi đề bài cho biết trước số mol của <b>cả hai chất tham gia</b> (<code>0.30 mol Al</code> và <code>0.12 mol Fe₃O₄</code>) trong một phản ứng nhiệt nhôm xảy ra chưa hoàn toàn, cái bẫy nguy hiểm bậc nhất nằm ở định nghĩa của <b>Hiệu suất phản ứng (<code>H%</code>)</b>: hiệu suất luôn đo phần trăm đạt được so với trạng thái giới hạn cực đại (khi chất thiếu vừa phản ứng hết sạch <code>100%</code>). Nếu không lập tỉ số so sánh với hệ số cân bằng <code>8 : 3</code> để tìm chất giới hạn trước mà chọn đại <code>Fe₃O₄</code> làm mẫu số, ta sẽ rơi ngay vào đáp số nhiễu <code>37.5%</code> được người ra đề gài sẵn!</p>
           <ol>
-            <li><b>Xác định chất thiếu (chất chuẩn tính H%):</b> <code>0.30 ÷ 8 = 0.0375 &lt; 0.12 ÷ 3 = 0.0400</code> ⇒ <code>Al</code> là chất giới hạn!</li>
-            <li><b>Tìm lượng Al đã phản ứng:</b> <code>n(Al<sub>dư</sub>) = (2/3) × 0.27 = 0.18 mol ⟹ n(Al<sub>pư</sub>) = 0.30 − 0.18 = 0.12 mol ⟹ H = 0.12 ÷ 0.30 = 40%</code>.</li>
+            <li><b>Mở khóa 1 (Cân bằng chuẩn xác 8Al + 3Fe₃O₄ &amp; Khóa chất giới hạn tính hiệu suất):</b> Bằng thăng bằng electron (<code>Al</code> nhường <code>3e</code>, <code>Fe₃O₄</code> nhận <code>8e</code>), cân bằng phương trình hệ số <code>8 : 3</code>. So sánh <code>0.30 ÷ 8 = 0.0375 &lt; 0.12 ÷ 3 = 0.0400</code> ⇒ <code>Al</code> là chất giới hạn, bắt buộc tính <code>H%</code> theo <code>Al</code>!</li>
+            <li><b>Mở khóa 2 (Đo lượng Al còn dư sau nung bằng thuốc thử chọn lọc NaOH dư):</b> Trong hỗn hợp rắn <code>Y</code> gồm 4 chất (<code>Al<sub>dư</sub>, Fe₃O₄<sub>dư</sub>, Al₂O₃, Fe</code>), chỉ riêng <code>Al<sub>dư</sub></code> giải phóng khí <code>H₂</code> với dung dịch <code>NaOH</code> ⇒ Từ <code>0.27 mol H₂</code> tìm được <code>n(Al<sub>dư</sub>) = 0.18 mol</code>.</li>
+            <li><b>Mở khóa 3 (Suy ra lượng Al đã chuyển hóa &amp; Chốt hiệu suất H%):</b> Trừ khỏi lượng đầu được <code>n(Al<sub>pư</sub>) = 0.30 − 0.18 = 0.12 mol</code>, chia cho lượng <code>Al</code> ban đầu <code>0.30 mol</code> ra chính xác <code>H = 40%</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Kiểm tra chất giới hạn làm chuẩn tính hiệu suất):</b> Xét phương trình:</p>
-          <div class="math-block">8Al + 3Fe₃O₄ ${H.rxn('t°')} 4Al₂O₃ + 9Fe</div>
-          <p>So sánh tỉ số mol ban đầu với hệ số cân bằng:</p>
-          <div class="math-block">${H.frac('n(Al)<sub>đầu</sub>', '8')} = ${H.frac('0.30', '8')} = 0.0375 &nbsp;&lt;&nbsp; ${H.frac('n(Fe₃O₄)<sub>đầu</sub>', '3')} = ${H.frac('0.12', '3')} = 0.0400</div>
-          <p>Vậy nếu phản ứng đạt <code>100%</code> thì <code>Al</code> hết trước (<code>Fe₃O₄</code> dư), do đó hiệu suất <code>H</code> bắt buộc tính theo <code>Al</code>.</p>
-          <p><b>Bước 2 (Tính lượng Al còn dư và lượng Al đã phản ứng nhiệt nhôm):</b> Khi hòa tan <code>Y</code> vào <code>NaOH</code> dư (<code>2Al + 2NaOH + 2H₂O ⟶ 2NaAlO₂ + 3H₂↑</code>):</p>
-          <div class="math-block">n(Al<sub>dư</sub>) = ${H.frac('2', '3')} × n(H₂) = ${H.frac('2', '3')} × 0.27 = 0.18 mol ⟹ n(Al<sub>pư</sub>) = 0.30 − 0.18 = 0.12 mol</div>
-          <p><b>Bước 3 (Tính hiệu suất phản ứng H):</b></p>
-          <div class="math-block">H = ${H.frac('n(Al<sub>pư</sub>)', 'n(Al<sub>đầu</sub>)')} × 100% = ${H.frac('0.12', '0.30')} × 100% = 40%</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Cân bằng electron phương trình &amp; Xác định chất chuẩn tính hiệu suất):</b></p>
+          <ul>
+            <li>Số mol các chất bột ban đầu trước khi nung: <code>n(Al)<sub>đầu</sub> = 0.30 mol</code> và <code>n(Fe₃O₄)<sub>đầu</sub> = 0.12 mol</code>.</li>
+            <li>Cân bằng phương trình nhiệt nhôm bằng bảo toàn electron: mỗi nguyên tử <code>Al⁰</code> nhường <code>3e</code> lên <code>Al⁺³</code>, còn một phân tử <code>Fe₃O₄</code> (chứa <code>3</code> nguyên tử Fe số oxi hóa trung bình <code>+8/3</code>) nhận <code>3 × (8/3) = 8e</code> về <code>3Fe⁰</code> ⇒ Đảo chéo hệ số <code>8 : 3</code> ta được: <code>8Al + 3Fe₃O₄ <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> 4Al₂O₃ + 9Fe</code>.</li>
+            <li>Kiểm định chất giới hạn (chất sẽ hết trước nếu phản ứng đạt <code>100%</code>): lập tỉ số giữa số mol ban đầu và hệ số tỉ lượng tương ứng của từng chất tham gia.</li>
+          </ul>
+          <div class="math-block"><span class="m-frac"><span class="num">n(Al)<sub>đầu</sub></span><span class="den">8</span></span> = <span class="m-frac"><span class="num">0.30</span><span class="den">8</span></span> = 0.0375 &nbsp;&lt;&nbsp; <span class="m-frac"><span class="num">n(Fe₃O₄)<sub>đầu</sub></span><span class="den">3</span></span> = <span class="m-frac"><span class="num">0.12</span><span class="den">3</span></span> = 0.0400</div>
+          <p>✅ <b>Chốt Bước 1:</b> Vì <code>0.0375 &lt; 0.0400</code> nên <code>Al</code> là chất thiếu (chất giới hạn); mọi phép tính hiệu suất <code>H%</code> bắt buộc phải lấy <code>n(Al)<sub>đầu</sub> = 0.30 mol</code> làm chuẩn mẫu số.</p>
+
+          <p><b>Bước 2 (Phân tích phản ứng chọn lọc của Y với NaOH dư &amp; Lập hệ thức chữ):</b></p>
+          <p>Do phản ứng nhiệt nhôm xảy ra chưa hoàn toàn, hỗn hợp rắn <code>Y</code> gồm cả <code>4</code> chất: <code>Al<sub>dư</sub>, Fe₃O₄<sub>dư</sub>, Al₂O₃</code> và <code>Fe</code>. Khi cho toàn bộ <code>Y</code> vào dung dịch <code>NaOH</code> đặc dư tới khi kết thúc:</p>
+          <ul>
+            <li><code>Fe</code> và <code>Fe₃O₄<sub>dư</sub></code> không có tính lưỡng tính nên không phản ứng với dung dịch <code>NaOH</code>.</li>
+            <li><code>Al₂O₃</code> tan trong kiềm (<code>Al₂O₃ + 2NaOH ⟶ 2NaAlO₂ + H₂O</code>) nhưng không có sự thay đổi số oxi hóa nên <b>không sinh khí</b>.</li>
+            <li>Chỉ duy nhất kim loại <code>Al<sub>dư</sub></code> khử nước trong môi trường kiềm sinh ra toàn bộ <code>0.27 mol</code> khí <code>H₂</code>: <code>2Al + 2NaOH + 2H₂O <span class="chem-arrow"><span class="arr">⟶</span></span> 2NaAlO₂ + 3H₂↑</code>.</li>
+          </ul>
+          <p>Từ tỉ lệ <code>2 mol Al ↔ 3 mol H₂</code> và bảo toàn nguyên tố Nhôm (<code>n(Al)<sub>đầu</sub> = n(Al)<sub>pư</sub> + n(Al)<sub>dư</sub></code>), ta có hệ thức chữ:</p>
+          <div class="math-block">n(Al<sub>dư</sub>) = <span class="m-frac"><span class="num">2</span><span class="den">3</span></span> × n(H₂) &nbsp;⟹&nbsp; n(Al<sub>pư</sub>) = n(Al<sub>đầu</sub>) − n(Al<sub>dư</sub>) &nbsp;⟹&nbsp; H = <span class="m-frac"><span class="num">n(Al<sub>pư</sub>)</span><span class="den">n(Al<sub>đầu</sub>)</span></span> × 100%</div>
+          <p>✅ <b>Chốt Bước 2:</b> Lượng nhôm đã tham gia nhiệt nhôm là <code>n(Al<sub>pư</sub>) = n(Al<sub>đầu</sub>) − (2/3)n(H₂)</code> và hiệu suất là <code>H = [n(Al<sub>pư</sub>) ÷ n(Al<sub>đầu</sub>)] × 100%</code>.</p>
+
+          <p><b>Bước 3 (Thay số tuần tự không nhảy bước &amp; Tính hiệu suất H%):</b></p>
+          <p>Thay <code>n(H₂) = 0.27 mol</code> và <code>n(Al<sub>đầu</sub>) = 0.30 mol</code> vào chuỗi biểu thức vừa lập:</p>
+          <div class="math-block">n(Al<sub>dư</sub>) = <span class="m-frac"><span class="num">2</span><span class="den">3</span></span> × 0.27 = 2 × 0.09 = 0.18 mol &nbsp;⟹&nbsp; n(Al<sub>pư</sub>) = 0.30 − 0.18 = 0.12 mol</div>
+          <div class="math-block">H = <span class="m-frac"><span class="num">0.12 mol</span><span class="den">0.30 mol</span></span> × 100% = 0.40 × 100% = 40%</div>
+          <p>✅ <b>Chốt Bước 3:</b> Hiệu suất của phản ứng nhiệt nhôm là <code>H = 40%</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng toàn bộ bảng thành phần mol – khối lượng của Y &amp; Kết luận):</b></p>
+          <p>Tại hiệu suất <code>H = 40%</code> (ứng với <code>n(Al<sub>pư</sub>) = 0.12 mol</code>), ta kiểm tra tính hợp lý vật lý và bảo toàn khối lượng của cả 4 chất trong <code>Y</code>:</p>
+          <ul>
+            <li>Số mol các chất trong <code>Y</code>: <code>n(Al<sub>dư</sub>) = 0.180 mol</code>; <code>n(Fe₃O₄<sub>pư</sub>) = (3/8) × 0.12 = 0.045 mol &lt; 0.12 mol</code> ⇒ <code>n(Fe₃O₄<sub>dư</sub>) = 0.120 − 0.045 = 0.075 mol &gt; 0</code>; <code>n(Al₂O₃) = (4/8) × 0.12 = 0.060 mol</code>; <code>n(Fe) = (9/8) × 0.12 = 0.135 mol</code>.</li>
+            <li>Bảo toàn khối lượng trước nung: <code>0.30 × 27 + 0.12 × 232 = 8.10 + 27.84 = 35.94 g</code>.</li>
+            <li>Tổng khối lượng rắn <code>Y</code> sau nung: <code>0.180 × 27 + 0.075 × 232 + 0.060 × 102 + 0.135 × 56 = 4.86 + 17.40 + 6.12 + 7.56 = 35.94 g</code> (khớp tuyệt đối từng phần trăm gam!).</li>
+          </ul>
+          <p>Vậy hiệu suất của phản ứng nhiệt nhôm trên là <code>40%</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Tính qua số mol tiến độ phản ứng ξ):</b> Đặt tiến độ thực tế <code>ξ = n(Al<sub>pư</sub>) ÷ 8 = 0.12 ÷ 8 = 0.015 mol</code>. Tiến độ cực đại khi <code>Al</code> hết sạch là <code>ξ<sub>max</sub> = min(0.30 ÷ 8, 0.12 ÷ 3) = 0.0375 mol</code>. Hiệu suất bằng <code>ξ ÷ ξ<sub>max</sub> = 0.015 ÷ 0.0375 = 40%</code>.</p>
+          <p><b>Bước 1 (Định nghĩa biến tiến độ phản ứng chuẩn IUPAC ξ cho hệ 8Al + 3Fe₃O₄):</b></p>
+          <p>Theo chuẩn Hóa lý quốc tế IUPAC, gọi <code>ξ</code> (<code>mol</code>) là tiến độ thực tế của phản ứng <code>8Al + 3Fe₃O₄ ⟶ 4Al₂O₃ + 9Fe</code>. Khi đó số mol còn lại của hai chất đầu tại mọi thời điểm là <code>n(Al<sub>còn</sub>) = 0.30 − 8ξ ≥ 0</code> và <code>n(Fe₃O₄<sub>còn</sub>) = 0.12 − 3ξ ≥ 0</code>. Điều kiện không âm của cả hai chất khóa chặt tiến độ cực đại lý thuyết: <code>ξ<sub>max</sub> = min(0.30 ÷ 8 ; 0.12 ÷ 3) = min(0.0375 ; 0.0400) = 0.0375 mol</code>.</p>
+
+          <p><b>Bước 2 (Tìm tiến độ thực tế ξ từ lượng khí H₂ và lập tỉ số ξ ÷ ξ<sub>max</sub>):</b></p>
+          <p>Từ thí nghiệm hòa tan trong <code>NaOH</code> dư cho <code>0.27 mol H₂</code>, lượng <code>Al</code> còn dư là <code>0.30 − 8ξ = (2/3) × 0.27 = 0.18 mol</code>:</p>
+          <div class="math-block">8ξ = 0.30 − 0.18 = 0.12 &nbsp;⟹&nbsp; ξ = <span class="m-frac"><span class="num">0.12</span><span class="den">8</span></span> = 0.0150 mol &nbsp;⟹&nbsp; H = <span class="m-frac"><span class="num">ξ</span><span class="den">ξ<sub>max</sub></span></span> × 100% = <span class="m-frac"><span class="num">0.0150</span><span class="den">0.0375</span></span> × 100% = 40%</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Công thức bất biến <code>H = (ξ ÷ ξ<sub>max</sub>) × 100%</code> với <code>ξ<sub>max</sub> = min(n<sub>i, đầu</sub> ÷ ν<sub>i</sub>)</code> ở Cách 2 là phương pháp an toàn tuyệt đối nhất trong các kỳ thi Olympiad: nó ép người giải phải lấy <code>min</code> của các thương số ngay từ lúc định nghĩa <code>ξ<sub>max</sub></code>, triệt tiêu vĩnh viễn tai nạn chia nhầm hiệu suất theo chất lấy dư!</p>
         `,
         finalAnswerHtml: 'Hiệu suất của phản ứng nhiệt nhôm là <code>40%</code>.',
-        answerCalcHtml: '<code>n(Al<sub>dư</sub>) = 0.18 mol ⟹ n(Al<sub>pư</sub>) = 0.12 mol; (0.30 ÷ 8 &lt; 0.12 ÷ 3) ⟹ H = 0.12 ÷ 0.30 = 40%</code>.',
-        answerVerifyHtml: 'Tại <code>H = 40%</code>: <code>Al</code> phản ứng <code>0.12 mol</code>, <code>Fe₃O₄</code> phản ứng <code>0.045 mol (&lt; 0.12)</code>, <code>Al</code> dư <code>0.18 mol</code> tạo đúng <code>0.27 mol H₂</code>.',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Tính nhầm hiệu suất theo Fe₃O₄ (ra 37.5%) hoặc cân bằng sai hệ số 8Al + 3Fe₃O₄</div><p>Nếu không kiểm tra tỉ số <code>0.30/8 &lt; 0.12/3</code> mà đem tính <code>n(Fe₃O₄ pư) = 0.045 mol</code> rồi chia cho <code>0.12</code> ra <code>37.5%</code> là dính trọn bẫy kinh điển của đề Chuyên KHTN! Ngoài ra hãy nhớ nhanh cân bằng <code>8Al + 3Fe₃O₄</code> bằng bảo toàn electron: <code>Al</code> nhường <code>3e</code>, <code>Fe₃O₄</code> nhận <code>8e</code> nên chéo hệ số là <code>8 : 3</code>!</p>`
+        answerCalcHtml: '<code>n(Al<sub>dư</sub>) = (2/3) × 0.27 = 0.18 mol ⟹ n(Al<sub>pư</sub>) = 0.30 − 0.18 = 0.12 mol; vì 0.30 ÷ 8 (0.0375) &lt; 0.12 ÷ 3 (0.0400) nên H = (0.12 ÷ 0.30) × 100% = 40%</code>.',
+        answerVerifyHtml: 'Tại <code>H = 40%</code>: <code>Al</code> phản ứng <code>0.12 mol</code> (dư <code>0.18 mol</code> sinh đúng <code>1.5 × 0.18 = 0.27 mol H₂</code> với <code>NaOH</code> dư), <code>Fe₃O₄</code> phản ứng <code>(3/8) × 0.12 = 0.045 mol &lt; 0.12 mol</code> (dư <code>0.075 mol</code>), khối lượng rắn bảo toàn <code>35.94 g = 35.94 g</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của đề Tuyển Sinh Chuyên KHTN</div><ul><li><b>Bẫy 1 (Tính nhầm hiệu suất theo chất lấy dư Fe₃O₄ — bẫy hạ gục hơn một nửa thí sinh!):</b> Sau khi tính đúng <code>n(Al<sub>pư</sub>) = 0.12 mol ⟹ n(Fe₃O₄<sub>pư</sub>) = 0.045 mol</code>, nếu không kiểm tra <code>0.30/8 &lt; 0.12/3</code> mà đem chia <code>0.045 ÷ 0.12 × 100%</code> sẽ ra đáp số sai <code>37.5%</code>!</li><li><b>Bẫy 2 (Lấy nhầm lượng Al dư làm lượng Al phản ứng):</b> Tính ra <code>n(Al<sub>dư</sub>) = 0.18 mol</code> từ khí <code>H₂</code> rồi vội vàng chia luôn <code>0.18 ÷ 0.30 × 100%</code> dẫn tới đáp số sai <code>60%</code> (đó là phần trăm nhôm <i>chưa phản ứng</i>, tức <code>100% − H</code>!).</li><li><b>Bẫy 3 (Cân bằng sai hệ số phương trình nhiệt nhôm oxit sắt từ):</b> Nhầm <code>Fe₃O₄</code> với <code>Fe₂O₃</code> nên viết sai tỉ lệ thành <code>2Al + Fe₃O₄</code> hoặc <code>8Al + 3Fe₃O₄</code> bị đảo thành <code>3Al + 8Fe₃O₄</code>!</li></ul>'
       },
-
       exam4: {
         title: 'Khử Hỗn Hợp Oxit Bằng Khí Tổng Hợp (CO + H₂) Có Tỉ Khối Đã Biết',
-        exam: 'Đề HSG Hóa 9 Cấp Tỉnh & Trường Phái Mendeleev',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa & Olympic Mendeleev Junior / IJSO',
         twistSummary: 'Nhận diện tính tương đương khử 1 : 1 của cả CO lẫn H₂ đối với nguyên tử oxi trong oxit, kết hợp tỉ khối để tách riêng lượng nước sinh ra.',
         answerUnit: 'g',
         answerTolerance: { value: 5.4, relTol: 0.005, absTol: 0.03 },
@@ -373,29 +619,65 @@
           'Nhận xét tuyệt đẹp: dù là <code>CO + O ⟶ CO₂</code> hay <code>H₂ + O ⟶ H₂O</code> thì cứ <code>1 mol</code> khí trong <code>G</code> đều lấy đi đúng <code>1 mol</code> nguyên tử <code>O</code>! Vậy tổng số mol hỗn hợp khí <code>G</code> bằng đúng tổng số mol nguyên tử <code>O</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Nếu viết rời 4 phương trình (<code>CO</code> khử <code>Fe₂O₃</code>, <code>CO</code> khử <code>CuO</code>, <code>H₂</code> khử <code>Fe₂O₃</code>, <code>H₂</code> khử <code>CuO</code>) bài toán sẽ rối tung! Nhưng khi nhìn theo bản chất trao đổi oxi (hoặc bảo toàn electron <code>2e</code> cho cả <code>CO</code> lẫn <code>H₂</code>), cả hỗn hợp khí <code>G</code> hành xử như một chất khử đồng nhất với <code>n(CO) + n(H₂) = ∑n(O<sub>oxit</sub>)</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi dẫn một hỗn hợp gồm <code>2</code> chất khí khử (<code>CO</code> và <code>H₂</code>) đi qua hỗn hợp gồm <code>2</code> oxit kim loại (<code>Fe₂O₃</code> và <code>CuO</code>), trên thực tế có tới <code>2 × 2 = 4</code> phản ứng hóa học xảy ra song song! Nếu viết rời cả 4 phương trình phân tử rồi đặt 4 ẩn số mol thì hệ phương trình sẽ thiếu dữ kiện (vô định cục bộ). Bí quyết tư duy bậc cao của trường phái Hóa học Nga – Việt Nam là nhìn nhận <b>tính tương đương khử tuyệt đối</b> giữa <code>CO</code> và <code>H₂</code>: cả hai phân tử khí đều nhường đúng <code>2</code> electron và đều cướp đi đúng <code>1</code> nguyên tử Oxi của oxit (<code>CO + O ⟶ CO₂</code> và <code>H₂ + O ⟶ H₂O</code>). Nhờ vậy, tổng số mol hỗn hợp khí <code>G</code> phản ứng vừa đủ luôn bằng khít tổng số mol nguyên tử Oxi nằm trong các oxit!</p>
           <ol>
-            <li><b>Tổng mol khí G từ tổng mol O:</b> <code>∑n(O) = 3 × 0.10 + 1 × 0.20 = 0.50 mol = n(G)</code>.</li>
-            <li><b>Tách phần mol H₂ từ tỉ khối:</b> <code>M̄<sub>G</sub> = 12.4 ⟹ n(CO) : n(H₂) = 10.4 : 15.6 = 2 : 3 ⟹ n(H₂O) = n(H₂) = 0.30 mol ⟹ 5.4 g</code>.</li>
+            <li><b>Mở khóa 1 (Giải mã tỉ lệ mol CO : H₂ từ tỉ khối hơi):</b> Từ <code>d<sub>G/H₂</sub> = 6.2</code> tính được khối lượng mol trung bình <code>M̄<sub>G</sub> = 6.2 × 2 = 12.4 g/mol</code>; áp dụng quy tắc đường chéo giữa <code>CO (28)</code> và <code>H₂ (2)</code> rút ra tỉ lệ vàng <code>n(CO) : n(H₂) = 2 : 3</code>.</li>
+            <li><b>Mở khóa 2 (Khóa tổng số mol khí G bằng Bảo toàn nguyên tố Oxi bị khử):</b> Tính tổng số mol nguyên tử Oxi trong hai oxit <code>∑n(O) = 3 × 0.10 + 1 × 0.20 = 0.50 mol</code> ⇒ Suy ra ngay tổng số mol khí <code>n(CO) + n(H₂) = 0.50 mol</code>.</li>
+            <li><b>Mở khóa 3 (Tách số mol H₂ và Bảo toàn nguyên tố H sang H₂O):</b> Chia <code>0.50 mol</code> theo tỉ lệ <code>2 : 3</code> được <code>n(H₂) = 0.30 mol</code> ⇒ Bảo toàn H cho <code>n(H₂O) = 0.30 mol</code> nặng <code>0.30 × 18 = 5.4 g</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tìm tỉ lệ mol CO : H₂ trong hỗn hợp G từ tỉ khối):</b> Ta có <code>M̄<sub>G</sub> = 6.2 × 2 = 12.4 g/mol</code>. Áp dụng quy tắc đường chéo cho <code>CO</code> (<code>M = 28</code>) và <code>H₂</code> (<code>M = 2</code>):</p>
-          <div class="math-block">${H.frac('n(CO)', 'n(H₂)')} = ${H.frac('12.4 − 2', '28 − 12.4')} = ${H.frac('10.4', '15.6')} = ${H.frac('2', '3')}</div>
-          <p><b>Bước 2 (Bảo toàn nguyên tố O tìm tổng số mol hỗn hợp khí G phản ứng vừa đủ):</b> Tổng số mol nguyên tử <code>O</code> trong hai oxit là:</p>
-          <div class="math-block">∑n(O<sub>oxit</sub>) = 3 × 0.10 + 1 × 0.20 = 0.50 mol</div>
-          <p>Vì cả <code>CO</code> lẫn <code>H₂</code> đều kết hợp tỉ lệ <code>1 : 1</code> với nguyên tử <code>O</code> (<code>CO + O ⟶ CO₂</code> và <code>H₂ + O ⟶ H₂O</code>) nên:</p>
-          <div class="math-block">n(CO) + n(H₂) = ∑n(O<sub>oxit</sub>) = 0.50 mol</div>
-          <p><b>Bước 3 (Tính số mol H₂ và khối lượng H₂O sinh ra):</b> Chia <code>0.50 mol</code> theo tỉ lệ <code>2 : 3</code> được <code>n(CO) = 0.20 mol</code> và <code>n(H₂) = 0.30 mol</code>. Bảo toàn nguyên tố H:</p>
-          <div class="math-block">n(H₂O) = n(H₂) = 0.30 mol ⟹ m(H₂O) = 0.30 × 18 = 5.4 g</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Quy đổi khối lượng mol trung bình &amp; Đặt ẩn số mol khí):</b></p>
+          <ul>
+            <li>Hỗn hợp khí khử <code>G</code> gồm <code>CO</code> (<code>M = 12 + 16 = 28 g/mol</code>) và <code>H₂</code> (<code>M = 2 × 1 = 2 g/mol</code>). Gọi <code>x = n(CO)</code> và <code>y = n(H₂)</code> (<code>mol</code>) có trong lượng hỗn hợp khí <code>G</code> phản ứng vừa đủ.</li>
+            <li>Tỉ khối của <code>G</code> đối với khí hiđro là <code>d<sub>G/H₂</sub> = 6.2</code> ⇒ Khối lượng mol trung bình của hỗn hợp <code>G</code> là <code>M̄<sub>G</sub> = d<sub>G/H₂</sub> × M(H₂) = 6.2 × 2 = 12.4 g/mol</code>.</li>
+            <li>Hỗn hợp oxit bị khử hoàn toàn thành kim loại tự do (<code>Fe, Cu</code>) gồm: <code>0.10 mol Fe₂O₃</code> và <code>0.20 mol CuO</code>. Khối lượng mol nước: <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Lượng khí <code>G</code> phản ứng vừa đủ gồm <code>x mol CO</code> và <code>y mol H₂</code> có khối lượng mol trung bình <code>M̄<sub>G</sub> = 12.4 g/mol</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập hệ phương trình Khối lượng mol trung bình &amp; Bảo toàn nguyên tố Oxi):</b></p>
+          <p>Thứ nhất, theo định nghĩa khối lượng mol trung bình của hỗn hợp hai khí <code>CO (28)</code> và <code>H₂ (2)</code>, ta có phương trình tỉ lệ mol:</p>
+          <div class="math-block">M̄<sub>G</sub> = <span class="m-frac"><span class="num">28x + 2y</span><span class="den">x + y</span></span> = 12.4 &nbsp;⟺&nbsp; (28 − 12.4)x = (12.4 − 2)y &nbsp;⟺&nbsp; <span class="m-frac"><span class="num">x</span><span class="den">y</span></span> = <span class="m-frac"><span class="num">10.4</span><span class="den">15.6</span></span></div>
+          <p>Thứ hai, vì toàn bộ <code>Fe₂O₃</code> và <code>CuO</code> đều đứng sau <code>Al</code> và bị khử hoàn toàn về kim loại tự do <code>Fe, Cu</code> trong khi toàn bộ <code>G</code> vừa đủ chuyển hết thành <code>CO₂</code> và <code>H₂O</code> theo hai sơ đồ nguyên tử <code>CO + O<sub>(oxit)</sub> <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> CO₂</code> và <code>H₂ + O<sub>(oxit)</sub> <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> H₂O</code>, mỗi phân tử khí trong <code>G</code> kết hợp với đúng <code>1</code> nguyên tử <code>O</code>:</p>
+          <div class="math-block">x + y = ∑n(O<sub>oxit</sub>) = 3 × n(Fe₂O₃) + 1 × n(CuO)</div>
+          <ul>
+            <li>Hệ số <code>3</code> trước <code>n(Fe₂O₃)</code>: mỗi phân tử <code>Fe₂O₃</code> giải phóng <code>3</code> nguyên tử Oxi.</li>
+            <li>Hệ số <code>1</code> trước <code>n(CuO)</code>: mỗi phân tử <code>CuO</code> giải phóng <code>1</code> nguyên tử Oxi.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ hai phương trình độc lập xác định <code>(x, y)</code> là <code>x ÷ y = 10.4 ÷ 15.6</code> và <code>x + y = 3n(Fe₂O₃) + n(CuO)</code>.</p>
+
+          <p><b>Bước 3 (Giải đại số tuần tự không nhảy bước &amp; Bảo toàn Hiđro tính m(H₂O)):</b></p>
+          <p>Rút gọn tỉ số mol và tính tổng số mol nguyên tử Oxi trong hai oxit:</p>
+          <div class="math-block"><span class="m-frac"><span class="num">x</span><span class="den">y</span></span> = <span class="m-frac"><span class="num">10.4</span><span class="den">15.6</span></span> = <span class="m-frac"><span class="num">104</span><span class="den">156</span></span> = <span class="m-frac"><span class="num">2</span><span class="den">3</span></span> &nbsp;&nbsp;;&nbsp;&nbsp; x + y = 3 × 0.10 + 1 × 0.20 = 0.30 + 0.20 = 0.50 mol</div>
+          <p>Chia tổng <code>0.50 mol</code> theo tỉ lệ <code>x : y = 2 : 3</code> (tổng số phần bằng nhau là <code>2 + 3 = 5</code> phần):</p>
+          <div class="math-block">x = n(CO) = <span class="m-frac"><span class="num">2</span><span class="den">5</span></span> × 0.50 = 0.20 mol &nbsp;&nbsp;;&nbsp;&nbsp; y = n(H₂) = <span class="m-frac"><span class="num">3</span><span class="den">5</span></span> × 0.50 = 0.30 mol</div>
+          <p>Áp dụng Bảo toàn Nguyên tố Hiđro (toàn bộ <code>H₂</code> chuyển hóa thành hơi nước <code>H₂O</code>):</p>
+          <div class="math-block">n(H₂O) = n(H₂) = 0.30 mol &nbsp;⟹&nbsp; m(H₂O) = 0.30 mol × 18 g/mol = 5.40 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Số mol <code>H₂</code> đã phản ứng là <code>0.30 mol</code>, tạo thành <code>5.4 g</code> hơi nước <code>H₂O</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng Bảo toàn Khối lượng toàn phần của cả hệ &amp; Kết luận):</b></p>
+          <p>Ta kiểm toán chéo toàn bộ khối lượng chất đầu và chất cuối của ống sứ để chứng minh độ chính xác <code>100%</code>:</p>
+          <ul>
+            <li><b>Tổng khối lượng trước phản ứng:</b> <code>m(Fe₂O₃) + m(CuO) + m(G) = 0.10 × 160 + 0.20 × 80 + 0.50 × 12.4 = 16.0 + 16.0 + 6.2 = 38.2 g</code>.</li>
+            <li><b>Tổng khối lượng sau phản ứng:</b> <code>0.20 mol Fe (11.2 g) + 0.20 mol Cu (12.8 g) + 0.20 mol CO₂ (8.8 g) + 0.30 mol H₂O (5.4 g) = 11.2 + 12.8 + 8.8 + 5.4 = 38.2 g</code> (vế trái bằng khít vế phải đến từng phần mười gam!).</li>
+          </ul>
+          <p>Vậy khối lượng hơi nước <code>H₂O</code> tạo thành sau khi phản ứng kết thúc là <code>5.4 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Bảo toàn electron):</b> Quá trình nhận electron: <code>Fe⁺³ + 3e ⟶ Fe⁰</code> (nhận <code>0.20 × 3 = 0.60 mol e</code>) và <code>Cu⁺² + 2e ⟶ Cu⁰</code> (nhận <code>0.20 × 2 = 0.40 mol e</code>) ⇒ Tổng nhận <code>1.00 mol e</code>. Quá trình nhường electron: cả <code>C⁺² ⟶ C⁺⁴ + 2e</code> và <code>H₂⁰ ⟶ 2H⁺ + 2e</code> đều nhường <code>2e</code> trên mỗi phân tử ⇒ <code>2 × n(G) = 1.00 ⟹ n(G) = 0.50 mol</code>. Từ <code>60%</code> thể tích là <code>H₂</code> suy ra <code>n(H₂O) = 0.30 mol ⟹ m = 5.4 g</code>.</p>
+          <p><b>Bước 1 (Xác định tổng số mol khí G bằng Định luật Bảo toàn Electron):</b></p>
+          <p>Xét các bán phản ứng oxi hóa – khử của toàn hệ: phía chất oxi hóa có <code>2 × 0.10 = 0.20 mol Fe⁺³</code> nhận <code>3e</code> về <code>Fe⁰</code> và <code>0.20 mol Cu⁺²</code> nhận <code>2e</code> về <code>Cu⁰</code> ⇒ Tổng số mol electron nhận là <code>∑n(e<sub>nhận</sub>) = 3 × 0.20 + 2 × 0.20 = 0.60 + 0.40 = 1.00 mol</code>. Phía chất khử, cả <code>C⁺² ⟶ C⁺⁴ + 2e</code> (trong <code>CO</code>) lẫn <code>2H⁰ ⟶ 2H⁺ + 2e</code> (trong <code>H₂</code>) đều nhường đúng <code>2</code> electron trên mỗi phân tử khí ⇒ <code>2 × n(G) = 1.00 ⟹ n(G) = 0.50 mol</code>.</p>
+
+          <p><b>Bước 2 (Nội suy tuyến tính phần mol H₂ trực tiếp từ khối lượng mol trung bình M̄<sub>G</sub>):</b></p>
+          <p>Gọi <code>φ</code> là phần mol của <code>H₂</code> trong <code>G</code> (thì phần mol của <code>CO</code> là <code>1 − φ</code>). Từ <code>2φ + 28(1 − φ) = 12.4</code> ta giải thẳng ra phần mol <code>H₂</code> và khối lượng nước:</p>
+          <div class="math-block">φ = <span class="m-frac"><span class="num">28 − 12.4</span><span class="den">28 − 2</span></span> = <span class="m-frac"><span class="num">15.6</span><span class="den">26</span></span> = 0.60 &nbsp;⟹&nbsp; n(H₂O) = 0.60 × 0.50 = 0.30 mol &nbsp;⟹&nbsp; m(H₂O) = 0.30 × 18 = 5.4 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Công thức nội suy phần mol <code>φ(H₂) = (28 − M̄) ÷ 26</code> kết hợp Bảo toàn Electron ở Cách 2 tránh hoàn toàn việc vẽ sơ đồ đường chéo nên không bao giờ bị đảo ngược tỉ lệ giữa chất nặng và chất nhẹ; đồng thời mở rộng cực mượt sang các bài toán Olympiad nhiều giai đoạn (ví dụ: khử chưa hoàn toàn hỗn hợp oxit bằng <code>G</code> rồi hòa tan rắn sau nung vào <code>HNO₃</code> dư sinh khí <code>NO</code> — khi đó tổng electron của <code>G</code> cộng tổng electron của <code>NO</code> bằng tổng electron quy đổi của oxit!).</p>
         `,
         finalAnswerHtml: 'Khối lượng hơi nước <code>H₂O</code> tạo thành sau phản ứng là <code>5.4 g</code>.',
-        answerCalcHtml: '<code>∑n(O) = 0.50 mol = n(G); n(CO) : n(H₂) = 2 : 3 ⟹ n(H₂O) = 0.30 mol ⟹ m = 0.30 × 18 = 5.4 g</code>.',
-        answerVerifyHtml: 'Bảo toàn khối lượng toàn bộ phản ứng: <code>m<sub>oxit</sub> (16.0 + 16.0 = 32.0 g) + m<sub>G</sub> (0.50 × 12.4 = 6.2 g) = 38.2 g</code>; vế phải <code>m<sub>KL</sub> (11.2 + 12.8 = 24.0 g) + m(CO₂) (8.8 g) + m(H₂O) (5.4 g) = 38.2 g</code> (khớp 100%!).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Đảo ngược tỉ lệ đường chéo gán 0.20 mol cho H₂ thay vì 0.30 mol</div><p>Hãy luôn kiểm tra cảm quan số học: <code>M̄<sub>G</sub> = 12.4</code> nhỏ hơn trung điểm <code>(2 + 28) ÷ 2 = 15</code>, nghĩa là hỗn hợp phải giàu khí nhẹ <code>H₂</code> hơn khí nặng <code>CO</code> (<code>n(H₂) = 0.30 &gt; n(CO) = 0.20</code>)!</p>`
+        answerCalcHtml: '<code>M̄<sub>G</sub> = 6.2 × 2 = 12.4 g/mol ⟹ n(CO) : n(H₂) = 2 : 3; ∑n(O<sub>oxit</sub>) = 3(0.10) + 0.20 = 0.50 mol = n(G) ⟹ n(H₂O) = n(H₂) = 0.30 mol ⟹ m = 0.30 × 18 = 5.4 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng hai chiều: khối lượng khí <code>G</code> là <code>0.20 × 28 + 0.30 × 2 = 5.6 + 0.6 = 6.2 g</code> cho <code>M̄ = 6.2 ÷ 0.50 = 12.4 g/mol</code> (<code>d/H₂ = 6.2</code>); bảo toàn khối lượng toàn ống sứ <code>32.0 g oxit + 6.2 g khí G = 24.0 g kim loại + 8.8 g CO₂ + 5.4 g H₂O = 38.2 g</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Hỗn Hợp Khí Khử (CO + H₂)</div><ul><li><b>Bẫy 1 (Đảo ngược tỉ số sơ đồ đường chéo giữa CO và H₂):</b> Nhiều bạn viết chéo sai vị trí nên gán nhầm <code>n(CO) : n(H₂) = 3 : 2</code>, lấy <code>n(H₂) = 0.20 mol</code> và nhân <code>18</code> dẫn tới đáp số sai <code>3.6 g</code>! Mẹo kiểm tra 1 giây: <code>M̄ = 12.4</code> nhỏ hơn trung bình cộng <code>(2 + 28) ÷ 2 = 15</code> nên khí nhẹ <code>H₂</code> bắt buộc phải chiếm nhiều mol hơn khí nặng <code>CO</code> (<code>0.30 &gt; 0.20</code>).</li><li><b>Bẫy 2 (Quên nhân 2 khi đổi tỉ khối đối với H₂ sang khối lượng mol trung bình):</b> Lấy luôn <code>M̄<sub>G</sub> = 6.2 g/mol</code> thay vì <code>6.2 × 2 = 12.4 g/mol</code>, tính ra <code>n(H₂) ≈ 0.419 mol</code> và đáp số sai <code>7.55 g</code>!</li><li><b>Bẫy 3 (Đếm sai số nguyên tử Oxi trong Fe₂O₃):</b> Quên nhân hệ số <code>3</code> cho <code>0.10 mol Fe₂O₃</code>, tính tổng <code>∑n(O) = 0.10 + 0.20 = 0.30 mol</code> dẫn tới đáp số sai <code>3.24 g</code>.</li></ul>'
       }
     },
 
@@ -411,7 +693,7 @@
       topic: 'Dạng 3: Đồ Thị Sục CO₂ Vào Dung Dịch Kiềm & Nhỏ Từ Từ H⁺ Vào CO₃²⁻',
       shortTitle: 'Đồ Thị Sục CO₂ Vào Dung Dịch Kiềm & Nhỏ Từ Từ H⁺ Vào CO₃²⁻',
       title: 'Đồ Thị Tam Giác Cân Sục CO₂ Vào Nước Vôi Trong & Nhánh Hòa Tan Kết Tủa',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Hà Nội – Amsterdam',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Chuyên Hà Nội – Amsterdam',
       stars: 4,
       vizId: 'chem_203_co2graph',
       vizTitle: 'Đồ Thị Kết Tủa n(↓) Theo n(CO₂) & Cốc Nước Vôi Trong Đổi Trạng Thái Trực Tiếp',
@@ -425,50 +707,83 @@
         <p>Tính số mol khí <code>CO₂</code> (theo đơn vị <code>mol</code>) đã sục vào dung dịch <code>Ca(OH)₂</code> trên.</p>
       `,
       hints: [
-          'Đổi <code>15.0 g CaCO₃</code> sang số mol kết tủa <code>n(↓) = 0.15 mol</code> (nhỏ hơn kết tủa cực đại <code>0.25 mol</code> nên trên đồ thị tam giác cân có 2 vị trí cho cùng mức kết tủa này!).',
-          'Nhánh bên trái (kiềm dư) có <code>n(CO₂) = n(↓)</code>, còn đề bài chỉ định điểm dừng nằm ở <b>nhánh bên phải</b> (nhánh hòa tan bớt kết tủa, tạo đồng thời 2 muối <code>CaCO₃</code> và <code>Ca(HCO₃)₂</code>)!',
-          'Dùng bảo toàn nguyên tố Ca để tìm <code>n(Ca(HCO₃)₂)</code> rồi bảo toàn nguyên tố C (hoặc dùng công thức đối xứng tam giác cân <code>n(CO₂) = n(OH⁻) − n(↓)</code>)!'
+        'Đổi <code>15.0 g CaCO₃</code> sang số mol kết tủa <code>n(↓) = 0.15 mol</code> (nhỏ hơn kết tủa cực đại <code>0.25 mol</code> nên trên đồ thị tam giác cân có 2 vị trí cho cùng mức kết tủa này!).',
+        'Nhánh bên trái (kiềm dư) có <code>n(CO₂) = n(↓)</code>, còn đề bài chỉ định điểm dừng nằm ở <b>nhánh bên phải</b> (nhánh hòa tan bớt kết tủa, tạo đồng thời 2 muối <code>CaCO₃</code> và <code>Ca(HCO₃)₂</code>)!',
+        'Dùng bảo toàn nguyên tố Ca để tìm <code>n(Ca(HCO₃)₂)</code> rồi bảo toàn nguyên tố C (hoặc dùng công thức đối xứng tam giác cân <code>n(CO₂) = n(OH⁻) − n(↓)</code>)!'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi sục <code>CO₂</code> vào dung dịch chứa <code>0.25 mol Ca(OH)₂</code> (tức <code>n(OH⁻) = 0.50 mol</code>), đồ thị <code>n(CaCO₃↓)</code> theo <code>n(CO₂)</code> là một <b>tam giác vuông cân</b> đối xứng hoàn hảo quanh đỉnh <code>n(CO₂) = 0.25 mol</code>, chạm trục hoành trở lại tại <code>n(CO₂) = n(OH⁻) = 0.50 mol</code>!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi sục từ từ khí <code>CO₂</code> vào dung dịch nước vôi trong chứa <code>a = 0.25 mol Ca(OH)₂</code> (tức <code>n(OH⁻) = 2a = 0.50 mol</code>), lượng kết tủa trắng <code>CaCO₃</code> không tăng mãi mãi mà vẽ nên một <b>đồ thị tam giác vuông cân</b> trên hệ trục <code>[n(CO₂) ; n(CaCO₃↓)]</code>: từ <code>0</code> đến <code>0.25 mol CO₂</code>, kết tủa tăng tuyến tính độ dốc <code>+1</code> lên đỉnh cực đại <code>0.25 mol</code>; từ <code>0.25</code> đến <code>0.50 mol CO₂</code>, chính khí <code>CO₂</code> dư quay lại tấn công hòa tan dần kết tủa thành muối hidrocacbonat tan <code>Ca(HCO₃)₂</code> theo độ dốc <code>−1</code>! Vì vậy, ứng với một mức kết tủa lưng chừng <code>15.0 g (0.15 mol &lt; 0.25 mol)</code> luôn tồn tại <b>hai nghiệm hoành độ đối xứng nhau</b> — nếu áp công thức máy móc <code>n(CO₂) = n(↓)</code> mà bỏ qua giả thiết "nhánh hòa tan bớt kết tủa" là mất trắng điểm bài toán!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> Tại nhánh đi xuống (<code>0.25 &lt; n(CO₂) &lt; 0.50</code>), ion <code>OH⁻</code> đã hết, toàn bộ <code>OH⁻</code> ban đầu chuyển thành <code>CO₃²⁻</code> và <code>HCO₃⁻</code> thỏa mãn <code>n(CO₃²⁻) = n(OH⁻) − n(CO₂)</code>.</li>
-          <li><b>Bước mở khóa 2:</b> Thay <code>n(CO₃²⁻) = n(↓) = 0.15 mol</code> và <code>n(OH⁻) = 0.50 mol</code> thu được ngay <code>n(CO₂) = 0.50 − 0.15 = 0.35 mol</code>!</li>
+          <li><b>Mở khóa 1 (Đổi khối lượng sang số mol &amp; Định vị trên đồ thị):</b> Tính <code>n(CaCO₃↓) = 15.0 ÷ 100 = 0.15 mol &lt; 0.25 mol</code>; vì điểm dừng thuộc <b>nhánh hòa tan bớt kết tủa</b> (bên phải đỉnh cực đại), toàn bộ <code>Ca(OH)₂</code> đã hết và dung dịch chứa muối tan <code>Ca(HCO₃)₂</code> song hành cùng kết tủa còn lại.</li>
+          <li><b>Mở khóa 2 (Phân rã hai chặng phản ứng nối tiếp thực tế):</b> Chặng 1 dùng <code>0.25 mol CO₂</code> tạo tối đa <code>0.25 mol CaCO₃↓</code>; Chặng 2 cần hòa tan bớt <code>0.25 − 0.15 = 0.10 mol CaCO₃↓</code> theo tỉ lệ <code>1 CO₂ : 1 CaCO₃</code> nên tiêu tốn thêm <code>0.10 mol CO₂</code>.</li>
+          <li><b>Mở khóa 3 (Tổng hợp hoặc kiểm chứng bằng Bảo toàn nguyên tố Ca – C):</b> Cộng hai chặng <code>0.25 + 0.10 = 0.35 mol CO₂</code>, đồng thời đối chiếu với tổng nguyên tử Cacbon trong <code>0.15 mol CaCO₃</code> và <code>0.10 mol Ca(HCO₃)₂</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Đối xứng đồ thị & OH⁻ ★',
-          title: 'Sử dụng tính đối xứng tam giác cân và công thức bảo toàn điện tích – cacbon',
+          tab: 'Cách 1: Cơ chế nối tiếp & Bảo toàn Ca – C ★',
+          title: 'Theo dõi hai giai đoạn tạo – hòa tan kết tủa kết hợp Bảo toàn Nguyên tố Canxi và Cacbon',
           bodyHtml: `
-            <p><b>Bước 1 (Tính tổng số mol OH⁻ và số mol kết tủa thu được):</b></p>
-            <div class="math-block">n(OH⁻) = 2 × n(Ca(OH)₂) = 2 × 0.25 = 0.50 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(CaCO₃↓) = ${H.frac('15.0', '100')} = 0.15 mol</div>
-            <p><b>Bước 2 (Xác định tọa độ trên nhánh giảm của đồ thị tam giác cân):</b> Ở nhánh hòa tan một phần kết tủa, dung dịch không còn <code>OH⁻</code> dư mà chứa hai gốc muối axit – trung hòa theo hai phản ứng bản chất:</p>
-            <div class="math-block">CO₂ + 2OH⁻ ${H.rxn('')} CO₃²⁻ + H₂O &nbsp;&nbsp;và&nbsp;&nbsp; CO₂ + OH⁻ ${H.rxn('')} HCO₃⁻</div>
-            <p>Lấy tổng <code>n(OH⁻) = 2n(CO₃²⁻) + n(HCO₃⁻)</code> trừ tổng <code>n(CO₂) = n(CO₃²⁻) + n(HCO₃⁻)</code> ta được đẳng thức vàng:</p>
-            <div class="math-block">n(CO₃²⁻) = n(OH⁻) − n(CO₂) ⟹ n(CO₂) = 0.50 − 0.15 = 0.35 mol</div>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi số mol &amp; Xác định bản chất các chất sau phản ứng):</b></p>
+            <ul>
+              <li>Dung dịch kiềm ban đầu: <code>n(Ca(OH)₂) = 0.25 mol</code> ⇒ Phân ly hoàn toàn cho <code>n(Ca²⁺) = 0.25 mol</code> và <code>n(OH⁻) = 2 × 0.25 = 0.50 mol</code>.</li>
+              <li>Lượng kết tủa trắng thu được ở điểm dừng: <code>m(CaCO₃↓) = 15.0 g</code>; với <code>M(CaCO₃) = 40 + 12 + 3 × 16 = 100 g/mol</code>, ta có <code>n(CaCO₃↓) = 15.0 ÷ 100 = 0.15 mol</code>.</li>
+              <li>Kiểm tra trạng thái đồ thị: vì <code>n(CaCO₃↓) = 0.15 mol &lt; n(Ca²⁺) = 0.25 mol</code> và đề bài chỉ định rõ điểm dừng nằm ở <b>nhánh hòa tan bớt kết tủa</b> (vượt qua đỉnh cực đại), dung dịch không còn <code>Ca(OH)₂</code> dư mà đã tạo thành muối tan <code>Ca(HCO₃)₂</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Sau phản ứng, toàn bộ <code>0.25 mol</code> nguyên tố Canxi phân bố vào hai hợp chất: <code>0.15 mol</code> kết tủa <code>CaCO₃</code> và phần muối tan <code>Ca(HCO₃)₂</code>.</p>
+
+            <p><b>Bước 2 (Thiết lập hai giai đoạn phản ứng nối tiếp &amp; Hệ phương trình Bảo toàn Nguyên tố):</b></p>
+            <p>Khi sục từ từ khí <code>CO₂</code> vào dung dịch <code>Ca(OH)₂</code> vượt qua điểm cực đại, các phản ứng diễn ra tuần tự qua hai giai đoạn nối tiếp nhau:</p>
+            <div class="math-block">(1) CO₂ + Ca(OH)₂ <span class="chem-arrow"><span class="arr">⟶</span></span> CaCO₃↓ + H₂O &nbsp;&nbsp;;&nbsp;&nbsp; (2) CO₂ + CaCO₃ + H₂O <span class="chem-arrow"><span class="arr">⟶</span></span> Ca(HCO₃)₂</div>
+            <p>Áp dụng Định luật Bảo toàn Nguyên tố Canxi và Bảo toàn Nguyên tố Cacbon cho trạng thái đầu – cuối của toàn bộ bình phản ứng:</p>
+            <div class="math-block">n(Ca(OH)₂) = n(CaCO₃↓) + n(Ca(HCO₃)₂) &nbsp;&nbsp;và&nbsp;&nbsp; n(CO₂) = 1 × n(CaCO₃↓) + 2 × n(Ca(HCO₃)₂)</div>
+            <ul>
+              <li><code>n(Ca(HCO₃)₂)</code> (<code>mol</code>): số mol muối canxi hiđrocacbonat tan trong dung dịch (chính bằng số mol kết tủa cực đại đã bị hòa tan ở giai đoạn 2!).</li>
+              <li>Hệ số <code>2</code> trước <code>n(Ca(HCO₃)₂)</code>: mỗi phân tử <code>Ca(HCO₃)₂</code> chứa <b>2 gốc <code>HCO₃⁻</code></b> (tức <code>2</code> nguyên tử Cacbon).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Ta có hệ thức bảo toàn nguyên tố <code>n(Ca(HCO₃)₂) = n(Ca(OH)₂) − n(CaCO₃↓)</code> và <code>n(CO₂) = n(CaCO₃↓) + 2n(Ca(HCO₃)₂)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+            <p>Từ phương trình Bảo toàn Canxi, tính chính xác số mol muối tan <code>Ca(HCO₃)₂</code> sinh ra:</p>
+            <div class="math-block">n(Ca(HCO₃)₂) = 0.25 − 0.15 = 0.10 mol</div>
+            <p>Thay <code>n(CaCO₃↓) = 0.15 mol</code> và <code>n(Ca(HCO₃)₂) = 0.10 mol</code> vào phương trình Bảo toàn Cacbon:</p>
+            <div class="math-block">n(CO₂) = 0.15 + 2 × 0.10 = 0.15 + 0.20 = 0.35 mol</div>
+            <p>(Đối chiếu theo hai giai đoạn nối tiếp: giai đoạn 1 tiêu tốn <code>0.25 mol CO₂</code> tạo <code>0.25 mol ↓</code> cực đại; giai đoạn 2 hòa tan <code>0.25 − 0.15 = 0.10 mol ↓</code> tiêu tốn thêm <code>0.10 mol CO₂</code> ⇒ Tổng <code>0.25 + 0.10 = 0.35 mol CO₂</code>).</p>
+            <p>✅ <b>Chốt Bước 3:</b> Lượng khí <code>CO₂</code> đã sục vào bình ở nhánh hòa tan bớt kết tủa là <code>0.35 mol</code>.</p>
+
+            <p><b>Bước 4 (Thử lại tỉ số T = n(OH⁻)/n(CO₂), Kiểm tra điện tích dung dịch &amp; Kết luận):</b></p>
+            <p>Kiểm chứng ngược lại nghiệm <code>n(CO₂) = 0.35 mol</code> vào điều kiện ban đầu:</p>
+            <ul>
+              <li>Tỉ số kiềm – cacbon đioxit: <code>T = n(OH⁻) ÷ n(CO₂) = 0.50 ÷ 0.35 = 10/7 ≈ 1.429</code>. Vì <code>1 &lt; 1.429 &lt; 2</code> nên phản ứng chắc chắn nằm trong miền tạo hai muối <code>CO₃²⁻</code> và <code>HCO₃⁻</code> (thuộc nhánh giảm của đồ thị).</li>
+              <li>Bảo toàn điện tích trong dung dịch nước lọc sau khi tách <code>0.15 mol CaCO₃↓</code>: còn <code>0.10 mol Ca²⁺</code> (điện dương <code>+0.20 mol</code>) và <code>0.20 mol HCO₃⁻</code> (điện âm <code>−0.20 mol</code>, trung hòa điện tuyệt đối!).</li>
+            </ul>
+            <p>Vậy số mol khí <code>CO₂</code> đã sục vào dung dịch <code>Ca(OH)₂</code> là <code>0.35 mol</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Bảo toàn nguyên tố Ca & C',
-          title: 'Tính lượng muối tan Ca(HCO₃)₂ rồi cộng tổng nguyên tử cacbon',
+          tab: 'Cách 2: Hình học đối xứng Tam Giác Vuông Cân',
+          title: 'Giải trong 3 giây bằng bất biến đối xứng n(CO₂) = n(OH⁻) − n(↓) của đồ thị',
           bodyHtml: `
-            <p><b>Bước 1 (Bảo toàn nguyên tố Canxi):</b> Ở nhánh hòa tan kết tủa, toàn bộ <code>0.25 mol Ca</code> chia vào kết tủa <code>CaCO₃</code> (<code>0.15 mol</code>) và muối tan <code>Ca(HCO₃)₂</code>:</p>
-            <div class="math-block">n(Ca(HCO₃)₂) = 0.25 − 0.15 = 0.10 mol</div>
-            <p><b>Bước 2 (Bảo toàn nguyên tố Cacbon):</b> (Chú ý mỗi phân tử <code>Ca(HCO₃)₂</code> chứa <b>2</b> nguyên tử C!):</p>
-            <div class="math-block">n(CO₂) = n(CaCO₃) + 2 × n(Ca(HCO₃)₂) = 0.15 + 2 × 0.10 = 0.35 mol</div>
+            <p><b>Bước 1 (Chứng minh đẳng thức hiệu số ion từ hệ phản ứng song song với OH⁻):</b></p>
+            <p>Tại nhánh phải của đồ thị (khi toàn bộ <code>OH⁻</code> đã phản ứng hết chuyển thành <code>CO₃²⁻</code> và <code>HCO₃⁻</code> theo hai sơ đồ song song <code>CO₂ + 2OH⁻ ⟶ CO₃²⁻ + H₂O</code> và <code>CO₂ + OH⁻ ⟶ HCO₃⁻</code>), ta luôn có <code>n(OH⁻) = 2n(CO₃²⁻) + n(HCO₃⁻)</code> và <code>n(CO₂) = n(CO₃²⁻) + n(HCO₃⁻)</code>. Lấy phương trình trên trừ phương trình dưới vế theo vế sẽ khử sạch <code>n(HCO₃⁻)</code>!</p>
+
+            <p><b>Bước 2 (Áp dụng công thức đối xứng trục đỉnh của tam giác vuông cân):</b></p>
+            <p>Trên đồ thị <code>n(↓)</code> theo <code>n(CO₂)</code>, tam giác vuông cân có chân trái tại <code>0</code>, đỉnh cực đại tại <code>0.25 mol</code> và chân phải chạm không tại <code>n(OH⁻) = 0.50 mol</code>. Vì hai cạnh bên có độ dốc <code>+1</code> và <code>−1</code> đối xứng qua đường thẳng <code>x = 0.25</code>, hoành độ nhánh phải và tung độ kết tủa thỏa mãn:</p>
+            <div class="math-block">n(CaCO₃↓) = n(CO₃²⁻) = n(OH⁻) − n(CO₂) &nbsp;⟹&nbsp; n(CO₂) = 2 × 0.25 − <span class="m-frac"><span class="num">15.0</span><span class="den">100</span></span> = 0.50 − 0.15 = 0.35 mol</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Quy luật đối xứng hình học <code>n(CO₂)<sub>nhánh trái</sub> + n(CO₂)<sub>nhánh phải</sub> = n(OH⁻)</code> (ở đây <code>0.15 + 0.35 = 0.50</code>) ở Cách 2 là tuyệt kỹ giải nhanh số 1 cho các bài toán đồ thị tuyển sinh Chuyên Hóa: hễ đề cho hai thể tích khí <code>V₁</code> và <code>V₂</code> cùng thu được một lượng kết tủa như nhau với <code>Ca(OH)₂</code> hoặc <code>Ba(OH)₂</code> đơn lẻ, ta suy ra ngay lập tức <code>n(OH⁻) = n₁ + n₂</code> mà không cần biết khối lượng kết tủa đó bằng bao nhiêu!</p>
           `
         }
       ],
       finalAnswerHtml: 'Số mol khí <code>CO₂</code> đã sục vào bình ở nhánh hòa tan kết tủa là <code>0.35 mol</code>.',
-      answerCalcHtml: '<code>n(CO₂) = n(OH⁻) − n(↓) = 2 × 0.25 − (15.0 ÷ 100) = 0.50 − 0.15 = 0.35 mol</code>.',
-      answerVerifyHtml: 'Kiểm tra nối tiếp: <code>0.25 mol CO₂</code> đầu tạo <code>0.25 mol CaCO₃↓</code> cực đại; <code>0.35 − 0.25 = 0.10 mol CO₂</code> dư hòa tan tiếp <code>0.10 mol CaCO₃</code> (<code>CO₂ + CaCO₃ + H₂O ⟶ Ca(HCO₃)₂</code>), còn lại đúng <code>0.25 − 0.10 = 0.15 mol = 15.0 g</code> kết tủa!',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>(1) Bỏ sót nghiệm thứ hai (chỉ viết <code>n(CO₂) = n(↓) = 0.15 mol</code> ở nhánh kiềm dư!).<br>(2) Khi giải bằng Bảo toàn Nguyên tố C, quên nhân hệ số <b>2</b> cho chỉ số cacbon trong phân tử <code>Ca(HCO₃)₂</code> (tính nhầm <code>0.15 + 0.10 = 0.25 mol</code>)!</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong bài toán thực tế khi đề <i>không nói rõ</i> điểm dừng ở nhánh nào mà chỉ cho "thu được <code>15.0 g</code> kết tủa", ta luôn phải biện luận đầy đủ <b>2 trường hợp</b>: <code>n(CO₂)<sub>min</sub> = 0.15 mol</code> (kiềm dư) và <code>n(CO₂)<sub>max</sub> = 0.35 mol</code> (tạo 2 muối)!</p>`,
-
+      answerCalcHtml: '<code>n(OH⁻) = 2 × 0.25 = 0.50 mol; n(CaCO₃↓) = 15.0 ÷ 100 = 0.15 mol ⟹ Nhánh phải: n(CO₂) = n(OH⁻) − n(↓) = 0.50 − 0.15 = 0.35 mol</code>.',
+      answerVerifyHtml: 'Kiểm tra nối tiếp từng chặng: <code>0.25 mol CO₂</code> đầu tiên kết tủa hết <code>0.25 mol Ca(OH)₂</code> tạo <code>0.25 mol CaCO₃↓</code>; phần <code>0.35 − 0.25 = 0.10 mol CO₂</code> tiếp theo hòa tan đúng <code>0.10 mol CaCO₃</code> thành <code>0.10 mol Ca(HCO₃)₂</code>, để lại <code>0.25 − 0.10 = 0.15 mol CaCO₃ = 15.0 g</code>.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Đồ Thị Nước Vôi Trong thường gặp</div><ul><li><b>Bẫy 1 (Lấy nhầm nghiệm ở nhánh kiềm dư bên trái):</b> Thói quen từ lớp 8 thấy <code>15.0 g CaCO₃ (0.15 mol)</code> liền kết luận ngay <code>n(CO₂) = n(CaCO₃↓) = 0.15 mol</code>! Đó là nghiệm ở nhánh trái (khi <code>Ca(OH)₂</code> còn dư <code>0.10 mol</code>), trái ngược với giả thiết "nhánh hòa tan bớt kết tủa" của đề bài.</li><li><b>Bẫy 2 (Quên nhân hệ số 2 cho nguyên tử Cacbon trong Ca(HCO₃)₂):</b> Khi giải bằng Bảo toàn Nguyên tố C, nhiều bạn tính đúng <code>n(Ca(HCO₃)₂) = 0.10 mol</code> nhưng lại cộng <code>n(CO₂) = 0.15 + 0.10 = 0.25 mol</code> (quên chỉ số <code>2</code> ngoài ngoặc đơn của <code>Ca(HCO₃)₂</code>!).</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong bài toán thực tế khi đề <i>không nói rõ</i> điểm dừng ở nhánh nào mà chỉ cho "thu được <code>15.0 g</code> kết tủa", ta luôn phải biện luận đầy đủ <b>2 trường hợp</b>: <code>n(CO₂)<sub>min</sub> = 0.15 mol</code> (kiềm dư) và <code>n(CO₂)<sub>max</sub> = 0.35 mol</code> (tạo 2 muối)!</p>',
       exam2: {
         title: 'Đồ Thị Hình Thang Cân Khi Sục CO₂ Vào Hỗn Hợp Kiềm Ba(OH)₂ & NaOH',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & Chuyên Lam Sơn',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & Chuyên Lam Sơn / SJChO',
         twistSummary: 'Sự có mặt của NaOH tạo ra đoạn đi ngang trên đỉnh hình thang cân trước khi kết tủa BaCO₃ bắt đầu bị hòa tan.',
         answerUnit: 'g',
         answerTolerance: { value: 15.76, relTol: 0.005, absTol: 0.05 },
@@ -484,37 +799,75 @@
           'Cuối cùng nhớ <b>so sánh</b> <code>n(CO₃²⁻)</code> vừa tìm được với <code>n(Ba²⁺) = 0.15 mol</code>: số nào nhỏ hơn mới quyết định số mol kết tủa <code>BaCO₃</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Vì sao đồ thị có đoạn đỉnh phẳng hình thang từ <code>n(CO₂) = 0.15</code> đến <code>0.35</code>? Vì sau khi <code>0.15 mol BaCO₃↓</code> kết tủa xong, trong dung dịch vẫn còn <code>OH⁻</code> và <code>CO₃²⁻</code> tự do đi kèm <code>Na⁺</code>; <code>CO₂</code> sục thêm sẽ ưu tiên chuyển phần <code>Na₂CO₃</code> tan thành <code>NaHCO₃</code> trước rồi mới đụng tới kết tủa <code>BaCO₃</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khác với dung dịch chỉ chứa một mình <code>Ba(OH)₂</code> (cho đồ thị tam giác vuông cân), việc pha thêm <code>0.20 mol NaOH</code> vào <code>0.15 mol Ba(OH)₂</code> làm tổng số mol <code>OH⁻ (0.50 mol)</code> lớn hơn gấp đôi số mol <code>Ba²⁺ (0.15 mol)</code>, kéo giãn đỉnh nhọn của tam giác thành một <b>đoạn thẳng nằm ngang (đồ thị hình thang cân)</b>! Bản chất hóa học là: sau khi toàn bộ <code>0.15 mol Ba²⁺</code> đã kết tủa hết thành <code>BaCO₃↓</code>, trong dung dịch vẫn còn kiềm của <code>NaOH</code>; khí <code>CO₂</code> sục thêm phải chuyển hóa xong phần <code>NaOH → Na₂CO₃ → NaHCO₃</code> trong pha lỏng rồi mới bắt đầu ăn mòn vào kết tủa rắn <code>BaCO₃</code>! Phương pháp quy đổi tổng ion <code>OH⁻</code> kết hợp phép lấy <code>min(n(Ba²⁺), n(CO₃²⁻))</code> giúp giải chính xác mọi vị trí trên hình thang cân mà không sợ rơi nhầm đoạn!</p>
           <ol>
-            <li><b>Tính tổng OH⁻ và số mol CO₃²⁻ sinh ra:</b> <code>n(OH⁻) = 2(0.15) + 0.20 = 0.50 mol</code>. Tại <code>n(CO₂) = 0.42 ∈ (0.25, 0.50)</code>: <code>n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol</code>.</li>
-            <li><b>Ghép ion tạo kết tủa BaCO₃ (M = 197):</b> <code>n(BaCO₃↓) = min(n(Ba²⁺), n(CO₃²⁻)) = min(0.15, 0.08) = 0.08 mol ⟹ m = 15.76 g</code>.</li>
+            <li><b>Mở khóa 1 (Phân ly tổng hợp các ion ban đầu trong cốc kiềm hỗn hợp):</b> Gom chung hai bazơ mạnh thành ba đại lượng ion nền: <code>n(Ba²⁺) = 0.15 mol</code>, <code>n(Na⁺) = 0.20 mol</code> và tổng <code>n(OH⁻) = 2 × 0.15 + 1 × 0.20 = 0.50 mol</code>.</li>
+            <li><b>Mở khóa 2 (Dùng tỉ số T = n(OH⁻) ÷ n(CO₂) tính tổng lượng ion CO₃²⁻ sinh ra):</b> Với <code>n(CO₂) = 0.42 mol</code>, tỉ số <code>T = 0.50 ÷ 0.42 ≈ 1.19 ∈ (1, 2)</code> ⇒ Toàn bộ <code>OH⁻</code> chuyển thành <code>CO₃²⁻</code> và <code>HCO₃⁻</code> với <code>n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm định chất giới hạn khi ghép kết tủa BaCO₃):</b> So sánh <code>n(Ba²⁺) = 0.15 mol</code> với <code>n(CO₃²⁻) = 0.08 mol</code>, lấy giá trị nhỏ hơn <code>0.08 mol</code> nhân với <code>M(BaCO₃) = 197 g/mol</code> ra <code>15.76 g</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính tổng số mol ion Ba²⁺ và OH⁻ ban đầu):</b></p>
-          <div class="math-block">n(Ba²⁺) = 0.15 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(OH⁻) = 2 × 0.15 + 0.20 = 0.50 mol</div>
-          <p><b>Bước 2 (Xét tỉ số T = n(OH⁻) ÷ n(CO₂) tìm lượng ion CO₃²⁻):</b> Ta có <code>T = 0.50 ÷ 0.42 ≈ 1.19</code> nằm trong khoảng <code>(1, 2)</code> nên phản ứng tạo đồng thời <code>CO₃²⁻</code> và <code>HCO₃⁻</code>:</p>
-          <div class="math-block">n(CO₃²⁻) = n(OH⁻) − n(CO₂) = 0.50 − 0.42 = 0.08 mol</div>
-          <p>(Và <code>n(HCO₃⁻) = 0.42 − 0.08 = 0.34 mol</code>).</p>
-          <p><b>Bước 3 (Ghép kết tủa Ba²⁺ + CO₃²⁻ ⟶ BaCO₃↓):</b> So sánh <code>n(CO₃²⁻) = 0.08 mol &lt; n(Ba²⁺) = 0.15 mol</code> nên <code>CO₃²⁻</code> quyết định lượng kết tủa. Với <code>M(BaCO₃) = 137 + 12 + 48 = 197 g/mol</code>:</p>
-          <div class="math-block">n(BaCO₃↓) = 0.08 mol ⟹ m = 0.08 × 197 = 15.76 g</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Điện ly hoàn toàn hỗn hợp kiềm &amp; Chuẩn bị khối lượng mol):</b></p>
+          <ul>
+            <li>Lượng khí hấp thụ hết vào dung dịch: <code>n(CO₂) = 0.42 mol</code>.</li>
+            <li>Hai bazơ mạnh phân ly hoàn toàn trong nước cung cấp tổng số mol các ion: <code>n(Ba²⁺) = 0.15 mol</code>; <code>n(Na⁺) = 0.20 mol</code>; và tổng số mol hiđroxit <code>n(OH⁻) = 2 × n(Ba(OH)₂) + 1 × n(NaOH) = 2 × 0.15 + 0.20 = 0.50 mol</code>.</li>
+            <li>Khối lượng mol phân tử kết tủa bari cacbonat: <code>M(BaCO₃) = 137 + 12 + 3 × 16 = 197 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Hệ phản ứng quy về bài toán cho <code>0.42 mol CO₂</code> tác dụng với dung dịch chứa <code>0.50 mol OH⁻</code>, <code>0.15 mol Ba²⁺</code> và <code>0.20 mol Na⁺</code>.</p>
+
+          <p><b>Bước 2 (Xét tỉ số T = n(OH⁻)/n(CO₂) &amp; Thiết lập hệ phương trình tạo anion cacbonat):</b></p>
+          <p>Ta kiểm tra tỉ số mol giữa ion <code>OH⁻</code> và khí <code>CO₂</code> để xác định chính xác sản phẩm gốc axit trong dung dịch:</p>
+          <div class="math-block">T = <span class="m-frac"><span class="num">n(OH⁻)</span><span class="den">n(CO₂)</span></span> = <span class="m-frac"><span class="num">0.50</span><span class="den">0.42</span></span> ≈ 1.190 &nbsp;&nbsp;(thỏa mãn 1 &lt; T &lt; 2)</div>
+          <p>Vì <code>1 &lt; T &lt; 2</code>, cả <code>CO₂</code> lẫn <code>OH⁻</code> đều phản ứng hết tạo đồng thời hai loại anion là <code>CO₃²⁻</code> (đặt là <code>x</code> mol) và <code>HCO₃⁻</code> (đặt là <code>y</code> mol) theo hai bán sơ đồ <code>CO₂ + 2OH⁻ ⟶ CO₃²⁻ + H₂O</code> và <code>CO₂ + OH⁻ ⟶ HCO₃⁻</code>, lập thành hệ phương trình kèm điều kiện ghép kết tủa giới hạn với <code>Ba²⁺</code>:</p>
+          <div class="math-block">x + y = n(CO₂) &nbsp;&nbsp;và&nbsp;&nbsp; 2x + y = n(OH⁻) &nbsp;⟹&nbsp; x = n(CO₃²⁻) = n(OH⁻) − n(CO₂) &nbsp;;&nbsp; n(BaCO₃↓) = min(n(Ba²⁺) ; n(CO₃²⁻))</div>
+          <ul>
+            <li>Phương trình <code>x + y = n(CO₂)</code>: Định luật Bảo toàn Nguyên tố Cacbon.</li>
+            <li>Phương trình <code>2x + y = n(OH⁻)</code>: tổng số mol <code>OH⁻</code> tiêu thụ để trung hòa hai nấc axit của <code>CO₂</code>.</li>
+            <li>Phép lấy <code>min(n(Ba²⁺) ; n(CO₃²⁻))</code>: phản ứng <code>Ba²⁺ + CO₃²⁻ ⟶ BaCO₃↓</code> xảy ra một chiều cho đến khi một trong hai ion hết trước.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Số mol ion <code>CO₃²⁻</code> tạo thành là <code>n(OH⁻) − n(CO₂)</code> và số mol kết tủa bằng giá trị nhỏ hơn giữa <code>n(Ba²⁺)</code> và <code>n(CO₃²⁻)</code>.</p>
+
+          <p><b>Bước 3 (Thay số giải tường minh từng bước &amp; Tính khối lượng kết tủa BaCO₃):</b></p>
+          <p>Thay <code>n(OH⁻) = 0.50 mol</code> và <code>n(CO₂) = 0.42 mol</code> vào hệ phương trình để tìm số mol từng anion:</p>
+          <div class="math-block">n(CO₃²⁻) = x = 0.50 − 0.42 = 0.08 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(HCO₃⁻) = y = 0.42 − 0.08 = 0.34 mol</div>
+          <p>Xét phản ứng tạo kết tủa <code>Ba²⁺ + CO₃²⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> BaCO₃↓</code>, so sánh số mol hai ion tham gia:</p>
+          <ul>
+            <li>Ta có <code>n(CO₃²⁻) = 0.08 mol &lt; n(Ba²⁺) = 0.15 mol</code> ⇒ Ion <code>CO₃²⁻</code> là chất giới hạn (hết hoàn toàn), còn ion <code>Ba²⁺</code> dư lại trong dung dịch một lượng <code>0.15 − 0.08 = 0.07 mol</code>.</li>
+          </ul>
+          <div class="math-block">n(BaCO₃↓) = n(CO₃²⁻) = 0.08 mol &nbsp;⟹&nbsp; m = 0.08 mol × 197 g/mol = 15.76 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Lượng kết tủa <code>BaCO₃</code> thu được là <code>0.08 mol</code>, ứng với khối lượng <code>m = 15.76 g</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng bằng Bảo toàn Điện tích dung dịch lọc &amp; Kết luận):</b></p>
+          <p>Sau khi lọc tách <code>0.08 mol BaCO₃↓</code>, ta kiểm tra sự trung hòa điện và bảo toàn nguyên tố trong phần nước lọc:</p>
+          <ul>
+            <li>Các cation trong nước lọc: <code>0.20 mol Na⁺</code> và <code>0.15 − 0.08 = 0.07 mol Ba²⁺</code> ⇒ Tổng điện tích dương <code>∑q₊ = 1 × 0.20 + 2 × 0.07 = 0.20 + 0.14 = 0.34 mol</code>.</li>
+            <li>Anion duy nhất trong nước lọc (vì <code>CO₃²⁻</code> đã kết tủa hết): <code>0.34 mol HCO₃⁻</code> ⇒ Tổng điện tích âm <code>∑|q₋| = 1 × 0.34 = 0.34 mol</code> (khớp tuyệt đối!).</li>
+          </ul>
+          <p>Vậy khối lượng kết tủa trắng <code>BaCO₃</code> thu được sau phản ứng là <code>15.76 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Đọc trực tiếp từ 4 đỉnh đồ thị hình thang cân):</b> Đồ thị hình thang có 4 mốc trục hoành <code>n(CO₂)</code>:<br>
-          • <code>0 → 0.15</code>: tủa tăng từ <code>0</code> lên đỉnh <code>0.15 mol</code>.<br>
-          • <code>0.15 → 0.35</code> (tức <code>0.50 − 0.15</code>): đi ngang giữ đỉnh <code>0.15 mol</code>.<br>
-          • <code>0.35 → 0.50</code>: tủa tan tuyến tính độ dốc <code>−1</code> từ <code>0.15</code> về <code>0</code>.<br>
-          Tại <code>0.42 mol</code> (vượt qua mốc <code>0.35</code> một đoạn <code>0.07 mol</code>), lượng tủa đã bị hòa tan mất <code>0.07 mol</code>, còn lại <code>0.15 − 0.07 = 0.08 mol ⟹ 0.08 × 197 = 15.76 g</code>!</p>
+          <p><b>Bước 1 (Dựng tọa độ 4 mốc gãy khúc của Đồ Thị Hình Thang Cân theo thứ tự nối tiếp):</b></p>
+          <p>Khi sục từ từ <code>CO₂</code> vào hỗn hợp <code>0.15 mol Ba(OH)₂ + 0.20 mol NaOH</code>, đồ thị <code>n(BaCO₃↓)</code> đi qua 4 mốc hoành độ <code>n(CO₂)</code> theo đúng trật tự nhiệt động học:<br>
+          (1) Đoạn <code>0 → 0.15 mol</code>: <code>CO₂ + Ba(OH)₂ ⟶ BaCO₃↓ + H₂O</code> (kết tủa tăng tuyến tính lên đỉnh cực đại <code>0.15 mol</code>).<br>
+          (2) Đoạn <code>0.15 → 0.25 mol</code>: <code>CO₂ + 2NaOH ⟶ Na₂CO₃ + H₂O</code> (tiêu thụ <code>0.10 mol CO₂</code>, kết tủa giữ nguyên <code>0.15 mol</code>).<br>
+          (3) Đoạn <code>0.25 → 0.35 mol</code>: <code>CO₂ + Na₂CO₃ + H₂O ⟶ 2NaHCO₃</code> (tiêu thụ tiếp <code>0.10 mol CO₂</code>, kết tủa vẫn đi ngang ở <code>0.15 mol</code> cho tới mốc <code>0.35 = n(OH⁻) − n(Ba²⁺)</code>).<br>
+          (4) Đoạn <code>0.35 → 0.50 mol</code>: <code>CO₂ + BaCO₃ + H₂O ⟶ Ba(HCO₃)₂</code> (kết tủa giảm tuyến tính độ dốc <code>−1</code> từ <code>0.15</code> về <code>0</code>).</p>
+
+          <p><b>Bước 2 (Đọc trực tiếp độ hụt kết tủa tại hoành độ n(CO₂) = 0.42 mol trên cạnh bên phải):</b></p>
+          <p>Vì <code>0.42 mol</code> nằm trong đoạn dốc xuống <code>(0.35 ; 0.50)</code>, lượng <code>CO₂</code> vượt qua mép phải của đáy nhỏ hình thang (<code>0.35 mol</code>) bằng đúng số mol kết tủa <code>BaCO₃</code> đã bị hòa tan:</p>
+          <div class="math-block">n(BaCO₃<sub>bị tan</sub>) = 0.42 − 0.35 = 0.07 mol &nbsp;⟹&nbsp; n(BaCO₃↓<sub>còn</sub>) = 0.15 − 0.07 = 0.08 mol &nbsp;⟹&nbsp; m = 0.08 × 197 = 15.76 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Cách 1 là phương pháp đại số ion tổng quát gọn nhẹ nhất khi tính xuôi một điểm bất kỳ. Ngược lại, việc nắm vững 4 mốc hoành độ <code>[0 ; a ; a + b ; 2a + b]</code> (với <code>a = n(Ba(OH)₂)</code>, <code>b = n(NaOH)</code>) của Hình Thang Cân ở Cách 2 là chìa khóa đọc nhanh mọi bài toán <b>nhận diện đồ thị không cho số liệu chữ</b> trong đề thi vào 10 Chuyên Hóa KHTN, ĐHSP và Lam Sơn!</p>
         `,
         finalAnswerHtml: 'Khối lượng kết tủa <code>BaCO₃</code> thu được là <code>15.76 g</code>.',
-        answerCalcHtml: '<code>n(OH⁻) = 0.50 mol ⟹ n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol &lt; 0.15 ⟹ m = 0.08 × 197 = 15.76 g</code>.',
-        answerVerifyHtml: 'Kiểm tra bảo toàn điện tích dung dịch sau lọc kết tủa: cation gồm <code>0.20 mol Na⁺</code> và <code>0.07 mol Ba²⁺</code> còn lại (tổng điện dương <code>0.20 + 2 × 0.07 = 0.34 mol</code>); anion gồm <code>0.34 mol HCO₃⁻</code> (điện âm <code>0.34 mol</code>, khớp tuyệt đối!).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Quên bước so sánh min(n(Ba²⁺), n(CO₃²⁻)) hoặc tính nhầm M(BaCO₃) = 197</div><p>Nếu đề cho <code>n(CO₂) = 0.30 mol</code>, công thức vẫn cho <code>n(CO₃²⁻) = 0.50 − 0.30 = 0.20 mol</code>, nhưng vì <code>n(Ba²⁺)</code> chỉ có <code>0.15 mol</code> nên kết tủa chỉ đạt <code>0.15 mol</code> (đang ở đáy nhỏ đi ngang của hình thang)! Luôn viết bước chốt <code>n(↓) = min(n(Ba²⁺), n(CO₃²⁻))</code> để không bao giờ sập bẫy đoạn phẳng.</p>`
+        answerCalcHtml: '<code>n(OH⁻) = 2(0.15) + 0.20 = 0.50 mol ⟹ n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol; n(BaCO₃↓) = min(0.15, 0.08) = 0.08 mol ⟹ m = 0.08 × 197 = 15.76 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng trên hình thang cân có 4 mốc <code>[0 ; 0.15 ; 0.35 ; 0.50]</code>: tại <code>n(CO₂) = 0.42 mol</code>, lượng tủa còn lại cách chân phải <code>0.50 − 0.42 = 0.08 mol</code>, nặng <code>0.08 × 197 = 15.76 g</code>; dung dịch chứa <code>0.10 mol NaHCO₃</code> dạng <code>0.20 mol NaHCO₃</code> + <code>0.07 mol Ba(HCO₃)₂</code> (tổng C = <code>0.08 + 0.20 + 0.14 = 0.42 mol</code>).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của Đồ Thị Hình Thang Cân (Kiềm Hỗn Hợp)</div><ul><li><b>Bẫy 1 (Quên tính lượng OH⁻ của NaOH, tưởng kết tủa đã tan sạch):</b> Chỉ lấy <code>n(OH⁻) = 2 × 0.15 = 0.30 mol</code> của riêng <code>Ba(OH)₂</code>, thấy <code>0.42 &gt; 0.30</code> liền kết luận sai <code>m = 0 g</code>! Chính <code>0.20 mol NaOH</code> đã bảo vệ kết tủa <code>BaCO₃</code> trên cả đoạn phẳng từ <code>0.15</code> đến <code>0.35 mol</code>.</li><li><b>Bẫy 2 (Quên bước lấy min với n(Ba²⁺) khi điểm dừng rơi vào đáy nhỏ đi ngang):</b> Ví dụ nếu đề đổi <code>n(CO₂) = 0.30 mol</code> thì <code>n(CO₃²⁻) = 0.50 − 0.30 = 0.20 mol</code>, nhưng lượng kết tủa chỉ tối đa bằng <code>n(Ba²⁺) = 0.15 mol</code> (nếu không lấy <code>min(0.15, 0.20)</code> sẽ tính vượt trần nguyên tố Bari!).</li><li><b>Bẫy 3 (Nhầm phân tử khối BaCO₃ = 197 với BaSO₄ = 233 hoặc CaCO₃ = 100):</b> Nhân nhầm <code>0.08 × 233</code> ra đáp số sai <code>18.64 g</code> hoặc <code>0.08 × 100</code> ra <code>8.0 g</code>.</li></ul>'
       },
-
       exam3: {
         title: 'Nhỏ Rất Từ Từ Từng Giọt HCl Vào Hỗn Hợp Muối Na₂CO₃ & NaHCO₃',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa PTNK & KHTN',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa PTNK & Chuyên KHTN / IJSO',
         twistSummary: 'Phản ứng nối tiếp 2 giai đoạn: H⁺ bắt buộc chuyển toàn bộ CO₃²⁻ thành HCO₃⁻ (chưa có khí) rồi phần H⁺ còn dư mới đẩy khí CO₂ thoát ra.',
         answerUnit: 'mol',
         answerTolerance: { value: 0.15, relTol: 0.005, absTol: 0.002 },
@@ -530,36 +883,67 @@
           'Cho phần <code>H⁺</code> còn dư phản ứng tiếp ở nấc 2: <code>H⁺ + HCO₃⁻ ⟶ CO₂↑ + H₂O</code> để tìm số mol khí <code>CO₂</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Ion <code>CO₃²⁻</code> là bazơ mạnh hơn hẳn <code>HCO₃⁻</code>. Ngay cả nếu một giọt axit cục bộ lỡ sinh ra một phân tử <code>CO₂</code>, phân tử <code>CO₂</code> đó khi bơi qua đám đông <code>CO₃²⁻</code> xung quanh sẽ bị bắt lại ngay lập tức (<code>CO₂ + CO₃²⁻ + H₂O ⟶ 2HCO₃⁻</code>)! Vì vậy trên đồ thị <code>n(CO₂↑)</code> theo <code>n(H⁺)</code> luôn có <b>đoạn trễ không thoát khí</b> dài đúng bằng <code>n(CO₃²⁻)</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Tại sao khi <b>nhỏ rất từ từ từng giọt axit <code>HCl</code></b> vào cốc đựng hỗn hợp <code>Na₂CO₃</code> và <code>NaHCO₃</code> (vừa nhỏ vừa khuấy đều), những giọt axit đầu tiên rơi xuống lại <b>hoàn toàn không làm sủi một bọt khí <code>CO₂</code> nào</b>? Đó là vì trong cốc đang ngập tràn ion <code>CO₃²⁻</code> — một bazơ Brønsted mạnh hơn <code>HCO₃⁻</code> gần <code>10 000</code> lần (<code>pK<sub>a2</sub> = 10.33</code> so với <code>pK<sub>a1</sub> = 6.35</code>)! Mọi proton <code>H⁺</code> vừa chạm mặt dung dịch đều bị <code>CO₃²⁻</code> bắt giữ ngay lập tức để biến thành <code>HCO₃⁻</code> (nấc 1). Chỉ sau khi toàn bộ <code>0.20 mol CO₃²⁻</code> đã bị hạ bậc hết xuống <code>HCO₃⁻</code>, lượng <code>H⁺</code> còn dư mới bắt đầu đẩy <code>HCO₃⁻</code> vượt nấc 2 để thoát khí <code>CO₂↑</code>!</p>
           <ol>
-            <li><b>Nấc 1 (Đoạn trễ không có khí):</b> Tiêu tốn <code>0.20 mol H⁺</code> cho <code>0.20 mol CO₃²⁻</code> ⇒ Tổng <code>n(HCO₃⁻) = 0.15 + 0.20 = 0.35 mol</code>; <code>n(H⁺<sub>còn</sub>) = 0.35 − 0.20 = 0.15 mol</code>.</li>
-            <li><b>Nấc 2 (Thoát khí tỉ lệ 1 : 1):</b> <code>0.15 mol H⁺</code> còn lại tác dụng với <code>0.35 mol HCO₃⁻</code> (dư) ⇒ Sinh đúng <code>0.15 mol CO₂↑</code>!</li>
+            <li><b>Mở khóa 1 (Nhận diện trật tự phản ứng nối tiếp 2 nấc):</b> Cụm từ khóa thực nghiệm <i>"nhỏ rất từ từ từng giọt HCl vào dung dịch muối + khuấy đều"</i> xác lập cơ chế <b>nối tiếp</b> (khác hẳn cơ chế đồng thời khi đổ ngược muối vào axit!).</li>
+            <li><b>Mở khóa 2 (Trừ "lệ phí đoạn trễ" ở Nấc 1 không sinh khí):</b> Nấc 1 <code>H⁺ + CO₃²⁻ ⟶ HCO₃⁻</code> tiêu thụ hết <code>0.20 mol H⁺</code> (để chuyển toàn bộ <code>0.20 mol CO₃²⁻</code> thành <code>0.20 mol HCO₃⁻</code> mới), làm tổng <code>HCO₃⁻</code> trong cốc tăng lên <code>0.15 + 0.20 = 0.35 mol</code> và lượng <code>H⁺</code> còn lại là <code>0.35 − 0.20 = 0.15 mol</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm tra chất giới hạn ở Nấc 2 thoát khí):</b> Cho <code>0.15 mol H⁺</code> còn lại gặp <code>0.35 mol HCO₃⁻</code> theo tỉ lệ <code>1 : 1</code>, thấy <code>H⁺</code> hết trước nên sinh đúng <code>0.15 mol CO₂↑</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Giai đoạn 1 — Chuyển hóa toàn bộ CO₃²⁻ thành HCO₃⁻, chưa thoát khí):</b></p>
-          <div class="math-block">H⁺ + CO₃²⁻ ${H.rxn('')} HCO₃⁻</div>
-          <p>Vì <code>n(H⁺)<sub>đầu</sub> = 0.35 mol &gt; n(CO₃²⁻) = 0.20 mol</code> nên nấc 1 xảy ra hoàn toàn. Sau nấc 1:</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân ly ion &amp; Thiết lập cơ chế phản ứng nối tiếp):</b></p>
           <ul>
-            <li>Lượng <code>H⁺</code> còn dư chuyển sang nấc 2: <code>0.35 − 0.20 = 0.15 mol</code>.</li>
-            <li>Tổng lượng <code>HCO₃⁻</code> có trong cốc: <code>0.15 (ban đầu) + 0.20 (mới sinh) = 0.35 mol</code>.</li>
+            <li>Dung dịch axit nhỏ từ từ vào cốc: <code>n(HCl) = n(H⁺)<sub>đầu</sub> = 0.35 mol</code> (đi kèm <code>0.35 mol Cl⁻</code>).</li>
+            <li>Dung dịch muối trong cốc trước khi nhỏ axit gồm: <code>0.20 mol Na₂CO₃</code> và <code>0.15 mol NaHCO₃</code> ⇒ Phân ly hoàn toàn cho <code>n(CO₃²⁻)<sub>đầu</sub> = 0.20 mol</code>, <code>n(HCO₃⁻)<sub>đầu</sub> = 0.15 mol</code> và tổng <code>n(Na⁺) = 2 × 0.20 + 0.15 = 0.55 mol</code>.</li>
+            <li>Do axit <code>H⁺</code> được nhỏ rất từ từ từng giọt kèm khuấy đều vào môi trường đang dư muối cacbonat, phản ứng axit – bazơ tuân theo trật tự bậc phân ly <b>nối tiếp 2 giai đoạn</b>: <code>CO₃²⁻</code> nhận <code>1</code> proton về <code>HCO₃⁻</code> hoàn toàn trước, sau đó <code>HCO₃⁻</code> mới nhận tiếp <code>1</code> proton giải phóng <code>CO₂↑ + H₂O</code>.</li>
           </ul>
-          <p><b>Bước 2 (Giai đoạn 2 — Giải phóng khí CO₂):</b></p>
-          <div class="math-block">H⁺ + HCO₃⁻ ${H.rxn('')} CO₂↑ + H₂O</div>
-          <p>Do <code>n(H⁺<sub>còn</sub>) = 0.15 mol &lt; n(HCO₃⁻<sub>tổng</sub>) = 0.35 mol</code> nên <code>H⁺</code> hết, số mol khí thoát ra là <code>n(CO₂) = 0.15 mol</code>.</p>
+          <p>✅ <b>Chốt Bước 1:</b> Hệ gồm <code>0.35 mol H⁺</code> nhỏ từ từ vào <code>(0.20 mol CO₃²⁻ + 0.15 mol HCO₃⁻)</code> phản ứng nghiêm ngặt theo 2 nấc nối tiếp.</p>
+
+          <p><b>Bước 2 (Phân tích chất giới hạn ở Giai đoạn 1 &amp; Giai đoạn 2 bằng hệ thức chữ):</b></p>
+          <p>Ta viết hai phương trình ion thu gọn nối tiếp và kiểm định điều kiện xảy ra từng giai đoạn:</p>
+          <div class="math-block">Giai đoạn 1 (chưa thoát khí): &nbsp; H⁺ + CO₃²⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> HCO₃⁻</div>
+          <div class="math-block">Giai đoạn 2 (thoát khí CO₂): &nbsp; H⁺<sub>(còn lại)</sub> + HCO₃⁻<sub>(tổng)</sub> <span class="chem-arrow"><span class="arr">⟶</span></span> CO₂↑ + H₂O</div>
+          <ul>
+            <li>Ở Giai đoạn 1: khi <code>n(H⁺)<sub>đầu</sub> &gt; n(CO₃²⁻)<sub>đầu</sub></code>, toàn bộ <code>CO₃²⁻</code> phản ứng hết; lượng <code>H⁺</code> còn dư chuyển sang Giai đoạn 2 là <code>n(H⁺)<sub>còn</sub> = n(H⁺)<sub>đầu</sub> − n(CO₃²⁻)<sub>đầu</sub></code>.</li>
+            <li>Tổng lượng ion hiđrocacbonat có mặt đầu Giai đoạn 2 bằng lượng có sẵn cộng lượng mới sinh ở Giai đoạn 1: <code>n(HCO₃⁻)<sub>tổng</sub> = n(HCO₃⁻)<sub>đầu</sub> + n(CO₃²⁻)<sub>đầu</sub></code>.</li>
+            <li>Ở Giai đoạn 2: số mol khí thoát ra được quyết định bởi chất giới hạn <code>n(CO₂↑) = min(n(H⁺)<sub>còn</sub> ; n(HCO₃⁻)<sub>tổng</sub>)</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Sau giai đoạn trễ tiêu thụ <code>n(CO₃²⁻)<sub>đầu</sub></code> mol proton, lượng khí thoát ra là <code>min(n(H⁺)<sub>đầu</sub> − n(CO₃²⁻)<sub>đầu</sub> ; n(HCO₃⁻)<sub>đầu</sub> + n(CO₃²⁻)<sub>đầu</sub>)</code>.</p>
+
+          <p><b>Bước 3 (Thay số tường minh không nhảy bước qua từng giai đoạn):</b></p>
+          <p><b>Xét Giai đoạn 1:</b> So sánh <code>n(H⁺)<sub>đầu</sub> = 0.35 mol &gt; n(CO₃²⁻)<sub>đầu</sub> = 0.20 mol</code> ⇒ Ion <code>CO₃²⁻</code> hết sạch, tiêu tốn đúng <code>0.20 mol H⁺</code> và sinh thêm <code>0.20 mol HCO₃⁻</code> (ở giai đoạn này có <code>0 mol</code> khí thoát ra). Tính số mol các ion chuyển sang Giai đoạn 2:</p>
+          <div class="math-block">n(H⁺)<sub>còn</sub> = 0.35 − 0.20 = 0.15 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(HCO₃⁻)<sub>tổng</sub> = 0.15 + 0.20 = 0.35 mol</div>
+          <p><b>Xét Giai đoạn 2:</b> So sánh số mol hai ion tham gia phản ứng sinh khí <code>H⁺ + HCO₃⁻ ⟶ CO₂↑ + H₂O</code>, ta thấy <code>0.15 mol &lt; 0.35 mol</code> ⇒ Ion <code>H⁺</code> là chất giới hạn (phản ứng hết), còn <code>HCO₃⁻</code> dư lại <code>0.35 − 0.15 = 0.20 mol</code>:</p>
+          <div class="math-block">n(CO₂↑) = n(H⁺)<sub>còn</sub> = 0.15 mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Số mol khí <code>CO₂</code> thoát ra khỏi dung dịch là <code>n = 0.15 mol</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng bằng Bảo toàn Nguyên tố Cacbon, Bảo toàn Điện tích &amp; Kết luận):</b></p>
+          <p>Ta kiểm tra bảng cân bằng vật chất và điện tích của toàn bộ hệ sau khi ngừng nhỏ axit:</p>
+          <ul>
+            <li><b>Bảo toàn Nguyên tố Cacbon:</b> Tổng Cacbon ban đầu là <code>0.20 + 0.15 = 0.35 mol</code>; sau phản ứng nằm trong <code>0.15 mol CO₂↑</code> thoát ra và <code>0.20 mol HCO₃⁻</code> còn dư trong dung dịch (<code>0.15 + 0.20 = 0.35 mol</code>, khớp 100%).</li>
+            <li><b>Bảo toàn Điện tích dung dịch cuối:</b> Cation duy nhất là <code>0.55 mol Na⁺</code>; các anion gồm <code>0.35 mol Cl⁻</code> và <code>0.20 mol HCO₃⁻</code> dư ⇒ <code>0.35 + 0.20 = 0.55 mol</code> (trung hòa điện hoàn hảo!).</li>
+          </ul>
+          <p>Vậy số mol khí <code>CO₂</code> thoát ra là <code>0.15 mol</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Công thức đồ thị dịch pha khi H⁺ hết):</b> Kiểm tra tổng <code>H⁺</code> cần để giải phóng hết sạch cacbon là <code>2 × 0.20 + 1 × 0.15 = 0.55 mol &gt; 0.35 mol</code> (chứng tỏ <code>H⁺</code> thiếu, muối còn dư) và <code>0.35 &gt; 0.20</code> (đã qua đoạn trễ). Áp dụng thẳng công thức nhánh dốc <code>1 : 1</code>: <code>n(CO₂) = n(H⁺) − n(CO₃²⁻) = 0.35 − 0.20 = 0.15 mol</code>!</p>
+          <p><b>Bước 1 (Thiết lập 2 mốc biên của Đồ Thị Thoát Khí CO₂ Theo Lượng H⁺ Nhỏ Vào):</b></p>
+          <p>Trên mặt phẳng tọa độ <code>[n(H⁺) ; n(CO₂↑)]</code>, đồ thị là đường gấp khúc 3 đoạn: (1) Đoạn nằm ngang bằng <code>0</code> (đoạn trễ không khí) từ <code>0</code> đến mốc <code>n(H⁺)<sub>trễ</sub> = n(CO₃²⁻) = 0.20 mol</code>; (2) Đoạn tăng tuyến tính độ dốc <code>+1</code> từ mốc <code>0.20 mol</code> đến mốc bão hòa toàn bộ cacbon <code>n(H⁺)<sub>bão hòa</sub> = 2n(CO₃²⁻) + n(HCO₃⁻) = 2 × 0.20 + 0.15 = 0.55 mol</code>; (3) Từ <code>0.55 mol</code> trở đi đồ thị nằm ngang ở trần cực đại <code>∑n(C) = 0.35 mol</code>.</p>
+
+          <p><b>Bước 2 (Kiểm tra điều kiện kẹp khoảng và áp dụng thẳng phương trình đoạn dốc +1):</b></p>
+          <p>Vì lượng axit đề cho <code>n(H⁺) = 0.35 mol</code> thỏa mãn bất đẳng thức kẹp chặt giữa hai mốc <code>0.20 &lt; 0.35 &lt; 0.55</code>, điểm dừng nằm chính giữa đoạn thẳng dốc <code>+1</code>:</p>
+          <div class="math-block">0.20 &lt; n(H⁺) = 0.35 &lt; 0.55 &nbsp;⟹&nbsp; n(CO₂↑) = n(H⁺) − n(CO₃²⁻) = 0.35 − 0.20 = 0.15 mol</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Công thức đồ thị dịch pha <code>n(CO₂↑) = n(H⁺) − n(CO₃²⁻)</code> (kèm điều kiện kẹp <code>n(CO₃²⁻) ≤ n(H⁺) ≤ 2n(CO₃²⁻) + n(HCO₃⁻)</code>) của Cách 2 đáng giá ngàn vàng trong các bài toán ngược (như Bài 4 ngay sau đây!): chỉ cần biết lượng <code>H⁺</code> và lượng <code>CO₂</code> thoát ra là trừ một phép tính tìm ra ngay <code>n(CO₃²⁻) = n(H⁺) − n(CO₂)</code> mà không hề phụ thuộc vào lượng <code>HCO₃⁻</code> ban đầu!</p>
         `,
         finalAnswerHtml: 'Số mol khí <code>CO₂</code> thoát ra khỏi dung dịch là <code>0.15 mol</code>.',
-        answerCalcHtml: '<code>n(CO₂) = n(H⁺) − n(CO₃²⁻) = 0.35 − 0.20 = 0.15 mol</code>.',
-        answerVerifyHtml: 'Dung dịch cuối cùng còn <code>0.35 − 0.15 = 0.20 mol NaHCO₃</code> và <code>0.35 mol NaCl</code>; bảo toàn Na: <code>0.20 + 0.35 = 0.55 = 2(0.20) + 0.15</code>; bảo toàn C: <code>0.20 + 0.15 (khí) = 0.35</code>!',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Viết nhầm Na₂CO₃ + 2HCl → CO₂ ngay từ đầu hoặc nhầm với thứ tự đổ ngược lại</div><p>Nếu viết <code>Na₂CO₃ + 2HCl</code> xảy ra trước (cho <code>0.175 mol CO₂</code>) hoặc cho phản ứng đồng thời (cho <code>~0.223 mol CO₂</code>) là sai bản chất thực nghiệm! Cụm từ <b>"nhỏ rất từ từ axit vào muối"</b> là dấu hiệu bắt buộc của cơ chế 2 nấc nối tiếp.</p>`
+        answerCalcHtml: '<code>Nấc 1: 0.20 mol CO₃²⁻ tiêu tốn 0.20 mol H⁺ tạo 0.20 mol HCO₃⁻ (0 mol khí); Nấc 2: n(H⁺<sub>còn</sub>) = 0.35 − 0.20 = 0.15 mol &lt; n(HCO₃⁻<sub>tổng</sub>) = 0.35 mol ⟹ n(CO₂↑) = 0.15 mol</code>.',
+        answerVerifyHtml: 'Kiểm tra hai mốc biên đồ thị: cần <code>0.20 mol H⁺</code> để qua đoạn trễ và <code>2(0.20) + 0.15 = 0.55 mol H⁺</code> để đuổi sạch hết <code>0.35 mol C</code>; tại <code>0.35 mol H⁺</code> thoát <code>0.15 mol CO₂</code> và để lại dung dịch gồm <code>0.35 mol NaCl + 0.20 mol NaHCO₃</code> (bảo toàn <code>0.55 mol Na</code> và <code>0.35 mol C</code>).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển khi nhỏ từ từ Axit vào Hỗn Hợp Muối Cacbonat</div><ul><li><b>Bẫy 1 (Viết phản ứng gộp Na₂CO₃ + 2HCl → CO₂↑ ngay từ đầu):</b> Tưởng <code>Na₂CO₃</code> phản ứng thẳng ra khí <code>CO₂</code> trước nên lấy <code>0.35 ÷ 2</code> dẫn tới đáp số sai <code>0.175 mol</code>, hoặc cho <code>NaHCO₃</code> phản ứng thoát khí trước dẫn tới đáp số sai <code>0.15 + (0.20 ÷ 2) = 0.25 mol</code>!</li><li><b>Bẫy 2 (Áp dụng nhầm cơ chế phản ứng đồng thời của chiều đổ ngược lại):</b> Lập tỉ lệ đồng thời <code>0.35 ÷ (2 × 0.20 + 0.15) = 7/11</code> rồi nhân <code>0.35</code> dẫn tới đáp số sai <code>0.2227 mol</code>! Nhớ kỹ: nhỏ <b>axit vào muối</b> là nối tiếp 2 nấc; nhỏ <b>muối vào axit</b> mới là đồng thời.</li><li><b>Bẫy 3 (Quên kiểm tra trần bão hòa Cacbon trong các đề axit dư):</b> Nếu đề cho <code>n(HCl) = 0.60 mol</code> mà áp máy móc <code>n(H⁺) − n(CO₃²⁻) = 0.60 − 0.20 = 0.40 mol</code> là vượt quá tổng nguyên tử Cacbon trong cốc (<code>0.35 mol</code>)!</li></ul>'
       },
-
       exam4: {
         title: 'Đối Chiếu Đảo Chiều Nhỏ Từ Từ: Axit Vào Muối vs Muối Vào Axit',
-        exam: 'Đề Thi HSG Hóa 9 Cấp Thành Phố & Tuyển Sinh Chuyên KHTN',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & HSG Hóa 9 Cấp Thành Phố',
         twistSummary: 'Giải mã ẩn số mol muối từ Thí nghiệm 1 (cơ chế nối tiếp) rồi tính lượng khí CO₂ ở Thí nghiệm 2 khi đảo thứ tự đổ (cơ chế đồng thời theo tỉ lệ mol cố định).',
         answerUnit: 'mol',
         answerTolerance: { value: 0.18, relTol: 0.005, absTol: 0.002 },
@@ -579,32 +963,65 @@
           'Đặt phần dung dịch <code>X</code> đã phản ứng tới lúc vừa hết <code>0.30 mol HCl</code> là <code>k</code> (<code>0 &lt; k &lt; 1</code>): giải phương trình bảo toàn <code>H⁺</code> là <code>2(ak) + 1(0.08k) = 0.30</code> để tìm <code>k</code> rồi suy ra <code>y</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Đây là bài toán phân biệt đẳng cấp rõ nhất trong đề thi vào 10 Chuyên Hóa: cùng hai lọ hóa chất y hệt nhau, chỉ cần <b>đổi tay cầm ống nhỏ giọt</b> là lượng bọt khí <code>CO₂</code> thay đổi hẳn!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là bài toán "song kiếm hợp bích" phân hóa điểm 9.5–10 kinh điển nhất trong các đề thi vào 10 Chuyên Hóa: cùng một dung dịch muối <code>X (a mol K₂CO₃ + 0.08 mol KHCO₃)</code> và cùng một dung dịch chứa <code>0.30 mol HCl</code>, nhưng chỉ đảo tay cầm ống nhỏ giọt giữa hai thí nghiệm là bản chất động học phân tử đảo ngược hoàn toàn! Ở <b>Thí nghiệm 1</b> (nhỏ từng giọt axit lạc vào biển muối), phản ứng đi <b>nối tiếp 2 nấc</b> có đoạn trễ không thoát khí dài <code>a</code> mol. Ngược lại ở <b>Thí nghiệm 2</b> (nhỏ từng giọt hỗn hợp muối lạc vào biển axit <code>H⁺</code> đang dư áp đảo), cả hai ion <code>CO₃²⁻</code> và <code>HCO₃⁻</code> nằm trong mỗi giọt rơi xuống đều bị <code>H⁺</code> bao vây chuyển hóa <b>đồng thời ngay lập tức</b> thành khí <code>CO₂↑</code> theo đúng tỉ lệ nồng độ gốc <code>a : 0.08</code> của chúng trong lọ <code>X</code>!</p>
           <ol>
-            <li><b>Thí nghiệm 1 (H⁺ vào X — nối tiếp):</b> <code>HCl</code> hết ⇒ <code>0.14 = 0.30 − a ⟹ a = 0.16 mol K₂CO₃</code> (tỉ lệ trong <code>X</code> là <code>0.16 : 0.08 = 2 : 1</code>).</li>
-            <li><b>Thí nghiệm 2 (X vào H⁺ — đồng thời):</b> Cứ <code>2 mol CO₃²⁻</code> đi kèm <code>1 mol HCO₃⁻</code> rơi vào axit sẽ tiêu tốn <code>2(2) + 1(1) = 5 mol H⁺</code> và sinh <code>2 + 1 = 3 mol CO₂</code> ⇒ Với <code>0.30 mol H⁺</code> sinh ngay <code>(3/5) × 0.30 = 0.18 mol CO₂</code>!</li>
+            <li><b>Mở khóa 1 (Dùng phép thử Ba(OH)₂ khóa trạng thái axit hết ở TN1 &amp; Giải tìm a):</b> Sau TN1 thêm <code>Ba(OH)₂</code> vẫn có kết tủa trắng (<code>BaCO₃↓</code>) chứng tỏ dung dịch sau TN1 còn dư <code>HCO₃⁻</code> (tức <code>0.30 mol HCl</code> đã hết sạch!). Áp dụng cơ chế nối tiếp <code>0.14 = 0.30 − a ⟹ a = 0.16 mol K₂CO₃</code>.</li>
+            <li><b>Mở khóa 2 (Thiết lập hệ số phần phản ứng đồng thời k cho TN2):</b> Trong lọ <code>X</code> bây giờ đã biết có <code>0.16 mol CO₃²⁻</code> và <code>0.08 mol HCO₃⁻</code> (cần tối đa <code>2 × 0.16 + 0.08 = 0.40 mol H⁺ &gt; 0.30 mol</code> nên ở TN2 axit <code>HCl</code> cũng hết trước tại tỉ phần <code>k ∈ (0, 1)</code> của dung dịch <code>X</code>).</li>
+            <li><b>Mở khóa 3 (Giải k từ bảo toàn proton H⁺ và suy ra lượng khí y):</b> Từ <code>0.32k + 0.08k = 0.30 ⟹ k = 0.75</code>, suy ra <code>75%</code> lượng muối trong <code>X</code> đã hóa khí tạo <code>y = (0.16 + 0.08) × 0.75 = 0.18 mol CO₂</code>!</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Giải Thí nghiệm 1 tìm số mol K₂CO₃ ban đầu a):</b> Sau TN1 dung dịch tạo kết tủa với <code>Ba(OH)₂</code> chứng tỏ còn <code>HCO₃⁻</code> dư và <code>0.30 mol HCl</code> đã hết. Theo cơ chế nối tiếp 2 nấc:</p>
-          <div class="math-block">n(CO₂)₁ = n(H⁺) − n(CO₃²⁻) ⟹ 0.14 = 0.30 − a ⟹ a = 0.16 mol</div>
-          <p>(Kiểm tra: tổng <code>HCO₃⁻</code> sau nấc 1 là <code>0.16 + 0.08 = 0.24 &gt; 0.14</code>, còn dư <code>0.10 mol HCO₃⁻</code>, hoàn toàn tự nhất quán).</p>
-          <p><b>Bước 2 (Giải Thí nghiệm 2 — Nhỏ từ từ X vào 0.30 mol HCl theo cơ chế đồng thời):</b> Mỗi giọt <code>X</code> rơi vào môi trường dư <code>H⁺</code> đều phản ứng trọn vẹn tạo khí ngay theo đúng tỉ lệ nồng độ trong <code>X</code>. Gọi <code>k</code> (<code>0 &lt; k ≤ 1</code>) là phần dung dịch <code>X</code> đã phản ứng khi <code>0.30 mol HCl</code> vừa hết:</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện hai thí nghiệm &amp; Biện luận định tính phép thử Ba(OH)₂ ở TN1):</b></p>
           <ul>
-            <li><code>0.16k mol CO₃²⁻ + 0.32k mol H⁺ ⟶ 0.16k mol CO₂↑ + H₂O</code></li>
-            <li><code>0.08k mol HCO₃⁻ + 0.08k mol H⁺ ⟶ 0.08k mol CO₂↑ + H₂O</code></li>
+            <li>Dung dịch muối <code>X</code> chứa: <code>n(CO₃²⁻) = a mol</code> và <code>n(HCO₃⁻) = 0.08 mol</code>. Lượng axit dùng như nhau ở cả hai thí nghiệm độc lập: <code>n(HCl) = n(H⁺) = 0.30 mol</code>.</li>
+            <li><b>Phân tích Thí nghiệm 1 (nhỏ từ từ <code>H⁺</code> vào <code>X</code>):</b> Thu được <code>n(CO₂)₁ = 0.14 mol</code>. Khi thêm tiếp dung dịch <code>Ba(OH)₂</code> vào dung dịch sau TN1 thấy xuất hiện kết tủa trắng <code>BaCO₃↓</code> (do phản ứng <code>HCO₃⁻ + OH⁻ ⟶ CO₃²⁻ + H₂O</code> và <code>Ba²⁺ + CO₃²⁻ ⟶ BaCO₃↓</code>). Hiện tượng này chứng minh đanh thép rằng trong dung dịch sau TN1 <b>vẫn còn dư muối cacbonat axit <code>HCO₃⁻</code></b>, đồng nghĩa toàn bộ <code>0.30 mol H⁺</code> đã phản ứng hết <code>100%</code>!</li>
           </ul>
-          <div class="math-block">n(H⁺) = 0.32k + 0.08k = 0.40k = 0.30 ⟹ k = 0.75</div>
-          <p><b>Bước 3 (Tính lượng khí CO₂ thoát ra ở Thí nghiệm 2):</b></p>
-          <div class="math-block">y = 0.16k + 0.08k = 0.24 × 0.75 = 0.18 mol</div>
+          <p>✅ <b>Chốt Bước 1:</b> Ở Thí nghiệm 1, phản ứng diễn ra theo cơ chế <b>nối tiếp 2 nấc</b> và <code>0.30 mol HCl</code> là chất hết hoàn toàn.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình nối tiếp cho TN1 &amp; Mô hình phản ứng đồng thời tỉ phần k cho TN2):</b></p>
+          <p>Ở <b>Thí nghiệm 1</b>, do <code>H⁺</code> hết ở nấc 2 sau khi đã chuyển toàn bộ <code>a mol CO₃²⁻</code> thành <code>HCO₃⁻</code> ở nấc 1, lượng khí thoát ra tuân theo hệ thức nối tiếp:</p>
+          <div class="math-block">n(CO₂)₁ = n(H⁺) − a &nbsp;⟹&nbsp; a = n(H⁺) − n(CO₂)₁</div>
+          <p>Ở <b>Thí nghiệm 2 (nhỏ rất từ từ <code>X</code> vào cốc đựng sẵn <code>0.30 mol HCl</code>)</b>, mỗi giọt dung dịch <code>X</code> rơi vào môi trường dư <code>H⁺</code> đều phản ứng trọn vẹn tạo khí <code>CO₂</code> <b>đồng thời</b> theo đúng tỉ lệ mol <code>a : 0.08</code>. Gọi <code>k</code> (<code>0 &lt; k ≤ 1</code>) là phần tỉ lệ của dung dịch <code>X</code> đã nhỏ xuống và phản ứng vừa hết với <code>0.30 mol H⁺</code>:</p>
+          <div class="math-block">ak CO₃²⁻ + 2ak H⁺ <span class="chem-arrow"><span class="arr">⟶</span></span> ak CO₂↑ + ak H₂O &nbsp;&nbsp;;&nbsp;&nbsp; 0.08k HCO₃⁻ + 0.08k H⁺ <span class="chem-arrow"><span class="arr">⟶</span></span> 0.08k CO₂↑ + 0.08k H₂O</div>
+          <ul>
+            <li>Phương trình bảo toàn <code>H⁺</code> tiêu thụ ở TN2: <code>(2a + 0.08) × k = n(H⁺) = 0.30</code>.</li>
+            <li>Tổng số mol khí <code>CO₂</code> sinh ra ở TN2: <code>y = (a + 0.08) × k</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Tìm <code>a = n(H⁺) − n(CO₂)₁</code> từ TN1, sau đó giải <code>k = 0.30 ÷ (2a + 0.08)</code> (kiểm tra <code>k ≤ 1</code>) để tính <code>y = (a + 0.08)k</code> ở TN2.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số tìm y):</b></p>
+          <p>Giải phương trình Thí nghiệm 1 tìm ẩn <code>a</code>:</p>
+          <div class="math-block">a = 0.30 − 0.14 = 0.16 mol K₂CO₃</div>
+          <p>(Kiểm tra tính tự nhất quán ở TN1: sau nấc 1 có <code>0.16 + 0.08 = 0.24 mol HCO₃⁻</code>, thoát <code>0.14 mol CO₂</code> ở nấc 2 nên còn dư <code>0.24 − 0.14 = 0.10 mol HCO₃⁻ &gt; 0</code> tạo kết tủa với <code>Ba(OH)₂</code>, hoàn toàn chính xác!). Thay <code>a = 0.16 mol</code> vào phương trình bảo toàn <code>H⁺</code> của Thí nghiệm 2:</p>
+          <div class="math-block">(2 × 0.16 + 0.08) × k = 0.30 &nbsp;⟺&nbsp; (0.32 + 0.08) × k = 0.30 &nbsp;⟺&nbsp; 0.40k = 0.30 &nbsp;⟹&nbsp; k = <span class="m-frac"><span class="num">0.30</span><span class="den">0.40</span></span> = 0.75</div>
+          <p>Vì <code>k = 0.75 &lt; 1</code> nên đúng là axit <code>HCl</code> hết khi mới nhỏ được <code>75%</code> dung dịch <code>X</code> (<code>25%</code> dung dịch <code>X</code> nhỏ thêm sau đó không còn axit để sinh khí). Thay <code>k = 0.75</code> tính số mol khí <code>CO₂</code> ở Thí nghiệm 2:</p>
+          <div class="math-block">y = (0.16 + 0.08) × 0.75 = 0.24 × <span class="m-frac"><span class="num">3</span><span class="den">4</span></span> = 0.18 mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Lượng khí <code>CO₂</code> thoát ra ở Thí nghiệm 2 là <code>y = 0.18 mol</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng bảng cân bằng thành phần cuối ở TN2, Ý nghĩa thực nghiệm &amp; Kết luận):</b></p>
+          <p>Ta kiểm tra bảo toàn nguyên tố và điện tích trong cốc sau khi nhỏ hết <code>100%</code> dung dịch <code>X</code> ở Thí nghiệm 2:</p>
+          <ul>
+            <li>Phần <code>25%</code> dung dịch <code>X</code> còn dư sau khi <code>HCl</code> cạn gồm: <code>0.25 × 0.16 = 0.04 mol K₂CO₃</code> và <code>0.25 × 0.08 = 0.02 mol KHCO₃</code>, nằm chung với <code>0.30 mol KCl</code> mới tạo thành.</li>
+            <li>Bảo toàn Kali: <code>2(0.04) + 0.02 + 0.30 = 0.40 mol = 2(0.16) + 0.08</code>; Bảo toàn Cacbon: <code>0.18 (CO₂↑) + 0.04 + 0.02 = 0.24 mol = 0.16 + 0.08</code> (khớp 100%!).</li>
+            <li>Nhận xét thực nghiệm tuyệt đẹp: <code>y = 0.18 mol &gt; 0.14 mol</code> (và sủi bọt ngay từ giọt đầu tiên!), giải thích vì sao ta nhận biết được lọ <code>HCl</code> và lọ <code>K₂CO₃</code> mà không cần bất kỳ thuốc thử ngoài nào!</li>
+          </ul>
+          <p>Vậy giá trị của <code>y</code> là <code>0.18 mol</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Tỉ số proton trung bình trên 1 phân tử cacbon trong X):</b> Trong dung dịch <code>X</code> có tổng <code>0.16 + 0.08 = 0.24 mol C</code>, để chuyển hóa hết thành <code>CO₂</code> cần <code>2(0.16) + 1(0.08) = 0.40 mol H⁺</code>. Tức là trung bình cứ tiêu thụ <code>0.40 mol H⁺</code> sinh ra <code>0.24 mol CO₂</code> (hệ số hiệu dụng <code>0.24 ÷ 0.40 = 3/5</code>). Vì ở TN2 có <code>0.30 &lt; 0.40</code> (<code>H⁺</code> hết) nên <code>y = (3/5) × 0.30 = 0.18 mol</code>!</p>
+          <p><b>Bước 1 (Phương pháp Số Proton Tiêu Thụ Trung Bình trên 1 nguyên tử Cacbon của dung dịch X):</b></p>
+          <p>Sau khi tìm được <code>a = 0.16 mol</code> từ TN1, ta coi toàn bộ hỗn hợp muối trong dung dịch <code>X</code> như một hợp chất cacbonat tương đương đồng nhất. Toàn bộ dung dịch <code>X</code> chứa tổng số mol nguyên tử Cacbon là <code>∑n(C) = 0.16 + 0.08 = 0.24 mol</code> và cần tổng số mol proton cực đại để hóa khí hoàn toàn là <code>∑n(H⁺)<sub>max</sub> = 2 × 0.16 + 1 × 0.08 = 0.40 mol</code>.</p>
+
+          <p><b>Bước 2 (Tính thẳng lượng khí CO₂ ở TN2 từ hiệu suất chuyển hóa proton trung bình):</b></p>
+          <p>Khi nhỏ từ từ <code>X</code> vào môi trường dư <code>H⁺</code> (phản ứng đồng thời giữ nguyên tỉ lệ <code>2 : 1</code> giữa hai muối trong từng giọt), trung bình cứ tiêu tốn <code>0.40 mol H⁺</code> thì giải phóng <code>0.24 mol CO₂</code>. Vì lượng axit thực tế chỉ có <code>0.30 mol &lt; 0.40 mol</code> (<code>H⁺</code> là chất giới hạn), lượng khí <code>CO₂</code> sinh ra tỉ lệ thuận trực tiếp:</p>
+          <div class="math-block"><span class="m-frac"><span class="num">y</span><span class="den">n(H⁺)</span></span> = <span class="m-frac"><span class="num">∑n(C)</span><span class="den">∑n(H⁺)<sub>max</sub></span></span> = <span class="m-frac"><span class="num">0.24</span><span class="den">0.40</span></span> = <span class="m-frac"><span class="num">3</span><span class="den">5</span></span> &nbsp;⟹&nbsp; y = <span class="m-frac"><span class="num">3</span><span class="den">5</span></span> × 0.30 = 0.18 mol</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Tỉ số bất biến <code>y = n(H⁺) × [∑n(C) ÷ ∑n(H⁺)<sub>max</sub>]</code> của Cách 2 thực chất là phép khử ẩn trung gian <code>k</code> của Cách 1, cho phép nhẩm nghiệm trong 5 giây và mở rộng tức thì cho dung dịch <code>X</code> chứa hỗn hợp phức tạp gồm cả <code>4</code> muối <code>Na₂CO₃, K₂CO₃, NaHCO₃, KHCO₃</code> (chỉ cần biết tổng mol <code>CO₃²⁻</code> và tổng mol <code>HCO₃⁻</code>)!</p>
         `,
         finalAnswerHtml: 'Số mol khí <code>CO₂</code> thoát ra ở Thí nghiệm 2 là <code>y = 0.18 mol</code> (lớn hơn hẳn <code>0.14 mol</code> của Thí nghiệm 1!).',
-        answerCalcHtml: '<code>a = 0.30 − 0.14 = 0.16 mol; k = 0.30 ÷ (2 × 0.16 + 0.08) = 0.75 ⟹ y = (0.16 + 0.08) × 0.75 = 0.18 mol</code>.',
-        answerVerifyHtml: 'Thực nghiệm nhận biết không thuốc thử: chính nhờ <code>y = 0.18 &gt; 0.14</code> nên chỉ bằng thao tác đổi chiều nhỏ từ từ và quan sát tốc độ/thể tích bọt khí, ta có thể phân biệt lọ axit <code>HCl</code> với lọ muối <code>K₂CO₃</code> mà không cần quỳ tím!',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Quên kiểm tra k ≤ 1 ở Thí nghiệm 2 hoặc bỏ qua vai trò chốt nghiệm của Ba(OH)₂ ở Thí nghiệm 1</div><p>(1) Nếu không có dữ kiện tạo kết tủa với <code>Ba(OH)₂</code> sau TN1, phương trình TN1 còn nghiệm thứ hai là <code>HCl</code> dư (<code>a + 0.08 = 0.14 ⟹ a = 0.06</code>).<br>(2) Ở TN2, nếu đề cho lượng <code>HCl ≥ 0.40 mol</code> (dư axit) thì phải khóa trần <code>k = 1</code> (tối đa chỉ thoát hết <code>0.24 mol CO₂</code>).</p>`
+        answerCalcHtml: '<code>TN1 (nối tiếp, HCl hết): a = 0.30 − 0.14 = 0.16 mol K₂CO₃; TN2 (đồng thời): k = 0.30 ÷ [2(0.16) + 0.08] = 0.75 &lt; 1 ⟹ y = (0.16 + 0.08) × 0.75 = 0.18 mol</code>.',
+        answerVerifyHtml: 'Kiểm chứng hai chiều: ở TN1 thoát <code>0.14 mol CO₂</code> (còn <code>0.10 mol KHCO₃</code> tạo <code>BaCO₃↓</code> với <code>Ba(OH)₂</code>); ở TN2 cứ <code>5 mol H⁺</code> giải phóng <code>2 + 1 = 3 mol CO₂</code> từ cặp <code>(2 K₂CO₃ : 1 KHCO₃)</code> nên <code>0.30 mol H⁺</code> giải phóng chính xác <code>(3/5) × 0.30 = 0.18 mol CO₂</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy phân loại điểm 10 trong bài toán Đảo Chiều Nhỏ Từ Từ</div><ul><li><b>Bẫy 1 (Ngộ nhận hai thí nghiệm cho cùng một lượng khí CO₂):</b> Nghĩ đơn giản "cùng lượng chất đầu trộn vào nhau thì ra cùng lượng sản phẩm" nên điền ngay đáp số sai <code>y = 0.14 mol</code>! Khi chất tham gia thiếu (<code>HCl</code> thiếu), <b>thứ tự pha trộn quyết định đường đi động học</b> và làm thay đổi hẳn tỉ lệ sản phẩm.</li><li><b>Bẫy 2 (Bỏ qua vai trò khóa nghiệm của Ba(OH)₂ ở Thí nghiệm 1):</b> Nếu không chú ý chi tiết kết tủa với <code>Ba(OH)₂</code> mà giải trường hợp <code>HCl</code> dư ở TN1 (<code>a + 0.08 = 0.14 ⟹ a = 0.06 mol</code>), khi đó <code>2a + 0.08 = 0.20 &lt; 0.30</code> nên sang TN2 axit vẫn dư và ra đáp số sai <code>0.14 mol</code>.</li><li><b>Bẫy 3 (Quên kiểm tra điều kiện k ≤ 1 ở Thí nghiệm 2 trong đề biến thể):</b> Công thức <code>y = n(H⁺) × ∑n(C) ÷ ∑n(H⁺)<sub>max</sub></code> chỉ áp dụng khi <code>n(H⁺) ≤ ∑n(H⁺)<sub>max</sub></code> (tức <code>k ≤ 1</code>); nếu lượng <code>HCl</code> lớn hơn <code>0.40 mol</code> thì <code>y</code> bị chặn trên tại <code>∑n(C) = 0.24 mol</code>!</li></ul>'
       }
     },
 
@@ -620,7 +1037,7 @@
       topic: 'Dạng 4: Đồ Thị Kết Tủa Lưỡng Tính Al(OH)₃ & Bảo Toàn Điện Tích',
       shortTitle: 'Đồ Thị Kết Tủa Lưỡng Tính Al(OH)₃ & Bảo Toàn Điện Tích',
       title: 'Đồ Thị Tam Giác Lệch 3 : 1 Khi Nhỏ Kiềm NaOH Vào Dung Dịch Muối AlCl₃',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Chuyên ĐHSP',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Chuyên ĐHSP / IJSO',
       stars: 4,
       vizId: 'chem_204_al3graph',
       vizTitle: 'Đồ Thị Kết Tủa Lưỡng Tính Al(OH)₃ Theo n(OH⁻) / n(H⁺) & Cân Bằng Điện Tích Ion',
@@ -639,52 +1056,79 @@
         'Áp dụng công thức nhánh phải (lượng kiềm lớn nhất): <code>n(OH⁻) = 4 × n(Al³⁺) − n(↓)</code>, hoặc dùng Bảo toàn Điện tích cho dung dịch lọc chứa <code>Na⁺, Cl⁻, AlO₂⁻</code>!'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Để biến toàn bộ <code>1 mol Al³⁺</code> thành ion tan <code>AlO₂⁻</code> (hay <code>[Al(OH)₄]⁻</code>) cần tổng cộng <code>4 mol OH⁻</code>. Nếu vẫn còn sót lại <code>n(↓)</code> mol kết tủa <code>Al(OH)₃</code> chưa bị hòa tan lên mức <code>4</code>, nghĩa là lượng <code>OH⁻</code> đã dùng đang thiếu đúng <code>n(↓)</code> mol nữa mới chạm mốc <code>4 × n(Al³⁺)</code>!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Hiđroxit nhôm <code>Al(OH)₃</code> là một hiđroxit lưỡng tính điển hình: khi nhỏ kiềm mạnh <code>NaOH</code> vào dung dịch muối <code>AlCl₃</code>, ban đầu kết tủa keo trắng xuất hiện tăng dần đến cực đại, sau đó chính kiềm <code>NaOH</code> nhỏ thêm lại đóng vai trò bazơ hòa tan kết tủa <code>Al(OH)₃</code> thành muối aluminat tan <code>NaAlO₂</code> (hay phức hiđroxo <code>Na[Al(OH)₄]</code>). Điểm khác biệt sống còn so với đồ thị <code>CO₂ + Ca(OH)₂</code> là đồ thị <code>n(Al(OH)₃↓)</code> theo <code>n(OH⁻)</code> là một <b>tam giác lệch bất đối xứng tỉ lệ đáy <code>3 : 1</code></b>: phải tốn tới <code>3 mol OH⁻</code> mới dựng lên được <code>1 mol Al(OH)₃↓</code>, nhưng chỉ cần thêm <b><code>1 mol OH⁻</code></b> là đã phá tan mất <code>1 mol Al(OH)₃↓</code>!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> <code>n(↓) = 11.7 ÷ 78 = 0.15 mol</code>.</li>
-          <li><b>Bước mở khóa 2:</b> Nhánh hòa tan bớt kết tủa: <code>n(OH⁻) = 4 × 0.20 − 0.15 = 0.80 − 0.15 = 0.65 mol</code>!</li>
+          <li><b>Mở khóa 1 (Đổi khối lượng kết tủa keo trắng sang số mol &amp; So sánh đỉnh cực đại):</b> Phân tử khối <code>M(Al(OH)₃) = 27 + 3 × 17 = 78 g/mol</code> ⇒ Số mol kết tủa còn lại là <code>11.7 ÷ 78 = 0.15 mol</code>, nhỏ hơn mức kết tủa cực đại <code>n(AlCl₃) = 0.20 mol</code>.</li>
+          <li><b>Mở khóa 2 (Tách hai chặng phản ứng nối tiếp ở nhánh kiềm hòa tan tủa):</b> Chặng 1 kết tủa toàn bộ <code>0.20 mol Al³⁺</code> tiêu tốn <code>3 × 0.20 = 0.60 mol OH⁻</code>; Chặng 2 hòa tan bớt <code>0.20 − 0.15 = 0.05 mol</code> kết tủa tiêu tốn thêm đúng <code>1 × 0.05 = 0.05 mol OH⁻</code>.</li>
+          <li><b>Mở khóa 3 (Tổng hợp và đối chiếu bằng Định luật Bảo toàn Điện tích):</b> Cộng hai chặng thu được <code>n(NaOH) = 0.60 + 0.05 = 0.65 mol</code>, kiểm chứng chéo với dung dịch nước lọc chứa <code>(Na⁺ ; Cl⁻, AlO₂⁻)</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Công thức đồ thị 3 : 1 ★',
-          title: 'Xác định tọa độ trên nhánh hòa tan Al(OH)₃ + OH⁻ → AlO₂⁻ + 2H₂O',
+          tab: 'Cách 1: Cơ chế nối tiếp đồ thị 3 : 1 ★',
+          title: 'Tính lượng OH⁻ qua hai giai đoạn tạo kết tủa cực đại và hòa tan một phần Al(OH)₃',
           bodyHtml: `
-            <p><b>Bước 1 (Tính số mol kết tủa Al(OH)₃ còn lại):</b> Với <code>M(Al(OH)₃) = 78 g/mol</code>:</p>
-            <div class="math-block">n(Al(OH)₃↓) = ${H.frac('11.7', '78')} = 0.15 mol &nbsp;&nbsp;(&lt; n<sub>max</sub> = 0.20 mol)</div>
-            <p><b>Bước 2 (Phân tích hai giai đoạn nối tiếp ở nhánh kiềm hòa tan một phần kết tủa):</b></p>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Tính khối lượng mol Al(OH)₃ &amp; Xác định miền phản ứng):</b></p>
             <ul>
-              <li>Tạo kết tủa cực đại: <code>Al³⁺ + 3OH⁻ ⟶ Al(OH)₃↓</code> (tiêu tốn <code>3 × 0.20 = 0.60 mol OH⁻</code> tạo <code>0.20 mol ↓</code>).</li>
-              <li>Hòa tan bớt <code>0.20 − 0.15 = 0.05 mol</code> kết tủa: <code>Al(OH)₃ + OH⁻ ⟶ AlO₂⁻ + 2H₂O</code> (tiêu tốn thêm <code>0.05 mol OH⁻</code>).</li>
+              <li>Dung dịch muối nhôm ban đầu: <code>n(AlCl₃) = 0.20 mol</code> ⇒ Điện ly hoàn toàn cho <code>n(Al³⁺) = 0.20 mol</code> và <code>n(Cl⁻) = 3 × 0.20 = 0.60 mol</code>.</li>
+              <li>Khối lượng kết tủa keo trắng thu được sau khi lọc và làm khô nhẹ: <code>m(Al(OH)₃↓) = 11.7 g</code>. Với <code>M(Al(OH)₃) = 27 + 3 × (16 + 1) = 78 g/mol</code>, số mol kết tủa còn lại là <code>n(↓) = 11.7 ÷ 78 = 0.15 mol</code>.</li>
+              <li>Theo giả thiết, kết tủa đã đạt mức cực đại (<code>n<sub>max</sub> = n(Al³⁺) = 0.20 mol</code>) rồi bị hòa tan bớt một phần tạo muối tan <code>NaAlO₂</code>, chứng tỏ điểm dừng nằm ở <b>nhánh phải (nhánh hòa tan kết tủa)</b> của đồ thị tam giác lệch <code>3 : 1</code>.</li>
             </ul>
-            <p><b>Bước 3 (Cộng tổng số mol NaOH đã dùng):</b></p>
-            <div class="math-block">n(NaOH) = 0.60 + 0.05 = 0.65 mol &nbsp;&nbsp;(khớp công thức 4n<sub>Al³⁺</sub> − n<sub>↓</sub>)</div>
+            <p>✅ <b>Chốt Bước 1:</b> Phản ứng dừng ở nhánh hòa tan một phần kết tủa với <code>n(Al³⁺) = 0.20 mol</code> và <code>n(Al(OH)₃↓)<sub>còn</sub> = 0.15 mol</code>.</p>
+
+            <p><b>Bước 2 (Thiết lập phương trình ion nối tiếp 2 giai đoạn &amp; Rút ra hệ thức chữ nhánh phải):</b></p>
+            <p>Tại nhánh hòa tan một phần kết tủa, quá trình tương tác giữa ion <code>OH⁻</code> và <code>Al³⁺</code> diễn ra qua hai phản ứng ion thu gọn nối tiếp nhau:</p>
+            <div class="math-block">(1) Al³⁺ + 3OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> Al(OH)₃↓ &nbsp;&nbsp;;&nbsp;&nbsp; (2) Al(OH)₃ + OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> AlO₂⁻ + 2H₂O</div>
+            <p>Cộng lượng ion <code>OH⁻</code> tiêu thụ ở cả hai giai đoạn (trong đó lượng kết tủa bị hòa tan ở giai đoạn 2 là <code>Δn(↓) = n(Al³⁺) − n(↓)</code>), ta thiết lập công thức chữ tổng quát cho nhánh phải:</p>
+            <div class="math-block">n(OH⁻) = 3 × n(Al³⁺) + 1 × [n(Al³⁺) − n(↓)] = 4 × n(Al³⁺) − n(↓)</div>
+            <ul>
+              <li>Hạng tử <code>3 × n(Al³⁺)</code>: số mol <code>OH⁻</code> cần để đưa toàn bộ <code>Al³⁺</code> lên đỉnh kết tủa cực đại.</li>
+              <li>Hạng tử <code>[n(Al³⁺) − n(↓)]</code>: số mol <code>OH⁻</code> cần thêm để hòa tan phần kết tủa bị hụt đi (tỉ lệ <code>1 : 1</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Trên sườn phải của đồ thị tam giác lệch <code>3 : 1</code>, tổng số mol kiềm thỏa mãn <code>n(NaOH) = n(OH⁻) = 4n(Al³⁺) − n(↓)</code>.</p>
+
+            <p><b>Bước 3 (Thay số tường minh không nhảy bước &amp; Tính số mol NaOH đã dùng):</b></p>
+            <p>Tính riêng lượng <code>OH⁻</code> ở từng giai đoạn rồi cộng tổng (hoặc thay trực tiếp vào hệ thức chữ vừa chứng minh):</p>
+            <ul>
+              <li>Ở giai đoạn (1): tạo <code>0.20 mol Al(OH)₃↓</code> cực đại tiêu tốn <code>n₁(OH⁻) = 3 × 0.20 = 0.60 mol</code>.</li>
+              <li>Ở giai đoạn (2): lượng kết tủa bị hòa tan là <code>0.20 − 0.15 = 0.05 mol</code>, tiêu tốn thêm <code>n₂(OH⁻) = 1 × 0.05 = 0.05 mol</code>.</li>
+            </ul>
+            <div class="math-block">n(NaOH) = n(OH⁻) = 0.60 + 0.05 = 4 × 0.20 − <span class="m-frac"><span class="num">11.7</span><span class="den">78</span></span> = 0.80 − 0.15 = 0.65 mol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Số mol <code>NaOH</code> đã nhỏ vào cốc là <code>0.65 mol</code>.</p>
+
+            <p><b>Bước 4 (Thử lại tỉ số OH⁻/Al³⁺, Kiểm tra Bảo toàn Khối lượng toàn hệ &amp; Kết luận):</b></p>
+            <p>Kiểm chứng tính tự nhất quán của nghiệm <code>n(NaOH) = 0.65 mol</code> với toàn bộ hệ phản ứng:</p>
+            <ul>
+              <li>Tỉ số tỉ lượng: <code>T = n(OH⁻) ÷ n(Al³⁺) = 0.65 ÷ 0.20 = 3.25</code>. Vì <code>3 &lt; 3.25 &lt; 4</code> nên hệ nằm chuẩn xác trên nhánh hòa tan một phần kết tủa (tạo <code>0.15 mol Al(OH)₃↓</code> và <code>0.05 mol NaAlO₂</code>).</li>
+              <li>Bảo toàn Khối lượng toàn phương trình: vế trái <code>0.20 mol AlCl₃ (26.70 g) + 0.65 mol NaOH (26.00 g) = 52.70 g</code>; vế phải <code>0.15 mol Al(OH)₃ (11.70 g) + 0.60 mol NaCl (35.10 g) + 0.05 mol NaAlO₂ (4.10 g) + 0.10 mol H₂O (1.80 g) = 52.70 g</code> (khớp tuyệt đối <code>100%</code>!).</li>
+            </ul>
+            <p>Vậy số mol <code>NaOH</code> đã nhỏ vào cốc là <code>0.65 mol</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Bảo toàn điện tích dung dịch',
-          title: 'Phương pháp vạn năng không cần nhớ công thức đồ thị',
+          tab: 'Cách 2: Bảo Toàn Điện Tích dung dịch nước lọc',
+          title: 'Phương pháp bất biến trạng thái cuối không cần nhớ công thức đồ thị 4a − n(↓)',
           bodyHtml: `
-            <p><b>Bước 1 (Liệt kê các ion tồn tại trong dung dịch sau khi lọc bỏ 0.15 mol Al(OH)₃):</b></p>
-            <ul>
-              <li>Bảo toàn Cl: <code>n(Cl⁻) = 3 × 0.20 = 0.60 mol</code>.</li>
-              <li>Bảo toàn Al: <code>n(AlO₂⁻) = 0.20 − 0.15 = 0.05 mol</code>.</li>
-              <li>Cation duy nhất trong dung dịch là <code>Na⁺</code> (vì <code>Al³⁺</code> đã hết khi có mặt <code>AlO₂⁻</code>).</li>
-            </ul>
-            <p><b>Bước 2 (Bảo toàn điện tích cho dung dịch trung hòa):</b></p>
-            <div class="math-block">n(Na⁺) = n(Cl⁻) + n(AlO₂⁻) = 0.60 + 0.05 = 0.65 mol ⟹ n(NaOH) = 0.65 mol</div>
+            <p><b>Bước 1 (Xác định danh sách đầy đủ các ion tồn tại trong dung dịch sau khi lọc kết tủa):</b></p>
+            <p>Sau khi lọc bỏ <code>0.15 mol Al(OH)₃↓</code> ở nhánh phải, vì phản ứng đang dừng ở trạng thái hòa tan dở dang kết tủa nên cả hai ion đối kháng với <code>Al(OH)₃</code> là <code>Al³⁺</code> (đã kết tủa hết từ trước đỉnh) và <code>OH⁻</code> tự do (vừa hết để hòa tan tủa) đều bằng <code>0</code>! Dung dịch nước lọc trong suốt chỉ chứa đúng <b>3 loại ion</b>: cation <code>Na⁺</code>, anion <code>Cl⁻</code> và anion aluminat <code>AlO₂⁻</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng Bảo toàn Nguyên tố Cl, Al kết hợp Định luật Bảo toàn Điện tích):</b></p>
+            <p>Theo Bảo toàn Nguyên tố Clo: <code>n(Cl⁻) = 3 × n(AlCl₃) = 3 × 0.20 = 0.60 mol</code>. Theo Bảo toàn Nguyên tố Nhôm: lượng nhôm chuyển vào pha lỏng dạng <code>AlO₂⁻</code> là <code>n(AlO₂⁻) = 0.20 − 0.15 = 0.05 mol</code>. Áp dụng Định luật Bảo toàn Điện tích (<code>∑q₊n₊ = ∑|q₋|n₋</code>) cho dung dịch trung hòa:</p>
+            <div class="math-block">1 × n(Na⁺) = 1 × n(Cl⁻) + 1 × n(AlO₂⁻) = 0.60 + 0.05 = 0.65 mol &nbsp;⟹&nbsp; n(NaOH) = n(Na⁺) = 0.65 mol</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Phương pháp Bảo toàn Điện tích ở Cách 2 là "tấm khiên bất bại" trong phòng thi Chuyên Hóa và IJSO: học sinh không bao giờ sợ nhầm công thức giữa <code>4a − n(↓)</code> với <code>4a − 3n(↓)</code>, và dù đề bài có trộn lẫn <code>HCl, H₂SO₄, AlCl₃, Al₂(SO₄)₃</code> với hỗn hợp <code>NaOH, KOH</code> thì chỉ cần cân bằng tổng điện tích dương – âm của dung dịch lọc là ra kết quả ngay trên 1 dòng!</p>
           `
         }
       ],
       finalAnswerHtml: 'Số mol <code>NaOH</code> đã nhỏ vào cốc là <code>0.65 mol</code>.',
-      answerCalcHtml: '<code>n(↓) = 11.7 ÷ 78 = 0.15 mol ⟹ n(NaOH) = 4 × 0.20 − 0.15 = 0.65 mol</code>.',
-      answerVerifyHtml: 'Tại nhánh trái (kiềm thiếu), để được <code>0.15 mol</code> kết tủa chỉ cần <code>3 × 0.15 = 0.45 mol NaOH</code>; tại đỉnh cực đại cần <code>0.60 mol</code>; tại nhánh phải cần <code>0.65 mol</code> (tự nhất quán 100%).',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>Nhiều bạn áp nhầm công thức tam giác cân của bài <code>CO₂</code> sang bài <code>Al³⁺</code> (lấy <code>2 × 0.60 − 0.15 = 1.05</code>)! Hãy nhớ đồ thị <code>Al³⁺ + OH⁻</code> là <b>tam giác lệch tỉ lệ đáy <code>3 : 1</code></b> (tăng chậm từ <code>0 → 3a</code>, tan rất nhanh từ <code>3a → 4a</code>)!</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Phương pháp <b>Bảo toàn Điện tích</b> cho dung dịch lọc sau phản ứng là chiếc chìa khóa vàng giải gọn mọi bài toán hỗn hợp 2–3 axit trộn với 2–3 muối nhôm/kẽm và 2–3 bazơ mà không bao giờ sợ nhớ nhầm công thức!</p>`,
-
+      answerCalcHtml: '<code>n(Al(OH)₃↓) = 11.7 ÷ 78 = 0.15 mol (&lt; 0.20 mol); Nhánh hòa tan bớt kết tủa: n(NaOH) = 4 × n(Al³⁺) − n(↓) = 4 × 0.20 − 0.15 = 0.65 mol</code>.',
+      answerVerifyHtml: 'Kiểm chứng hai nghiệm của đồ thị tam giác lệch 3 : 1: nhánh trái (kiềm thiếu, còn <code>0.05 mol AlCl₃</code> dư) cần <code>3 × 0.15 = 0.45 mol NaOH</code>; đỉnh cực đại cần <code>0.60 mol</code>; nhánh phải (tạo <code>0.05 mol NaAlO₂</code>) cần <code>0.65 mol NaOH</code>; tan sạch kết tủa tại <code>0.80 mol</code>.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Kết Tủa Lưỡng Tính Al(OH)₃ thường gặp</div><ul><li><b>Bẫy 1 (Áp nhầm công thức tam giác cân của bài toán CO₂):</b> Tưởng hai sườn đồ thị của <code>Al(OH)₃</code> cũng đối xứng <code>1 : 1</code> quanh đỉnh <code>0.60 mol</code> nên lấy <code>2 × 0.60 − 0.15</code> dẫn tới đáp số sai <code>1.05 mol</code> (ở <code>0.80 mol NaOH</code> kết tủa đã tan sạch từ lâu!).</li><li><b>Bẫy 2 (Lấy nhầm nghiệm nhánh trái khi AlCl₃ còn dư):</b> Nhân máy móc <code>n(NaOH) = 3 × n(↓) = 3 × 0.15</code> dẫn tới đáp số sai <code>0.45 mol</code> (bỏ qua giả thiết kết tủa đã đạt cực đại rồi bị hòa tan bớt một phần).</li><li><b>Bẫy 3 (Nhớ sai phân tử khối của Al(OH)₃):</b> Tính nhầm <code>M(Al(OH)₃)</code> thành <code>27 + 17 = 44</code> hoặc <code>27 + 3 × 16 + 1 = 76</code> thay vì <code>27 + 3 × 17 = 78 g/mol</code>.</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Phương pháp <b>Bảo toàn Điện tích</b> cho dung dịch lọc sau phản ứng là chiếc chìa khóa vàng giải gọn mọi bài toán hỗn hợp 2–3 axit trộn với 2–3 muối nhôm/kẽm và 2–3 bazơ mà không bao giờ sợ nhớ nhầm công thức!</p>',
       exam2: {
         title: 'Nhỏ Từ Từ NaOH Vào Hỗn Hợp Axit HCl & Muối AlCl₃ (Đồ Thị Dịch Trục)',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa Hà Nội – Ams & PTNK',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa Hà Nội – Amsterdam & Chuyên PTNK',
         twistSummary: 'Có thêm đoạn trễ trên trục hoành do OH⁻ phải trung hòa hết axit mạnh H⁺ trước khi bắt đầu kết tủa Al³⁺.',
         answerUnit: 'mL',
         answerTolerance: { value: 370, relTol: 0.005, absTol: 0.5 },
@@ -700,34 +1144,69 @@
           'Cộng lượng <code>OH⁻</code> trung hòa axit với <code>4 × n(Al³⁺) − n(↓)</code> (hoặc bảo toàn điện tích dung dịch lọc chứa <code>Na⁺, Cl⁻, AlO₂⁻</code>), sau đó chia cho <code>2.0 M</code> đổi ra <code>mL</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Sự có mặt của <code>0.12 mol HCl</code> chỉ đơn giản là <b>tịnh tiến toàn bộ đồ thị tam giác lệch 3 : 1 sang bên phải</b> một đoạn đúng bằng <code>0.12 mol</code> trên trục <code>n(OH⁻)</code>! Còn nếu nhìn bằng Bảo toàn Điện tích dung dịch cuối, bạn thậm chí không cần chia giai đoạn!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi trong cốc dung dịch có mặt đồng thời cả axit mạnh <code>HCl (0.12 mol)</code> lẫn muối nhôm <code>AlCl₃ (0.18 mol)</code>, những giọt kiềm <code>NaOH</code> đầu tiên nhỏ vào sẽ ưu tiên phản ứng với ion nào trước? Theo trật tự axit – bazơ nhiệt động học, phản ứng trung hòa <code>H⁺ + OH⁻ ⟶ H₂O</code> luôn chiến thắng tuyệt đối: bởi vì giả sử một cụm <code>Al(OH)₃</code> vừa chớm hình thành cục bộ khi xung quanh vẫn còn <code>H⁺</code> tự do, chính <code>H⁺</code> sẽ hòa tan nó ngay lập tức (<code>Al(OH)₃ + 3H⁺ ⟶ Al³⁺ + 3H₂O</code>)! Trên đồ thị, <code>0.12 mol HCl</code> tạo ra một <b>đoạn trễ nằm ngang dài <code>0.12 mol</code></b>, tức là tịnh tiến toàn bộ tam giác lệch <code>3 : 1</code> sang bên phải một đoạn <code>0.12 mol</code>!</p>
           <ol>
-            <li><b>Bảo toàn điện tích siêu tốc:</b> Tổng <code>n(Cl⁻) = 0.12 + 3(0.18) = 0.66 mol</code>; ở nhánh cực đại <code>NaOH</code>, nhôm tan tồn tại dạng <code>AlO₂⁻</code> với <code>n(AlO₂⁻) = 0.18 − 0.10 = 0.08 mol</code> ⇒ <code>n(Na⁺) = 0.66 + 0.08 = 0.74 mol</code>.</li>
-            <li><b>Đổi ra thể tích mL:</b> <code>V = (0.74 ÷ 2.0) × 1000 = 370 mL</code>.</li>
+            <li><b>Mở khóa 1 (Định vị giá trị V<sub>max</sub> trên nhánh phải đồ thị dịch trục):</b> Để thu được <code>0.10 mol &lt; 0.18 mol</code> kết tủa mà thể tích dung dịch <code>NaOH</code> đạt <b>lớn nhất</b>, quá trình bắt buộc phải đi hết cả 3 chặng: trung hòa sạch <code>H⁺</code> → kết tủa cực đại <code>0.18 mol Al(OH)₃</code> → hòa tan bớt <code>0.18 − 0.10 = 0.08 mol</code> kết tủa.</li>
+            <li><b>Mở khóa 2 (Cộng tổng lượng OH⁻ qua 3 chặng hoặc khóa 1 dòng bằng Bảo toàn Điện tích):</b> Tổng số mol <code>NaOH</code> lớn nhất bằng <code>0.12 + 3(0.18) + (0.18 − 0.10) = 0.74 mol</code> (hoặc <code>n(Na⁺) = n(Cl⁻) + n(AlO₂⁻) = 0.66 + 0.08 = 0.74 mol</code>).</li>
+            <li><b>Mở khóa 3 (Quy đổi chuẩn xác từ số mol và nồng độ 2.0 M sang đơn vị mL):</b> Chia <code>0.74 mol</code> cho <code>2.0 mol/L</code> được <code>0.370 L</code>, nhân hệ số đổi đơn vị <code>1000 mL/L</code> chốt <code>V = 370 mL</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính số mol NaOH lớn nhất theo phương pháp Bảo toàn Điện tích):</b> Khi lượng <code>NaOH</code> dùng là lớn nhất để còn <code>0.10 mol Al(OH)₃↓</code>, toàn bộ <code>H⁺</code> và <code>Al³⁺</code> tự do đã hết, phần nhôm tan chuyển thành <code>AlO₂⁻</code>:</p>
-          <div class="math-block">n(AlO₂⁻) = n(Al³⁺)<sub>đầu</sub> − n(Al(OH)₃↓) = 0.18 − 0.10 = 0.08 mol</div>
-          <p>Tổng số mol ion <code>Cl⁻</code> không đổi trong dung dịch là <code>n(Cl⁻) = 0.12 + 3 × 0.18 = 0.66 mol</code>. Bảo toàn điện tích cho dung dịch gồm <code>Na⁺, Cl⁻, AlO₂⁻</code>:</p>
-          <div class="math-block">n(NaOH)<sub>max</sub> = n(Na⁺) = n(Cl⁻) + n(AlO₂⁻) = 0.66 + 0.08 = 0.74 mol</div>
-          <p><b>Bước 2 (Tính thể tích dung dịch NaOH 2.0 M theo mL):</b></p>
-          <div class="math-block">V = ${H.frac('0.74 mol', '2.0 mol/L')} = 0.37 L = 370 mL</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi hệ đơn vị thể tích &amp; Phân tích điều kiện V lớn nhất):</b></p>
+          <ul>
+            <li>Dung dịch hỗn hợp ban đầu trong cốc chứa: <code>n(HCl) = 0.12 mol</code> và <code>n(AlCl₃) = 0.18 mol</code> ⇒ Điện ly hoàn toàn cho <code>n(H⁺) = 0.12 mol</code>, <code>n(Al³⁺) = 0.18 mol</code> và tổng lượng ion clorua <code>n(Cl⁻) = 0.12 + 3 × 0.18 = 0.66 mol</code>.</li>
+            <li>Dung dịch kiềm nhỏ từ từ vào cốc có nồng độ mol: <code>C<sub>M</sub>(NaOH) = 2.0 M = 2.0 mol/L</code> (lưu ý hệ số quy đổi đơn vị chuẩn: <code>1 L = 1000 mL</code>).</li>
+            <li>Mục tiêu sau phản ứng: thu được <code>n(Al(OH)₃↓) = 0.10 mol</code> (nhỏ hơn mức cực đại <code>0.18 mol</code>) với thể tích <code>V</code> của dung dịch <code>NaOH</code> đạt giá trị <b>lớn nhất</b> (<code>V<sub>max</sub></code> tương ứng với <code>n(NaOH)<sub>max</sub></code> ở nhánh hòa tan một phần kết tủa).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Điểm dừng cần tìm nằm ở nhánh phải của đồ thị dịch trục, nơi <code>H⁺</code> và <code>Al³⁺</code> đã hết, còn lại <code>0.10 mol Al(OH)₃↓</code> và một phần nhôm đã tan thành <code>AlO₂⁻</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập trật tự 3 phản ứng ion nối tiếp &amp; Công thức chữ tường minh):</b></p>
+          <p>Khi nhỏ từ từ ion <code>OH⁻</code> vào dung dịch chứa đồng thời <code>H⁺</code> và <code>Al³⁺</code> cho tới nhánh hòa tan bớt kết tủa, ba phản ứng ion thu gọn xảy ra theo trật tự ưu tiên nghiêm ngặt:</p>
+          <div class="math-block">(1) H⁺ + OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> H₂O &nbsp;;&nbsp; (2) Al³⁺ + 3OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> Al(OH)₃↓ &nbsp;;&nbsp; (3) Al(OH)₃ + OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> AlO₂⁻ + 2H₂O</div>
+          <p>Cộng tổng số mol <code>OH⁻</code> tiêu tốn qua cả 3 giai đoạn và liên hệ với thể tích <code>V</code> (tính theo đơn vị <code>mL</code>), ta có hệ thức chữ:</p>
+          <div class="math-block">n(OH⁻)<sub>max</sub> = n(H⁺) + 3n(Al³⁺) + [n(Al³⁺) − n(↓)] = n(H⁺) + 4n(Al³⁺) − n(↓) &nbsp;;&nbsp; V = <span class="m-frac"><span class="num">n(OH⁻)<sub>max</sub></span><span class="den">C<sub>M</sub></span></span> × 1000</div>
+          <ul>
+            <li><code>n(H⁺)</code>: lượng <code>OH⁻</code> dùng cho đoạn trễ trung hòa axit mạnh (chưa có kết tủa).</li>
+            <li><code>4n(Al³⁺) − n(↓)</code>: tổng lượng <code>OH⁻</code> tạo kết tủa cực đại rồi hòa tan bớt để còn lại đúng <code>n(↓)</code> mol kết tủa.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Số mol kiềm cực đại được tính bởi <code>n(NaOH)<sub>max</sub> = n(H⁺) + 4n(Al³⁺) − n(↓)</code> và <code>V (mL) = [n(NaOH)<sub>max</sub> ÷ 2.0] × 1000</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi tuần tự không nhảy bước &amp; Thay số kèm đơn vị chuẩn xác):</b></p>
+          <p>Thay <code>n(H⁺) = 0.12 mol</code>, <code>n(Al³⁺) = 0.18 mol</code> và <code>n(↓) = 0.10 mol</code> vào công thức tính số mol <code>NaOH</code> lớn nhất:</p>
+          <div class="math-block">n(NaOH)<sub>max</sub> = 0.12 + 4 × 0.18 − 0.10 = 0.12 + 0.72 − 0.10 = 0.84 − 0.10 = 0.74 mol</div>
+          <p>(Kiểm tra từng chặng: <code>0.12 mol</code> trung hòa <code>HCl</code> + <code>0.54 mol</code> tạo <code>0.18 mol ↓</code> + <code>0.08 mol</code> hòa tan <code>0.08 mol ↓</code> = <code>0.74 mol</code>). Tính thể tích dung dịch <code>NaOH 2.0 M</code> và đổi từ <code>L</code> sang <code>mL</code>:</p>
+          <div class="math-block">V<sub>max</sub> = <span class="m-frac"><span class="num">0.74 mol</span><span class="den">2.0 mol/L</span></span> = 0.370 L = 0.370 × 1000 mL = 370 mL</div>
+          <p>✅ <b>Chốt Bước 3:</b> Thể tích lớn nhất của dung dịch <code>NaOH 2.0 M</code> cần dùng là <code>370 mL</code>.</p>
+
+          <p><b>Bước 4 (Đối chiếu nghiệm nhỏ nhất nhánh trái, Kiểm tra giới hạn đồ thị &amp; Kết luận):</b></p>
+          <p>Ta đặt kết quả vừa tìm vào bức tranh toàn cảnh của cả 4 mốc trên đồ thị để kiểm chứng:</p>
+          <ul>
+            <li>Từ <code>0</code> đến <code>60 mL</code> (<code>0.12 mol</code>): trung hòa <code>HCl</code>, chưa có kết tủa.</li>
+            <li>Tại nhánh trái (giá trị nhỏ nhất cho <code>0.10 mol ↓</code>): <code>n(NaOH)<sub>min</sub> = 0.12 + 3 × 0.10 = 0.42 mol ⟹ V<sub>min</sub> = 210 mL</code>.</li>
+            <li>Tại đỉnh cực đại (<code>0.18 mol ↓</code>): <code>n(NaOH) = 0.12 + 0.54 = 0.66 mol ⟹ V = 330 mL</code>.</li>
+            <li>Tại nhánh phải (giá trị lớn nhất cho <code>0.10 mol ↓</code>): <code>V<sub>max</sub> = 370 mL &gt; 330 mL &gt; 210 mL</code> (và nhỏ hơn mốc tan sạch tủa <code>0.84 mol ⟹ 420 mL</code>, hoàn toàn hợp lý!).</li>
+          </ul>
+          <p>Vậy thể tích <code>V</code> lớn nhất của dung dịch <code>NaOH 2.0 M</code> cần nhỏ vào cốc là <code>370 mL</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Cộng theo công thức đồ thị tịnh tiến):</b><br>
-          <code>n(OH⁻)<sub>max</sub> = n(H⁺) + 4 × n(Al³⁺) − n(↓) = 0.12 + 4 × 0.18 − 0.10 = 0.12 + 0.72 − 0.10 = 0.74 mol ⟹ V = 370 mL</code>.<br>
-          (Đối chiếu: giá trị nhỏ nhất ở nhánh trái sẽ là <code>n(OH⁻)<sub>min</sub> = 0.12 + 3 × 0.10 = 0.42 mol ⟹ 210 mL</code>).</p>
+          <p><b>Bước 1 (Xét trạng thái cuối cùng của dung dịch nước lọc bằng Bảo Toàn Nguyên Tố):</b></p>
+          <p>Không cần quan tâm thứ tự 3 phản ứng trung gian diễn ra như thế nào, ta nhìn thẳng vào dung dịch nước lọc sau khi tách <code>0.10 mol Al(OH)₃↓</code> ở thời điểm <code>V<sub>max</sub></code>: toàn bộ <code>H⁺</code> và <code>Al³⁺</code> đã hết, lượng nhôm tan tồn tại dưới dạng <code>AlO₂⁻</code> với <code>n(AlO₂⁻) = 0.18 − 0.10 = 0.08 mol</code>; toàn bộ nguyên tố Clo nằm nguyên dưới dạng ion <code>Cl⁻</code> với <code>n(Cl⁻) = 0.12 + 3 × 0.18 = 0.66 mol</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng Định luật Bảo Toàn Điện Tích tìm thẳng n(Na⁺) và V<sub>max</sub>):</b></p>
+          <p>Dung dịch nước lọc trung hòa điện chỉ chứa một cation duy nhất là <code>Na⁺</code> cân bằng với hai anion <code>Cl⁻</code> và <code>AlO₂⁻</code>:</p>
+          <div class="math-block">n(NaOH)<sub>max</sub> = n(Na⁺) = n(Cl⁻) + n(AlO₂⁻) = 0.66 + 0.08 = 0.74 mol &nbsp;⟹&nbsp; V<sub>max</sub> = <span class="m-frac"><span class="num">0.74</span><span class="den">2.0</span></span> × 1000 = 370 mL</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Hãy xem sự kỳ diệu của Cách 2: nếu bạn lỡ quên cộng đoạn trễ <code>0.12 mol HCl</code> ở Cách 1 (tính ra <code>0.62 mol NaOH</code>), chỉ cần liếc mắt sang tổng <code>n(Cl⁻) = 0.66 mol</code> của Cách 2 là phát hiện ra ngay sai lầm vì riêng lượng <code>Na⁺</code> đi kèm để trung hòa <code>Cl⁻</code> đã phải ít nhất bằng <code>0.66 mol</code> rồi! Trong phòng thi Chuyên Hóa, dùng Bảo toàn Điện tích luôn ngắn hơn một nửa thời gian và an toàn tuyệt đối.</p>
         `,
         finalAnswerHtml: 'Thể tích lớn nhất của dung dịch <code>NaOH</code> <code>2.0 M</code> cần dùng là <code>370 mL</code>.',
-        answerCalcHtml: '<code>n(OH⁻)<sub>max</sub> = 0.12 + 4(0.18) − 0.10 = 0.74 mol ⟹ V = (0.74 ÷ 2.0) × 1000 = 370 mL</code>.',
-        answerVerifyHtml: 'Kiểm tra từng chặng: <code>0.12 mol</code> trung hòa <code>HCl</code> + <code>0.54 mol</code> tạo <code>0.18 mol ↓</code> cực đại + <code>0.08 mol</code> hòa tan bớt <code>0.08 mol ↓</code> = <code>0.74 mol NaOH</code> (còn đúng <code>0.10 mol ↓</code>).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Quên cộng lượng NaOH trung hòa HCl (0.12 mol) hoặc tính nhầm nhánh nhỏ nhất (210 mL)</div><p>Nhiều bạn áp máy móc <code>4n(Al³⁺) − n(↓) = 0.62 mol</code> mà quên mất <code>0.12 mol HCl</code> đứng chắn ở cửa đầu tiên! Nhờ kiểm chứng bằng <b>Bảo toàn Điện tích</b> (<code>n(Cl⁻) = 0.66</code>), bạn sẽ phát hiện ngay <code>0.62 &lt; 0.66</code> là bất khả thi!</p>`
+        answerCalcHtml: '<code>n(Cl⁻) = 0.12 + 3(0.18) = 0.66 mol; n(AlO₂⁻) = 0.18 − 0.10 = 0.08 mol ⟹ n(NaOH)<sub>max</sub> = 0.66 + 0.08 = 0.74 mol ⟹ V = (0.74 ÷ 2.0) × 1000 = 370 mL</code>.',
+        answerVerifyHtml: 'Kiểm chứng hai cách độc lập: theo 3 chặng nối tiếp <code>0.12 + 3(0.18) + (0.18 − 0.10) = 0.74 mol</code> trùng khít với Bảo toàn Điện tích <code>0.66 + 0.08 = 0.74 mol</code>; nồng độ thực tế <code>0.74 mol ÷ 0.370 L = 2.0 M</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của Đồ Thị Dịch Trục (HCl + AlCl₃ + NaOH)</div><ul><li><b>Bẫy 1 (Quên cộng 0.12 mol NaOH trung hòa axit HCl ở cửa đầu tiên):</b> Áp máy móc công thức <code>4n(Al³⁺) − n(↓) = 4(0.18) − 0.10 = 0.62 mol</code> rồi chia <code>2.0 M</code> dẫn tới đáp số sai <code>310 mL</code>!</li><li><b>Bẫy 2 (Tính nhầm sang nhánh thể tích nhỏ nhất V<sub>min</sub>):</b> Đọc lướt chữ <b>"lớn nhất"</b> nên tính ở nhánh trái <code>n(NaOH)<sub>min</sub> = 0.12 + 3(0.10) = 0.42 mol</code>, dẫn tới đáp số sai <code>210 mL</code>.</li><li><b>Bẫy 3 (Quên đổi đơn vị từ Lít sang Mililít):</b> Tính đúng <code>V = 0.74 ÷ 2.0 = 0.37 L</code> nhưng quên nhân <code>1000</code> để khớp đơn vị <code>mL</code> của ô trả lời, điền đáp số sai <code>0.37</code>!</li></ul>'
       },
-
       exam3: {
         title: 'Đồ Thị Tam Giác Đảo Lệch 1 : 3 Khi Nhỏ Axit HCl Vào NaOH & NaAlO₂',
-        exam: 'Đề HSG Hóa 9 Cấp Tỉnh & Chuyên Lam Sơn Thanh Hóa',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Lam Sơn & HSG Hóa 9 Cấp Tỉnh / Mendeleev',
         twistSummary: 'Đảo ngược hệ: cần 1 H⁺ để kết tủa 1 AlO₂⁻ thành Al(OH)₃↓, nhưng cần tới 3 H⁺ để hòa tan 1 Al(OH)₃↓ về Al³⁺!',
         answerUnit: 'mol',
         answerTolerance: { value: 0.58, relTol: 0.005, absTol: 0.004 },
@@ -743,35 +1222,72 @@
           'Áp dụng Bảo toàn Điện tích cho dung dịch cuối ở nhánh axit hòa tan tủa (chứa <code>Na⁺, Al³⁺, Cl⁻</code>) hoặc công thức <code>n(H⁺)<sub>max</sub> = n(OH⁻) + 4n(AlO₂⁻) − 3n(↓)</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Để biến toàn bộ <code>1 mol AlO₂⁻</code> vượt qua trạng thái kết tủa sang hẳn <code>1 mol Al³⁺</code> cũng cần tổng cộng <code>1 + 3 = 4 mol H⁺</code>. Nhưng mỗi mol kết tủa <code>Al(OH)₃</code> còn chưa tan đã giúp tiết kiệm được <b><code>3 mol H⁺</code></b> (chứ không phải <code>1 mol</code>!), nên hệ số trước <code>n(↓)</code> ở nhánh phải là <code>−3n(↓)</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi đảo ngược hệ phản ứng — nhỏ từ từ axit mạnh <code>HCl</code> vào cốc chứa kiềm tự do <code>NaOH (0.10 mol)</code> và muối aluminat <code>NaAlO₂ (0.24 mol)</code> — hình dáng đồ thị kết tủa <code>Al(OH)₃</code> bị <b>lật gương</b> thành một <b>tam giác lệch tỉ lệ đáy <code>1 : 3</code></b>! Vì sao lại đảo từ <code>3 : 1</code> thành <code>1 : 3</code>? Bởi vì từ <code>AlO₂⁻</code> về <code>Al(OH)₃↓</code> chỉ cần gắn thêm <b><code>1</code> proton <code>H⁺</code></b> (sườn trái dựng đứng rất nhanh!), nhưng để hòa tan <code>1</code> phân tử <code>Al(OH)₃↓</code> sang cation <code>Al³⁺</code> thì phải cần tới <b><code>3</code> proton <code>H⁺</code></b> (sườn phải thoải dài gấp ba lần!). Bất kỳ ai bê nguyên công thức <code>4a − n(↓)</code> của bài <code>AlCl₃</code> sang đây mà quên hệ số <code>3</code> trong <code>4a − 3n(↓)</code> đều sập bẫy ngay lập tức!</p>
           <ol>
-            <li><b>Bảo toàn điện tích kiểm chứng không thể nhầm:</b> Trong dung dịch sau lọc tủa có <code>n(Na⁺) = 0.10 + 0.24 = 0.34 mol</code> và <code>n(Al³⁺) = 0.24 − 0.16 = 0.08 mol</code>.</li>
-            <li><b>Cân bằng điện âm Cl⁻:</b> <code>n(HCl) = n(Cl⁻) = n(Na⁺) + 3 × n(Al³⁺) = 0.34 + 3 × 0.08 = 0.58 mol</code>!</li>
+            <li><b>Mở khóa 1 (Đổi khối lượng kết tủa sang số mol &amp; Tính lượng kết tủa đã bị axit hòa tan):</b> Số mol kết tủa còn lại là <code>n(↓) = 12.48 ÷ 78 = 0.16 mol</code> (nhỏ hơn đỉnh cực đại <code>n(NaAlO₂) = 0.24 mol</code>) ⇒ Để lượng <code>HCl</code> đạt <b>lớn nhất</b>, axit đã hòa tan mất <code>0.24 − 0.16 = 0.08 mol Al(OH)₃↓</code>.</li>
+            <li><b>Mở khóa 2 (Cộng số mol H⁺ qua 3 giai đoạn nối tiếp với hệ số hòa tan gấp 3):</b> Trung hòa <code>0.10 mol NaOH</code> tốn <code>0.10 mol H⁺</code>; tạo tối đa <code>0.24 mol ↓</code> tốn <code>1 × 0.24 = 0.24 mol H⁺</code>; hòa tan <code>0.08 mol ↓</code> tốn <code>3 × 0.08 = 0.24 mol H⁺</code> ⇒ Tổng <code>0.58 mol HCl</code>.</li>
+            <li><b>Mở khóa 3 (Khóa chéo bằng Bảo toàn Điện tích dung dịch lọc):</b> Trong nước lọc chứa <code>0.34 mol Na⁺</code> và <code>0.08 mol Al³⁺</code>, tổng điện tích dương là <code>0.34 + 3 × 0.08 = 0.58 mol = n(Cl⁻)</code> — không thể nào sai hệ số <code>3</code>!</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính số mol kết tủa thu được và lượng kết tủa đã bị hòa tan):</b></p>
-          <div class="math-block">n(Al(OH)₃↓) = ${H.frac('12.48', '78')} = 0.16 mol ⟹ n(Al(OH)₃<sub>bị hòa tan</sub>) = 0.24 − 0.16 = 0.08 mol</div>
-          <p><b>Bước 2 (Cộng số mol H⁺ qua 3 giai đoạn nối tiếp để đạt lượng HCl lớn nhất):</b></p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Tính số mol kết tủa còn lại &amp; Xác định trạng thái nhánh phải):</b></p>
           <ul>
-            <li>Trung hòa kiềm tự do: <code>H⁺ + OH⁻ ⟶ H₂O</code> (tiêu tốn <code>0.10 mol H⁺</code>).</li>
-            <li>Tạo kết tủa cực đại: <code>H⁺ + AlO₂⁻ + H₂O ⟶ Al(OH)₃↓</code> (tiêu tốn <code>0.24 mol H⁺</code> tạo <code>0.24 mol ↓</code>).</li>
-            <li>Hòa tan bớt <code>0.08 mol</code> kết tủa: <code>Al(OH)₃ + 3H⁺ ⟶ Al³⁺ + 3H₂O</code> (tiêu tốn <code>3 × 0.08 = 0.24 mol H⁺</code>).</li>
+            <li>Dung dịch hỗn hợp trong cốc ban đầu gồm: <code>0.10 mol NaOH</code> và <code>0.24 mol NaAlO₂</code> ⇒ Phân ly hoàn toàn cho <code>n(OH⁻) = 0.10 mol</code>, <code>n(AlO₂⁻) = 0.24 mol</code> và tổng <code>n(Na⁺) = 0.10 + 0.24 = 0.34 mol</code>.</li>
+            <li>Khối lượng kết tủa keo trắng thu được: <code>m(Al(OH)₃↓) = 12.48 g</code>; chia cho <code>M(Al(OH)₃) = 78 g/mol</code> được số mol kết tủa còn lại là <code>n(↓) = 12.48 ÷ 78 = 0.16 mol</code>.</li>
+            <li>Vì <code>0.16 mol &lt; n<sub>max</sub> = 0.24 mol</code> và đề yêu cầu lượng <code>HCl</code> đã dùng là <b>lớn nhất</b>, quá trình đã vượt qua đỉnh kết tủa cực đại sang <b>nhánh axit hòa tan một phần kết tủa</b> tạo muối <code>AlCl₃</code>.</li>
           </ul>
-          <div class="math-block">n(HCl)<sub>max</sub> = 0.10 + 0.24 + 0.24 = 0.58 mol</div>
+          <p>✅ <b>Chốt Bước 1:</b> Tại thời điểm dừng (nhánh phải), còn lại <code>0.16 mol Al(OH)₃↓</code> và đã có <code>0.24 − 0.16 = 0.08 mol</code> kết tủa bị axit hòa tan thành <code>Al³⁺</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập 3 giai đoạn phản ứng ion nối tiếp trên Đồ Thị Đảo Lệch 1 : 3):</b></p>
+          <p>Khi nhỏ từ từ ion <code>H⁺</code> vào hỗn hợp chứa bazơ mạnh <code>OH⁻</code> và bazơ liên hợp yếu hơn <code>AlO₂⁻</code> cho tới nhánh hòa tan bớt kết tủa, ba phản ứng ion thu gọn xảy ra nối tiếp theo trật tự:</p>
+          <div class="math-block">(1) H⁺ + OH⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> H₂O &nbsp;;&nbsp; (2) H⁺ + AlO₂⁻ + H₂O <span class="chem-arrow"><span class="arr">⟶</span></span> Al(OH)₃↓ &nbsp;;&nbsp; (3) Al(OH)₃ + 3H⁺ <span class="chem-arrow"><span class="arr">⟶</span></span> Al³⁺ + 3H₂O</div>
+          <p>Cộng tổng số mol <code>H⁺</code> tiêu tốn ở cả ba giai đoạn (chú ý hệ số tỉ lượng <b><code>3</code></b> ở phương trình hòa tan số 3!), ta thiết lập công thức chữ tường minh cho nhánh phải:</p>
+          <div class="math-block">n(HCl)<sub>max</sub> = n(H⁺)<sub>max</sub> = n(OH⁻) + 1 × n(AlO₂⁻) + 3 × [n(AlO₂⁻) − n(↓)] = n(OH⁻) + 4n(AlO₂⁻) − 3n(↓)</div>
+          <ul>
+            <li><code>n(OH⁻)</code>: đoạn trễ trung hòa kiềm tự do ban đầu.</li>
+            <li><code>1 × n(AlO₂⁻)</code>: lượng <code>H⁺</code> tạo kết tủa cực đại theo tỉ lệ <code>1 : 1</code>.</li>
+            <li><code>3 × [n(AlO₂⁻) − n(↓)]</code>: lượng <code>H⁺</code> hòa tan bớt phần kết tủa bị hụt đi theo tỉ lệ <code>3 H⁺ : 1 Al(OH)₃</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ thức chuẩn xác cho nhánh axit hòa tan một phần kết tủa từ muối aluminat là <code>n(HCl)<sub>max</sub> = n(OH⁻) + 4n(AlO₂⁻) − 3n(↓)</code>.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Tìm n(HCl) lớn nhất):</b></p>
+          <p>Tính tường minh lượng <code>H⁺</code> ở từng giai đoạn (và đối chiếu trực tiếp với công thức thu gọn):</p>
+          <ul>
+            <li>Giai đoạn (1) trung hòa <code>0.10 mol OH⁻</code>: <code>n₁(H⁺) = 0.10 mol</code>.</li>
+            <li>Giai đoạn (2) kết tủa cực đại <code>0.24 mol AlO₂⁻</code>: <code>n₂(H⁺) = 0.24 mol</code>.</li>
+            <li>Giai đoạn (3) hòa tan <code>0.24 − 0.16 = 0.08 mol Al(OH)₃↓</code>: <code>n₃(H⁺) = 3 × 0.08 = 0.24 mol</code>.</li>
+          </ul>
+          <div class="math-block">n(HCl)<sub>max</sub> = 0.10 + 0.24 + 0.24 = 0.10 + 4 × 0.24 − 3 × 0.16 = 0.10 + 0.96 − 0.48 = 0.58 mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Số mol axit <code>HCl</code> lớn nhất đã nhỏ vào cốc là <code>0.58 mol</code>.</p>
+
+          <p><b>Bước 4 (Thử lại các mốc biên của đồ thị 1 : 3, Kiểm tra thành phần muối &amp; Kết luận):</b></p>
+          <p>Đối chiếu 4 mốc hoành độ đặc trưng trên toàn bộ đồ thị <code>n(↓)</code> theo <code>n(HCl)</code>:</p>
+          <ul>
+            <li>Mốc bắt đầu có kết tủa: <code>0.10 mol</code>; nhánh trái (lượng <code>HCl</code> nhỏ nhất cho <code>0.16 mol ↓</code>): <code>n(HCl)<sub>min</sub> = 0.10 + 1 × 0.16 = 0.26 mol</code>.</li>
+            <li>Đỉnh kết tủa cực đại (<code>0.24 mol ↓</code>): <code>0.10 + 0.24 = 0.34 mol</code>; nhánh phải: <code>0.58 mol</code>; mốc tan sạch hoàn toàn kết tủa: <code>0.10 + 4 × 0.24 = 1.06 mol</code>.</li>
+            <li>Thứ tự <code>0.10 &lt; 0.26 &lt; 0.34 &lt; 0.58 &lt; 1.06</code> hoàn toàn nhất quán; dung dịch cuối chứa <code>0.34 mol NaCl</code> và <code>0.08 mol AlCl₃</code> (tổng Clo = <code>0.34 + 3 × 0.08 = 0.58 mol</code>!).</li>
+          </ul>
+          <p>Vậy số mol <code>HCl</code> lớn nhất thỏa mãn bài toán là <code>0.58 mol</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Bảo toàn điện tích dung dịch lọc):</b> Dung dịch sau khi lọc <code>0.16 mol Al(OH)₃↓</code> chứa <code>n(Na⁺) = 0.10 + 0.24 = 0.34 mol</code>, <code>n(Al³⁺) = 0.24 − 0.16 = 0.08 mol</code> và anion duy nhất <code>Cl⁻</code>. Bảo toàn điện tích: <code>n(Cl⁻) = 1 × 0.34 + 3 × 0.08 = 0.58 mol ⟹ n(HCl) = 0.58 mol</code>!</p>
+          <p><b>Bước 1 (Nhận diện các ion trong dung dịch nước lọc sau khi tách 0.16 mol Al(OH)₃↓):</b></p>
+          <p>Tại điểm dừng ứng với lượng <code>HCl</code> lớn nhất (nhánh axit hòa tan một phần kết tủa), toàn bộ <code>OH⁻</code> tự do và <code>AlO₂⁻</code> đã bị tiêu thụ hết; phần nhôm không nằm trong kết tủa đã chuyển sang dạng cation <code>Al³⁺</code>! Do đó dung dịch nước lọc chỉ chứa hai loại cation là <code>Na⁺</code> và <code>Al³⁺</code> đi cùng một loại anion duy nhất là <code>Cl⁻</code>.</p>
+
+          <p><b>Bước 2 (Bảo toàn Nguyên tố Na, Al và Bảo toàn Điện tích một dòng duy nhất):</b></p>
+          <p>Bảo toàn Natri cho <code>n(Na⁺) = 0.10 + 0.24 = 0.34 mol</code>; Bảo toàn Nhôm cho <code>n(Al³⁺) = 0.24 − 0.16 = 0.08 mol</code>. Áp dụng Định luật Bảo toàn Điện tích (<code>∑|q₋|n₋ = ∑q₊n₊</code>):</p>
+          <div class="math-block">n(HCl)<sub>max</sub> = n(Cl⁻) = 1 × n(Na⁺) + 3 × n(Al³⁺) = 0.34 + 3 × 0.08 = 0.34 + 0.24 = 0.58 mol</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Ở Cách 2, hệ số <code>3</code> dễ bị quên nhất của đồ thị <code>1 : 3</code> xuất hiện một cách hiển nhiên từ hóa trị <code>+3</code> của ion <code>Al³⁺</code> trong biểu thức điện tích <code>1n(Na⁺) + 3n(Al³⁺)</code>! Đây là lý do mọi thủ khoa Chuyên Hóa đều dùng Bảo toàn Điện tích để kiểm tra chéo bài toán muối aluminat trước khi nộp bài.</p>
         `,
         finalAnswerHtml: 'Số mol <code>HCl</code> lớn nhất thỏa mãn bài toán là <code>0.58 mol</code>.',
-        answerCalcHtml: '<code>n(↓) = 0.16 mol ⟹ n(H⁺)<sub>max</sub> = 0.10 + 4(0.24) − 3(0.16) = 1.06 − 0.48 = 0.58 mol</code>.',
-        answerVerifyHtml: 'Kiểm tra nhánh trái (<code>HCl</code> nhỏ nhất): <code>n(H⁺)<sub>min</sub> = 0.10 + 1 × 0.16 = 0.26 mol</code>; đỉnh cực đại tại <code>0.34 mol</code>; chạm đáy tan sạch tủa tại <code>0.10 + 4(0.24) = 1.06 mol</code>.',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Quên hệ số 3 trước n(↓) trong công thức nhánh phải của muối aluminat</div><p>Rất nhiều học sinh nhớ mang máng công thức <code>4a − n(↓)</code> của bài <code>Al³⁺ + OH⁻</code> rồi bê nguyên sang bài <code>AlO₂⁻ + H⁺</code> (tính nhầm <code>0.10 + 0.96 − 0.16 = 0.90 mol</code>)! Hãy đối xứng hóa trong đầu:<br>• <code>Al³⁺ + OH⁻</code>: nhánh trái <code>3n(↓)</code>, nhánh phải <code>4n(Al³⁺) − 1n(↓)</code>.<br>• <code>AlO₂⁻ + H⁺</code>: nhánh trái <code>1n(↓)</code>, nhánh phải <code>4n(AlO₂⁻) − 3n(↓)</code>!</p>`
+        answerCalcHtml: '<code>n(Al(OH)₃↓) = 12.48 ÷ 78 = 0.16 mol; Nhánh phải: n(HCl)<sub>max</sub> = n(OH⁻) + 4n(AlO₂⁻) − 3n(↓) = 0.10 + 4(0.24) − 3(0.16) = 1.06 − 0.48 = 0.58 mol</code>.',
+        answerVerifyHtml: 'Bảo toàn Điện tích dung dịch sau lọc kết tủa: <code>n(Na⁺) = 0.10 + 0.24 = 0.34 mol</code>, <code>n(Al³⁺) = 0.24 − 0.16 = 0.08 mol</code> ⟹ <code>n(Cl⁻) = 0.34 + 3 × 0.08 = 0.58 mol = n(HCl)</code> (khớp tuyệt đối 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của Đồ Thị Đảo Lệch 1 : 3 (AlO₂⁻ + H⁺)</div><ul><li><b>Bẫy 1 (Quên hệ số 3 trước n(↓) ở công thức nhánh phải — bẫy rụng điểm số 1!):</b> Bê nguyên công thức <code>n(OH⁻) + 4a − n(↓)</code> của bài muối nhôm sang đây, tính nhầm <code>0.10 + 4(0.24) − 0.16</code> dẫn tới đáp số sai <code>0.90 mol</code>! Hãy nhớ: hòa tan <code>1 Al(OH)₃</code> bằng kiềm chỉ tốn <code>1 OH⁻</code>, nhưng hòa tan bằng axit tốn tới <code>3 H⁺</code>.</li><li><b>Bẫy 2 (Quên cộng đoạn trễ 0.10 mol HCl trung hòa NaOH tự do):</b> Chỉ tính riêng phần <code>NaAlO₂</code> ra <code>4(0.24) − 3(0.16)</code> dẫn tới đáp số sai <code>0.48 mol</code>.</li><li><b>Bẫy 3 (Tính nhầm sang nhánh trái khi NaAlO₂ còn dư):</b> Lấy <code>0.10 + 1 × 0.16</code> dẫn tới đáp số sai <code>0.26 mol</code> (đây là <code>n(HCl)<sub>min</sub></code> chứ không phải <code>n(HCl)<sub>max</sub></code>).</li></ul>'
       },
-
       exam4: {
         title: 'Kết Tủa Kép BaSO₄ Bền & Al(OH)₃ Lưỡng Tính Khi Trộn Ba(OH)₂ Với Al₂(SO₄)₃',
-        exam: 'Đề Vào 10 Chuyên Hóa KHTN & Trường Phái Mendeleev Nga',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Trường Phái Mendeleev Nga',
         twistSummary: 'Tách độc lập hai cặp phản ứng ion song song: Ba²⁺ + SO₄²⁻ tạo kết tủa vĩnh cửu không tan trong kiềm, còn Al³⁺ + OH⁻ tạo kết tủa lưỡng tính tan một phần.',
         answerUnit: 'g',
         answerTolerance: { value: 76.14, relTol: 0.005, absTol: 0.1 },
@@ -787,29 +1303,64 @@
           'Xét cặp kết tủa thứ hai giữa <code>0.20 mol Al³⁺</code> và <code>0.72 mol OH⁻</code>: tỉ số <code>0.72 ÷ 0.20 = 3.6 ∈ (3, 4)</code> nên kết tủa <code>Al(OH)₃</code> (<code>M = 78</code>) bị hòa tan một phần! Cộng khối lượng hai kết tủa lại.'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Sức mạnh của phương pháp <i>Ion thu gọn</i> tỏa sáng rực rỡ ở bài toán kết tủa kép này: hai kênh phản ứng <code>(Ba²⁺, SO₄²⁻)</code> và <code>(Al³⁺, OH⁻)</code> diễn ra độc lập hoàn toàn với nhau và kết quả cuối cùng được khóa chặt bằng Bảo toàn Điện tích dung dịch lọc!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Khi trộn dung dịch <code>Al₂(SO₄)₃</code> với dung dịch <code>Ba(OH)₂</code>, nếu học sinh cố viết các phương trình phân tử nối tiếp (<code>Al₂(SO₄)₃ + 3Ba(OH)₂ ⟶ 2Al(OH)₃↓ + 3BaSO₄↓</code> rồi xét chất nào dư hòa tan tiếp...) thì cực kỳ dễ rối trí khi tỉ lệ không vừa khít <code>1 : 3</code>! Con đường sáng sủa nhất của Hóa học phân tích ion là <b>chẻ đôi hệ thống thành 2 kênh phản ứng ion hoàn toàn độc lập</b>: Kênh 1 giữa <code>Ba²⁺</code> và <code>SO₄²⁻</code> sinh ra kết tủa trắng <code>BaSO₄↓</code> (bền vững vĩnh cửu, trơ trước cả axit lẫn kiềm dư!); Kênh 2 giữa <code>Al³⁺</code> và <code>OH⁻</code> sinh ra kết tủa keo trắng lưỡng tính <code>Al(OH)₃↓</code> (bị hòa tan một phần khi tỉ số <code>n(OH⁻) ÷ n(Al³⁺)</code> nằm giữa <code>3</code> và <code>4</code>)!</p>
           <ol>
-            <li><b>Kênh sunfat bền:</b> <code>n(BaSO₄↓) = min(0.36, 0.30) = 0.30 mol ⟹ 69.90 g</code>.</li>
-            <li><b>Kênh hiđroxit lưỡng tính:</b> <code>n(Al(OH)₃↓) = 4(0.20) − 0.72 = 0.08 mol ⟹ 6.24 g</code> ⇒ Tổng <code>m = 69.90 + 6.24 = 76.14 g</code>.</li>
+            <li><b>Mở khóa 1 (Phân ly định lượng toàn bộ 4 loại ion gốc):</b> Từ <code>0.10 mol Al₂(SO₄)₃</code> tách ra <code>0.20 mol Al³⁺</code> và <code>0.30 mol SO₄²⁻</code>; từ <code>0.36 mol Ba(OH)₂</code> tách ra <code>0.36 mol Ba²⁺</code> và <code>0.72 mol OH⁻</code>.</li>
+            <li><b>Mở khóa 2 (Giải độc lập Kênh kết tủa bền BaSO₄):</b> Ghép <code>0.36 mol Ba²⁺</code> với <code>0.30 mol SO₄²⁻</code> ⇒ <code>SO₄²⁻</code> thiếu nên thu cố định <code>0.30 mol BaSO₄↓</code> nặng <code>0.30 × 233 = 69.90 g</code>.</li>
+            <li><b>Mở khóa 3 (Giải độc lập Kênh kết tủa lưỡng tính Al(OH)₃ &amp; Cộng khối lượng kép):</b> Ghép <code>0.20 mol Al³⁺</code> với <code>0.72 mol OH⁻</code> (tỉ số <code>3.6 ∈ (3, 4)</code>) ⇒ Còn lại <code>4(0.20) − 0.72 = 0.08 mol Al(OH)₃↓</code> nặng <code>6.24 g</code> ⇒ Tổng kết tủa kép là <code>69.90 + 6.24 = 76.14 g</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Phân ly hoàn toàn các chất điện ly thành số mol từng ion):</b></p>
-          <div class="math-block">0.10 mol Al₂(SO₄)₃ ⟶ 0.20 mol Al³⁺ + 0.30 mol SO₄²⁻</div>
-          <div class="math-block">0.36 mol Ba(OH)₂ ⟶ 0.36 mol Ba²⁺ + 0.72 mol OH⁻</div>
-          <p><b>Bước 2 (Tính lượng kết tủa BaSO₄ không tan trong kiềm):</b> Xét <code>Ba²⁺ + SO₄²⁻ ⟶ BaSO₄↓</code> (<code>M = 233 g/mol</code>). Vì <code>0.30 &lt; 0.36</code> nên <code>SO₄²⁻</code> hết:</p>
-          <div class="math-block">n(BaSO₄↓) = 0.30 mol ⟹ m(BaSO₄) = 0.30 × 233 = 69.90 g</div>
-          <p><b>Bước 3 (Tính lượng kết tủa Al(OH)₃ còn lại sau khi tan một phần):</b> Tỉ số <code>n(OH⁻) ÷ n(Al³⁺) = 0.72 ÷ 0.20 = 3.6</code> nằm giữa <code>3</code> và <code>4</code>:</p>
-          <div class="math-block">n(Al(OH)₃↓) = 4 × n(Al³⁺) − n(OH⁻) = 4 × 0.20 − 0.72 = 0.08 mol ⟹ m(Al(OH)₃) = 0.08 × 78 = 6.24 g</div>
-          <p><b>Bước 4 (Cộng tổng khối lượng hai kết tủa):</b> <code>m = 69.90 + 6.24 = 76.14 g</code>.</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân ly hoàn toàn thành 4 ion độc lập &amp; Tính khối lượng mol):</b></p>
+          <ul>
+            <li>Phương trình điện ly muối nhôm sunfat: <code>0.10 mol Al₂(SO₄)₃ ⟶ 0.20 mol Al³⁺ + 0.30 mol SO₄²⁻</code> (chú ý các chỉ số <code>2</code> của Nhôm và <code>3</code> của Sunfat!).</li>
+            <li>Phương trình điện ly bari hiđroxit: <code>0.36 mol Ba(OH)₂ ⟶ 0.36 mol Ba²⁺ + 0.72 mol OH⁻</code>.</li>
+            <li>Khối lượng mol các kết tủa: <code>M(BaSO₄) = 137 + 32 + 4 × 16 = 233 g/mol</code>; <code>M(Al(OH)₃) = 27 + 3 × 17 = 78 g/mol</code>. Điều kiện làm khô ở nhiệt độ thấp bảo toàn nguyên vẹn công thức <code>Al(OH)₃</code> (không bị nhiệt phân thành <code>Al₂O₃</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Dung dịch hỗn hợp ngay khi trộn quy về 4 nguồn ion: <code>0.20 mol Al³⁺</code>, <code>0.30 mol SO₄²⁻</code>, <code>0.36 mol Ba²⁺</code> và <code>0.72 mol OH⁻</code>.</p>
+
+          <p><b>Bước 2 (Phân tách 2 kênh phản ứng ion song song &amp; Kiểm định điều kiện giới hạn từng kênh):</b></p>
+          <p>Trong dung dịch diễn ra đồng thời hai hệ phản ứng tạo kết tủa hoàn toàn không tranh chấp ion với nhau:</p>
+          <div class="math-block">Kênh 1 (kết tủa bền): &nbsp; Ba²⁺ + SO₄²⁻ <span class="chem-arrow"><span class="arr">⟶</span></span> BaSO₄↓ &nbsp;⟹&nbsp; n(BaSO₄↓) = min(n(Ba²⁺) ; n(SO₄²⁻))</div>
+          <div class="math-block">Kênh 2 (lưỡng tính): &nbsp; T = <span class="m-frac"><span class="num">n(OH⁻)</span><span class="den">n(Al³⁺)</span></span> = <span class="m-frac"><span class="num">0.72</span><span class="den">0.20</span></span> = 3.6 ∈ (3 ; 4) &nbsp;⟹&nbsp; n(Al(OH)₃↓) = 4n(Al³⁺) − n(OH⁻)</div>
+          <ul>
+            <li>Ở Kênh 1: kết tủa <code>BaSO₄</code> hoàn toàn không có tính lưỡng tính nên <b>không tan</b> trong kiềm dư.</li>
+            <li>Ở Kênh 2: vì tỉ số <code>T = 3.6</code> lớn hơn <code>3</code> và nhỏ hơn <code>4</code>, kết tủa <code>Al(OH)₃</code> sau khi đạt cực đại (<code>0.20 mol</code>) đã bị phần <code>OH⁻</code> dư hòa tan một phần thành <code>AlO₂⁻</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Phần chất rắn không tan là <b>kết tủa kép</b> gồm <code>BaSO₄</code> và phần <code>Al(OH)₃</code> còn sót lại, có tổng khối lượng <code>m = 233 × n(BaSO₄↓) + 78 × n(Al(OH)₃↓)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi tuần tự không nhảy bước &amp; Thay số tính khối lượng từng kết tủa):</b></p>
+          <p><b>Tính Kênh 1 (<code>BaSO₄↓</code>):</b> So sánh <code>n(SO₄²⁻) = 0.30 mol &lt; n(Ba²⁺) = 0.36 mol</code> ⇒ Ion <code>SO₄²⁻</code> là chất giới hạn (hết hoàn toàn), <code>Ba²⁺</code> còn lại trong dung dịch <code>0.36 − 0.30 = 0.06 mol</code>:</p>
+          <div class="math-block">n(BaSO₄↓) = 0.30 mol &nbsp;⟹&nbsp; m(BaSO₄) = 0.30 mol × 233 g/mol = 69.90 g</div>
+          <p><b>Tính Kênh 2 (<code>Al(OH)₃↓</code>):</b> Thay <code>n(Al³⁺) = 0.20 mol</code> và <code>n(OH⁻) = 0.72 mol</code> vào phương trình nhánh phải:</p>
+          <div class="math-block">n(Al(OH)₃↓) = 4 × 0.20 − 0.72 = 0.80 − 0.72 = 0.08 mol &nbsp;⟹&nbsp; m(Al(OH)₃) = 0.08 mol × 78 g/mol = 6.24 g</div>
+          <p>Cộng khối lượng hai kết tủa để tìm tổng khối lượng chất rắn khan <code>m</code>:</p>
+          <div class="math-block">m = m(BaSO₄) + m(Al(OH)₃) = 69.90 + 6.24 = 76.14 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Tổng khối lượng kết tủa thu được là <code>m = 76.14 g</code> (gồm <code>69.90 g BaSO₄</code> và <code>6.24 g Al(OH)₃</code>).</p>
+
+          <p><b>Bước 4 (Kiểm chứng bằng Bảo toàn Khối lượng toàn phần của cả hệ &amp; Kết luận):</b></p>
+          <p>Ta kiểm toán tổng khối lượng chất tan trước và sau phản ứng để chứng minh độ chính xác tuyệt đối:</p>
+          <ul>
+            <li><b>Trước phản ứng:</b> <code>0.10 mol Al₂(SO₄)₃ (0.10 × 342 = 34.20 g) + 0.36 mol Ba(OH)₂ (0.36 × 171 = 61.56 g) = 95.76 g</code>.</li>
+            <li><b>Sau phản ứng:</b> Kết tủa kép nặng <code>76.14 g</code>; phần nước lọc chứa duy nhất <code>0.06 mol Ba(AlO₂)₂</code> (<code>0.06 × 255 = 15.30 g</code>) cộng thêm <code>0.24 mol H₂O</code> mới sinh từ phản ứng hòa tan <code>0.12 mol Al(OH)₃</code> tạo <code>0.12 mol AlO₂⁻ + 0.24 mol H₂O</code> (<code>0.24 × 18 = 4.32 g</code>) ⇒ Tổng <code>76.14 + 15.30 + 4.32 = 95.76 g</code> (khớp tuyệt đối từng phần trăm gam!).</li>
+          </ul>
+          <p>Vậy tổng khối lượng kết tủa thu được là <code>76.14 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Kiểm chứng qua dung dịch lọc Ba(AlO₂)₂ và Bảo toàn Khối lượng):</b> Sau khi tách <code>0.30 mol BaSO₄↓</code>, trong dung dịch còn lại <code>0.36 − 0.30 = 0.06 mol Ba²⁺</code>. Vì dung dịch ở nhánh phải chỉ còn một muối tan duy nhất là <code>Ba(AlO₂)₂</code> nên theo bảo toàn điện tích: <code>n(AlO₂⁻) = 2 × n(Ba²⁺<sub>còn</sub>) = 2 × 0.06 = 0.12 mol</code>! Suy ra lượng nhôm còn nằm trong kết tủa là <code>0.20 − 0.12 = 0.08 mol Al(OH)₃</code> ⇒ Tổng <code>m = 0.30 × 233 + 0.08 × 78 = 76.14 g</code>!</p>
+          <p><b>Bước 1 (Xác định muối tan duy nhất Ba(AlO₂)₂ trong nước lọc sau khi tách BaSO₄):</b></p>
+          <p>Trước hết, <code>0.30 mol SO₄²⁻</code> kết hợp với <code>0.36 mol Ba²⁺</code> tách ra <code>0.30 mol BaSO₄↓ (69.90 g)</code> và để lại trong dung dịch <code>n(Ba²⁺<sub>còn</sub>) = 0.36 − 0.30 = 0.06 mol</code>. Vì lượng <code>OH⁻ = 0.72 mol</code> nằm trong khoảng <code>(0.60 ; 0.80)</code> nên cả <code>Al³⁺</code> lẫn <code>OH⁻</code> tự do đều đã hết, nghĩa là anion duy nhất còn lại trong dung dịch nước lọc để cân bằng điện tích với <code>0.06 mol Ba²⁺</code> chính là <code>AlO₂⁻</code> (muối tan bari aluminat <code>Ba(AlO₂)₂</code>)!</p>
+
+          <p><b>Bước 2 (Bảo toàn Điện tích tìm n(AlO₂⁻) và Bảo toàn Nhôm suy ra lượng kết tủa):</b></p>
+          <p>Áp dụng Bảo toàn Điện tích cho dung dịch chỉ chứa <code>Ba²⁺</code> và <code>AlO₂⁻</code>, sau đó trừ khỏi tổng Nhôm ban đầu:</p>
+          <div class="math-block">n(AlO₂⁻) = 2 × n(Ba²⁺<sub>còn</sub>) = 2 × 0.06 = 0.12 mol &nbsp;⟹&nbsp; n(Al(OH)₃↓) = 0.20 − 0.12 = 0.08 mol &nbsp;⟹&nbsp; m = 0.30 × 233 + 0.08 × 78 = 76.14 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Cách 2 vạch trần cấu trúc hóa học cực đẹp của phần nước lọc (chỉ chứa đúng <code>0.06 mol Ba(AlO₂)₂</code>!). Trong các đề thi Chuyên KHTN 2 giai đoạn (ví dụ: <i>"lọc bỏ kết tủa rồi sục tiếp <code>CO₂</code> dư vào nước lọc thu được bao nhiêu gam kết tủa nữa?"</i>), nhờ Cách 2 biết ngay nước lọc có <code>0.12 mol AlO₂⁻</code> nên sục <code>CO₂</code> dư sẽ thu ngay <code>0.12 mol Al(OH)₃↓ = 9.36 g</code> trong tích tắc!</p>
         `,
         finalAnswerHtml: 'Tổng khối lượng kết tủa thu được là <code>76.14 g</code> (gồm <code>69.90 g BaSO₄</code> và <code>6.24 g Al(OH)₃</code>).',
-        answerCalcHtml: '<code>m = 0.30 × 233 + (4 × 0.20 − 0.72) × 78 = 69.90 + 6.24 = 76.14 g</code>.',
-        answerVerifyHtml: 'Đồ thị kết tủa tổng hợp của bài toán này không bao giờ giảm về <code>0</code> khi <code>Ba(OH)₂</code> dư vô hạn, mà giảm từ đỉnh cực đại (<code>69.90 + 0.20 × 78 = 85.50 g</code> tại <code>0.30 mol Ba(OH)₂</code>) xuống sàn nằm ngang cố định <code>69.90 g BaSO₄</code> từ mốc <code>0.40 mol Ba(OH)₂</code> trở đi!',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Quên kết tủa thứ hai BaSO₄ hoặc quên sự hòa tan một phần của Al(OH)₃</div><p>(1) Chỉ tính mỗi <code>Al(OH)₃</code> giống bài <code>NaOH + AlCl₃</code> mà quên mất <code>69.90 g BaSO₄</code>;<br>(2) Lấy nhầm <code>n(BaSO₄) = 0.36 mol</code> theo <code>Ba²⁺</code> thay vì chất thiếu <code>SO₄²⁻ (0.30 mol)</code>;<br>(3) Chú ý đề nói "làm khô ở nhiệt độ thấp", còn nếu đề nói <i>"nung kết tủa đến khối lượng không đổi ở nhiệt độ cao"</i> thì <code>2Al(OH)₃ ⟶ Al₂O₃ + 3H₂O</code> phải tính theo <code>Al₂O₃</code>!</p>`
+        answerCalcHtml: '<code>n(BaSO₄↓) = min(0.36, 0.30) = 0.30 mol (69.90 g); n(Al(OH)₃↓) = 4(0.20) − 0.72 = 0.08 mol (6.24 g) ⟹ m = 69.90 + 6.24 = 76.14 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng đồ thị kết tủa kép theo <code>x = n(Ba(OH)₂)</code>: tại <code>x = 0.30 mol</code> tổng mol tủa đạt đỉnh <code>85.50 g (0.30 BaSO₄ + 0.20 Al(OH)₃)</code>; tại <code>x = 0.36 mol</code> giảm xuống <code>76.14 g</code>; từ <code>x ≥ 0.40 mol</code> trở đi chạm sàn nằm ngang cố định <code>69.90 g BaSO₄</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy chết người của bài toán Kết Tủa Kép Ba(OH)₂ + Al₂(SO₄)₃</div><ul><li><b>Bẫy 1 (Quên kết tủa thứ hai BaSO₄ hoặc quên sự tan một phần của Al(OH)₃):</b> Quen tay giải bài <code>NaOH + AlCl₃</code> nên chỉ tính mỗi <code>m(Al(OH)₃) = 6.24 g</code> (quên <code>69.90 g BaSO₄</code>!), hoặc tính cả hai ở mức cực đại mà quên <code>Ba(OH)₂</code> dư đã hòa tan bớt <code>Al(OH)₃</code> (dẫn tới đáp số sai <code>69.90 + 15.60 = 85.50 g</code>).</li><li><b>Bẫy 2 (Lấy nhầm số mol BaSO₄ theo chất dư Ba²⁺):</b> Không so sánh <code>min(0.36, 0.30)</code> mà nhân luôn <code>0.36 × 233 = 83.88 g</code>, cộng <code>6.24 g</code> dẫn tới đáp số sai <code>90.12 g</code>.</li><li><b>Bẫy 3 (Bẫy nhiệt độ xử lý kết tủa sau khi lọc):</b> Bài này ghi rõ <i>"làm khô ở nhiệt độ thấp"</i> nên giữ <code>Al(OH)₃ (M = 78)</code>; nếu đề biến thể ghi <i>"nung kết tủa ngoài không khí đến khối lượng không đổi"</i> thì <code>0.08 mol Al(OH)₃</code> bị nhiệt phân thành <code>0.04 mol Al₂O₃ (4.08 g)</code>, tổng rắn khi đó là <code>69.90 + 4.08 = 73.98 g</code>!</li></ul>'
       }
     },
 
@@ -825,7 +1376,7 @@
       topic: 'Dạng 5: Biện Luận Este – Chất Béo & Bảo Toàn Khối Lượng Xà Phòng Hóa',
       shortTitle: 'Biện Luận Este – Chất Béo & Bảo Toàn Khối Lượng Xà Phòng Hóa',
       title: 'Biện Luận Cấu Tạo Este Đơn Chức C₄H₈O₂ Qua Chất Rắn Khan Xà Phòng Hóa',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & ĐHSP',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Chuyên ĐHSP',
       stars: 3,
       vizId: 'chem_205_ester',
       vizTitle: 'Bản Đồ Cắt Liên Kết Este / Triglixerit & Cân Bằng Khối Lượng Xà Phòng Hóa',
@@ -844,43 +1395,78 @@
         'Dùng Định luật Bảo toàn Khối lượng <code>m(E) + m(NaOH<sub>ban đầu</sub>) = m(rắn khan) + m(ancol)</code> để tìm thẳng khối lượng ancol rồi chia cho <code>0.15 mol</code>!'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Phản ứng xà phòng hóa este đơn chức mạch hở của ancol luôn xảy ra một chiều theo tỉ lệ <code>1 : 1</code>: <code>RCOOR' + NaOH ⟶ RCOONa + R'OH</code> (không sinh ra nước tự do!). Khi cô cạn, toàn bộ <code>RCOONa</code> và <code>NaOH</code> dư nằm gọn trong "chất rắn khan", còn ancol bay sang phần hơi ngưng tụ.</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Phản ứng thủy phân este đơn chức mạch hở của ancol trong dung dịch kiềm đun nóng (phản ứng xà phòng hóa: <code>RCOOR' + NaOH ⟶ RCOONa + R'OH</code>) là phản ứng <b>một chiều hoàn toàn theo tỉ lệ <code>1 : 1</code> và không sinh ra nước tự do</b>. Khi đề bài cho lượng <code>NaOH</code> ban đầu lấy dư (<code>0.20 mol &gt; 0.15 mol</code> este) rồi cô cạn dung dịch thu được <code>14.3 g</code> <b>"chất rắn khan"</b>, rất nhiều học sinh sập bẫy vì tưởng toàn bộ <code>14.3 g</code> đó chỉ là muối <code>RCOONa</code>! Thực chất, khi chưng cất và cô cạn, ancol <code>R'OH</code> và nước dung môi bay hơi hết, để lại trong chén sứ đồng thời cả <b>muối <code>RCOONa</code> lẫn phần <code>NaOH</code> còn dư</b>!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> <code>n(ancol) = n(E) = 13.2 ÷ 88 = 0.15 mol</code>.</li>
-          <li><b>Bước mở khóa 2:</b> Bảo toàn khối lượng tổng thể: <code>m(ancol) = 13.2 + 0.20 × 40 − 14.3 = 6.9 g ⟹ M(ancol) = 6.9 ÷ 0.15 = 46 g/mol</code> (<code>C₂H₅OH</code>)!</li>
+          <li><b>Mở khóa 1 (Tính số mol este C₄H₈O₂ và xác định chất giới hạn):</b> Phân tử khối <code>M(C₄H₈O₂) = 88 g/mol</code> ⇒ <code>n(E) = 13.2 ÷ 88 = 0.15 mol &lt; n(NaOH) = 0.20 mol</code> ⇒ Este <code>E</code> phản ứng hết, sinh ra đúng <code>n(ancol) = 0.15 mol</code>.</li>
+          <li><b>Mở khóa 2 (Gộp cả muối và kiềm dư bằng Định luật Bảo toàn Khối lượng 1 dòng):</b> Tổng khối lượng chất tan đưa vào (<code>este E + toàn bộ NaOH ban đầu</code>) bằng tổng khối lượng thu ra (<code>chất rắn khan + ancol bay hơi</code>), giúp tính thẳng <code>m(ancol) = 13.2 + 8.0 − 14.3 = 6.9 g</code> mà không cần tách riêng kiềm dư!</li>
+          <li><b>Mở khóa 3 (Chốt phân tử khối ancol &amp; Giải mã công thức cấu tạo este E):</b> Chia <code>6.9 g</code> cho <code>0.15 mol</code> ra <code>M(ancol) = 46 g/mol</code> (ancol etylic <code>C₂H₅OH</code>), suy ngược ra este <code>E</code> là etyl axetat <code>CH₃COOC₂H₅</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Bảo toàn khối lượng 1 dòng ★',
-          title: 'Gộp chung muối và NaOH dư trong 14.3 g chất rắn khan để tìm thẳng ancol',
+          tab: 'Cách 1: Bảo toàn khối lượng toàn phương trình ★',
+          title: 'Gộp chung muối RCOONa và NaOH dư trong 14.3 g chất rắn khan để tìm thẳng khối lượng ancol',
           bodyHtml: `
-            <p><b>Bước 1 (Tính số mol este E và khối lượng NaOH ban đầu):</b> Với <code>M(C₄H₈O₂) = 88 g/mol</code>:</p>
-            <div class="math-block">n(E) = ${H.frac('13.2', '88')} = 0.15 mol &nbsp;&nbsp;;&nbsp;&nbsp; m(NaOH<sub>đầu</sub>) = 0.20 × 40 = 8.0 g</div>
-            <p>Vì <code>E</code> là este đơn chức mạch hở và <code>0.15 &lt; 0.20</code> nên este hết, <code>n(ancol) = n(E) = 0.15 mol</code>.</p>
-            <p><b>Bước 2 (Bảo toàn khối lượng tìm khối lượng và phân tử khối ancol):</b></p>
-            <div class="math-block">m(E) + m(NaOH<sub>đầu</sub>) = m<sub>rắn khan</sub> + m(ancol) ⟹ m(ancol) = 13.2 + 8.0 − 14.3 = 6.9 g</div>
-            <div class="math-block">M(ancol) = ${H.frac('6.9', '0.15')} = 46 g/mol &nbsp;(ancol etylic C₂H₅OH)</div>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Tính khối lượng mol &amp; Kiểm định chất giới hạn):</b></p>
+            <ul>
+              <li>Este no, đơn chức, mạch hở <code>E</code> có công thức phân tử <code>C₄H₈O₂</code> (dạng <code>RCOOR'</code> với <code>R'</code> là gốc hiđrocacbon no của ancol đơn chức <code>R'OH</code>): khối lượng mol <code>M(E) = 4 × 12 + 8 × 1 + 2 × 16 = 88 g/mol</code> ⇒ Số mol este là <code>n(E) = 13.2 ÷ 88 = 0.15 mol</code>.</li>
+              <li>Lượng natri hiđroxit ban đầu đưa vào: <code>n(NaOH)<sub>đầu</sub> = 0.20 mol</code>; với <code>M(NaOH) = 23 + 16 + 1 = 40 g/mol</code>, khối lượng kiềm ban đầu là <code>m(NaOH)<sub>đầu</sub> = 0.20 × 40 = 8.0 g</code>.</li>
+              <li>Kiểm tra chất giới hạn theo tỉ lệ phản ứng xà phòng hóa <code>1 : 1</code>: vì <code>n(E) = 0.15 mol &lt; n(NaOH)<sub>đầu</sub> = 0.20 mol</code> nên este <code>E</code> hết hoàn toàn, <code>NaOH</code> còn dư <code>0.20 − 0.15 = 0.05 mol</code> nằm lại trong <code>m<sub>rắn khan</sub> = 14.3 g</code> cùng với muối <code>RCOONa</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Este <code>E (0.15 mol)</code> phản ứng hết tạo ra đúng <code>n(ancol) = n(E) = 0.15 mol</code> ancol đơn chức bay hơi; phần chất rắn khan nặng <code>14.3 g</code> chứa toàn bộ <code>RCOONa</code> và <code>NaOH</code> dư.</p>
+
+            <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Khối lượng &amp; Lập hệ thức chữ tường minh):</b></p>
+            <p>Xét sơ đồ tổng quát của toàn bộ quá trình đun nóng xà phòng hóa và cô cạn tách nước dung môi (chú ý phản ứng giữa este của ancol và <code>NaOH</code> không sinh ra nước mới):</p>
+            <div class="math-block">RCOOR' (0.15 mol) + NaOH<sub>(đầu, 0.20 mol)</sub> <span class="chem-arrow"><span class="cond">t°, cô cạn</span><span class="arr">⟶</span></span> [RCOONa + NaOH<sub>dư</sub>]<sub>(chất rắn khan: 14.3 g)</sub> + R'OH↑ (0.15 mol)</div>
+            <p>(Viết tường minh theo Định luật Bảo toàn Khối lượng giữa các chất trước và sau quá trình cô cạn):</p>
+            <div class="math-block">m(E) + m(NaOH)<sub>đầu</sub> = m<sub>rắn khan</sub> + m(ancol) &nbsp;⟹&nbsp; m(ancol) = m(E) + m(NaOH)<sub>đầu</sub> − m<sub>rắn khan</sub></div>
+            <ul>
+              <li><code>m(E) + m(NaOH)<sub>đầu</sub></code> (<code>g</code>): tổng khối lượng chất nguyên chất nạp vào phản ứng.</li>
+              <li><code>m<sub>rắn khan</sub> = m(RCOONa) + m(NaOH)<sub>dư</sub></code> (<code>g</code>): tổng khối lượng pha rắn không bay hơi thu được sau cô cạn.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Khối lượng ancol thu được là <code>m(ancol) = m(E) + m(NaOH)<sub>đầu</sub> − m<sub>rắn khan</sub></code> và phân tử khối là <code>M(ancol) = m(ancol) ÷ n(E)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số tìm M(ancol)):</b></p>
+            <p>Thay các giá trị khối lượng đã biết vào phương trình bảo toàn khối lượng để tính <code>m(ancol)</code>:</p>
+            <div class="math-block">m(ancol) = 13.2 + 8.0 − 14.3 = 21.2 − 14.3 = 6.9 g</div>
+            <p>Chia khối lượng ancol cho số mol ancol <code>n(ancol) = 0.15 mol</code> để tìm phân tử khối của ancol:</p>
+            <div class="math-block">M(ancol) = <span class="m-frac"><span class="num">m(ancol)</span><span class="den">n(ancol)</span></span> = <span class="m-frac"><span class="num">6.9 g</span><span class="den">0.15 mol</span></span> = 46 g/mol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Phân tử khối của ancol đơn chức thu được là <code>46 g/mol</code>.</p>
+
+            <p><b>Bước 4 (Giải mã công thức cấu tạo để thử lại trực tiếp vào đề gốc &amp; Kết luận):</b></p>
+            <p>Từ <code>M(R'OH) = M(R') + 17 = 46 g/mol ⟹ M(R') = 29 g/mol</code>, suy ra <code>R'</code> là gốc etyl <code>−C₂H₅</code> và ancol là <b>ancol etylic (<code>C₂H₅OH</code>)</b>. Vì este <code>E</code> có công thức <code>C₄H₈O₂</code> nên công thức cấu tạo của <code>E</code> là etyl axetat <code>CH₃COOC₂H₅</code>. Kiểm tra ngược lại thành phần chất rắn khan:</p>
+            <ul>
+              <li>Khối lượng muối natri axetat: <code>0.15 mol CH₃COONa × 82 g/mol = 12.3 g</code>.</li>
+              <li>Khối lượng kiềm còn dư: <code>(0.20 − 0.15) mol NaOH × 40 g/mol = 0.05 × 40 = 2.0 g</code>.</li>
+              <li>Tổng khối lượng chất rắn khan: <code>12.3 + 2.0 = 14.3 g</code> (khớp <code>100%</code> với số liệu đề bài!).</li>
+            </ul>
+            <p>Vậy phân tử khối của ancol đơn chức thu được từ phản ứng thủy phân este <code>E</code> là <code>46 g/mol</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Tách muối RCOONa tìm gốc R',
-          title: 'Trừ lượng NaOH dư để giải mã công thức cấu tạo CH₃COOC₂H₅',
+          tab: 'Cách 2: Bóc tách NaOH dư & Giải mã muối RCOONa',
+          title: 'Trừ phần kiềm dư để tìm phân tử khối muối cacboxylat rồi bảo toàn số nguyên tử Cacbon',
           bodyHtml: `
-            <p><b>Bước 1 (Tách khối lượng muối RCOONa khỏi 14.3 g rắn khan):</b> Lượng <code>NaOH</code> phản ứng là <code>0.15 mol</code> ⇒ <code>n(NaOH<sub>dư</sub>) = 0.20 − 0.15 = 0.05 mol</code> (<code>2.0 g</code>). Khối lượng muối nguyên chất là <code>m(RCOONa) = 14.3 − 2.0 = 12.3 g</code>.</p>
-            <p><b>Bước 2 (Xác định gốc axit R và suy ra gốc ancol R'):</b> <code>M(RCOONa) = 12.3 ÷ 0.15 = 82 g/mol ⟹ M(R) = 82 − 67 = 15</code> (<code>−CH₃</code>). Vì <code>E</code> có tổng <code>4</code> nguyên tử C (<code>CH₃−COO−R'</code>) nên <code>R'</code> là <code>−C₂H₅</code> ⇒ Ancol là <code>C₂H₅OH</code> có <code>M = 46 g/mol</code>.</p>
+            <p><b>Bước 1 (Tách riêng khối lượng muối RCOONa nguyên chất ra khỏi 14.3 g chất rắn khan):</b></p>
+            <p>Vì <code>0.15 mol</code> este đơn chức của ancol chỉ phản ứng vừa đủ với <code>0.15 mol NaOH</code> để sinh ra <code>0.15 mol</code> muối <code>RCOONa</code>, lượng <code>NaOH</code> còn dư chưa phản ứng là <code>n(NaOH)<sub>dư</sub> = 0.20 − 0.15 = 0.05 mol</code>, tương ứng khối lượng <code>m(NaOH)<sub>dư</sub> = 0.05 × 40 = 2.0 g</code>. Trừ phần kiềm dư này khỏi chất rắn khan ta thu được khối lượng muối tinh khiết: <code>m(RCOONa) = 14.3 − 2.0 = 12.3 g</code>.</p>
+
+            <p><b>Bước 2 (Tìm gốc axit R từ phân tử khối muối và suy ra gốc ancol R' từ C₄H₈O₂):</b></p>
+            <p>Biết nhóm chức <code>−COONa</code> có khối lượng mol bằng <code>12 + 32 + 23 = 67 g/mol</code>, ta tính phân tử khối muối và giải mã gốc <code>R</code>:</p>
+            <div class="math-block">M(RCOONa) = <span class="m-frac"><span class="num">12.3</span><span class="den">0.15</span></span> = 82 g/mol &nbsp;⟹&nbsp; M(R) = 82 − 67 = 15 &nbsp;(gốc −CH₃) &nbsp;⟹&nbsp; E là CH₃COOC₂H₅ &nbsp;⟹&nbsp; M(C₂H₅OH) = 46 g/mol</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cách 1 (Bảo toàn Khối lượng gộp) nhanh hơn và ít phép tính hơn khi đề chỉ hỏi về ancol (ngay cả khi <code>E</code> là hỗn hợp nhiều este đồng phân cùng tạo một ancol!). Trong khi đó, Cách 2 (bóc tách kiềm dư tìm <code>M(RCOONa) = 82</code>) là con đường bắt buộc khi đề bài yêu cầu gọi tên chính xác công thức cấu tạo của muối hoặc khi thủy phân hỗn hợp hai este tạo cùng một muối!</p>
           `
         }
       ],
       finalAnswerHtml: 'Ancol thu được là ancol etylic (<code>C₂H₅OH</code>) có phân tử khối bằng <code>46 g/mol</code> (este <code>E</code> là etyl axetat <code>CH₃COOC₂H₅</code>).',
-      answerCalcHtml: '<code>n(E) = 0.15 mol; m(ancol) = 13.2 + 8.0 − 14.3 = 6.9 g ⟹ M = 6.9 ÷ 0.15 = 46 g/mol</code>.',
-      answerVerifyHtml: 'Kiểm tra chất rắn khan: <code>0.15 mol CH₃COONa (12.3 g) + 0.05 mol NaOH dư (2.0 g) = 14.3 g</code> (khớp 100%).',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>Sai lầm chết người nhất là quên lượng <code>NaOH</code> còn dư trong chất rắn khan, đem chia thẳng <code>14.3 ÷ 0.15 = 95.33</code> rồi kết luận đề sai! Hãy luôn phân biệt hai cụm từ trong đề thi: <b>"m gam muối"</b> (chỉ tính <code>RCOONa</code>) khác hoàn toàn với <b>"m gam chất rắn khan"</b> (gồm <code>RCOONa + NaOH dư</code>)!</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Mẹo so sánh khối lượng nhanh trong 2 giây: khi biến <code>RCOOR'</code> thành <code>RCOONa</code>, gốc <code>R'</code> bị thay bằng <code>Na (23)</code>. Vì khối lượng muối thực (<code>12.3 g</code>) <b>nhỏ hơn</b> khối lượng este (<code>13.2 g</code>), suy ra ngay gốc <code>R'</code> phải nặng hơn <code>23</code> (tức <code>M(R') &gt; 23 ⟹ C₂H₅</code> hoặc <code>C₃H₇</code>)!</p>`,
-
+      answerCalcHtml: '<code>n(E) = 13.2 ÷ 88 = 0.15 mol (&lt; 0.20 mol NaOH); BTKL: m(ancol) = 13.2 + 0.20 × 40 − 14.3 = 6.9 g ⟹ M(ancol) = 6.9 ÷ 0.15 = 46 g/mol (C₂H₅OH)</code>.',
+      answerVerifyHtml: 'Kiểm chứng cấu tạo etyl axetat <code>CH₃COOC₂H₅</code> (<code>0.15 mol = 13.2 g</code>): sau phản ứng với <code>0.20 mol NaOH</code> thu được <code>0.15 mol CH₃COONa (12.3 g) + 0.05 mol NaOH dư (2.0 g) = 14.3 g</code> chất rắn khan và <code>0.15 mol C₂H₅OH (6.9 g, M = 46 g/mol)</code>.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Xà Phòng Hóa Este thường gặp</div><ul><li><b>Bẫy 1 (Quên mất phần NaOH dư nằm trong "chất rắn khan" — bẫy kinh điển nhất!):</b> Đem chia thẳng <code>14.3 ÷ 0.15 = 95.33</code> (lẻ nên hoang mang!), hoặc trong phương trình Bảo toàn Khối lượng chỉ cộng lượng <code>NaOH</code> phản ứng (<code>0.15 × 40 = 6.0 g</code>) mà vế phải lại trừ cả <code>14.3 g</code> rắn khan (dẫn tới <code>m(ancol) = 13.2 + 6.0 − 14.3 = 4.9 g</code> và đáp số sai <code>32.67</code>!).</li><li><b>Bẫy 2 (Chia nhầm khối lượng ancol cho số mol chất dư NaOH):</b> Tính đúng <code>m(ancol) = 6.9 g</code> nhưng lại chia cho <code>0.20 mol</code> thay vì <code>0.15 mol</code>, dẫn tới đáp số sai <code>34.5 g/mol</code>.</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Mẹo so sánh khối lượng nhanh trong 2 giây: khi biến <code>RCOOR\'</code> thành <code>RCOONa</code>, gốc <code>R\'</code> bị thay bằng <code>Na (23)</code>. Vì khối lượng muối thực (<code>12.3 g</code>) <b>nhỏ hơn</b> khối lượng este (<code>13.2 g</code>), suy ra ngay gốc <code>R\'</code> phải nặng hơn <code>23</code> (tức <code>M(R\') &gt; 23 ⟹ C₂H₅</code> hoặc <code>C₃H₇</code>)!</p>',
       exam2: {
         title: 'Bảo Toàn Khối Lượng Xà Phòng Hóa Chất Béo Triglixerit Tạo Glixerol',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa Hà Nội – Ams & PTNK',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa Hà Nội – Amsterdam & Chuyên PTNK',
         twistSummary: 'Mỗi phân tử chất béo là một trieste của glixerol nên phản ứng với kiềm theo hệ số tỉ lượng 1 Triglixerit : 3 NaOH : 1 Glixerol!',
         answerUnit: 'g',
         answerTolerance: { value: 45.9, relTol: 0.005, absTol: 0.05 },
@@ -896,34 +1482,67 @@
           'Áp dụng Định luật Bảo toàn Khối lượng: <code>m<sub>muối</sub> = m<sub>chất béo</sub> + m(NaOH) − m<sub>glixerol</sub></code>.'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Dù chất béo <code>X</code> được tạo từ 1 loại axit béo hay trộn lẫn 3 gốc axit béo khác nhau (<code>R₁, R₂, R₃</code>), khung xương của nó luôn là trieste của glixerol nên tỉ lệ mol phản ứng bất biến là <code>1 : 3 : 3 : 1</code>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Chất béo trung tính tinh khiết (dầu thực vật hay mỡ động vật nguyên chất, không lẫn axit béo tự do) về mặt cấu trúc hóa học luôn là một <b>triglixerit</b> — tức là một <b>trieste</b> được tạo bởi ancol 3 chức glixerol <code>C₃H₅(OH)₃</code> với 3 gốc axit béo (có thể giống nhau dạng <code>(RCOO)₃C₃H₅</code> hoặc khác nhau dạng <code>(R₁COO)(R₂COO)(R₃COO)C₃H₅</code>). Học sinh yếu thường bối rối vì không biết tên axit béo là stearic, panmitic hay oleic nên không tính được phân tử khối chất béo! Thế nhưng nhờ cấu trúc khung 3 chức este bất biến, <b>mọi triglixerit trên đời đều phản ứng vừa đủ với <code>NaOH</code> theo tỉ lệ vàng <code>1 Triglixerit : 3 NaOH : 3 Muối : 1 Glixerol</code></b>!</p>
           <ol>
-            <li><b>Từ glixerol suy ra NaOH vừa đủ:</b> <code>n(glixerol) = 4.60 ÷ 92 = 0.050 mol ⟹ n(NaOH) = 3 × 0.050 = 0.150 mol</code> (<code>6.00 g</code>).</li>
-            <li><b>Bảo toàn khối lượng:</b> <code>m = 44.5 + 6.00 − 4.60 = 45.9 g</code>.</li>
+            <li><b>Mở khóa 1 (Đổi khối lượng glixerol sang số mol chuẩn xác):</b> Tính phân tử khối của glixerol <code>C₃H₅(OH)₃</code> (tức <code>C₃H₈O₃</code>) là <code>M = 3 × 12 + 8 × 1 + 3 × 16 = 92 g/mol</code> ⇒ <code>n(glixerol) = 4.60 ÷ 92 = 0.050 mol</code>.</li>
+            <li><b>Mở khóa 2 (Nhân hệ số tỉ lượng 3 chức este để tìm lượng NaOH phản ứng vừa đủ):</b> Từ tỉ lệ <code>n(NaOH) = 3 × n(glixerol)</code> suy ra <code>n(NaOH) = 3 × 0.050 = 0.150 mol</code>, nặng <code>0.150 × 40 = 6.00 g</code>.</li>
+            <li><b>Mở khóa 3 (Khóa khối lượng muối xà phòng bằng Bảo toàn Khối lượng &amp; Tăng giảm khối lượng):</b> Áp dụng <code>m<sub>muối</sub> = 44.50 + 6.00 − 4.60 = 45.90 g</code>, đồng thời kiểm tra chéo bằng độ chênh gốc <code>3Na (69) − C₃H₅ (41) = +28 g/mol</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính số mol glixerol và số mol NaOH phản ứng vừa đủ):</b> Phân tử khối <code>M(C₃H₅(OH)₃) = 92 g/mol</code>:</p>
-          <div class="math-block">n(glixerol) = ${H.frac('4.60', '92')} = 0.050 mol</div>
-          <p>Theo sơ đồ xà phòng hóa triglixerit <code>(RCOO)₃C₃H₅ + 3NaOH ${H.rxn('t°')} 3RCOONa + C₃H₅(OH)₃</code>:</p>
-          <div class="math-block">n(NaOH) = 3 × n(glixerol) = 3 × 0.050 = 0.150 mol ⟹ m(NaOH) = 0.150 × 40 = 6.00 g</div>
-          <p><b>Bước 2 (Bảo toàn khối lượng tìm khối lượng muối xà phòng khan):</b></p>
-          <div class="math-block">m<sub>muối</sub> = m<sub>chất béo</sub> + m(NaOH) − m(glixerol) = 44.5 + 6.00 − 4.60 = 45.9 g</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Tính khối lượng mol Glixerol &amp; Quy đổi số mol):</b></p>
+          <ul>
+            <li>Khối lượng chất béo trung tính tinh khiết <code>X</code> đem xà phòng hóa hoàn toàn: <code>m<sub>chất béo</sub> = 44.5 g</code> (vì <code>X</code> là triglixerit trung tính không lẫn axit béo tự do nên không có phản ứng phụ tạo nước).</li>
+            <li>Khối lượng glixerol <code>C₃H₅(OH)₃</code> thu được: <code>m(glixerol) = 4.60 g</code>. Cộng phân tử khối của <code>C₃H₅(OH)₃</code> (gồm <code>3C, 8H, 3O</code>): <code>M(glixerol) = 3 × 12 + 8 × 1 + 3 × 16 = 36 + 8 + 48 = 92 g/mol</code>.</li>
+            <li>Số mol glixerol sinh ra: <code>n(glixerol) = 4.60 ÷ 92 = 0.050 mol</code>. Khối lượng mol kiềm: <code>M(NaOH) = 40 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Phản ứng xà phòng hóa hoàn toàn <code>44.5 g</code> triglixerit <code>X</code> sinh ra <code>0.050 mol</code> glixerol.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình xà phòng hóa Triglixerit &amp; Biểu thức Bảo toàn Khối lượng):</b></p>
+          <p>Ký hiệu công thức tổng quát của triglixerit <code>X</code> là <code>(R̄COO)₃C₃H₅</code> (với <code>R̄</code> là gốc hiđrocacbon trung bình của 3 gốc axit béo). Khi đun nóng với lượng vừa đủ dung dịch <code>NaOH</code>, cả 3 liên kết este đều bị cắt một chiều hoàn toàn:</p>
+          <div class="math-block">(R̄COO)₃C₃H₅ + 3NaOH <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> 3R̄COONa + C₃H₅(OH)₃</div>
+          <p>Theo hệ số tỉ lượng của phương trình và Định luật Bảo toàn Khối lượng, ta thiết lập hai hệ thức chữ tường minh:</p>
+          <div class="math-block">n(NaOH) = 3 × n(glixerol) &nbsp;&nbsp;;&nbsp;&nbsp; m<sub>muối</sub> = m<sub>chất béo</sub> + m(NaOH) − m(glixerol)</div>
+          <ul>
+            <li>Hệ số <code>3</code> trước <code>n(glixerol)</code>: mỗi phân tử glixerol có 3 nhóm <code>−OH</code> tương ứng với 3 nhóm chức este đã tiêu thụ <code>3</code> phân tử <code>NaOH</code>.</li>
+            <li><code>m<sub>muối</sub></code> (<code>g</code>): tổng khối lượng muối natri của các axit béo (thành phần chính của xà phòng khan).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Lượng kiềm vừa đủ là <code>n(NaOH) = 3n(glixerol)</code> và khối lượng xà phòng khan là <code>m = m<sub>chất béo</sub> + 40n(NaOH) − m(glixerol)</code>.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Tìm khối lượng muối m):</b></p>
+          <p>Tính số mol và khối lượng của <code>NaOH</code> đã tham gia phản ứng vừa đủ:</p>
+          <div class="math-block">n(NaOH) = 3 × 0.050 = 0.150 mol &nbsp;⟹&nbsp; m(NaOH) = 0.150 mol × 40 g/mol = 6.00 g</div>
+          <p>Thay <code>m<sub>chất béo</sub> = 44.5 g</code>, <code>m(NaOH) = 6.00 g</code> và <code>m(glixerol) = 4.60 g</code> vào phương trình Bảo toàn Khối lượng:</p>
+          <div class="math-block">m = m<sub>muối</sub> = 44.5 + 6.00 − 4.60 = 50.50 − 4.60 = 45.90 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Khối lượng muối xà phòng khan thu được là <code>m = 45.9 g</code>.</p>
+
+          <p><b>Bước 4 (Truy xuất công thức phân tử thực của chất béo X để thử lại &amp; Kết luận):</b></p>
+          <p>Vì <code>n(X) = n(glixerol) = 0.050 mol</code>, ta tính được phân tử khối thực của chất béo <code>X</code> để kiểm tra tính hợp lý hóa học:</p>
+          <ul>
+            <li><code>M(X) = 44.5 ÷ 0.050 = 890 g/mol</code> ⇒ Ta có <code>3 × [M(R̄) + 44] + 41 = 890 ⟹ M(R̄) = 239 g/mol</code>, ứng chính xác với gốc <code>−C₁₇H₃₅</code> (<code>17 × 12 + 35 = 239</code>)! Vậy <code>X</code> là <b>tristearin <code>(C₁₇H₃₅COO)₃C₃H₅</code></b>.</li>
+            <li>Số mol muối natri stearat <code>C₁₇H₃₅COONa</code> (<code>M = 239 + 67 = 306 g/mol</code>) sinh ra là <code>0.150 mol</code> ⇒ Khối lượng muối <code>0.150 × 306 = 45.90 g</code> (trùng khít <code>100%</code>!).</li>
+          </ul>
+          <p>Vậy khối lượng muối xà phòng khan thu được là <code>45.9 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Tăng giảm khối lượng &amp; Nhận diện công thức Tristearin):</b><br>
-          • <i>Theo tăng giảm khối lượng:</i> Cứ <code>1 mol</code> chất béo thay <code>1</code> gốc <code>−C₃H₅</code> (<code>M = 41</code>) bằng <code>3</code> nguyên tử <code>Na</code> (<code>3 × 23 = 69</code>) làm khối lượng muối tăng thêm <code>69 − 41 = 28 g/mol</code>! Vậy <code>m<sub>muối</sub> = 44.5 + 28 × 0.050 = 44.5 + 1.4 = 45.9 g</code>!<br>
-          • <i>Nhận diện chất thật:</i> <code>M(X) = 44.5 ÷ 0.050 = 890 g/mol</code> chính là tristearin <code>(C₁₇H₃₅COO)₃C₃H₅</code> tạo <code>0.150 mol C₁₇H₃₅COONa (M = 306) = 45.9 g</code>.</p>
+          <p><b>Bước 1 (Phân tích bản chất Tăng – Giảm Khối Lượng khi chuyển từ Triglixerit sang 3 phân tử Muối):</b></p>
+          <p>Quan sát phần khung không đổi giữa <code>1 mol</code> chất béo <code>(R̄COO)₃C₃H₅</code> và <code>3 mol</code> muối <code>3R̄COONa</code>: cả 3 gốc cacboxylat <code>R̄COO−</code> được giữ nguyên <code>100%</code>; sự thay đổi duy nhất là <code>1</code> gốc glixeryl hóa trị III <code>−C₃H₅</code> (<code>M = 3 × 12 + 5 × 1 = 41 g/mol</code>) bị tách đi và được thay thế bởi <code>3</code> nguyên tử Natri (<code>3 × 23 = 69 g/mol</code>).</p>
+
+          <p><b>Bước 2 (Áp dụng hằng số tăng khối lượng ΔM = +28 g/mol cho mọi chất béo với NaOH):</b></p>
+          <p>Cứ <code>1 mol</code> triglixerit bất kỳ chuyển hết thành muối natri thì khối lượng pha hữu cơ rắn tăng thêm một hằng số bất biến <code>ΔM = 69 − 41 = +28 g/mol</code> (chính bằng <code>3 × 40 − 92 = 28 g/mol</code>). Với <code>n(X) = n(glixerol) = 0.050 mol</code>:</p>
+          <div class="math-block">m<sub>muối</sub> = m<sub>chất béo</sub> + 28 × n(glixerol) = 44.5 + 28 × <span class="m-frac"><span class="num">4.60</span><span class="den">92</span></span> = 44.5 + 28 × 0.050 = 44.5 + 1.40 = 45.9 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Hằng số Tăng – Giảm Khối Lượng <code>ΔM = +28 g/mol</code> khi dùng <code>NaOH</code> (và <code>ΔM = 3 × 39 − 41 = +76 g/mol</code> khi dùng <code>KOH</code>!) ở Cách 2 là công cụ nhẩm nghiệm nhanh nhất trong các bài thi trắc nghiệm tốc độ: thậm chí ở bài toán ngược cho <code>m<sub>muối</sub> = 45.9 g</code> và <code>m<sub>chất béo</sub> = 44.5 g</code>, chỉ cần lấy <code>(45.9 − 44.5) ÷ 28 = 0.050 mol</code> là tìm ra ngay số mol chất béo trong 2 giây!</p>
         `,
         finalAnswerHtml: 'Khối lượng muối xà phòng khan thu được là <code>45.9 g</code>.',
-        answerCalcHtml: '<code>n(glixerol) = 0.050 mol; n(NaOH) = 0.150 mol ⟹ m = 44.5 + 0.150 × 40 − 4.60 = 45.9 g</code>.',
-        answerVerifyHtml: 'Kiểm tra công thức tăng giảm khối lượng cực nhanh: <code>44.5 + 28 × 0.050 = 45.9 g</code> (khớp tuyệt đối!).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Quên nhân hệ số 3 cho NaOH hoặc nhớ sai phân tử khối glixerol (M = 92)</div><p>Nếu quên hệ số <code>3</code> của trieste (lấy <code>n(NaOH) = 0.050 mol</code> như este đơn chức) sẽ tính sai ra <code>41.9 g</code>; còn nếu đếm thiếu H trong <code>C₃H₅(OH)₃</code> (<code>C₃H₈O₃</code> có <code>M = 92</code>) thì hỏng ngay từ bước đầu tiên!</p>`
+        answerCalcHtml: '<code>n(glixerol) = 4.60 ÷ 92 = 0.050 mol ⟹ n(NaOH) = 3 × 0.050 = 0.150 mol (6.00 g) ⟹ m<sub>muối</sub> = 44.5 + 6.00 − 4.60 = 45.9 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng bằng Tăng – Giảm Khối Lượng: <code>44.5 + (3 × 23 − 41) × 0.050 = 44.5 + 28 × 0.050 = 45.9 g</code>; công thức thực là <code>0.050 mol (C₁₇H₃₅COO)₃C₃H₅ (M = 890)</code> tạo <code>0.150 mol C₁₇H₃₅COONa (M = 306, m = 45.9 g)</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Xà Phòng Hóa Chất Béo</div><ul><li><b>Bẫy 1 (Quên nhân hệ số 3 cho NaOH của trieste):</b> Quen tay giải este đơn chức nên lấy <code>n(NaOH) = n(glixerol) = 0.050 mol (2.00 g)</code>, tính ra đáp số sai <code>44.5 + 2.00 − 4.60 = 41.9 g</code>!</li><li><b>Bẫy 2 (Đếm thiếu nguyên tử H trong công thức glixerol C₃H₅(OH)₃):</b> Quên cộng 3 nguyên tử H trong 3 nhóm <code>−OH</code> nên tính <code>M(glixerol) = 89 g/mol</code> thay vì <code>92 g/mol</code>, hoặc nhầm glixerol với etylen glicol <code>C₂H₄(OH)₂ (M = 62 g/mol)</code>.</li><li><b>Bẫy 3 (Bẫy mẫu chất béo tự nhiên có chỉ số axit trong đề nâng cao):</b> Công thức <code>n(NaOH) = 3n(glixerol)</code> chỉ áp dụng cho <b>triglixerit trung tính tinh khiết</b>; nếu đề cho chất béo có lẫn <i>axit béo tự do</i> (<code>RCOOH + NaOH ⟶ RCOONa + H₂O</code>) thì phải trừ thêm khối lượng nước <code>m(H₂O)</code> do phần axit tự do sinh ra!</li></ul>'
       },
-
       exam3: {
         title: 'Đếm Đầy Đủ Đồng Phân Đơn Chức Mạch Hở Tác Dụng Với NaOH Của C₄H₈O₂',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & UK Organic Structure',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP & UKChO / SJChO Organic Structure',
         twistSummary: 'Phân loại có hệ thống cả hai họ chức năng cùng phản ứng với NaOH là Axit cacboxylic và Este để không bỏ sót đồng phân nhánh.',
         answerUnit: 'đồng phân',
         answerPlaceholder: 'Nhập tổng số đồng phân cấu tạo thỏa mãn...',
@@ -938,43 +1557,75 @@
           'Với họ <b>Este</b> <code>R₁−COO−R₂</code> (lưu ý bắt buộc <code>R₂</code> chứa ít nhất 1 cacbon, còn <code>R₁</code> có thể là nguyên tử <code>H−</code> của este fomat!): hãy tăng dần số cacbon của phần axit từ <code>1C → 2C → 3C</code>.'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Độ bất bão hòa của <code>C₄H₈O₂</code> là <code>k = (2 × 4 + 2 − 8) ÷ 2 = 1</code>. Vì nhóm chức <code>−COOH</code> hoặc <code>−COO−</code> đã chứa sẵn <code>1</code> liên kết đôi <code>C=O</code>, nên toàn bộ mạch hiđrocacbon còn lại là mạch <b>no hoàn toàn</b>! Cách đếm không bao giờ trùng lặp là tách 2 họ rồi trượt vách ngăn nhóm <code>−COO−</code> từ trái sang phải.</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đếm đồng phân cấu tạo là bài toán đo tư duy phân loại chặt chẽ không trùng – không sót của học sinh giỏi Hóa. Với câu hỏi <i>"hợp chất hữu cơ đơn chức, mạch hở <code>C₄H₈O₂</code> phản ứng được với dung dịch <code>NaOH</code> đun nóng"</i>, sai lầm chí mạng nhất là đọc chữ <code>NaOH</code> đun nóng liền chỉ nghĩ tới <b>Este</b> mà bỏ quên mất <b>Axit cacboxylic</b>! Mặt khác, nếu vẽ ngẫu nhiên không theo quy chuẩn độ bất bão hòa <code>k</code> và không dịch chuyển vách ngăn nhóm chức <code>−COO−</code> theo thứ tự đơn điệu số nguyên tử Cacbon từ trái sang phải, học sinh rất dễ đếm sót đồng phân nhánh isopropyl hoặc đếm nhầm cả các hợp chất tạp chức (như hiđroxi-anđehit)!</p>
           <ol>
-            <li><b>Họ Axit cacboxylic (<code>C₃H₇−COOH</code>):</b> Gốc <code>−C₃H₇</code> có <code>2</code> đồng phân ⇒ <b>2 axit</b>.</li>
-            <li><b>Họ Este (<code>R₁−COO−R₂</code>, <code>R₂ ≠ H</code>):</b> Fomat <code>H−COO−C₃H₇</code> (<code>2</code>) + Axetat <code>CH₃−COO−C₂H₅</code> (<code>1</code>) + Propionat <code>C₂H₅−COO−CH₃</code> (<code>1</code>) ⇒ <b>4 este</b> ⇒ Tổng cộng <code>2 + 4 = 6</code> đồng phân!</li>
+            <li><b>Mở khóa 1 (Tính độ bất bão hòa k &amp; Khoanh vùng đúng 2 họ đơn chức mạch hở):</b> Từ <code>C₄H₈O₂</code> tính được <code>k = (2 × 4 + 2 − 8) ÷ 2 = 1</code>. Vì nhóm chức tác dụng được với <code>NaOH</code> (<code>−COOH</code> hoặc <code>−COO−</code>) đã chiếm trọn <code>1</code> liên kết đôi <code>C=O</code>, toàn bộ khung hiđrocacbon còn lại là mạch <b>no, hở</b>!</li>
+            <li><b>Mở khóa 2 (Đếm họ Axit cacboxylic no đơn chức C₃H₇−COOH):</b> Tách riêng nhóm <code>−COOH (1C)</code>, phần gốc ankyl <code>−C₃H₇ (3C)</code> có đúng <code>2</code> cách sắp xếp là mạch thẳng <i>n</i>-propyl và mạch nhánh isopropyl ⇒ Có <b><code>2</code> đồng phân axit</b>.</li>
+            <li><b>Mở khóa 3 (Đếm họ Este no đơn chức R₁−COO−R₂ bằng quy tắc trượt vách ngăn):</b> Với điều kiện bắt buộc của este là <code>R₂ ≠ H</code> (<code>C(R₂) ≥ 1</code>), cho số C của <code>R₁</code> chạy lần lượt <code>0C (fomat: 2) → 1C (axetat: 1) → 2C (propionat: 1)</code> ⇒ Có <b><code>4</code> đồng phân este</b>, cộng lại chốt <code>2 + 4 = 6</code> đồng phân!</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính độ bất bão hòa và phân loại nhóm chức):</b> Với <code>C₄H₈O₂</code>, độ bất bão hòa <code>k = (8 + 2 − 8) ÷ 2 = 1</code>. Hợp chất đơn chức, mạch hở tác dụng với dung dịch <code>NaOH</code> gồm <b>axit cacboxylic no đơn chức</b> và <b>este no đơn chức</b>.</p>
-          <p><b>Bước 2 (Đếm các đồng phân Axit cacboxylic R−COOH):</b> Viết dưới dạng <code>C₃H₇−COOH</code>, gốc <code>−C₃H₇</code> có 2 cấu tạo:</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Tính độ bất bão hòa k &amp; Giải mã ràng buộc nhóm chức):</b></p>
           <ul>
-            <li>(1) <code>CH₃−CH₂−CH₂−COOH</code> (axit butanoic)</li>
-            <li>(2) <code>(CH₃)₂CH−COOH</code> (axit 2-metylpropanoic)</li>
+            <li>Công thức phân tử khảo sát: <code>C₄H₈O₂</code> (có <code>x = 4</code> nguyên tử C, <code>y = 8</code> nguyên tử H, <code>z = 2</code> nguyên tử O).</li>
+            <li>Ba điều kiện lọc cấu trúc nghiêm ngặt của đề bài: (1) <b>Đơn chức</b> (phân tử chỉ chứa một loại nhóm chức duy nhất, loại trừ mọi hợp chất tạp chức như <code>HO−CH₂−CH₂−CH₂−CHO</code> hay <code>HO−CH₂−CO−C₂H₅</code>); (2) <b>Mạch hở</b> (không chứa vòng no <code>k<sub>vòng</sub> = 0</code>); (3) <b>Phản ứng hóa học với dung dịch <code>NaOH</code> đun nóng</b>.</li>
           </ul>
-          <p><b>Bước 3 (Đếm các đồng phân Este R₁−COO−R₂ với R₂ ≠ H):</b> Tăng dần số C bên trái nhóm <code>−COO−</code>:</p>
+          <p>Tính độ bất bão hòa tổng (tổng số liên kết <code>π</code> và vòng) của phân tử <code>C₄H₈O₂</code>:</p>
+          <div class="math-block">k = <span class="m-frac"><span class="num">2x + 2 − y</span><span class="den">2</span></span> = <span class="m-frac"><span class="num">2 × 4 + 2 − 8</span><span class="den">2</span></span> = <span class="m-frac"><span class="num">2</span><span class="den">2</span></span> = 1</div>
+          <p>✅ <b>Chốt Bước 1:</b> Phân tử <code>C₄H₈O₂</code> mạch hở có đúng <code>1</code> liên kết <code>π</code>; để đơn chức và tác dụng được với dung dịch <code>NaOH</code> đun nóng, liên kết <code>π</code> này bắt buộc nằm trong nhóm <code>C=O</code> của <b>Axit cacboxylic no đơn chức</b> hoặc <b>Este no đơn chức</b>.</p>
+
+          <p><b>Bước 2 (Thiết lập lược đồ phân rã không giao nhau cho 2 họ Axit &amp; Este):</b></p>
+          <p>Mọi hợp chất thỏa mãn đều viết được dưới khuôn cấu trúc duy nhất <code>R₁−COO−R₂</code> với tổng số nguyên tử Cacbon ở hai gốc hiđrocacbon no là <code>C(R₁) + C(R₂) = 4 − 1 = 3</code>:</p>
+          <div class="math-block">Họ 1 (Axit, R₂ = H): C₃H₇−COOH + NaOH <span class="chem-arrow"><span class="arr">⟶</span></span> C₃H₇COONa + H₂O</div>
+          <div class="math-block">Họ 2 (Este, C(R₂) ≥ 1): R₁−COO−R₂ + NaOH <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> R₁COONa + R₂OH</div>
           <ul>
-            <li>(3) <code>H−COO−CH₂−CH₂−CH₃</code> (propyl fomat)</li>
-            <li>(4) <code>H−COO−CH(CH₃)₂</code> (isopropyl fomat)</li>
-            <li>(5) <code>CH₃−COO−CH₂−CH₃</code> (etyl axetat)</li>
-            <li>(6) <code>CH₃−CH₂−COO−CH₃</code> (metyl propionat)</li>
+            <li>Với Họ 1 (<code>C(R₂) = 0</code>, tức <code>R₂ = H</code>): <code>R₁</code> là gốc ankyl <code>−C₃H₇</code>.</li>
+            <li>Với Họ 2 (<code>C(R₂) ∈ {3, 2, 1}</code>): tương ứng <code>C(R₁)</code> tăng dần qua 3 trường hợp rời nhau <code>C(R₁) ∈ {0, 1, 2}</code> (chú ý <code>C(R₁) = 0</code> ứng với <code>R₁ = H</code> của este fomat hoàn toàn hợp lệ!).</li>
           </ul>
-          <p>Tổng cộng có <code>2 + 4 = 6</code> đồng phân cấu tạo thỏa mãn.</p>
+          <p>✅ <b>Chốt Bước 2:</b> Tổng số đồng phân cần tìm bằng <code>N<sub>tổng</sub> = N(Axit: 3C + 0C) + N(Este: 0C + 3C) + N(Este: 1C + 2C) + N(Este: 2C + 1C)</code>.</p>
+
+          <p><b>Bước 3 (Liệt kê tường minh từng công thức cấu tạo &amp; Cộng tổng số đồng phân):</b></p>
+          <p><b>1. Họ Axit cacboxylic (<code>C₃H₇−COOH</code>):</b> Gốc <code>−C₃H₇</code> có <code>2</code> đồng phân mạch cacbon:</p>
+          <ul>
+            <li>(1) <code>CH₃−CH₂−CH₂−COOH</code> (axit butanoic / axit butiric — mạch thẳng).</li>
+            <li>(2) <code>(CH₃)₂CH−COOH</code> (axit 2-metylpropanoic / axit isobutiric — mạch nhánh).</li>
+          </ul>
+          <p><b>2. Họ Este (<code>R₁−COO−R₂</code> với <code>R₂ ≠ H</code>):</b> Liệt kê tăng dần số nguyên tử C của <code>R₁</code>:</p>
+          <ul>
+            <li>Khi <code>C(R₁) = 0</code> (<code>H−COO−C₃H₇</code>, gốc <code>−C₃H₇</code> có <code>2</code> cấu tạo): (3) <code>H−COO−CH₂−CH₂−CH₃</code> (propyl fomat) và (4) <code>H−COO−CH(CH₃)₂</code> (isopropyl fomat).</li>
+            <li>Khi <code>C(R₁) = 1</code> (<code>CH₃−COO−C₂H₅</code>, gốc <code>−C₂H₅</code> chỉ có <code>1</code> cấu tạo): (5) <code>CH₃−COO−CH₂−CH₃</code> (etyl axetat).</li>
+            <li>Khi <code>C(R₁) = 2</code> (<code>C₂H₅−COO−CH₃</code>, cả hai gốc đều chỉ có <code>1</code> cấu tạo): (6) <code>CH₃−CH₂−COO−CH₃</code> (metyl propionat).</li>
+          </ul>
+          <div class="math-block">N<sub>tổng</sub> = N<sub>axit</sub> + N<sub>este</sub> = 2 + (2 + 1 + 1) = 2 + 4 = 6 đồng phân cấu tạo</div>
+          <p>✅ <b>Chốt Bước 3:</b> Có tất cả <code>6</code> đồng phân cấu tạo đơn chức, mạch hở thỏa mãn đề bài.</p>
+
+          <p><b>Bước 4 (Kiểm chứng tính đôi một phân biệt, Kiểm tra lập thể &amp; Kết luận):</b></p>
+          <p>Ta kiểm tra lại 6 công thức vừa viết để đảm bảo không trùng lặp và không có bẫy đồng phân phụ:</p>
+          <ul>
+            <li>Khi tác dụng với dung dịch <code>NaOH</code>, 6 chất trên tạo ra 6 tổ hợp sản phẩm khác biệt hoàn toàn (2 chất tạo nước với 2 muối <code>C₄</code> khác nhau; 4 chất tạo 4 cặp <code>[muối + ancol]</code> khác nhau), chứng tỏ 6 cấu tạo độc lập tuyệt đối.</li>
+            <li>Đề hỏi <b>đồng phân cấu tạo</b> (và thực tế cả 6 chất trên cũng không có cacbon bất đối <code>C*</code> hay nối đôi <code>C=C</code> nên không có đồng phân lập thể).</li>
+          </ul>
+          <p>Vậy có tất cả <code>6 đồng phân</code> cấu tạo thỏa mãn điều kiện đề bài.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Quy tắc đếm nhanh số gốc ankyl no 1, 1, 2, 4, 8):</b> Số cấu tạo của các gốc ankyl <code>CH₃−, C₂H₅−, C₃H₇−</code> lần lượt là <code>1, 1, 2</code>.<br>
-          • Ghép thành <code>R₁−COO−R₂</code> (tổng 3 cacbon trong <code>R₁ + R₂</code>, cho phép <code>R₁ = H</code> ứng với 0 cacbon có <code>1</code> cách):<br>
-          <code>(0C, 3C): 1 × 2 = 2</code>; <code>(1C, 2C): 1 × 1 = 1</code>; <code>(2C, 1C): 1 × 1 = 1</code>; <code>(3C, 0C tức axit): 2 × 1 = 2</code>.<br>
-          Tổng số đồng phân = <code>2 + 1 + 1 + 2 = 6</code> (công thức tổng quát cho <code>C<sub>n</sub>H<sub>2n</sub>O₂</code> tác dụng <code>NaOH</code> với <code>2 ≤ n ≤ 4</code> là <code>2<sup>n−1</sup> + 2<sup>n−3</sup></code> hoặc riêng số este là <code>2<sup>n−2</sup> = 4</code>)!</p>
+          <p><b>Bước 1 (Áp dụng Quy tắc tổ hợp đếm số gốc Ankyl chuẩn 1 – 1 – 2 – 4 – 8):</b></p>
+          <p>Gọi <code>g(m)</code> là số đồng phân cấu tạo của gốc ankyl no hóa trị I <code>−C<sub>m</sub>H<sub>2m+1</sub></code> (quy ước <code>m = 0</code> ứng với nguyên tử <code>−H</code> có <code>g(0) = 1</code> cách). Dãy số vàng cần nhớ trong Hóa hữu cơ Olympiad là: <code>g(0) = 1 (H−)</code>, <code>g(1) = 1 (CH₃−)</code>, <code>g(2) = 1 (C₂H₅−)</code>, <code>g(3) = 2 (C₃H₇−)</code>, <code>g(4) = 4 (C₄H₉−)</code>, <code>g(5) = 8 (C₅H₁₁−)</code>.</p>
+
+          <p><b>Bước 2 (Tính tích chập tổ hợp hai bên nhóm −COO− cho phân tử C₄H₈O₂):</b></p>
+          <p>Vì mọi axit cacboxylic (<code>R₂ = H</code>, tức <code>m₂ = 0</code>) và mọi este (<code>m₂ ≥ 1</code>) đơn chức no mạch hở của <code>C₄H₈O₂</code> đều có dạng bất đối xứng <code>R₁−COO−R₂</code> (với <code>R₁</code> gắn vào Cacbon, còn <code>R₂</code> gắn vào Oxi nên cặp <code>(m₁, m₂)</code> và <code>(m₂, m₁)</code> hoàn toàn khác nhau!) thỏa mãn <code>m₁ + m₂ = 3</code>:</p>
+          <div class="math-block">N = ∑<sub>i=0..3</sub> g(i) × g(3 − i) = g(0)g(3) + g(1)g(2) + g(2)g(1) + g(3)g(0) = 1×2 + 1×1 + 1×1 + 2×1 = 6</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Công thức tích chập <code>N = ∑ g(i) × g(n − 1 − i)</code> ở Cách 2 là "cỗ máy tính nhẩm" vô địch cho các câu hỏi đếm đồng phân bậc cao trong đề Chuyên Hóa và SJChO: ví dụ nếu đề nâng lên <code>C₅H₁₀O₂</code> (vẽ tay tới 13 chất cực dễ sót!), Cách 2 nhẩm trong 5 giây: <code>1×4 + 1×2 + 1×1 + 2×1 + 4×1 = 4 + 2 + 1 + 2 + 4 = 13</code> đồng phân (gồm <code>4</code> axit + <code>9</code> este) chính xác tuyệt đối <code>100%</code>!</p>
         `,
         finalAnswerHtml: 'Có tất cả <code>6</code> đồng phân cấu tạo đơn chức, mạch hở của <code>C₄H₈O₂</code> tác dụng được với <code>NaOH</code> (2 axit + 4 este).',
-        answerCalcHtml: '<code>2</code> đồng phân axit (<code>C₃H₇COOH</code>) + <code>4</code> đồng phân este (<code>2</code> fomat + <code>1</code> axetat + <code>1</code> propionat) = <code>6</code>.',
-        answerVerifyHtml: 'Kiểm tra loại trừ tạp chức: các chất như <code>HO−CH₂−CH₂−CH₂−CHO</code> (tạp chức ancol – anđehit) không phải hợp chất đơn chức và cũng không tạo muối với <code>NaOH</code> loãng.',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Quên 2 đồng phân axit cacboxylic (trả lời nhầm 4) hoặc đếm sót đồng phân nhánh isopropyl fomat</div><p>Khi đề bài nói <b>"hợp chất hữu cơ đơn chức tác dụng với NaOH"</b> (chứ không nói "este"), bạn bắt buộc phải tính cả <b>axit cacboxylic</b>! Ngược lại nếu đề nói <i>"tác dụng với NaOH nhưng không tác dụng với kim loại Na"</i> thì mới loại axit chỉ giữ lại 4 este.</p>`
+        answerCalcHtml: '<code>k(C₄H₈O₂) = (2 × 4 + 2 − 8) ÷ 2 = 1 ⟹ Họ Axit C₃H₇COOH: 2 đồng phân + Họ Este R₁COOR₂ (R₂ ≠ H): 2 (fomat) + 1 (axetat) + 1 (propionat) = 4 đồng phân ⟹ Tổng = 6 đồng phân</code>.',
+        answerVerifyHtml: 'Kiểm tra công thức lũy thừa cho <code>C<sub>n</sub>H<sub>2n</sub>O₂</code> (với <code>n = 4</code>): số axit no đơn chức là <code>2<sup>n−3</sup> = 2¹ = 2</code>, số este no đơn chức là <code>2<sup>n−2</sup> = 2² = 4</code>; tổng số chất đơn chức mạch hở tác dụng <code>NaOH</code> là <code>2 + 4 = 6</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Đếm Đồng Phân C₄H₈O₂</div><ul><li><b>Bẫy 1 (Bỏ sót 2 đồng phân Axit cacboxylic — lỗi sai của hơn 60% thí sinh!):</b> Đọc thấy "phản ứng với dung dịch <code>NaOH</code> đun nóng" liền mặc định chất đó phải là Este nên trả lời đáp số sai <code>4</code>! Hãy đọc từng chữ: đề ghi <b>"hợp chất hữu cơ đơn chức"</b> chứ không ghi "este", mà axit cacboxylic trung hòa <code>NaOH</code> ngay cả ở nhiệt độ thường lẫn khi đun nóng!</li><li><b>Bẫy 2 (Viết thêm este có R₂ = H dẫn tới trùng với axit, hoặc quên este fomat R₁ = H):</b> Nếu quên trường hợp <code>R₁ = H</code> sẽ mất 2 este fomat (còn <code>4</code> chất); ngược lại nếu cho cả <code>R₂ = H</code> ở mục este rồi lại cộng riêng axit sẽ bị đếm trùng thành đáp số sai <code>8</code>!</li><li><b>Bẫy 3 (Quên tách nhánh gốc −C₃H₇):</b> Chỉ viết mạch thẳng cho cả <code>C₃H₇COOH</code> và <code>HCOOC₃H₇</code>, bỏ sót axit isobutiric và isopropyl fomat dẫn tới đáp số sai <code>4</code>.</li></ul>'
       },
-
       exam4: {
         title: 'Đặc Sản Chuyên Hóa: Xà Phòng Hóa Este Của Phenol Tỉ Lệ 1 : 2 Với NaOH',
-        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & HSG Tỉnh Lớp 9',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & HSG Hóa 9 Cấp Tỉnh',
         twistSummary: 'Este của phenol tiêu tốn 2 mol NaOH trên 1 mol este để tạo ra HAI muối hữu cơ và 1 mol H₂O (bắt buộc trừ khối lượng nước khi tính chất rắn khan!).',
         answerUnit: 'g',
         answerTolerance: { value: 33.7, relTol: 0.005, absTol: 0.05 },
@@ -990,29 +1641,69 @@
           'Dùng Bảo toàn Khối lượng: <code>m<sub>rắn khan</sub> = m(P) + m(NaOH<sub>ban đầu</sub>) − m(H₂O<sub>sinh ra</sub>)</code> (hoặc xác định chính xác công thức <code>CH₃COOC₆H₅</code> để cộng khối lượng hai muối và <code>NaOH</code> dư)!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Khi este của phenol bị cắt liên kết este bởi phân tử <code>NaOH</code> thứ nhất, mảnh rượu sinh ra lại có nhóm <code>−OH</code> gắn trực tiếp vào vòng benzen (tức là một <i>phenol</i> có tính axit yếu!). Phenol này phản ứng ngay lập tức với phân tử <code>NaOH</code> thứ hai tạo muối phenolat và giải phóng <b>1 phân tử <code>H₂O</code></b>!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Thông thường một hợp chất hữu cơ <b>đơn chức</b> chỉ phản ứng với <code>NaOH</code> theo tỉ lệ mol <code>1 : 1</code>. Thế nhưng tại sao ở bài toán đặc sản Chuyên Hóa này, <code>0.15 mol</code> chất đơn chức <code>P (C₈H₈O₂)</code> lại tiêu tốn đúng <code>0.30 mol NaOH</code> (tỉ lệ <b><code>1 : 2</code></b>) và sinh ra tới <b>hai muối hữu cơ + nước</b> mà không hề có ancol? Đó là "dấu vân tay độc quyền" của <b>Este của Phenol (<code>R−COO−C₆H₄−R'</code>)</b>: phân tử <code>NaOH</code> thứ nhất cắt liên kết este giải phóng muối cacboxylat <code>RCOONa</code> và một phân tử phenol <code>HO−C₆H₄−R'</code>; vì nhóm <code>−OH</code> gắn trực tiếp vào cacbon vòng benzen có tính axit yếu, nó lập tức trung hòa tiếp phân tử <code>NaOH</code> thứ hai để tạo muối phenolat <code>NaO−C₆H₄−R'</code> kèm theo <b><code>1</code> phân tử nước <code>H₂O</code></b>! Khi cô cạn, chính lượng <code>H₂O</code> mới sinh này bay hơi đi — ai quên trừ <code>m(H₂O)</code> sẽ rơi thẳng vào bẫy <code>36.4 g</code>!</p>
           <ol>
-            <li><b>Giải mã cấu tạo duy nhất của P:</b> <code>C₈H₈O₂</code> là este của phenol và không tráng bạc (loại <code>HCOO−C₆H₄−CH₃</code>) ⇒ <code>P</code> duy nhất là phenyl axetat <code>CH₃−COO−C₆H₅</code> (<code>M = 136</code>).</li>
-            <li><b>Bảo toàn khối lượng có trừ nước:</b> <code>m = 0.15 × 136 + 0.40 × 40 − 0.15 × 18 = 20.4 + 16.0 − 2.7 = 33.7 g</code>.</li>
+            <li><b>Mở khóa 1 (Nhận diện este của phenol &amp; Khóa công thức cấu tạo từ giả thiết không tráng bạc):</b> Tỉ lệ <code>n(NaOH<sub>pư</sub>) : n(P) = 0.30 : 0.15 = 2 : 1</code> trên hợp chất đơn chức <code>C₈H₈O₂ (M = 136 g/mol)</code> xác nhận <code>P</code> là este của phenol; không tráng bạc loại bỏ các đồng phân fomat <code>HCOO−C₆H₄−CH₃</code>, chốt <code>P</code> là phenyl axetat <code>CH₃COOC₆H₅</code>.</li>
+            <li><b>Mở khóa 2 (Xác định chính xác số mol H₂O sinh ra trong phản ứng 1 : 2):</b> Theo phương trình <code>CH₃COOC₆H₅ + 2NaOH ⟶ CH₃COONa + C₆H₅ONa + H₂O</code>, cứ <code>1 mol</code> este của phenol phản ứng sinh ra đúng <code>1 mol H₂O</code> ⇒ <code>n(H₂O) = 0.15 mol</code> (<code>2.70 g</code>).</li>
+            <li><b>Mở khóa 3 (Bảo toàn Khối lượng có trừ nước bay hơi &amp; Kiểm chứng bằng tổng 3 chất rắn):</b> Lấy <code>m(P) + m(NaOH<sub>ban đầu</sub>) − m(H₂O<sub>sinh ra</sub>) = 20.40 + 16.00 − 2.70 = 33.70 g</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Biện luận cấu tạo este của phenol P):</b> Tỉ lệ <code>n(NaOH<sub>pư</sub>) : n(P) = 0.30 : 0.15 = 2 : 1</code> đối với hợp chất đơn chức <code>C₈H₈O₂</code> không sinh ancol chứng tỏ <code>P</code> là este của phenol. Vì <code>P</code> không tráng bạc (không có gốc fomat <code>HCOO−</code>) nên <code>P</code> có cấu tạo duy nhất là <b>phenyl axetat</b> <code>CH₃COOC₆H₅</code> (<code>M = 136 g/mol</code>):</p>
-          <div class="math-block">CH₃COOC₆H₅ + 2NaOH ${H.rxn('t°')} CH₃COONa + C₆H₅ONa + H₂O</div>
-          <p><b>Bước 2 (Tính khối lượng chất rắn khan bằng Bảo toàn Khối lượng):</b> Số mol nước sinh ra từ phản ứng là <code>n(H₂O) = n(P) = 0.15 mol</code>. Khi cô cạn, toàn bộ hai muối và <code>NaOH</code> dư nằm trong chất rắn khan còn nước bay hơi:</p>
-          <div class="math-block">m = m(P) + m(NaOH<sub>đầu</sub>) − m(H₂O) = 0.15 × 136 + 0.40 × 40 − 0.15 × 18 = 20.4 + 16.0 − 2.7 = 33.7 g</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Tính độ bất bão hòa &amp; Biện luận bản chất Este của Phenol):</b></p>
+          <ul>
+            <li>Hợp chất hữu cơ đơn chức <code>P</code> có công thức phân tử <code>C₈H₈O₂</code>: khối lượng mol <code>M(P) = 8 × 12 + 8 × 1 + 2 × 16 = 136 g/mol</code>; độ bất bão hòa <code>k = (2 × 8 + 2 − 8) ÷ 2 = 5</code> (gồm <code>4</code> của vòng benzen thơm và <code>1</code> của nhóm <code>−COO−</code>).</li>
+            <li>Số mol các chất: <code>n(P) = 0.15 mol</code>; <code>n(NaOH)<sub>đầu</sub> = 0.40 mol</code>; lượng kiềm phản ứng thực tế là <code>n(NaOH)<sub>pư</sub> = 0.30 mol</code> (còn dư <code>0.10 mol NaOH</code>).</li>
+            <li>Xét tỉ số mol phản ứng <code>n(NaOH)<sub>pư</sub> : n(P) = 0.30 : 0.15 = 2 : 1</code>, sản phẩm tạo hai muối hữu cơ và nước (không có ancol) ⇒ <code>P</code> bắt buộc là <b>este của phenol</b> có dạng <code>R−COO−C₆H₄−R'</code>.</li>
+            <li>Vì <code>P</code> không tham gia phản ứng tráng bạc với <code>AgNO₃/NH₃</code> nên <code>P</code> không chứa gốc fomat <code>H−COO−</code> (loại 3 đồng phân <i>o-, m-, p-</i><code>HCOO−C₆H₄−CH₃</code>), suy ra công thức cấu tạo duy nhất của <code>P</code> là <b>phenyl axetat (<code>CH₃−COO−C₆H₅</code>)</b>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Chất <code>P</code> là phenyl axetat <code>CH₃COOC₆H₅ (M = 136 g/mol, 0.15 mol)</code> phản ứng hết với <code>0.30 mol NaOH</code>, còn dư <code>0.10 mol NaOH</code>.</p>
+
+          <p><b>Bước 2 (Viết phương trình xà phòng hóa 1 : 2 &amp; Thiết lập Bảo toàn Khối lượng có trừ H₂O):</b></p>
+          <p>Quá trình đun nóng phenyl axetat với dung dịch <code>NaOH</code> diễn ra trọn vẹn tạo muối natri axetat, muối natri phenolat và giải phóng <code>1</code> phân tử nước cho mỗi phân tử este:</p>
+          <div class="math-block">CH₃COOC₆H₅ + 2NaOH <span class="chem-arrow"><span class="cond">t°</span><span class="arr">⟶</span></span> CH₃COONa + C₆H₅ONa + H₂O</div>
+          <p>Khi cô cạn hoàn toàn dung dịch sau phản ứng, toàn bộ nước dung môi cùng <b>lượng nước <code>H₂O</code> mới sinh ra từ phản ứng</b> đều bay hơi hết; phần chất rắn khan còn lại chứa toàn bộ <code>CH₃COONa</code>, <code>C₆H₅ONa</code> và <code>NaOH</code> dư. Áp dụng Định luật Bảo toàn Khối lượng với <code>n(H₂O)<sub>sinh ra</sub> = n(P)</code>:</p>
+          <div class="math-block">m(P) + m(NaOH)<sub>đầu</sub> = m<sub>rắn khan</sub> + m(H₂O)<sub>sinh ra</sub> &nbsp;⟹&nbsp; m = m(P) + m(NaOH)<sub>đầu</sub> − 18 × n(P)</div>
+          <ul>
+            <li><code>m(NaOH)<sub>đầu</sub> = 40 × 0.40</code>: tính gộp cả <code>0.30 mol NaOH</code> phản ứng và <code>0.10 mol NaOH</code> dư nằm lại trong rắn khan.</li>
+            <li><code>18 × n(P)</code>: khối lượng nước hóa học sinh ra do nhóm <code>−OH</code> phenol trung hòa với <code>NaOH</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Khối lượng chất rắn khan thỏa mãn hệ thức <code>m = 136n(P) + 40n(NaOH)<sub>đầu</sub> − 18n(P)</code>.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Tìm khối lượng chất rắn khan m):</b></p>
+          <p>Tính riêng khối lượng từng thành phần trong phương trình bảo toàn khối lượng:</p>
+          <ul>
+            <li>Khối lượng phenyl axetat ban đầu: <code>m(P) = 0.15 mol × 136 g/mol = 20.40 g</code>.</li>
+            <li>Tổng khối lượng <code>NaOH</code> ban đầu: <code>m(NaOH)<sub>đầu</sub> = 0.40 mol × 40 g/mol = 16.00 g</code>.</li>
+            <li>Khối lượng nước sinh ra từ phản ứng: <code>m(H₂O)<sub>sinh ra</sub> = 0.15 mol × 18 g/mol = 2.70 g</code>.</li>
+          </ul>
+          <div class="math-block">m = 20.40 + 16.00 − 2.70 = 36.40 − 2.70 = 33.70 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Khối lượng chất rắn khan thu được sau khi cô cạn là <code>m = 33.7 g</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng Bảo toàn Nguyên tố Natri, Cộng kiểm tra từng muối &amp; Kết luận):</b></p>
+          <p>Ta kiểm tra lại từng nguyên tố và từng chất nằm trong <code>33.70 g</code> chất rắn khan:</p>
+          <ul>
+            <li>Bảo toàn Nguyên tố Natri: <code>0.15 mol Na (trong CH₃COONa) + 0.15 mol Na (trong C₆H₅ONa) + 0.10 mol Na (trong NaOH dư) = 0.40 mol = n(NaOH)<sub>đầu</sub></code>.</li>
+            <li>Tổng khối lượng trực tiếp 3 chất rắn: <code>0.15 × 82 (12.30 g) + 0.15 × 116 (17.40 g) + 0.10 × 40 (4.00 g) = 33.70 g</code> (khớp tuyệt đối <code>100%</code>!).</li>
+          </ul>
+          <p>Vậy khối lượng chất rắn khan thu được sau khi cô cạn là <code>33.7 g</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Cộng trực tiếp từng thành phần trong chất rắn khan):</b> Chất rắn khan gồm 3 chất:<br>
-          • <code>0.15 mol CH₃COONa</code> (<code>M = 82</code>): <code>0.15 × 82 = 12.3 g</code>.<br>
-          • <code>0.15 mol C₆H₅ONa</code> (<code>M = 72 + 5 + 16 + 23 = 116</code>): <code>0.15 × 116 = 17.4 g</code>.<br>
-          • <code>0.10 mol NaOH</code> dư (<code>M = 40</code>): <code>0.10 × 40 = 4.0 g</code>.<br>
-          Cộng lại: <code>m = 12.3 + 17.4 + 4.0 = 33.7 g</code> (khớp tuyệt đối!).</p>
+          <p><b>Bước 1 (Xác định công thức phân tử và khối lượng mol của cả 3 hợp phần trong chất rắn khan):</b></p>
+          <p>Thay vì dùng Bảo toàn Khối lượng tổng thể, từ cấu tạo duy nhất đã giải mã được là phenyl axetat <code>CH₃COOC₆H₅ (0.15 mol)</code> tác dụng với <code>0.40 mol NaOH</code>, ta liệt kê thẳng 3 chất rắn không bay hơi nằm lại trong chén cô cạn:<br>
+          • Muối thứ nhất: <code>0.15 mol CH₃COONa</code> có <code>M = 15 + 44 + 23 = 82 g/mol</code>.<br>
+          • Muối thứ hai: <code>0.15 mol C₆H₅ONa</code> có <code>M = (6 × 12 + 5) + 16 + 23 = 77 + 39 = 116 g/mol</code>.<br>
+          • Kiềm còn dư: <code>0.40 − 2 × 0.15 = 0.10 mol NaOH</code> có <code>M = 40 g/mol</code>.</p>
+
+          <p><b>Bước 2 (Cộng tổng khối lượng 3 hợp phần rắn khan):</b></p>
+          <div class="math-block">m = 0.15 × 82 + 0.15 × 116 + 0.10 × 40 = 12.30 + 17.40 + 4.00 = 33.70 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Cách 2 cực kỳ trực quan (không sợ quên trừ nước vì nước không nằm trong danh sách rắn khan!) và cần thiết khi đề hỏi thêm phần trăm khối lượng của muối phenolat trong hỗn hợp rắn (<code>17.4 ÷ 33.7 ≈ 51.63%</code>). Tuy nhiên, Cách 1 có uy lực tổng quát vượt trội: ngay cả khi đề <b>bỏ giả thiết "không tráng bạc"</b> và cho <code>P</code> là hỗn hợp bất kỳ của cả 4 đồng phân este phenol <code>C₈H₈O₂</code> (gồm phenyl axetat và <i>o-, m-, p-</i>crezyl fomat), Cách 1 vẫn cho đáp số <code>33.7 g</code> trong 1 dòng mà không cần biết tỉ lệ từng đồng phân!</p>
         `,
         finalAnswerHtml: 'Khối lượng chất rắn khan thu được sau khi cô cạn là <code>33.7 g</code>.',
-        answerCalcHtml: '<code>m = 0.15 × 136 + 0.40 × 40 − 0.15 × 18 = 20.4 + 16.0 − 2.7 = 33.7 g</code>.',
-        answerVerifyHtml: 'Kiểm tra hai cách độc lập: <code>12.3 (CH₃COONa) + 17.4 (C₆H₅ONa) + 4.0 (NaOH dư) = 33.7 g</code>.',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Quên trừ 0.15 mol H₂O sinh ra từ phản ứng của gốc phenol với NaOH (ra nhầm 36.4 g)</div><p>Đây là chiếc bẫy lừng danh trong mọi đề thi Chuyên Hóa và THPT Quốc gia: thấy không có ancol thoát ra nên nhiều thí sinh cộng luôn <code>m(este) + m(NaOH) = 20.4 + 16.0 = 36.4 g</code> mà quên mất phản ứng este phenol luôn đẻ ra <code>1 mol H₂O</code> bay hơi khi cô cạn!<br><i>Lưu ý phân biệt đồng phân C₈H₈O₂:</i> Benzyl fomat <code>HCOO−CH₂−C₆H₅</code> là <b>este của ancol thơm</b> nên chỉ phản ứng tỉ lệ <code>1 : 1</code> với <code>NaOH</code>, không phải este của phenol!</p>`
+        answerCalcHtml: '<code>P là CH₃COOC₆H₅ (M = 136, este của phenol) ⟹ n(H₂O<sub>sinh ra</sub>) = n(P) = 0.15 mol; BTKL: m = 0.15 × 136 + 0.40 × 40 − 0.15 × 18 = 20.4 + 16.0 − 2.7 = 33.7 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng độc lập bằng tổng khối lượng 3 chất rắn: <code>m(CH₃COONa) + m(C₆H₅ONa) + m(NaOH<sub>dư</sub>) = 0.15 × 82 + 0.15 × 116 + 0.10 × 40 = 12.3 + 17.4 + 4.0 = 33.7 g</code> (trùng khít 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của Đặc Sản Este Của Phenol</div><ul><li><b>Bẫy 1 (Quên trừ 0.15 mol H₂O sinh ra khi cô cạn — bẫy rụng điểm số 1!):</b> Thấy đề ghi "không sinh ra ancol" nên nhiều bạn tưởng không có sản phẩm nào bay hơi, lấy luôn <code>m = m(P) + m(NaOH) = 20.4 + 16.0</code> dẫn tới đáp số sai <code>36.4 g</code>! Khắc cốt ghi tâm: <code>Este của phenol + 2NaOH ⟶ 2 Muối + 1 H₂O</code>!</li><li><b>Bẫy 2 (Quên cộng 0.10 mol NaOH còn dư vào chất rắn khan):</b> Chỉ tính tổng khối lượng hai muối <code>12.3 + 17.4</code> mà bỏ quên <code>4.0 g NaOH</code> dư, dẫn tới đáp số sai <code>29.7 g</code>.</li><li><b>Bẫy 3 (Nhầm este của ancol thơm Benzyl với este của Phenol):</b> Trong các đồng phân của <code>C₈H₈O₂</code>, chất <code>HCOO−CH₂−C₆H₅</code> (benzyl fomat) có nhóm <code>−O−</code> gắn vào nhóm <code>−CH₂−</code> ngoài vòng benzen nên là <b>este của ancol thơm</b> (chỉ phản ứng <code>1 : 1</code> với <code>NaOH</code> tạo <code>HCOONa + C₆H₅CH₂OH</code>, không sinh nước!).</li></ul>'
       }
     },
 
@@ -1028,7 +1719,7 @@
       topic: 'Dạng 6: Ma Trận Nhận Biết Không Thuốc Thử Ngoài & Muối Ngậm Nước',
       shortTitle: 'Ma Trận Nhận Biết Không Thuốc Thử Ngoài & Muối Ngậm Nước',
       title: 'Ma Trận Phản Ứng Chéo 4 × 4 Nhận Biết Không Dùng Thuốc Thử Ngoài',
-      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Trường Phái Mendeleev Nga',
+      exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Trường Phái Mendeleev Nga / IJSO',
       stars: 3,
       vizId: 'chem_206_ident',
       vizTitle: 'Bảng Ma Trận Ống Nghiệm Nhỏ Chéo (Khí ↑ / Kết Tủa ↓) & Lò TGA Muối Ngậm Nước',
@@ -1053,48 +1744,80 @@
         'Xác định đúng công thức hóa học của chất trong ống <code>(I)</code> rồi tính phân tử khối <code>M</code> theo bảng nguyên tử khối đề cho.'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Nhận biết không dùng thuốc thử ngoài thực chất là bài toán <i>đồ thị bậc đỉnh</i> trong Hóa học: mỗi chất có một "chữ ký hiện tượng" (số lượng khí <code>↑</code> và số lượng kết tủa <code>↓</code>) khi giao tiếp với tập hợp các chất còn lại. Nếu các chữ ký đôi một khác nhau, cả 4 lọ được giải mã đồng thời ngay lập tức!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Bài toán nhận biết các dung dịch mất nhãn <b>không dùng thêm bất kỳ thuốc thử nào từ bên ngoài</b> là niềm tự hào của trường phái Hóa phân tích thực nghiệm Nga – Việt Nam. Thay vì trông chờ vào giấy quỳ tím hay phenolphtalein, ta biến chính <code>N</code> lọ hóa chất thành thuốc thử của nhau bằng cách trích mẫu và nhỏ chéo từng cặp để lập một <b>Ma trận hiện tượng đối xứng <code>N × N</code></b> (bỏ đường chéo chính). Mỗi chất sẽ sở hữu một "chữ ký hiện tượng" (số lần sủi bọt khí <code>↑</code>, số lần xuất hiện kết tủa <code>↓</code>). Khi chữ ký của một chất là duy nhất trong tập hợp, danh tính của lọ đó được giải mã ngay lập tức!</p>
         <ol>
-          <li><b>Bước mở khóa 1:</b> Lập chữ ký hàng ngang cho 4 chất: <code>Na₂CO₃</code> có <code>(1↑, 1↓)</code>; <code>HCl</code> có <code>(1↑)</code>; <code>BaCl₂</code> có <code>(1↓)</code>; <code>NaCl</code> có <code>(0)</code>.</li>
-          <li><b>Bước mở khóa 2:</b> Đối chiếu 1–1 suy ra ống <code>(I)</code> là <code>Na₂CO₃</code> ⇒ <code>M(Na₂CO₃) = 2 × 23 + 12 + 48 = 106 g/mol</code>.</li>
+          <li><b>Mở khóa 1 (Quét toàn bộ 6 cặp tổ hợp trong tập 4 dung dịch):</b> Với 4 chất <code>{Na₂CO₃, HCl, BaCl₂, NaCl}</code> có <code>4 × 3 ÷ 2 = 6</code> cặp thử đôi một; theo điều kiện phản ứng trao đổi ion, chỉ có đúng <b><code>2</code> cặp</b> sinh hiện tượng là <code>Na₂CO₃ + HCl</code> (sủi bọt khí <code>CO₂↑</code>) và <code>Na₂CO₃ + BaCl₂</code> (kết tủa trắng <code>BaCO₃↓</code>).</li>
+          <li><b>Mở khóa 2 (Tổng hợp chữ ký hàng ngang &amp; Ánh xạ 1–1 vào 4 ống nghiệm):</b> <code>Na₂CO₃</code> là chất duy nhất sở hữu đồng thời cả hai hiện tượng <code>(1↑, 1↓)</code>, khớp chính xác với mô tả của ống nghiệm <code>(I)</code>!</li>
+          <li><b>Mở khóa 3 (Viết đúng công thức hóa trị Na₂CO₃ &amp; Tính phân tử khối):</b> Gốc cacbonat <code>CO₃²⁻</code> hóa trị <code>II</code> ghép với hai ion <code>Na⁺</code> hóa trị <code>I</code> cho phân tử khối <code>M(Na₂CO₃) = 2 × 23 + 12 + 3 × 16 = 106 g/mol</code>.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Ma trận phản ứng 4 × 4 ★',
-          title: 'Lập bảng chữ ký hiện tượng đôi một của cả 4 dung dịch',
+          tab: 'Cách 1: Ma trận phản ứng chéo 4 × 4 ★',
+          title: 'Kiểm định điều kiện trao đổi ion trên từng cặp và ánh xạ chữ ký hiện tượng 1–1',
           bodyHtml: `
-            <p><b>Bước 1 (Viết các phản ứng trao đổi ion có hiện tượng trong tập 4 chất):</b> Chỉ có đúng 2 cặp chất phản ứng sinh hiện tượng quan sát được bằng mắt thường:</p>
-            <div class="math-block">Na₂CO₃ + 2HCl ${H.rxn('')} 2NaCl + CO₂↑ + H₂O &nbsp;&nbsp;(sủi bọt khí ↑)</div>
-            <div class="math-block">Na₂CO₃ + BaCl₂ ${H.rxn('')} BaCO₃↓ + 2NaCl &nbsp;&nbsp;(kết tủa trắng ↓)</div>
-            <p><b>Bước 2 (Tổng hợp chữ ký từng chất khi thử với 3 chất còn lại):</b></p>
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Xác định không gian phép thử &amp; Bảng nguyên tử khối):</b></p>
             <ul>
-              <li><code>Na₂CO₃</code>: tạo <code>1 ↑</code> (với <code>HCl</code>) và <code>1 ↓</code> (với <code>BaCl₂</code>) ⇒ Khớp chính xác ống <b><code>(I)</code></b>!</li>
-              <li><code>HCl</code>: chỉ tạo <code>1 ↑</code> ⇒ Ống <code>(II)</code>.</li>
-              <li><code>BaCl₂</code>: chỉ tạo <code>1 ↓</code> ⇒ Ống <code>(III)</code>.</li>
-              <li><code>NaCl</code>: không hiện tượng ⇒ Ống <code>(IV)</code>.</li>
+              <li>Tập hợp 4 dung dịch không màu đựng riêng biệt trong 4 ống nghiệm mất nhãn <code>(I), (II), (III), (IV)</code>: <code>Na₂CO₃</code>, <code>HCl</code>, <code>BaCl₂</code> và <code>NaCl</code>.</li>
+              <li>Khi trích mẫu nhỏ chéo từng ống nghiệm với <code>3</code> ống còn lại (không tính phép nhỏ một ống vào chính nó), tổng số cặp tương tác đôi một trong hệ là <code>C₂⁴ = (4 × 3) ÷ 2 = 6</code> cặp.</li>
+              <li>Bảng chữ ký thực nghiệm đề cho: Ống <code>(I)</code> có <code>(1↑, 1↓)</code>; Ống <code>(II)</code> có <code>(1↑, 0↓)</code>; Ống <code>(III)</code> có <code>(0↑, 1↓)</code>; Ống <code>(IV)</code> có <code>(0↑, 0↓)</code>. Nguyên tử khối: <code>Na = 23, C = 12, O = 16, H = 1, Cl = 35.5, Ba = 137</code>.</li>
             </ul>
-            <p><b>Bước 3 (Tính phân tử khối chất tan ống I):</b> <code>M(Na₂CO₃) = 2 × 23 + 12 + 3 × 16 = 106 g/mol</code>.</p>
+            <p>✅ <b>Chốt Bước 1:</b> Bốn ống nghiệm có 4 chữ ký hiện tượng đôi một phân biệt hoàn toàn: <code>(1↑, 1↓)</code>, <code>(1↑)</code>, <code>(1↓)</code> và <code>(0)</code>.</p>
+
+            <p><b>Bước 2 (Xét điều kiện phản ứng trao đổi ion &amp; Thiết lập phương trình tạo khí / kết tủa):</b></p>
+            <p>Theo điều kiện phản ứng trao đổi ion trong dung dịch chất điện ly (phải tạo chất kết tủa, chất khí bay hơi hoặc chất điện ly yếu như <code>H₂O</code>), trong <code>6</code> cặp ghép đôi từ <code>{Na₂CO₃, HCl, BaCl₂, NaCl}</code> có <code>4</code> cặp cùng gốc <code>Cl⁻</code> hoặc cùng cation <code>Na⁺</code> hoàn toàn không phản ứng (<code>HCl + BaCl₂</code>, <code>HCl + NaCl</code>, <code>BaCl₂ + NaCl</code>, <code>Na₂CO₃ + NaCl</code>), chỉ có đúng <b>2 cặp</b> xảy ra phản ứng hóa học:</p>
+            <div class="math-block">(1) Na₂CO₃ + 2HCl <span class="chem-arrow"><span class="arr">⟶</span></span> 2NaCl + CO₂↑ + H₂O &nbsp;&nbsp;(ion: CO₃²⁻ + 2H⁺ ⟶ CO₂↑ + H₂O, sủi bọt khí không màu)</div>
+            <div class="math-block">(2) Na₂CO₃ + BaCl₂ <span class="chem-arrow"><span class="arr">⟶</span></span> BaCO₃↓ + 2NaCl &nbsp;&nbsp;(ion: Ba²⁺ + CO₃²⁻ ⟶ BaCO₃↓, xuất hiện kết tủa trắng)</div>
+            <ul>
+              <li>Đếm chữ ký lý thuyết của <code>Na₂CO₃</code> (tham gia cả phản ứng 1 và 2): <b><code>1</code> lần khí <code>↑</code> + <code>1</code> lần kết tủa trắng <code>↓</code></b>.</li>
+              <li>Đếm chữ ký lý thuyết của <code>HCl</code> (chỉ tham gia phản ứng 1): <b><code>1</code> lần khí <code>↑</code></b>.</li>
+              <li>Đếm chữ ký lý thuyết của <code>BaCl₂</code> (chỉ tham gia phản ứng 2): <b><code>1</code> lần kết tủa trắng <code>↓</code></b>.</li>
+              <li>Đếm chữ ký lý thuyết của <code>NaCl</code> (không tham gia phản ứng nào): <b>không có hiện tượng</b>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Bảng chữ ký lý thuyết của <code>(Na₂CO₃ ; HCl ; BaCl₂ ; NaCl)</code> tương ứng duy nhất 1–1 với <code>((I) ; (II) ; (III) ; (IV))</code>.</p>
+
+            <p><b>Bước 3 (Định danh toàn bộ 4 ống nghiệm &amp; Tính phân tử khối chất tan ống I):</b></p>
+            <p>Đối chiếu trực tiếp kết quả Bước 2 với dữ kiện thực nghiệm của đề bài:</p>
+            <ul>
+              <li>Ống <code>(I)</code> là dung dịch <b><code>Na₂CO₃</code></b>; Ống <code>(II)</code> là <code>HCl</code>; Ống <code>(III)</code> là <code>BaCl₂</code>; Ống <code>(IV)</code> là <code>NaCl</code>.</li>
+            </ul>
+            <p>Tính phân tử khối (khối lượng mol) của chất tan natri cacbonat <code>Na₂CO₃</code> trong ống nghiệm <code>(I)</code>:</p>
+            <div class="math-block">M(Na₂CO₃) = 2 × M(Na) + 1 × M(C) + 3 × M(O) = 2 × 23 + 12 + 3 × 16 = 46 + 12 + 48 = 106 g/mol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Chất tan trong ống nghiệm <code>(I)</code> là <code>Na₂CO₃</code> có phân tử khối bằng <code>106 g/mol</code>.</p>
+
+            <p><b>Bước 4 (Kiểm chứng định lý chẵn lẻ đối xứng của Ma trận phản ứng &amp; Kết luận):</b></p>
+            <p>Trong mọi bảng ma trận phản ứng đối xứng (không có phản ứng phụ thuộc thứ tự đổ khi thử định tính dư):</p>
+            <ul>
+              <li>Mỗi phản ứng sinh khí giữa 2 ống làm tăng bộ đếm <code>↑</code> của cả 2 ống đó lên 1, nên tổng số lần ghi nhận <code>↑</code> trên cả 4 ống phải là số chẵn: <code>1 (ống I) + 1 (ống II) + 0 + 0 = 2</code> (đúng bằng <code>2 × 1</code> cặp tạo khí).</li>
+              <li>Tổng số lần ghi nhận <code>↓</code> trên cả 4 ống: <code>1 (ống I) + 0 + 1 (ống III) + 0 = 2</code> (đúng bằng <code>2 × 1</code> cặp tạo kết tủa).</li>
+            </ul>
+            <p>Vậy phân tử khối của chất tan có trong ống nghiệm <code>(I)</code> là <code>106 g/mol</code>.</p>
           `
         },
         {
-          tab: 'Cách 2: Đồ thị bậc tương tác ion',
-          title: 'Nhận diện nút trung tâm duy nhất tham gia cả hai phản ứng',
+          tab: 'Cách 2: Đồ thị bậc đỉnh & Loại bỏ ion khán giả',
+          title: 'Xóa nhanh hai ion trơ Na⁺, Cl⁻ để chỉ định trực tiếp nút trung tâm bậc 2 duy nhất',
           bodyHtml: `
-            <p><b>Bước 1 (Phân tích tổng số hiện tượng toàn bảng):</b> Tổng chữ ký của 4 ống gồm hai dấu <code>↑</code> (thuộc 1 cặp tạo khí giữa ống <code>I</code> và ống <code>II</code>) và hai dấu <code>↓</code> (thuộc 1 cặp tạo tủa giữa ống <code>I</code> và ống <code>III</code>).</p>
-            <p><b>Bước 2 (Chỉ định nút giao trung tâm):</b> Ống <code>(I)</code> là chất duy nhất nằm ở giao điểm của cả cặp tạo khí lẫn cặp tạo kết tủa. Trong 4 dung dịch, chỉ có ion <code>CO₃²⁻</code> của <code>Na₂CO₃</code> vừa phản ứng với <code>H⁺</code> vừa phản ứng với <code>Ba²⁺</code> ⇒ Ống <code>(I)</code> là <code>Na₂CO₃</code> (<code>M = 106 g/mol</code>).</p>
+            <p><b>Bước 1 (Tối giản hệ 4 chất bằng cách gạch bỏ các ion khán giả trơ):</b></p>
+            <p>Quan sát thành phần ion của cả 4 dung dịch <code>{2Na⁺ + CO₃²⁻ ; H⁺ + Cl⁻ ; Ba²⁺ + 2Cl⁻ ; Na⁺ + Cl⁻}</code>: hai ion <code>Na⁺</code> và <code>Cl⁻</code> hoàn toàn không tạo được bất kỳ kết tủa hay chất khí nào với mọi ion khác trong tập hợp này! Khi gạch bỏ <code>Na⁺</code> và <code>Cl⁻</code>, 4 dung dịch rút gọn về 4 thực thể: <code>{CO₃²⁻ ; H⁺ ; Ba²⁺ ; ∅ (trơ)}</code>.</p>
+
+            <p><b>Bước 2 (Đối chiếu bậc đỉnh trên đồ thị tương tác ion):</b></p>
+            <p>Biểu diễn mỗi ống nghiệm là một đỉnh đồ thị, bậc của đỉnh <code>deg(v)</code> là tổng số hiện tượng khi thử với các đỉnh khác. Đề cho <code>deg(I) = 2</code> (gồm 1 cạnh khí và 1 cạnh tủa), <code>deg(II) = 1</code>, <code>deg(III) = 1</code>, <code>deg(IV) = 0</code>. Giữa hai cation <code>H⁺</code> và <code>Ba²⁺</code> (cùng dấu điện tích dương nên không thể tự phản ứng với nhau!), chỉ có duy nhất anion <code>CO₃²⁻</code> nối được với cả hai:</p>
+            <div class="math-block">H⁺ <span class="chem-arrow"><span class="cond">CO₂↑</span><span class="arr">⟷</span></span> CO₃²⁻ (Ống I: Na₂CO₃) <span class="chem-arrow"><span class="cond">BaCO₃↓</span><span class="arr">⟷</span></span> Ba²⁺ &nbsp;⟹&nbsp; M(Na₂CO₃) = 2 × 23 + 60 = 106 g/mol</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cách 1 là khuôn trình bày bảng chuẩn mực để ăn trọn điểm tự luận tuyển sinh vào 10 Chuyên Hóa. Còn tư duy <b>gạch bỏ ion khán giả + đếm bậc đỉnh đồ thị</b> ở Cách 2 giúp thí sinh nhìn xuyên thấu ma trận 5–7 chất chỉ trong 10 giây mà không mất công kẻ bảng 25–49 ô trên giấy nháp!</p>
           `
         }
       ],
       finalAnswerHtml: 'Ống nghiệm <code>(I)</code> chứa dung dịch <code>Na₂CO₃</code> có phân tử khối chất tan bằng <code>106 g/mol</code>.',
-      answerCalcHtml: '<code>Ống (I) = Na₂CO₃ ⟹ M = 2 × 23 + 12 + 3 × 16 = 46 + 12 + 48 = 106 g/mol</code>.',
-      answerVerifyHtml: 'Kiểm tra tính đối xứng ma trận: số dấu <code>↑</code> trong cả bảng là số chẵn (<code>2</code>: ở <code>I</code> và <code>II</code>), số dấu <code>↓</code> cũng chẵn (<code>2</code>: ở <code>I</code> và <code>III</code>) — không mâu thuẫn!',
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><p>Nhiều học sinh quên mất chỉ số <code>2</code> của natri trong công thức <code>Na₂CO₃</code> (viết nhầm thành <code>NaCO₃</code> tính ra <code>83</code>) hoặc quên rằng đường chéo chính của ma trận (tự nhỏ một ống vào chính nó) không tính, dẫn tới đếm thiếu/thừa số hiện tượng.</p>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi hai chất khác nhau trong bảng ma trận vô tình có <b>cùng một chữ ký hàng ngang</b> (ví dụ cùng <code>1↑ + 1↓</code>), ta bước sang <i>Nhận biết bậc 2</i>: dùng chính một chất vừa nhận biết xong ở bước 1 (hoặc lọc lấy kết tủa sinh ra ở bước 1) làm "thuốc thử nội sinh" để phân biệt cặp trùng chữ ký!</p>`,
-
+      answerCalcHtml: '<code>Ống (I) tạo (1↑ với HCl + 1↓ với BaCl₂) ⟹ Ống (I) là Na₂CO₃ ⟹ M(Na₂CO₃) = 2 × 23 + 12 + 3 × 16 = 46 + 12 + 48 = 106 g/mol</code>.',
+      answerVerifyHtml: 'Định danh đầy đủ 4 ống: <code>(I) = Na₂CO₃ (M = 106)</code>, <code>(II) = HCl (M = 36.5)</code>, <code>(III) = BaCl₂ (M = 208)</code>, <code>(IV) = NaCl (M = 58.5)</code>; kiểm tra 6 cặp chéo cho đúng 1 cặp khí <code>(I–II)</code> và 1 cặp kết tủa trắng <code>(I–III)</code>.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Ma Trận Nhận Biết thường gặp</div><ul><li><b>Bẫy 1 (Viết sai công thức hóa trị của Natri Cacbonat thành NaCO₃):</b> Nhận diện đúng ống <code>(I)</code> là muối natri cacbonat nhưng quên mất gốc <code>CO₃²⁻</code> mang hóa trị <code>II</code>, tính nhầm <code>M(NaCO₃) = 23 + 12 + 48</code> dẫn tới đáp số sai <code>83 g/mol</code> (hoặc nhầm sang <code>NaHCO₃ = 84 g/mol</code> — chú ý <code>NaHCO₃</code> không tạo kết tủa với <code>BaCl₂</code>!).</li><li><b>Bẫy 2 (Tưởng BaCl₂ phản ứng tạo kết tủa với HCl hoặc NaCl):</b> Nhầm độ tan của <code>BaCl₂</code> (muối tan rất tốt!) với kết tủa <code>AgCl↓</code> nên đếm thừa kết tủa cho hàng của <code>BaCl₂</code>.</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi hai chất khác nhau trong bảng ma trận vô tình có <b>cùng một chữ ký hàng ngang</b> (ví dụ cùng <code>1↑ + 1↓</code>), ta bước sang <i>Nhận biết bậc 2</i>: dùng chính một chất vừa nhận biết xong ở bước 1 (hoặc lọc lấy kết tủa sinh ra ở bước 1) làm "thuốc thử nội sinh" để phân biệt cặp trùng chữ ký!</p>',
       exam2: {
         title: 'Giải Mã Chỉ Số Nước Kết Tinh Trong Tinh Thể Muối Epsom MgSO₄·nH₂O',
-        exam: 'Lomonosov / Mendeleev Junior & Đề Vào 10 Chuyên Hóa ĐHSP',
+        exam: 'Đề Thi Olympic Lomonosov / Mendeleev Junior & Tuyển Sinh Vào 10 Chuyên Hóa ĐHSP',
         twistSummary: 'Dùng phép nung tách nước nhiệt trọng lượng (TGA) để xác định tỉ lệ mol giữa muối khan còn lại và hơi nước bay đi.',
         answerUnit: '',
         answerPlaceholder: 'Nhập giá trị số nguyên n trong MgSO₄·nH₂O...',
@@ -1109,32 +1832,69 @@
           'Chỉ số <code>n</code> chính là tỉ số mol <code>n(H₂O) ÷ n(MgSO₄)</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Trong tinh thể muối ngậm nước <code>MgSO₄·nH₂O</code>, các phân tử nước nằm ở những vị trí xác định trong ô mạng tinh thể (phối trí quanh ion <code>Mg²⁺</code> và liên kết hiđro với <code>SO₄²⁻</code>) nên tỉ lệ mol giữa nước kết tinh và muối khan là một <b>số nguyên xác định</b>.</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Tinh thể muối ngậm nước (hidrat tinh thể) như muối Epsom <code>MgSO₄·nH₂O</code> không phải là một hỗn hợp ẩm ướt ngẫu nhiên, mà là một <b>hợp chất hóa học có thành phần tỉ lượng xác định</b>: các phân tử <code>H₂O</code> liên kết phối trí chặt chẽ quanh cation <code>Mg²⁺</code> và tạo cầu liên kết hiđro với anion <code>SO₄²⁻</code> trong ô mạng tinh thể nên <code>n</code> luôn là một hằng số nguyên xác định. Phép sấy tinh thể ở <code>250 °C</code> chính là phương pháp <b>Phân tích nhiệt trọng lượng (TGA — Thermogravimetric Analysis)</b>: toàn bộ nước kết tinh chuyển sang pha hơi bay đi, để lại toàn bộ muối khan <code>MgSO₄</code> nguyên vẹn ở đáy chén nung!</p>
           <ol>
-            <li><b>Tách hai thành phần khối lượng:</b> <code>m(MgSO₄) = 12.0 g ⟹ 0.10 mol</code>; <code>m(H₂O) = 24.6 − 12.0 = 12.6 g ⟹ 0.70 mol</code>.</li>
-            <li><b>Lập tỉ số tỉ lượng tinh thể:</b> <code>n = 0.70 ÷ 0.10 = 7</code> (<code>MgSO₄·7H₂O</code>).</li>
+            <li><b>Mở khóa 1 (Tách riêng khối lượng muối khan và khối lượng nước kết tinh):</b> Trong <code>24.6 g</code> tinh thể ban đầu có sẵn đúng <code>12.0 g</code> phần muối khan <code>MgSO₄</code>, phần khối lượng hao hụt sau khi sấy là khối lượng nước kết tinh: <code>m(H₂O) = 24.6 − 12.0 = 12.6 g</code>.</li>
+            <li><b>Mở khóa 2 (Quy đổi hai hợp phần về đơn vị số mol chuẩn):</b> Tính phân tử khối <code>M(MgSO₄) = 24 + 32 + 64 = 120 g/mol ⟹ n(MgSO₄) = 12.0 ÷ 120 = 0.10 mol</code>; và <code>M(H₂O) = 18 g/mol ⟹ n(H₂O) = 12.6 ÷ 18 = 0.70 mol</code>.</li>
+            <li><b>Mở khóa 3 (Lập tỉ số mol nguyên tử tinh thể chốt chỉ số n):</b> Chia <code>n(H₂O) ÷ n(MgSO₄) = 0.70 ÷ 0.10 = 7</code>, xác lập công thức muối Epsom <code>MgSO₄·7H₂O</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính số mol muối khan MgSO₄ thu được sau khi sấy):</b> Với <code>M(MgSO₄) = 24 + 32 + 4 × 16 = 120 g/mol</code>:</p>
-          <div class="math-block">n(MgSO₄) = ${H.frac('12.0', '120')} = 0.10 mol</div>
-          <p><b>Bước 2 (Tính khối lượng và số mol H₂O kết tinh bay hơi):</b> Theo phản ứng tách nước <code>MgSO₄·nH₂O ${H.rxn('250 °C')} MgSO₄ + nH₂O↑</code>:</p>
-          <div class="math-block">m(H₂O) = 24.6 − 12.0 = 12.6 g ⟹ n(H₂O) = ${H.frac('12.6', '18')} = 0.70 mol</div>
-          <p><b>Bước 3 (Xác định chỉ số n):</b></p>
-          <div class="math-block">n = ${H.frac('n(H₂O)', 'n(MgSO₄)')} = ${H.frac('0.70', '0.10')} = 7</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện nhiệt trọng lượng, Kiểm tra độ bền nhiệt &amp; Tính khối lượng mol):</b></p>
+          <ul>
+            <li>Khối lượng mẫu tinh thể hidrat ban đầu đem sấy: <code>m(MgSO₄·nH₂O) = 24.6 g</code>.</li>
+            <li>Ở nhiệt độ sấy <code>250 °C</code>, toàn bộ nước kết tinh tách hoàn toàn ra khỏi mạng tinh thể và bay hơi, trong khi muối khan <code>MgSO₄</code> bền nhiệt (chỉ phân hủy ở trên <code>1100 °C</code>) nên thu được <code>m(MgSO₄) = 12.0 g</code> muối khan tinh khiết (để nguội trong bình hút ẩm giúp muối khan không tái hấp thụ hơi ẩm không khí!).</li>
+            <li>Các hằng số khối lượng mol: <code>M(MgSO₄) = 24 + 32 + 4 × 16 = 120 g/mol</code> và <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Mẫu <code>24.6 g MgSO₄·nH₂O</code> bị tách định lượng thành <code>12.0 g MgSO₄</code> rắn khan và phần hơi nước <code>H₂O</code> thoát ra.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình tách nước kết tinh &amp; Hệ thức tỉ lượng tinh thể):</b></p>
+          <p>Phương trình hóa học của quá trình sấy tách nước hoàn toàn:</p>
+          <div class="math-block">MgSO₄·nH₂O (tinh thể) <span class="chem-arrow"><span class="cond">250 °C</span><span class="arr">⟶</span></span> MgSO₄ (khan) + n H₂O↑ (hơi)</div>
+          <p>Áp dụng Định luật Bảo toàn Khối lượng để tìm khối lượng nước bay hơi và lập tỉ số mol giữa nước kết tinh với muối khan:</p>
+          <div class="math-block">m(H₂O) = m<sub>hidrat</sub> − m<sub>khan</sub> &nbsp;⟹&nbsp; n = <span class="m-frac"><span class="num">n(H₂O)</span><span class="den">n(MgSO₄)</span></span> = <span class="m-frac"><span class="num">m(H₂O) ÷ 18</span><span class="den">m<sub>khan</sub> ÷ 120</span></span></div>
+          <ul>
+            <li><code>n(MgSO₄) = m<sub>khan</sub> ÷ 120</code> (<code>mol</code>): số mol muối magie sunfat khan (bằng đúng số mol tinh thể hidrat ban đầu).</li>
+            <li><code>n(H₂O) = (m<sub>hidrat</sub> − m<sub>khan</sub>) ÷ 18</code> (<code>mol</code>): tổng số mol phân tử nước kết tinh đã bay hơi.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Chỉ số hidrat hóa được xác định tường minh bởi <code>n = n(H₂O) ÷ n(MgSO₄)</code>.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Tìm số nguyên n):</b></p>
+          <p>Tính số mol muối khan <code>MgSO₄</code> còn lại trong chén nung:</p>
+          <div class="math-block">n(MgSO₄) = <span class="m-frac"><span class="num">12.0 g</span><span class="den">120 g/mol</span></span> = 0.10 mol</div>
+          <p>Tính khối lượng và số mol hơi nước kết tinh đã bay hơi:</p>
+          <div class="math-block">m(H₂O) = 24.6 − 12.0 = 12.6 g &nbsp;⟹&nbsp; n(H₂O) = <span class="m-frac"><span class="num">12.6 g</span><span class="den">18 g/mol</span></span> = 0.70 mol</div>
+          <p>Lập tỉ số mol để xác định chỉ số <code>n</code>:</p>
+          <div class="math-block">n = <span class="m-frac"><span class="num">0.70 mol</span><span class="den">0.10 mol</span></span> = 7</div>
+          <p>✅ <b>Chốt Bước 3:</b> Chỉ số nước kết tinh là <code>n = 7</code>, ứng với công thức tinh thể magie sunfat heptahidrat <code>MgSO₄·7H₂O</code>.</p>
+
+          <p><b>Bước 4 (Thử lại phần trăm khối lượng cấu trúc tinh thể thực tế &amp; Kết luận):</b></p>
+          <p>Kiểm chứng ngược lại công thức <code>MgSO₄·7H₂O</code> (<code>M = 120 + 7 × 18 = 246 g/mol</code>) với dữ kiện gốc:</p>
+          <ul>
+            <li>Phần trăm khối lượng muối khan lý thuyết: <code>(120 ÷ 246) × 100% ≈ 48.7805%</code>; từ số liệu đề bài: <code>(12.0 ÷ 24.6) × 100% ≈ 48.7805%</code> (trùng khớp đến chữ số thập phân thứ tư!).</li>
+            <li>Cấu trúc tinh thể thực nghiệm tia X của muối Epsom là <code>[Mg(H₂O)₆]SO₄·H₂O</code> (gồm 6 phân tử nước nội cầu phối trí bát diện quanh <code>Mg²⁺</code> tách ở <code>~150 °C</code> và 1 phân tử nước mạng lưới tách hết trước <code>250 °C</code>).</li>
+          </ul>
+          <p>Vậy giá trị số nguyên <code>n</code> trong công thức <code>MgSO₄·nH₂O</code> là <code>7</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Tính thẳng phân tử khối của tinh thể hidrat):</b> Vì <code>n(MgSO₄·nH₂O) = n(MgSO₄) = 0.10 mol</code> nên phân tử khối tinh thể là <code>M = 24.6 ÷ 0.10 = 246 g/mol</code>. Giải phương trình <code>120 + 18n = 246 ⟹ 18n = 126 ⟹ n = 7</code>.</p>
+          <p><b>Bước 1 (Bảo toàn số mol đơn vị công thức từ tinh thể hidrat sang muối khan):</b></p>
+          <p>Mỗi một phân tử công thức <code>MgSO₄·nH₂O</code> chứa đúng <code>1</code> ion <code>Mg²⁺</code> và <code>1</code> ion <code>SO₄²⁻</code>. Theo Bảo toàn Nguyên tố Magie (hoặc Lưu huỳnh), số mol tinh thể muối ngậm nước đem nung bằng đúng số mol muối khan thu được: <code>n(MgSO₄·nH₂O) = n(MgSO₄) = 12.0 ÷ 120 = 0.10 mol</code>.</p>
+
+          <p><b>Bước 2 (Tính thẳng khối lượng mol tinh thể hidrat M<sub>hidrat</sub> rồi giải phương trình bậc nhất):</b></p>
+          <p>Biết <code>0.10 mol</code> tinh thể nặng <code>24.6 g</code>, ta tìm ngay khối lượng mol của cả tinh thể <code>MgSO₄·nH₂O</code>:</p>
+          <div class="math-block">M(MgSO₄·nH₂O) = <span class="m-frac"><span class="num">24.6 g</span><span class="den">0.10 mol</span></span> = 246 g/mol &nbsp;⟹&nbsp; 120 + 18n = 246 &nbsp;⟺&nbsp; 18n = 126 &nbsp;⟹&nbsp; n = <span class="m-frac"><span class="num">126</span><span class="den">18</span></span> = 7</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Tư duy tìm thẳng <code>M<sub>hidrat</sub> = m<sub>hidrat</sub> ÷ n<sub>muối</sub></code> ở Cách 2 mở rộng cực mạnh cho các bài toán <b>không sấy nhiệt</b> mà phân tích trong dung dịch nước (như Bài 4 phèn chua ở cuối chuyên đề này, hoặc hòa tan <code>24.6 g</code> muối Epsom rồi cho tác dụng với <code>BaCl₂</code> dư thu <code>23.3 g BaSO₄↓ = 0.10 mol</code> — lập tức suy ra <code>M = 246 ⟹ n = 7</code> trên 1 dòng!).</p>
         `,
         finalAnswerHtml: 'Chỉ số nước kết tinh là <code>n = 7</code> (công thức muối Epsom là <code>MgSO₄·7H₂O</code>).',
-        answerCalcHtml: '<code>n(MgSO₄) = 12.0 ÷ 120 = 0.10 mol; n(H₂O) = (24.6 − 12.0) ÷ 18 = 0.70 mol ⟹ n = 7</code>.',
-        answerVerifyHtml: 'Phần trăm khối lượng nước kết tinh trong <code>MgSO₄·7H₂O</code> là <code>126 ÷ 246 ≈ 51.22%</code>, khớp với thực nghiệm <code>12.6 ÷ 24.6 ≈ 51.22%</code>!',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 2: Chia nhầm m(H₂O) cho tổng khối lượng hidrat 24.6 g khi lập tỉ lệ với M(MgSO₄)</div><p>Nếu lập tỉ lệ khối lượng trực tiếp thì phải ghép đúng cặp tương ứng: <code>12.0 ÷ 120 = 12.6 ÷ (18n)</code> (hoặc <code>24.6 ÷ (120 + 18n) = 12.0 ÷ 120</code>), tuyệt đối không đặt chéo <code>24.6 ÷ 120</code>!</p>`
+        answerCalcHtml: '<code>n(MgSO₄) = 12.0 ÷ 120 = 0.10 mol; m(H₂O) = 24.6 − 12.0 = 12.6 g ⟹ n(H₂O) = 12.6 ÷ 18 = 0.70 mol ⟹ n = 0.70 ÷ 0.10 = 7 (MgSO₄·7H₂O)</code>.',
+        answerVerifyHtml: 'Kiểm chứng phân tử khối tinh thể: <code>M(MgSO₄·7H₂O) = 120 + 7 × 18 = 246 g/mol</code>; với <code>0.10 mol</code> tinh thể, khối lượng ban đầu là <code>0.10 × 246 = 24.6 g</code>, sau khi tách <code>0.70 mol H₂O (12.6 g)</code> còn đúng <code>12.0 g MgSO₄</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Tinh Thể Muối Ngậm Nước</div><ul><li><b>Bẫy 1 (Đặt sai tỉ lệ chéo giữa khối lượng hidrat và phân tử khối muối khan):</b> Viết nhầm phương trình tỉ lệ <code>24.6 ÷ 120 = 12.6 ÷ (18n)</code> (dùng <code>24.6 g</code> hidrat chia cho <code>120</code> của muối khan thay vì <code>120 + 18n</code>!), giải ra đáp số sai <code>n ≈ 3.41</code> không nguyên!</li><li><b>Bẫy 2 (Lấy nhầm khối lượng muối khan 12.0 g làm khối lượng nước bay hơi):</b> Không thực hiện phép trừ <code>24.6 − 12.0</code> mà chia thẳng <code>(12.0 ÷ 18) ÷ 0.10</code> dẫn tới đáp số sai lẻ <code>6.67</code> (làm tròn bừa thành <code>6</code>!).</li><li><b>Bẫy 3 (Bẫy sấy chưa hết nước ở nhiệt độ thấp trong đề Olympic Nga):</b> Chú ý đề này sấy ở <code>250 °C</code> nói rõ <i>"toàn bộ nước kết tinh bay hơi hết"</i>; trong một số đề TGA nhiều nấc (ví dụ ở <code>120 °C</code> mới mất một phần nước tạo <code>MgSO₄·H₂O</code> rồi ở <code>250 °C</code> mới về <code>MgSO₄</code> khan), phải chú ý đọc đúng bậc nhiệt độ cuối cùng!</li></ul>'
       },
-
       exam3: {
         title: 'Nhận Biết Bậc 2 Năm Dung Dịch Mất Nhãn Không Dùng Thuốc Thử Ngoài',
-        exam: 'Đề Thi HSG Hóa 9 & Tuyển Tập Ô Chữ Vô Cơ Trường Phái Nga',
+        exam: 'Đề Tuyển Sinh Vào 10 Chuyên Hóa KHTN & Ô Chữ Vô Cơ Trường Phái Nga Mendeleev',
         twistSummary: 'Khi hai lọ H₂SO₄ và Na₂CO₃ có chữ ký sơ cấp giống nhau (1↓ trắng + 1↑ không mùi), dùng chính kết tủa trắng sinh ra ở bước 1 để phá thế đối xứng!',
         answerUnit: 'g/mol',
         answerPlaceholder: 'Nhập phân tử khối của chất tan trong lọ (C)...',
@@ -1155,35 +1915,73 @@
           'Vì kết tủa của <code>(A) + (B)</code> sủi bọt khí khi gặp dung dịch <code>(C)</code>, hãy kết luận lọ nào là <code>Na₂CO₃</code>, lọ nào là <code>H₂SO₄</code> và tính phân tử khối của lọ <code>(C)</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Đây là kỹ thuật <b>Nhận biết hai tầng (Self-Reagent Cascade)</b> đỉnh cao của trường phái Hóa phân tích Nga – Việt Nam: khi ma trận bậc 1 để lại một cặp chất "song sinh hiện tượng" (<code>H₂SO₄</code> và <code>Na₂CO₃</code>), ta lấy chính sản phẩm kết tủa bậc 1 (<code>BaCO₃</code> vs <code>BaSO₄</code>) thử chéo với hai lọ đó để phá vỡ tính đối xứng!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Ở Bài 1, cả 4 dung dịch may mắn có 4 chữ ký hiện tượng đôi một khác nhau ngay ở lần thử chéo đầu tiên (nhận biết bậc 1). Thế nhưng ở bài toán 5 lọ đỉnh cao này (<code>(NH₄)₂SO₄, Ba(OH)₂, NaOH, H₂SO₄, Na₂CO₃</code>), ma trận bậc 1 cố tình tạo ra một <b>cặp song sinh đồng bậc đối xứng</b>: hai lọ <code>H₂SO₄</code> và <code>Na₂CO₃</code> đều tạo <code>1</code> kết tủa trắng với <code>Ba(OH)₂</code> và <code>1</code> lần sủi bọt khí không mùi <code>CO₂↑</code> với nhau, ngoài ra không có hiện tượng mắt thường nào với <code>NaOH</code> lẫn <code>(NH₄)₂SO₄</code>! Tuyệt chiêu <b>Nhận biết hai tầng (Self-Reagent Cascade)</b> hóa giải thế cờ này bằng cách nhìn xuống đáy ống nghiệm: hai kết tủa trắng vừa sinh ra ở tầng 1 là <code>BaCO₃</code> và <code>BaSO₄</code> có độ bền axit khác nhau một trời một vực!</p>
           <ol>
-            <li><b>Giải mã bậc 1:</b> <code>(A)</code> có <code>1(↓+↑khai) + 2(↓) ⟹ Ba(OH)₂</code>; cặp <code>{(B), (C)} = {Na₂CO₃, H₂SO₄}</code>.</li>
-            <li><b>Phá đối xứng bậc 2:</b> Kết tủa của <code>(A) + (B)</code> tác dụng được với <code>(C)</code> sinh khí ⇒ Kết tủa đó là <code>BaCO₃</code> (nên <code>B = Na₂CO₃</code>) và dung dịch hòa tan nó là axit <code>(C) = H₂SO₄</code> (<code>M = 98 g/mol</code>)!</li>
+            <li><b>Mở khóa 1 (Giải mã tầng 1 tìm lọ A và khoanh vùng cặp song sinh {B, C}):</b> Trong 5 chất, chỉ duy nhất <code>Ba(OH)₂</code> vừa tạo kết tủa trắng vừa sủi khí mùi khai (<code>BaSO₄↓ + 2NH₃↑</code> với <code>(NH₄)₂SO₄</code>) lại vừa tạo thêm 2 kết tủa trắng khác ⇒ Lọ <code>(A) = Ba(OH)₂</code>, và cặp <code>{(B), (C)} = {Na₂CO₃, H₂SO₄}</code>.</li>
+            <li><b>Mở khóa 2 (Phá thế đối xứng ở tầng 2 bằng phản ứng chuyển kết tủa kèm sủi khí):</b> Kết tủa trắng của <code>(A) + (B)</code> khi nhỏ tiếp dung dịch <code>(C)</code> vào lại <i>sủi bọt khí tan ra và tạo kết tủa trắng mới bền vững</i> ⇒ Kết tủa bị hòa tan sủi khí phải là <code>BaCO₃</code>, còn dung dịch hòa tan nó tạo kết tủa mới <code>BaSO₄↓</code> bắt buộc là axit <code>H₂SO₄</code>!</li>
+            <li><b>Mở khóa 3 (Khóa đúng vai trò thứ tự B vs C &amp; Tính phân tử khối lọ C):</b> Vì kết tủa <code>BaCO₃</code> đến từ cặp <code>(A) + (B)</code> nên <code>(B) = Na₂CO₃</code>, còn dung dịch nhỏ vào sau là <code>(C) = H₂SO₄</code> có <code>M = 98 g/mol</code>.</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Lập ma trận nhận diện lọ A và cặp {B, C}):</b> Xét tương tác đôi một trong 5 chất:</p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện 5 dung dịch &amp; Thiết lập bảng chữ ký Ma trận bậc 1):</b></p>
           <ul>
-            <li><code>Ba(OH)₂</code> tạo <code>BaSO₄↓ + 2NH₃↑</code> (mùi khai) với <code>(NH₄)₂SO₄</code>; tạo <code>BaSO₄↓</code> với <code>H₂SO₄</code>; tạo <code>BaCO₃↓</code> với <code>Na₂CO₃</code> ⇒ Lọ <code>(A)</code> là <code>Ba(OH)₂</code>.</li>
-            <li>Hai chất còn lại cùng tạo kết tủa trắng với <code>Ba(OH)₂</code> và tạo khí không mùi (<code>CO₂↑</code>) với nhau là cặp <code>{Na₂CO₃, H₂SO₄}</code> ⇒ Đó chính là hai lọ <code>(B), (C)</code>.</li>
+            <li>Năm dung dịch không màu mất nhãn: <code>(NH₄)₂SO₄</code>, <code>Ba(OH)₂</code>, <code>NaOH</code>, <code>H₂SO₄</code> và <code>Na₂CO₃</code> (nhỏ chéo từng cặp có đun nhẹ).</li>
+            <li>Quét toàn bộ các phản ứng có hiện tượng trên từng chất khi thử với 4 chất còn lại:
+              <br>• <code>Ba(OH)₂</code>: tạo <code>BaSO₄↓ + 2NH₃↑</code> (kết tủa trắng + khí mùi khai) với <code>(NH₄)₂SO₄</code>; tạo <code>BaSO₄↓</code> trắng với <code>H₂SO₄</code>; tạo <code>BaCO₃↓</code> trắng với <code>Na₂CO₃</code> ⇒ Chữ ký: <b><code>1(↓ + ↑khai) + 2(↓)</code></b>.
+              <br>• <code>(NH₄)₂SO₄</code>: tạo <code>1(↓ + ↑khai)</code> với <code>Ba(OH)₂</code> và <code>1(↑khai NH₃)</code> với <code>NaOH</code> đun nhẹ.
+              <br>• <code>NaOH</code>: chỉ tạo <code>1(↑khai NH₃)</code> với <code>(NH₄)₂SO₄</code> (phản ứng trung hòa với <code>H₂SO₄</code> không có hiện tượng mắt thường!).
+              <br>• <code>Na₂CO₃</code> và <code>H₂SO₄</code>: mỗi chất đều chỉ tạo <b><code>1(↓trắng)</code></b> với <code>Ba(OH)₂</code> và <b><code>1(↑không mùi CO₂)</code></b> khi nhỏ vào nhau!</li>
           </ul>
-          <p><b>Bước 2 (Phân biệt B và C bằng phản ứng trên kết tủa bậc 1):</b> Giữa hai kết tủa trắng <code>BaCO₃</code> và <code>BaSO₄</code>, chỉ có <code>BaCO₃</code> phản ứng với <code>H₂SO₄</code> giải phóng khí <code>CO₂↑</code> và chuyển thành kết tủa mới <code>BaSO₄↓</code>:</p>
-          <div class="math-block">BaCO₃(r) + H₂SO₄(dd) ${H.rxn('')} BaSO₄↓ + CO₂↑ + H₂O</div>
-          <p>(Ngược lại, nhỏ <code>Na₂CO₃</code> vào kết tủa <code>BaSO₄</code> hoàn toàn không có hiện tượng sủi khí). Suy ra kết tủa của <code>(A) + (B)</code> là <code>BaCO₃</code> ⇒ Lọ <code>(B)</code> là <code>Na₂CO₃</code> và lọ <code>(C)</code> là <code>H₂SO₄</code>.</p>
-          <p><b>Bước 3 (Tính phân tử khối chất tan lọ C):</b> <code>M(H₂SO₄) = 2 × 1 + 32 + 4 × 16 = 98 g/mol</code>.</p>
+          <p>✅ <b>Chốt Bước 1:</b> Đối chiếu chữ ký bậc 1 xác định ngay lọ <code>(A)</code> là <code>Ba(OH)₂</code>, còn hai lọ <code>(B)</code> và <code>(C)</code> là cặp hoán vị <code>{Na₂CO₃ ; H₂SO₄}</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập cơ chế phản ứng tầng 2 trên hai kết tủa trắng BaCO₃ và BaSO₄):</b></p>
+          <p>Hai kết tủa trắng tạo bởi lọ <code>(A) = Ba(OH)₂</code> với cặp <code>{Na₂CO₃ ; H₂SO₄}</code> lần lượt là <code>BaCO₃</code> và <code>BaSO₄</code>. Ta xét hai phép thử chéo khả dĩ khi lấy kết tủa của ống này nhỏ dung dịch của lọ kia vào:</p>
+          <div class="math-block">Phép thử 1: &nbsp; BaCO₃(r) + H₂SO₄(dd) <span class="chem-arrow"><span class="arr">⟶</span></span> BaSO₄↓(trắng bền) + CO₂↑ + H₂O</div>
+          <div class="math-block">Phép thử 2: &nbsp; BaSO₄(r) + Na₂CO₃(dd) <span class="chem-arrow"><span class="arr">⟶</span></span> Không sủi bọt khí, kết tủa BaSO₄ không tan</div>
+          <ul>
+            <li>Ở Phép thử 1: axit mạnh <code>H₂SO₄</code> hòa tan muối cacbonat <code>BaCO₃</code> giải phóng bọt khí <code>CO₂↑</code>, đồng thời ion <code>Ba²⁺</code> vừa tan ra kết hợp ngay với <code>SO₄²⁻</code> tái kết tủa thành lớp <code>BaSO₄↓</code> trắng mịn bền vững trong axit!</li>
+            <li>Ở Phép thử 2: <code>BaSO₄</code> là muối của axit mạnh có tích số tan cực nhỏ (<code>K<sub>sp</sub> ≈ 1.1 × 10⁻¹⁰</code>) và hệ không có proton <code>H⁺</code> nên hoàn toàn không thể sủi khí.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Chỉ có trường hợp nhỏ dung dịch <code>H₂SO₄</code> vào kết tủa rắn <code>BaCO₃</code> mới sinh ra hiện tượng sủi bọt khí kèm tạo kết tủa trắng mới bền vững.</p>
+
+          <p><b>Bước 3 (Khóa vai trò lọ B, lọ C theo đúng trình tự thao tác &amp; Tính phân tử khối lọ C):</b></p>
+          <p>Đối chiếu chính xác từng chữ trong mô tả thực nghiệm của đề bài: lọc lấy kết tủa tạo bởi cặp <b><code>(A) + (B)</code></b> rồi nhỏ tiếp dung dịch từ lọ <b><code>(C)</code></b> vào thấy sủi bọt khí và xuất hiện kết tủa mới:</p>
+          <ul>
+            <li>Kết tủa của cặp <code>(A) + (B)</code> chính là <code>BaCO₃</code> ⇒ Lọ <code>(B)</code> là dung dịch <code>Na₂CO₃</code>.</li>
+            <li>Dung dịch nhỏ vào sau để hòa tan <code>BaCO₃</code> chính là lọ <b><code>(C) = H₂SO₄</code></b>.</li>
+          </ul>
+          <p>Tính phân tử khối của chất tan axit sunfuric <code>H₂SO₄</code> có trong lọ <code>(C)</code> (với <code>H = 1, S = 32, O = 16</code>):</p>
+          <div class="math-block">M(H₂SO₄) = 2 × M(H) + 1 × M(S) + 4 × M(O) = 2 × 1 + 32 + 4 × 16 = 2 + 32 + 64 = 98 g/mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Lọ <code>(C)</code> chứa dung dịch <code>H₂SO₄</code> có phân tử khối chất tan bằng <code>98 g/mol</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng hoàn tất định danh cả 5 lọ &amp; Kết luận):</b></p>
+          <p>Kiểm tra tính đầy đủ của toàn bộ quy trình nhận biết 5 lọ không dùng thuốc thử ngoài:</p>
+          <ul>
+            <li>Ba lọ đã mở khóa: <code>(A) = Ba(OH)₂ (M = 171)</code>, <code>(B) = Na₂CO₃ (M = 106)</code>, <code>(C) = H₂SO₄ (M = 98)</code>.</li>
+            <li>Hai lọ còn lại tự động tách nhau ngay từ tầng 1 nhờ số lần sinh khí mùi khai <code>NH₃↑</code>: <code>(NH₄)₂SO₄</code> (<code>2</code> lần khí khai, <code>M = 132</code>) và <code>NaOH</code> (<code>1</code> lần khí khai, <code>M = 40</code>) — cả 5 lọ được nhận biết <code>100%</code> không một kẽ hở!</li>
+          </ul>
+          <p>Vậy phân tử khối của chất tan có trong lọ <code>(C)</code> là <code>98 g/mol</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Phá đối xứng bằng lọ D = (NH₄)₂SO₄ nếu dùng dung dịch):</b> Ngoài cách thử trên kết tủa của đề bài, học sinh cũng có thể nhận diện nốt lọ <code>(NH₄)₂SO₄</code> (tạo <code>1(↓+↑khai) + 1(↑khai)</code>) và lọ <code>NaOH</code> (chỉ tạo <code>1(↑khai)</code>); chú ý <code>(NH₄)₂SO₄</code> không phản ứng với cả <code>H₂SO₄</code> lẫn <code>Na₂CO₃</code> ở nhiệt độ thường nên cách dùng kết tủa <code>BaCO₃</code> của đề bài là con đường duy nhất và tối ưu tuyệt đối!</p>
+          <p><b>Bước 1 (Phương pháp loại trừ phản chứng dựa trên Bảo Toàn Nguyên Tố hình thành pha khí):</b></p>
+          <p>Sau khi dễ dàng xác định <code>(A) = Ba(OH)₂</code> và cặp đối xứng <code>{(B), (C)} = {Na₂CO₃, H₂SO₄}</code> từ ma trận bậc 1, ta xét điều kiện cần để bất kỳ phản ứng trao đổi nào trong hệ <code>{Ba²⁺, Na⁺, H⁺, OH⁻, CO₃²⁻, SO₄²⁻}</code> (đã loại bỏ <code>NH₄⁺</code>) sinh ra <b>bọt khí không mùi</b>: khí đó duy nhất chỉ có thể là <code>CO₂↑</code> được tạo từ sự kết hợp đồng thời của <b>gốc cacbonat <code>CO₃²⁻</code> và proton axit <code>H⁺</code></b> (<code>CO₃²⁻ + 2H⁺ ⟶ CO₂↑ + H₂O</code>)!</p>
+
+          <p><b>Bước 2 (Kiểm tra giả thuyết phản chứng để khóa lọ C không bao giờ nhầm thứ tự):</b></p>
+          <p>Giả sử ngược lại rằng lọ <code>(B) = H₂SO₄</code> và lọ <code>(C) = Na₂CO₃</code>. Khi đó kết tủa đã lọc rửa sạch của cặp <code>(A) + (B)</code> là <code>BaSO₄</code> tinh khiết (chỉ chứa <code>Ba²⁺</code> và <code>SO₄²⁻</code>), còn dung dịch <code>(C)</code> nhỏ vào chỉ chứa <code>Na⁺</code> và <code>CO₃²⁻</code>:</p>
+          <div class="math-block">Hệ [BaSO₄(r) + Na₂CO₃(dd)] có n(H⁺<sub>axit</sub>) = 0 &nbsp;⟹&nbsp; n(CO₂↑) = 0 &nbsp;(mâu thuẫn với giả thiết sủi bọt khí!)</div>
+          <p>Do đó giả thuyết phản chứng bị bác bỏ hoàn toàn: nguồn cung cấp <code>H⁺</code> bắt buộc phải nằm ở dung dịch nhỏ vào sau là lọ <code>(C) = H₂SO₄</code> ⇒ <code>M(H₂SO₄) = 98 g/mol</code>.</p>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Phép kiểm tra nguồn cấp <code>H⁺</code> của Cách 2 là mẹo chống nhầm vai trò <code>(B) ↔ (C)</code> hiệu quả nhất trong phòng thi áp lực cao: vì kết tủa với <code>Ba(OH)₂</code> không bao giờ mang tính axit (<code>H⁺</code> đã bị <code>OH⁻</code> trung hòa hết từ tầng 1!), nên để tầng 2 sủi được khí <code>CO₂↑</code>, dung dịch nhỏ vào ở tầng 2 <b>luôn luôn phải là lọ axit <code>H₂SO₄</code></b>!</p>
         `,
         finalAnswerHtml: 'Lọ <code>(C)</code> chứa dung dịch <code>H₂SO₄</code> có phân tử khối chất tan bằng <code>98 g/mol</code>.',
-        answerCalcHtml: '<code>(A) = Ba(OH)₂; (B) = Na₂CO₃; (C) = H₂SO₄ ⟹ M(H₂SO₄) = 2 + 32 + 64 = 98 g/mol</code>.',
-        answerVerifyHtml: 'Kiểm tra trọn bộ 5 lọ: <code>(A) = Ba(OH)₂</code>, <code>(B) = Na₂CO₃</code>, <code>(C) = H₂SO₄</code>, và hai lọ còn lại dễ dàng tách nhờ mùi khai <code>NH₃</code>: <code>(NH₄)₂SO₄</code> (2 lần khí khai) vs <code>NaOH</code> (1 lần khí khai).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 3: Đảo nhầm vai trò giữa lọ (B) = Na₂CO₃ và lọ (C) = H₂SO₄ (trả lời nhầm 106)</div><p>Đọc thật chậm câu thực nghiệm cuối: lấy <b>kết tủa của <code>(A) + (B)</code></b> rồi nhỏ <b>dung dịch <code>(C)</code></b> vào thấy sủi khí! Vậy <code>(B)</code> là chất đã cung cấp gốc cacbonat vào kết tủa <code>BaCO₃</code> (<code>Na₂CO₃</code>), còn <code>(C)</code> mới là dung dịch axit nhỏ vào sau để hòa tan kết tủa đó (<code>H₂SO₄, M = 98</code>)!</p>`
+        answerCalcHtml: '<code>Tầng 1: (A) = Ba(OH)₂, {(B), (C)} = {Na₂CO₃, H₂SO₄}; Tầng 2: kết tủa (A)+(B) là BaCO₃ tan sủi khí trong dung dịch (C) = H₂SO₄ ⟹ M(H₂SO₄) = 2 × 1 + 32 + 4 × 16 = 98 g/mol</code>.',
+        answerVerifyHtml: 'Kiểm chứng phản ứng tầng 2: <code>BaCO₃(r) + H₂SO₄(dd) ⟶ BaSO₄↓ + CO₂↑ + H₂O</code> giải thích trọn vẹn cả hai vế hiện tượng quan sát được (kết tủa cũ <code>BaCO₃</code> sủi bọt khí tan ra VÀ đồng thời xuất hiện lớp kết tủa trắng mới <code>BaSO₄</code> bền vững!).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Nhận Biết Bậc 2 Không Thuốc Thử</div><ul><li><b>Bẫy 1 (Đảo nhầm vai trò giữa lọ B và lọ C — bẫy đánh lừa nhiều thí sinh giỏi nhất!):</b> Hiểu đúng bản chất <code>BaCO₃ + H₂SO₄</code> nhưng đọc lướt câu cuối nên gán ngược <code>(C) = Na₂CO₃</code> và nhập đáp số sai <code>106 g/mol</code>! Hãy gạch chân: kết tủa là của <code>(A) + (B)</code> (nên <code>B</code> cấp <code>CO₃²⁻</code>), còn <code>(C)</code> là dung dịch nhỏ vào kết tủa đó (nên <code>C = H₂SO₄, M = 98</code>).</li><li><b>Bẫy 2 (Tưởng Na₂CO₃ phản ứng với (NH₄)₂SO₄ tạo kết tủa ở tầng 1):</b> Không tồn tại kết tủa <code>(NH₄)₂CO₃</code> (tất cả muối amoni đều tan tốt trong nước!), nên ở dung dịch loãng <code>Na₂CO₃ + (NH₄)₂SO₄</code> không cho kết tủa.</li><li><b>Bẫy 3 (Quên đun nhẹ làm mất hiện tượng khí mùi khai của cặp NaOH + (NH₄)₂SO₄):</b> Khí <code>NH₃</code> tan rất mạnh trong nước ở nhiệt độ phòng (<code>~700</code> thể tích <code>NH₃</code> trong <code>1</code> thể tích nước!), do đó đề bài chuẩn thực nghiệm luôn ghi <i>"có đun nhẹ"</i> để <code>NH₃↑</code> thoát ra rõ ràng.</li></ul>'
       },
-
       exam4: {
         title: 'Giải Mã Công Thức Tinh Thể Phèn Chua KAl(SO₄)₂·xH₂O Qua Kết Tủa Lưỡng Tính',
-        exam: 'Olympiad Mendeleev IMChO Intro & Đề Vào 10 Chuyên Hóa KHTN',
+        exam: 'Đề Thi Olympiad Mendeleev IMChO Intro & Tuyển Sinh Vào 10 Chuyên Hóa KHTN',
         twistSummary: 'Tích hợp đồ thị hòa tan kết tủa lưỡng tính Al(OH)₃ (Chuyên đề 204) để truy ngược số mol tinh thể muối kép ngậm nước (Chuyên đề 206).',
         answerUnit: '',
         answerPlaceholder: 'Nhập số phân tử nước kết tinh x trong KAl(SO₄)₂·xH₂O...',
@@ -1198,27 +1996,64 @@
           'Mỗi phân tử phèn <code>KAl(SO₄)₂·xH₂O</code> chứa đúng <code>1</code> ion <code>Al³⁺</code> nên <code>n(phèn) = n(Al³⁺)</code>. Chia <code>23.70 g</code> cho <code>n(phèn)</code> để tìm phân tử khối toàn tinh thể rồi trừ phần muối khan <code>KAl(SO₄)₂</code>!'
         ],
         thinkingHtml: `
-          <p><b>Giải nghĩa từ gốc:</b> Muối sunfat kép <code>KAl(SO₄)₂·xH₂O</code> khi tan vào nước phân ly hoàn toàn thành <code>K⁺ + Al³⁺ + 2SO₄²⁻</code>, trong đó chỉ có ion <code>Al³⁺</code> phản ứng tạo kết tủa keo trắng với ion <code>OH⁻</code>! Nhờ biết lượng <code>OH⁻</code> ở nhánh phải, ta đo chính xác được lượng <code>Al³⁺</code> và lập tức mở khóa phân tử khối của tinh thể phèn!</p>
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Bài toán khép lại Cấp độ 2 là một tuyệt tác tích hợp liên chuyên đề giữa <b>Tinh thể muối kép ngậm nước (Chuyên đề 206)</b> và <b>Đồ thị kết tủa lưỡng tính <code>Al(OH)₃</code> (Chuyên đề 204)</b>! Nhiều học sinh nhìn công thức cồng kềnh của phèn chua <code>KAl(SO₄)₂·xH₂O</code> liền choáng ngợp vì có cả Kali, Nhôm, Sunfat lẫn nước kết tinh. Thế nhưng ngay khi tinh thể phèn chua chạm vào nước cất, mạng tinh thể sụp đổ hoàn toàn thành các ion tự do <code>K⁺, Al³⁺, SO₄²⁻</code> và các phân tử nước hòa vào dung môi! Khi nhỏ dung dịch <code>NaOH</code> vào, cả <code>K⁺</code> lẫn <code>SO₄²⁻</code> đều đứng ngoài cuộc chơi (ion khán giả), chỉ duy nhất <code>Al³⁺</code> tham gia đồ thị tam giác lệch <code>3 : 1</code> với <code>OH⁻</code> — giúp ta đo ngược số mol phèn chua chính xác tới từng phần nghìn mol!</p>
           <ol>
-            <li><b>Truy ngược số mol Al³⁺ từ đồ thị lưỡng tính:</b> <code>0.16 = 4 × n(Al³⁺) − 0.040 ⟹ n(Al³⁺) = 0.050 mol = n(phèn)</code>.</li>
-            <li><b>Giải mã x từ phân tử khối:</b> <code>M<sub>phèn</sub> = 23.70 ÷ 0.050 = 474 g/mol</code>; trừ <code>M(KAl(SO₄)₂) = 258</code> còn <code>216 = 18x ⟹ x = 12</code>!</li>
+            <li><b>Mở khóa 1 (Tính số mol kết tủa Al(OH)₃ còn lại ở nhánh hòa tan):</b> Chia <code>3.12 g</code> kết tủa keo trắng cho <code>M(Al(OH)₃) = 78 g/mol</code> thu được <code>n(↓) = 0.040 mol</code>.</li>
+            <li><b>Mở khóa 2 (Giải ngược phương trình nhánh phải tìm số mol Al³⁺ và số mol phèn chua):</b> Từ <code>n(OH⁻) = 4n(Al³⁺) − n(↓)</code> thay <code>0.16 = 4n(Al³⁺) − 0.040</code> giải ra <code>n(Al³⁺) = 0.050 mol</code> ⇒ Bảo toàn Nhôm suy ra <code>n(phèn) = 0.050 mol</code>.</li>
+            <li><b>Mở khóa 3 (Tính khối lượng mol toàn tinh thể &amp; Trừ phần muối khan KAl(SO₄)₂):</b> Chia <code>23.70 ÷ 0.050 = 474 g/mol</code>; trừ cẩn thận khối lượng mol của <code>KAl(SO₄)₂ = 39 + 27 + 2 × 96 = 258 g/mol</code> còn <code>216 g/mol</code> nước, chia <code>18</code> chốt <code>x = 12</code>!</li>
           </ol>
         `,
         solutionHtml: `
-          <p><b>Bước 1 (Tính số mol Al³⁺ trong dung dịch Y từ nhánh hòa tan kết tủa):</b> Số mol kết tủa còn lại là <code>n(Al(OH)₃↓) = 3.12 ÷ 78 = 0.040 mol</code>. Tại nhánh hòa tan một phần kết tủa:</p>
-          <div class="math-block">n(OH⁻) = 4 × n(Al³⁺) − n(Al(OH)₃↓) ⟹ 0.16 = 4 × n(Al³⁺) − 0.040 ⟹ n(Al³⁺) = 0.050 mol</div>
-          <p><b>Bước 2 (Tính phân tử khối của tinh thể phèn KAl(SO₄)₂·xH₂O):</b> Bảo toàn nguyên tố nhôm, mỗi phân tử <code>KAl(SO₄)₂·xH₂O</code> chứa <code>1</code> nguyên tử <code>Al</code> nên <code>n<sub>phèn</sub> = n(Al³⁺) = 0.050 mol</code>:</p>
-          <div class="math-block">M<sub>phèn</sub> = ${H.frac('23.70', '0.050')} = 474 g/mol</div>
-          <p><b>Bước 3 (Trừ khối lượng mol phần muối khan tìm x):</b> Ta có <code>M(KAl(SO₄)₂) = 39 + 27 + 2 × (32 + 64) = 66 + 192 = 258 g/mol</code>:</p>
-          <div class="math-block">258 + 18x = 474 ⟹ 18x = 216 ⟹ x = 12</div>
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phương trình điện ly muối kép &amp; Quy đổi số mol kết tủa):</b></p>
+          <ul>
+            <li>Khối lượng tinh thể phèn chua tinh khiết đem hòa tan vào nước: <code>m<sub>phèn</sub> = 23.70 g</code>, có công thức <code>KAl(SO₄)₂·xH₂O</code> (với <code>x ∈ ℕ*</code>).</li>
+            <li>Khi tan trong nước, phèn chua phân ly hoàn toàn thành các ion độc lập (nước kết tinh nhập vào nước dung môi): <code>KAl(SO₄)₂·xH₂O ⟶ K⁺ + Al³⁺ + 2SO₄²⁻ + xH₂O</code>. Gọi <code>a = n<sub>phèn</sub></code> (<code>mol</code>) thì dung dịch <code>Y</code> chứa <code>n(K⁺) = a</code>, <code>n(Al³⁺) = a</code> và <code>n(SO₄²⁻) = 2a</code>.</li>
+            <li>Lượng kiềm nhỏ hết vào dung dịch <code>Y</code>: <code>n(NaOH) = n(OH⁻) = 0.16 mol</code> (giả thiết đã vượt qua đỉnh kết tủa cực đại sang nhánh hòa tan một phần kết tủa).</li>
+            <li>Số mol kết tủa keo trắng <code>Al(OH)₃</code> (<code>M = 78 g/mol</code>) còn lại: <code>n(↓) = 3.12 ÷ 78 = 0.040 mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Dung dịch <code>Y</code> chứa <code>a mol Al³⁺</code> (với <code>a = n<sub>phèn</sub></code>), phản ứng với <code>0.16 mol OH⁻</code> ở nhánh phải để lại <code>0.040 mol Al(OH)₃↓</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình truy ngược số mol Al³⁺ &amp; Biểu thức khối lượng mol tinh thể):</b></p>
+          <p>Trong dung dịch <code>Y</code>, các ion <code>K⁺</code> và <code>SO₄²⁻</code> không phản ứng với <code>NaOH</code>. Chỉ có ion <code>Al³⁺</code> tham gia hai giai đoạn nối tiếp ở nhánh hòa tan kết tủa (<code>Al³⁺ + 3OH⁻ ⟶ Al(OH)₃↓</code> và <code>Al(OH)₃ + OH⁻ ⟶ AlO₂⁻ + 2H₂O</code>), thỏa mãn phương trình nhánh phải:</p>
+          <div class="math-block">n(OH⁻) = 4 × n(Al³⁺) − n(↓) = 4a − n(↓) &nbsp;⟹&nbsp; a = <span class="m-frac"><span class="num">n(OH⁻) + n(↓)</span><span class="den">4</span></span></div>
+          <p>Sau khi tìm được số mol tinh thể <code>a</code>, ta thiết lập phương trình khối lượng mol của <code>KAl(SO₄)₂·xH₂O</code> (với phần muối khan <code>M(KAl(SO₄)₂) = 39 + 27 + 2 × (32 + 4 × 16) = 66 + 2 × 96 = 258 g/mol</code>):</p>
+          <div class="math-block">M<sub>phèn</sub> = <span class="m-frac"><span class="num">m<sub>phèn</sub></span><span class="den">a</span></span> = M(KAl(SO₄)₂) + 18x = 258 + 18x</div>
+          <ul>
+            <li>Điều kiện tự nhất quán ở nhánh phải: nghiệm <code>a</code> tìm được phải thỏa mãn <code>a &gt; n(↓) = 0.040 mol</code> (tức <code>3a &lt; n(OH⁻) &lt; 4a</code>).</li>
+            <li>Hệ số <code>2 × 96 = 192 g/mol</code>: khối lượng mol của <b>hai</b> gốc sunfat <code>(SO₄)₂</code> trong công thức muối kép <code>KAl(SO₄)₂</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Số mol phèn chua được truy ngược từ <code>a = [n(OH⁻) + n(↓)] ÷ 4</code> và chỉ số nước kết tinh là <code>x = [(m<sub>phèn</sub> ÷ a) − 258] ÷ 18</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số tìm x):</b></p>
+          <p>Thay <code>n(OH⁻) = 0.16 mol</code> và <code>n(↓) = 0.040 mol</code> vào phương trình để giải tìm <code>a</code>:</p>
+          <div class="math-block">0.16 = 4a − 0.040 &nbsp;⟺&nbsp; 4a = 0.16 + 0.040 = 0.200 &nbsp;⟹&nbsp; a = <span class="m-frac"><span class="num">0.200</span><span class="den">4</span></span> = 0.050 mol</div>
+          <p>(Kiểm tra điều kiện nhánh phải: kết tủa cực đại <code>a = 0.050 mol &gt; 0.040 mol</code> và <code>3a = 0.15 &lt; 0.16 &lt; 4a = 0.20</code>, hoàn toàn hợp lệ!). Tính khối lượng mol toàn tinh thể phèn chua và giải tìm <code>x</code>:</p>
+          <div class="math-block">M<sub>phèn</sub> = <span class="m-frac"><span class="num">23.70 g</span><span class="den">0.050 mol</span></span> = 474 g/mol &nbsp;⟹&nbsp; 258 + 18x = 474 &nbsp;⟺&nbsp; 18x = 474 − 258 = 216 &nbsp;⟹&nbsp; x = <span class="m-frac"><span class="num">216</span><span class="den">18</span></span> = 12</div>
+          <p>✅ <b>Chốt Bước 3:</b> Số phân tử nước kết tinh trong công thức phèn chua là <code>x = 12</code>.</p>
+
+          <p><b>Bước 4 (Đối chiếu thực tế cấu trúc tinh thể phèn chua chuẩn quốc tế &amp; Kết luận):</b></p>
+          <p>Ta kiểm chứng nghiệm <code>x = 12</code> bằng cả số liệu bài toán lẫn kiến thức Hóa học vô cơ thực nghiệm:</p>
+          <ul>
+            <li><b>Thử lại định lượng xuôi:</b> <code>0.050 mol KAl(SO₄)₂·12H₂O</code> có khối lượng <code>0.050 × (258 + 12 × 18) = 0.050 × 474 = 23.70 g</code>; khi gặp <code>0.16 mol NaOH</code>, dùng <code>0.15 mol</code> tạo <code>0.050 mol ↓</code> rồi dùng <code>0.01 mol</code> còn lại hòa tan <code>0.01 mol ↓</code>, để lại đúng <code>0.040 mol × 78 = 3.12 g Al(OH)₃↓</code>!</li>
+            <li><b>Kiểm chứng tinh thể học:</b> Mọi tinh thể họ phèn nhôm (<i>Alums</i>: <code>M⁺M³⁺(SO₄)₂·12H₂O</code>) trong tự nhiên đều kết tinh bát diện với đúng <code>12</code> phân tử nước (<code>6</code> phân tử phối trí quanh <code>K⁺</code> và <code>6</code> phân tử phối trí quanh <code>Al³⁺</code>: <code>[K(H₂O)₆][Al(H₂O)₆](SO₄)₂</code>)!</li>
+          </ul>
+          <p>Vậy giá trị số nguyên <code>x</code> trong công thức <code>KAl(SO₄)₂·xH₂O</code> là <code>12</code>.</p>
         `,
         secondWayHtml: `
-          <p><b>Cách 2 (Bảo toàn điện tích dung dịch lọc sau phản ứng):</b> Dung dịch sau khi lọc <code>0.040 mol Al(OH)₃↓</code> chứa các ion: <code>K⁺ (a mol)</code>, <code>Na⁺ (0.16 mol)</code>, <code>SO₄²⁻ (2a mol)</code> và <code>AlO₂⁻ (a − 0.040 mol)</code> (với <code>a = n<sub>phèn</sub></code>). Bảo toàn điện tích: <code>a + 0.16 = 2(2a) + (a − 0.040) ⟹ a + 0.16 = 5a − 0.040 ⟹ 4a = 0.20 ⟹ a = 0.050 mol</code>! Suy ra <code>M = 23.70 ÷ 0.050 = 474 ⟹ x = 12</code>!</p>
+          <p><b>Bước 1 (Thiết lập danh sách đầy đủ 4 loại ion trong nước lọc sau phản ứng):</b></p>
+          <p>Gọi <code>a</code> (<code>mol</code>) là số mol phèn chua <code>KAl(SO₄)₂·xH₂O</code> đã hòa tan. Sau khi nhỏ <code>0.16 mol NaOH</code> vào nhánh hòa tan kết tủa và lọc bỏ <code>0.040 mol Al(OH)₃↓</code>, dung dịch nước lọc trung hòa điện chứa đúng <code>4</code> loại ion: hai cation là <code>K⁺ (a mol)</code>, <code>Na⁺ (0.16 mol)</code> và hai anion là <code>SO₄²⁻ (2a mol)</code>, <code>AlO₂⁻ (a − 0.040 mol)</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng Định luật Bảo Toàn Điện Tích giải tìm a mà không cần nhớ công thức đồ thị):</b></p>
+          <p>Cân bằng tổng số mol điện tích dương với tổng số mol điện tích âm trong dung dịch nước lọc (chú ý ion <code>SO₄²⁻</code> mang điện tích <code>−2</code>!):</p>
+          <div class="math-block">1 × a + 1 × 0.16 = 2 × (2a) + 1 × (a − 0.040) &nbsp;⟺&nbsp; a + 0.16 = 5a − 0.040 &nbsp;⟺&nbsp; 4a = 0.200 &nbsp;⟹&nbsp; a = 0.050 mol &nbsp;⟹&nbsp; x = <span class="m-frac"><span class="num">(23.70 ÷ 0.050) − 258</span><span class="den">18</span></span> = 12</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Hãy nhìn phương trình điện tích <code>a + 0.16 = 4a + a − 0.040</code> ở Cách 2: số hạng <code>a</code> của <code>K⁺</code> cộng với phần <code>4a</code> của <code>2SO₄²⁻</code> tự động rút gọn về đúng <code>4a = 0.200</code>! Nhờ Cách 2, ngay cả khi đề bài nâng cấp lên hỗn hợp gồm phèn chua trộn lẫn với <code>H₂SO₄</code> và <code>Al₂(SO₄)₃</code>, bạn vẫn lập được phương trình tổng quát không bao giờ sai dấu!</p>
         `,
         finalAnswerHtml: 'Số phân tử nước kết tinh trong phèn chua là <code>x = 12</code> (công thức chuẩn <code>KAl(SO₄)₂·12H₂O</code>).',
-        answerCalcHtml: '<code>n(Al³⁺) = (0.16 + 0.04) ÷ 4 = 0.05 mol; M = 23.70 ÷ 0.05 = 474 ⟹ x = (474 − 258) ÷ 18 = 12</code>.',
-        answerVerifyHtml: 'Thực tế hóa học: phèn chua kali – nhôm tồn tại bền vững dưới dạng tinh thể bát diện trong suốt <code>KAl(SO₄)₂·12H₂O</code> (hoặc viết dạng muối đôi <code>K₂SO₄·Al₂(SO₄)₃·24H₂O</code>!).',
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Bẫy riêng của Bài 4: Đếm thiếu nhóm SO₄²⁻ thứ hai trong KAl(SO₄)₂ hoặc nhầm với công thức viết đôi 24H₂O</div><p>(1) Trong <code>KAl(SO₄)₂</code> có <b>2</b> gốc sunfat (<code>2 × 96 = 192</code>, cộng <code>39 + 27 = 258</code>); nếu cộng thiếu 1 gốc <code>SO₄</code> (ra <code>162</code>) sẽ chia ra số lẻ.<br>(2) Nếu viết công thức dạng gấp đôi <code>K₂SO₄·Al₂(SO₄)₃·yH₂O</code> thì <code>y = 24</code>, còn ứng với công thức đơn <code>KAl(SO₄)₂·xH₂O</code> đề cho thì <code>x = 12</code>!</p>`
+        answerCalcHtml: '<code>n(↓) = 3.12 ÷ 78 = 0.040 mol; 0.16 = 4n(Al³⁺) − 0.040 ⟹ n<sub>phèn</sub> = n(Al³⁺) = 0.050 mol ⟹ M<sub>phèn</sub> = 23.70 ÷ 0.050 = 474 g/mol ⟹ x = (474 − 258) ÷ 18 = 12</code>.',
+        answerVerifyHtml: 'Kiểm chứng công thức phèn chua chuẩn <code>KAl(SO₄)₂·12H₂O</code>: <code>M = 39 + 27 + 2(96) + 12(18) = 258 + 216 = 474 g/mol</code>; bảo toàn điện tích nước lọc: <code>0.050 (K⁺) + 0.160 (Na⁺) = 2 × 0.100 (SO₄²⁻) + 0.010 (AlO₂⁻) = 0.210 mol</code> (khớp 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Phèn Chua KAl(SO₄)₂·xH₂O</div><ul><li><b>Bẫy 1 (Đếm thiếu nhóm sunfat thứ hai trong KAl(SO₄)₂):</b> Cộng phân tử khối muối khan thành <code>39 + 27 + 96 = 162 g/mol</code> (quên chỉ số <code>2</code> ngoài ngoặc của <code>(SO₄)₂</code>!), dẫn tới <code>(474 − 162) ÷ 18 ≈ 17.33</code> lẻ và tưởng mình giải sai số mol!</li><li><b>Bẫy 2 (Nhầm giữa công thức đơn 12H₂O và công thức muối đôi 24H₂O):</b> Trong sách giáo khoa cũ đôi khi viết phèn chua dưới dạng muối kép gấp đôi <code>K₂SO₄·Al₂(SO₄)₃·24H₂O</code>; một số bạn học thuộc vẹt con số <code>24</code> nên điền ngay đáp số sai <code>24</code> mà không nhìn công thức đề cho là <code>KAl(SO₄)₂·xH₂O</code> (chỉ có <code>1 K</code> và <code>1 Al</code> nên <code>x = 12</code>!).</li><li><b>Bẫy 3 (Chuyển vế nhầm dấu khi giải ngược phương trình nhánh phải):</b> Từ <code>0.16 = 4a − 0.04</code> lại chuyển vế nhầm thành <code>4a = 0.16 − 0.04 = 0.12 ⟹ a = 0.03 mol</code>, dẫn tới <code>M = 790</code> và đáp số sai <code>x ≈ 29.56</code>.</li></ul>'
       }
     }
   ];
