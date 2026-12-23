@@ -2122,6 +2122,683 @@
                     </ul>
         `
       }
+    },
+
+    /* ======================================================================
+       407: ĐÓNG VÒNG DIELS–ALDER [4+2] ENDO/EXO, ROBINSON & TỔNG HỢP HỘI TỤ
+       ====================================================================== */
+    {
+      id: 407,
+      grade: 4,
+      domain: "org",
+      curriculumRank: 7,
+      traditions: ["eu_cont", "uk_eu", "intl"],
+      topic: "Dạng 7: Phản Ứng Quanh Vòng Diels–Alder [4+2] Endo/Exo, Đóng Vòng Robinson & Tổng Hợp Hội Tụ",
+      shortTitle: "Đóng Vòng Diels–Alder [4+2] Endo/Exo, Robinson & Tổng Hợp Hội Tụ",
+      title: "Chọn Lọc Lập Thể Endo/Exo Theo Phương Trình Eyring Trong Đóng Vòng Diels–Alder [4+2]",
+      exam: "Olimpiada Chemiczna (Ba Lan) & IChO Official Competition",
+      stars: 5,
+      vizId: "chem_407_diels",
+      vizTitle: "Tương Tác Quỹ Đạo Biên HOMO–LUMO [4+2] Endo/Exo, Chuỗi Đóng Vòng Robinson & Cây Tổng Hợp Hội Tụ",
+      vizGuideHtml: "Chuyển đổi hướng tiếp cận <i>endo / exo</i> của anhiđrit maleic trên xiclopenta-1,3-đien, điều chỉnh nhiệt độ <code>T</code> hoặc so sánh cây tổng hợp tuyến tính với tổng hợp hội tụ để quan sát tỉ lệ đồng phân và hiệu suất thu hồi.",
+      answerUnit: "%",
+      answerTolerance: {"value": 90.0, "relTol": 0.006, "absTol": 0.3},
+      answerPlaceholder: "Nhập phần trăm mol sản phẩm endo theo % (VD: 90.0)...",
+      acceptedAnswers: ["90", "90.0"],
+      statementHtml: `
+        <p>Trong phản ứng đóng vòng Diels–Alder <code>[4+2]</code> dưới kiểm soát động học giữa xiclopenta-1,3-đien (<code>C₅H₆</code>) và anhiđrit maleic (<code>C₄H₂O₃</code>) ở nhiệt độ <code>T = 300 K</code>, hai nhánh cộng hợp đồng bộ cạnh tranh song song tạo ra hai đồng phân lập thể cầu hai vòng norbornen là <i>endo</i> và <i>exo</i>. Nhờ tương tác quỹ đạo thứ cấp (<i>Secondary Orbital Interaction</i>) cùng pha giữa các thùy <code>π*</code> cacbonyl trên <code>LUMO</code> của anhiđrit maleic với các thùy <code>C2–C3</code> trên <code>HOMO (ψ₂)</code> của xiclopenta-1,3-đien, trạng thái chuyển tiếp <i>endo</i> được bền hóa nên có năng lượng tự do hoạt hóa thấp hơn hướng <i>exo</i> một lượng <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol</code>. Lấy hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code>, theo thuyết trạng thái chuyển tiếp Eyring tỉ số hai hằng số tốc độ là <code>k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</p>
+        <p>Tính phần trăm số mol sản phẩm <i>endo</i> thu được trong hỗn hợp sản phẩm dưới kiểm soát động học ở <code>300 K</code> (theo đơn vị <code>%</code>, làm tròn đến 1 chữ số thập phân).</p>
+      `,
+      hints: [
+        "Đổi độ chênh năng lượng tự do hoạt hóa <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol</code> về đơn vị chuẩn SI là <code>5480 J/mol</code> để đồng nhất thứ nguyên với tích <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>!",
+        "Tính tỉ số hằng số tốc độ hai nhánh song song không thuận nghịch: <code>r = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(5480 ÷ 2494.2)</code>.",
+        "Đừng nhầm tỉ số <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> ≈ 9.00</code> với phần trăm! Phần trăm mol sản phẩm <i>endo</i> phải tính trên tổng hai đồng phân: <code>%endo = [r ÷ (1 + r)] × 100%</code>."
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong phản ứng đóng vòng quanh vòng <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> giữa xiclopenta-1,3-đien và anhiđrit maleic, sản phẩm <i>exo</i> (vòng anhiđrit quay ra xa cầu <code>–CH₂–</code> nhỏ gọn, tránh lực đẩy không gian với mặt dưới bộ khung norbornen) mới là đồng phân <b>bền nhiệt động học hơn</b>! Thế nhưng ở nhiệt độ phòng <code>T = 300 K</code>, phản ứng gần như không thuận nghịch nên rơi hoàn toàn vào chế độ <b>kiểm soát động học</b> (<i>Kinetic Control</i>): nhánh nào có rào cản năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> thấp hơn sẽ chạy nhanh hơn theo hàm mũ Eyring và chiếm lĩnh hỗn hợp sản phẩm. Khi anhiđrit maleic chui xuống ngay bên dưới hệ <code>π</code> của đien (hướng tiếp cận <b><i>endo</i></b>), ngoài hai liên kết <code>σ</code> mới đang hình thành ở hai đầu <code>C1–C4</code>, các obitan trống trên hai nhóm <code>C=O</code> của <code>LUMO</code> đienophin còn xen phủ cùng dấu bổ trợ với hai thùy trong <code>C2, C3</code> của <code>HOMO (ψ₂)</code> đien (quy tắc cộng <i>endo</i> Alder – Woodward – Hoffmann), kéo rào cản <code>ΔG<sup>‡</sup>(endo)</code> tụt xuống thấp hơn <code>ΔG<sup>‡</sup>(exo)</code> đúng <code>5.480 kJ/mol</code>. Hai sai lầm chí mạng khi bấm máy là quên đổi <code>kJ/mol → J/mol</code> (khiến số mũ tiến về <code>0</code> và ra sai tỉ lệ <code>50% : 50%</code>) hoặc nhầm tỉ số hai nhánh <code>r = 9.0</code> thành <code>9.0%</code> hay <code>99%</code>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Đồng bộ hóa thứ nguyên năng lượng nhiệt RT và rào hoạt hóa ΔΔG<sup>‡</sup>):</b> Chuyển <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol = 5480 J/mol</code> để chia cho năng lượng nhiệt mol <code>RT = 2494.2 J/mol</code> thu được số mũ không thứ nguyên chính xác.</li>
+          <li><b>Mở khóa 2 (Giải tỉ số tốc độ Eyring cho hai phản ứng song song cùng bậc):</b> Từ <code>v<sub>endo</sub> = k<sub>endo</sub>[Đien][Đienophin]</code> và <code>v<sub>exo</sub> = k<sub>exo</sub>[Đien][Đienophin]</code>, tích nồng độ tự triệt tiêu hoàn toàn, cho <code>n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</li>
+          <li><b>Mở khóa 3 (Chuẩn hóa từ tỉ số chênh lệch r sang phần mol x<sub>endo</sub>):</b> Dùng biến đổi bảo toàn tổng số mol hai đồng phân <code>%endo = [r ÷ (1 + r)] × 100%</code> và kiểm tra giới hạn vật lý khi <code>ΔΔG<sup>‡</sup> &gt; 0</code> thì <code>%endo &gt; 50%</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: "Cách 1: Thuyết trạng thái chuyển tiếp Eyring ★",
+          title: "Chứng minh tỉ lệ phân nhánh động học song song từ phương trình Eyring – Polanyi",
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị chuẩn SI &amp; Thiết lập sơ đồ hai nhánh động học song song):</b> Xét hai hướng cộng đóng vòng <code>[4+2]</code> cạnh tranh đồng thời và không thuận nghịch ở nhiệt độ thấp <code>T = 300 K</code> giữa xiclopenta-1,3-đien (<code>D</code>) và anhiđrit maleic (<code>M</code>):</p>
+            <ul>
+              <li><b>Độ chênh năng lượng tự do hoạt hóa chuẩn SI:</b> <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol = 5.480 × 1000 J/mol = 5480 J/mol</code> (dấu dương xác nhận trạng thái chuyển tiếp <i>endo</i> nằm thấp hơn trạng thái chuyển tiếp <i>exo</i>).</li>
+              <li><b>Nhiệt độ tuyệt đối và tích năng lượng nhiệt mol:</b> <code>T = 300 K</code>; hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code> ⇒ <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>.</li>
+              <li><b>Cơ chế động học:</b> Hai nhánh <code>D + M → Sản phẩm endo (k<sub>endo</sub>)</code> và <code>D + M → Sản phẩm exo (k<sub>exo</sub>)</code> đều là phản ứng lưỡng phân tử đồng bộ bậc hai sơ cấp xuất phát từ cùng một hỗn hợp tác chất tại mọi thời điểm <code>t</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Hệ có <code>ΔΔG<sup>‡</sup> = 5480 J/mol</code> và năng lượng nhiệt mol <code>R · T = 2494.2 J/mol</code> dưới chế độ kiểm soát động học hoàn toàn.</p>
+
+            <p><b>Bước 2 (Áp dụng phương trình Eyring &amp; Định lý phân nhánh động học song song lập biểu thức chữ):</b> Theo thuyết trạng thái chuyển tiếp Eyring, hằng số tốc độ mỗi nhánh tại nhiệt độ <code>T</code> là <code>k = (k<sub>B</sub>T ÷ h) · exp(−ΔG<sup>‡</sup> ÷ RT)</code> (với hệ số truyền qua <code>κ = 1</code> như nhau cho hai hướng đóng vòng cùng bản chất). Chia vế theo vế hai phương trình tốc độ tức thời <code>d[endo]/dt = k<sub>endo</sub>[D][M]</code> và <code>d[exo]/dt = k<sub>exo</sub>[D][M]</code>, thừa số tiền mũ phổ quát <code>k<sub>B</sub>T ÷ h</code> và tích nồng độ <code>[D][M]</code> tự triệt tiêu hoàn toàn:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">d[endo]</span><span class="den">d[exo]</span></span> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = <span class="m-frac"><span class="num">exp[−ΔG<sup>‡</sup>(endo) ÷ RT]</span><span class="den">exp[−ΔG<sup>‡</sup>(exo) ÷ RT]</span></span> = exp(<span class="m-frac"><span class="num">ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo)</span><span class="den">R · T</span></span>) = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
+            <p>Tích phân từ <code>t = 0</code> (khi chưa có sản phẩm: <code>n<sub>endo</sub> = n<sub>exo</sub> = 0</code>) tới thời điểm bất kỳ cho tỉ số mol bất biến <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub></code>. Từ bảo toàn tổng hai đồng phân <code>n<sub>tổng</sub> = n<sub>endo</sub> + n<sub>exo</sub></code>, phần trăm số mol đồng phân <i>endo</i> được xác định bởi:</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">n<sub>endo</sub></span><span class="den">n<sub>endo</sub> + n<sub>exo</sub></span></span> × 100% = <span class="m-frac"><span class="num">r</span><span class="den">1 + r</span></span> × 100%, &nbsp;&nbsp;&nbsp; với &nbsp; <code>r</code> = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
+            <p>✅ <b>Chốt Bước 2:</b> Phần trăm sản phẩm động học <i>endo</i> phụ thuộc duy nhất vào tỉ số không thứ nguyên <code>ΔΔG<sup>‡</sup> ÷ (R · T)</code> qua hàm <code>%endo = 100% × r ÷ (1 + r)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Trước hết tính chính xác số mũ không thứ nguyên rồi lấy hàm mũ tự nhiên <code>e<sup>u</sup></code>:</p>
+            <div class="math-block"><code>u</code> = <span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span> = <span class="m-frac"><span class="num">5480 J/mol</span><span class="den">2494.2 J/mol</span></span> = 2.1970973 &nbsp; ⇒ &nbsp; <code>r</code> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = e<sup>2.1970973</sup> = 8.998854 ≈ 9.00</div>
+            <p>Thay giá trị chưa làm tròn <code>r = 8.998854</code> vào công thức phần trăm mol để tránh sai số làm tròn trung gian:</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">8.998854</span><span class="den">1 + 8.998854</span></span> × 100% = <span class="m-frac"><span class="num">8.998854</span><span class="den">9.998854</span></span> × 100% = 89.99885% ≈ <b>90.0%</b></div>
+            <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, sản phẩm <i>endo</i> chiếm <code>90.0%</code> số mol hỗn hợp động học (đồng phân <i>exo</i> chỉ chiếm <code>10.0%</code>).</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra giới hạn nhiệt động – động học &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Thử lại ngược độ chênh rào hoạt hóa:</b> Từ <code>%endo = 90.0%</code> và <code>%exo = 10.0%</code>, ta có <code>r = 90.0 ÷ 10.0 = 9.00</code> ⇒ <code>ΔΔG<sup>‡</sup> = R · T · ln(9.00) = 2494.2 × 2.197225 = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối 4 chữ số có nghĩa của đề bài!).</li>
+              <li><b>Ý nghĩa hóa lý hữu cơ sâu sắc:</b> Chỉ một sự bền hóa quỹ đạo thứ cấp rất khiêm tốn cỡ một liên kết hiđro yếu (<code>5.48 kJ/mol ≈ 1.31 kcal/mol</code>) ở <code>300 K</code> đã đủ khuếch đại tốc độ hình thành đồng phân <i>endo</i> lên gấp <code>9.00</code> lần hướng <i>exo</i>! Nếu đun nóng lâu ở nhiệt độ cao (<code>~470 K</code>) nơi phản ứng retro-Diels–Alder mở vòng thuận nghịch xảy ra, hệ mới dịch chuyển dần sang kiểm soát nhiệt động giàu đồng phân <i>exo</i> bền hơn.</li>
+            </ul>
+            <p>Vậy phần trăm mol sản phẩm <i>endo</i> thu được trong hỗn hợp động học là <b><code>90.0%</code></b>.</p>
+          `
+        },
+        {
+          tab: "Cách 2: Hàm phân bố Fermi–Logistic & Quy tắc log₁₀",
+          title: "Tính trực tiếp một bước qua hàm sigmoid năng lượng tự do và quy chuẩn 5.74 kJ/mol mỗi bậc 10",
+          bodyHtml: `
+            <p><b>Bước 1 (Rút gọn trực tiếp biểu thức %endo về hàm phân bố Logistic hai mức năng lượng không qua biến trung gian r):</b> Chia cả tử và mẫu của <code>%endo = k<sub>endo</sub> ÷ (k<sub>endo</sub> + k<sub>exo</sub>) × 100%</code> cho <code>k<sub>endo</sub></code>, ta thu được hàm sigmoid thống kê Boltzmann–Eyring cực gọn (loại bỏ hoàn toàn nguy cơ tràn số hoặc làm tròn sớm của <code>r</code>):</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + (k<sub>exo</sub> ÷ k<sub>endo</sub>)</span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + exp(−ΔΔG<sup>‡</sup> ÷ RT)</span></span></div>
+
+            <p><b>Bước 2 (Đối chiếu qua thang logarit thập phân chuẩn Olympiad 2.3026 RT = 5.743 kJ/mol tại 300 K):</b> Trong Hóa hữu cơ vật lý (Olimpiada Chemiczna &amp; IChO), năng lượng chuyển đổi một bậc thập phân (tỉ lệ <code>10 : 1</code>) ở <code>300 K</code> là hằng số vàng <code>E₁₀ = R · T · ln 10 = 2494.2 × 2.302585 = 5743.1 J/mol = 5.743 kJ/mol</code>. Thay số trực tiếp:</p>
+            <div class="math-block"><code>log₁₀(k<sub>endo</sub> ÷ k<sub>exo</sub>)</code> = <span class="m-frac"><span class="num">5.480 kJ/mol</span><span class="den">5.7431 kJ/mol</span></span> = 0.95419 &nbsp; ⇒ &nbsp; <code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 10<sup>−0.95419</sup></span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 0.111125</span></span> = <b>90.0%</b></div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ chính xác về <code>89.999% ≈ 90.0%</code>. Trong phòng thi Olympiad quốc tế khi gặp các bài toán chọn lọc quang học (<i>ee%</i> trong xúc tác bất đối xứng <code>ee = tanh(ΔΔG<sup>‡</sup> ÷ 2RT)</code>) hoặc chọn lọc vùng/lập thể có <code>ΔΔG<sup>‡</sup></code> lớn (<code>15–25 kJ/mol</code>), <b>mốc nhẩm 5.7 kJ/mol ≈ tỉ lệ 10 : 1 (91%), 11.5 kJ/mol ≈ 100 : 1 (99%), 17.2 kJ/mol ≈ 1000 : 1 (99.9%) của Cách 2</b> giúp bạn kiểm soát bậc độ lớn của đáp số ngay trong 2 giây trước cả khi chạm tay vào máy tính!</p>
+          `
+        }
+      ],
+      finalAnswerHtml: "Hỗn hợp sản phẩm động học ở <code>300 K</code> chứa <code>90.0%</code> đồng phân <i>endo</i> (tỉ lệ <i>endo</i> : <i>exo</i> = <code>9.0 : 1.0</code>).",
+      answerCalcHtml: "<code>ΔΔG<sup>‡</sup> = 5480 J/mol</code>; <code>RT = 8.314 × 300 = 2494.2 J/mol ⇒ k<sub>endo</sub>/k<sub>exo</sub> = exp(5480 ÷ 2494.2) = 8.999 ≈ 9.00 ⇒ %endo = 8.999 ÷ (1 + 8.999) × 100% = 90.0%</code>.",
+      answerVerifyHtml: "Kiểm chứng hai chiều: với <code>%endo = 90.0%</code> thì <code>%exo = 10.0% ⇒ k<sub>endo</sub>/k<sub>exo</sub> = 9.00 ⇒ ΔΔG<sup>‡</sup> = 8.314 × 300 × ln(9.00) = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối đề gốc và quy chuẩn <code>5.74 kJ/mol ↔ 10 : 1</code> ở <code>300 K</code>).",
+      trapHtml: `
+        <div class="trap-title">⚠️ Các bẫy động học lập thể kinh điển ở Bài 1 (Đóng vòng Diels–Alder Endo/Exo)</div>
+        <ul>
+          <li><b>Bẫy 1 (Quên đổi ΔΔG<sup>‡</sup> từ kJ/mol sang J/mol trước khi chia cho R = 8.314 J·mol⁻¹·K⁻¹):</b> Nếu bấm thẳng <code>exp(5.480 ÷ 2494.2) = exp(0.002197) = 1.0022</code>, thí sinh sẽ thu được đáp số sai lệch hoàn toàn <code>50.1%</code>!</li>
+          <li><b>Bẫy 2 (Viết thẳng tỉ số r = 9.0 làm đáp số hoặc chia nhầm r / 100 thay vì r / (1 + r)):</b> Ra được <code>k<sub>endo</sub> / k<sub>exo</sub> = 9.0</code> nhưng vội kết luận <code>90%</code> bằng cảm tính sai hoặc nhầm tỉ lệ <code>9 : 1</code> thành <code>88.9%</code> (chia cho 9 thay vì chia cho <code>9 + 1 = 10</code>!).</li>
+          <li><b>Bẫy 3 (Đảo ngược dấu số mũ vì tưởng sản phẩm exo ít cản trở không gian hơn nên tốc độ tạo thành nhanh hơn):</b> Ở <code>300 K</code> dưới kiểm soát động học, tương tác quỹ đạo thứ cấp làm <code>ΔG<sup>‡</sup>(endo) &lt; ΔG<sup>‡</sup>(exo)</code> nên <i>endo</i> là sản phẩm chính (<code>90.0%</code>); nếu đảo dấu thành <code>exp(−2.197) = 1/9</code> sẽ ra đáp số ngược <code>10.0%</code>!</li>
+        </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Sự đối lập giữa <b>sản phẩm động học <i>endo</i></b> (ưu tiên ở nhiệt độ thấp, thời gian ngắn nhờ tương tác quỹ đạo biên thứ cấp HOMO–LUMO) và <b>sản phẩm nhiệt động <i>exo</i></b> (ưu tiên khi đun nóng thuận nghịch lâu dài, điển hình là phản ứng furan + maleimit) là thước đo kinh điển nhất để phân biệt hai chế độ điều khiển phản ứng hữu cơ trong đề thi IChO!</p>
+      `,
+
+      exam2: {
+        title: "Bảo Toàn Đối Xứng Đóng Vòng Đồng Bộ Syn [4+2] Trên 4 Tâm Bất Đối Mới Của Vòng Xiclohexen",
+        exam: "Olimpiada Chemiczna (Ba Lan) & USNCO Part II",
+        twistSummary: "Kết hợp quy tắc Out–In–Cis trên đien (2E,4E) với cộng syn trên đienophin trans (E) để khóa cứng 16 cấu hình lý thuyết xuống chỉ còn đúng 1 cặp đối quang racemic (2 đồng phân)!",
+        answerUnit: "đồng phân",
+        answerTolerance: {"value": 2, "relTol": 0.001, "absTol": 0.01},
+        answerPlaceholder: "Nhập tổng số đồng phân lập thể sản phẩm (VD: 2)...",
+        acceptedAnswers: ["2"],
+        statementHtml: `
+          <p>Thực hiện phản ứng đóng vòng Diels–Alder đồng bộ (<i>concerted suprafacial syn-addition</i>, tuân theo quy tắc bảo toàn đối xứng obitan Woodward–Hoffmann <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code>) giữa đien đối xứng <code>(2E,4E)-hexa-2,4-đien</code> (<code>CH₃–CH=CH–CH=CH–CH₃</code>, phản ứng qua cấu dạng phẳng <i>s-cis</i>) và đienophin đối xứng cấu hình <i>trans</i> là <code>(E)-but-2-enđinitril</code> (fumaronitril, <code>NC–CH=CH–CN</code>). Sản phẩm cộng đóng vòng là dẫn xuất <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> chứa tới <code>4</code> nguyên tử cacbon bất đối mới hình thành liên tiếp trên vòng xiclohexen tại các vị trí <code>C3, C4, C5, C6</code>.</p>
+          <p>Xác định tổng số đồng phân lập thể sản phẩm tạo ra từ phản ứng trên khi xét đầy đủ cấu hình lập thể không gian tại cả <code>4</code> tâm bất đối mới (<code>C3, C4, C5, C6</code>).</p>
+        `,
+        hints: [
+          "Xét riêng đien <code>(2E,4E)-hexa-2,4-đien</code> ở cấu dạng chữ C (<i>s-cis</i>): cả hai nhóm <code>–CH₃</code> đầu mạch đều chĩa ra phía ngoài (<i>out – out</i>). Theo quy tắc đồng bộ <b>Out–In–Cis</b>, hai nhóm cùng hướng <i>out</i> bắt buộc phải nằm <b>cùng một phía (<i>cis</i>)</b> đối với nhau tại <code>C3</code> và <code>C6</code> trên vòng xiclohexen!",
+          "Xét riêng đienophin <i>trans</i> fumaronitril <code>(E)-NC–CH=CH–CN</code>: vì phản ứng cộng hợp <i>syn</i> một bước không quay quanh liên kết, quan hệ <b><i>trans</i></b> giữa hai nhóm <code>–CN</code> tại <code>C4</code> và <code>C5</code> được bảo toàn tuyệt đối (một nhóm hướng lên, một nhóm hướng xuống)!",
+          "Vì đienophin là <i>trans</i> đối xứng nên trong MỌI hướng tiếp cận luôn có đúng 1 nhóm <code>–CN</code> nằm <i>endo</i> và 1 nhóm <code>–CN</code> nằm <i>exo</i> (không tách thành hai cặp <i>endo / exo</i> riêng như đienophin <i>cis</i>!). Hãy kiểm tra xem phân tử sản phẩm có mặt phẳng hay tâm đối xứng không để kết luận nó là 1 hợp chất <i>meso</i> hay 1 cặp đối quang (<code>2</code> enantiomer)!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Nhìn thấy vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sở hữu tới <code>4</code> nguyên tử cacbon bất đối (<code>C3, C4, C5, C6</code>), phản xạ công thức học vẹt <code>2ⁿ = 2⁴ = 16</code> (hoặc trừ đối xứng còn <code>10</code> đồng phân cấu hình tổng cộng của khung cấu tạo đó) sẽ sập bẫy ngay lập tức! Điểm kỳ diệu của phản ứng Diels–Alder <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> là tính <b>đặc thù lập thể tuyệt đối</b> (<i>100% stereospecificity</i>): hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code> khép lại đồng thời trên cùng một mặt phẳng tiếp cận mà không qua bất kỳ trung gian lưỡng cực hay gốc tự do nào kịp quay tự do. Do đó cấu hình tương đối của cặp <code>(C3, C6)</code> bị khóa cứng <code>100%</code> là <b><i>cis</i></b> (do hai nhóm <code>–CH₃</code> của <code>(2E,4E)</code> đều ở vị trí <i>out</i>), còn cấu hình tương đối của cặp <code>(C4, C5)</code> bị khóa cứng <code>100%</code> là <b><i>trans</i></b> (bảo toàn từ fumaronitril). Hơn nữa, khác hẳn với đienophin <i>cis</i> (như maleonitril có hai chế độ <i>endo-endo</i> và <i>exo-exo</i> khác nhau), ở đienophin <i>trans</i> đối xứng thì hễ đầu <code>C4–CN</code> chĩa vào dưới đien (<i>endo</i>) thì đầu <code>C5–CN</code> tự động chĩa ra ngoài (<i>exo</i>)! Kết hợp hai ràng buộc <code>(3,6)-cis</code> và <code>(4,5)-trans</code> phá vỡ mặt phẳng gương đối xứng của vòng xiclohexen, biến sản phẩm duy nhất thành một phân tử thủ tính (<i>chiral</i>, nhóm điểm <code>C₁</code>) tồn tại dưới dạng <b>hỗn hợp racemic <code>1 : 1</code> gồm đúng <code>2</code> chất đối quang</b>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Áp dụng quy tắc Out–In–Cis khóa cấu hình tương đối tại C3 và C6 của đien):</b> Xác nhận ở cấu dạng <i>s-cis</i> của <code>(2E,4E)-hexa-2,4-đien</code>, hai nhóm <code>–CH₃</code> cùng hướng ra ngoài (<i>out, out</i>) nên khi xoay đồng bộ (<i>disrotatory-like</i>) tạo liên kết <code>σ</code> trên cùng một mặt sẽ nằm <b><i>cis</i></b> với nhau (cùng nét đậm hoặc cùng nét đứt).</li>
+            <li><b>Mở khóa 2 (Áp dụng bảo toàn lập thể syn khóa cấu hình tương đối tại C4 và C5 của đienophin):</b> Fumaronitril có cấu hình <code>(E)</code> (<i>trans</i>) nên hai nhóm <code>–CN</code> ở <code>C4, C5</code> bắt buộc nằm ngược phía nhau (một nét đậm, một nét đứt), đồng thời tự triệt tiêu sự phân nhánh <i>endo/exo</i> diastereomer.</li>
+            <li><b>Mở khóa 3 (Kiểm tra yếu tố đối xứng σ, i, S<sub>n</sub> để đếm chính xác cặp đối quang):</b> Phối hợp <code>(3-lên-Me, 6-lên-Me)</code> với <code>(4-xuống-CN, 5-lên-CN)</code> và ảnh gương <code>(4-lên-CN, 5-xuống-CN)</code> để chứng minh hai cấu trúc không chồng khít lên nhau và có cấu hình tuyệt đối đối lập hoàn toàn <code>(3R,4R,5R,6S)</code> vs <code>(3S,4S,5S,6R)</code>!</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Dựng cấu dạng phản ứng s-cis của đien &amp; Hình học phẳng của đienophin):</b> Đánh số chuẩn vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sao cho nối đôi mới nằm ở <code>C1=C2</code>, hai cacbon đầu mút của đien trở thành <code>C3</code> và <code>C6</code>, còn hai cacbon của đienophin trở thành <code>C4</code> và <code>C5</code>:</p>
+          <ul>
+            <li><b>Hình học của đien <code>(2E,4E)-hexa-2,4-đien</code>:</b> Khi quay liên kết đơn trung tâm về cấu dạng chữ C phẳng <i>s-cis</i> (nhóm điểm đối xứng <code>C<sub>2v</sub></code>), cả hai nối đôi đầu mạch đều mang cấu hình <code>E</code> nên hai nhóm <code>–CH₃</code> ở <code>C3</code> và <code>C6</code> đều chĩa ra ngoài lề (vị trí <i>out</i>), còn hai nguyên tử <code>–H</code> đều chĩa vào lòng chữ C (vị trí <i>in</i>).</li>
+            <li><b>Hình học của đienophin <code>(E)-NC–CH=CH–CN</code> (fumaronitril):</b> Phân tử phẳng đối xứng tâm (nhóm điểm <code>C<sub>2h</sub></code>), trong đó hai nhóm thế <code>–CN</code> tại <code>C4</code> và <code>C5</code> nằm đối diện nhau (<i>trans</i>) qua trục nối đôi <code>C=C</code>.</li>
+            <li><b>Bản chất cơ chế:</b> Cộng đóng vòng đồng bộ <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> xảy ra trong một bước duy nhất từ hai tác chất đều phi thủ tính (<i>achiral</i>, quang học không hoạt động).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Đien đối xứng <code>(2E,4E)</code> có cặp nhóm <code>–CH₃</code> kiểu <i>(out, out)</i>, còn đienophin đối xứng <code>(E)</code> có cặp nhóm <code>–CN</code> kiểu <i>trans</i>.</p>
+
+          <p><b>Bước 2 (Áp dụng định luật bảo toàn lập thể Woodward–Hoffmann khóa cấu hình tương đối của 4 tâm C3..C6):</b> Xét sự tiến vào của đienophin từ mặt dưới của mặt phẳng đien <i>s-cis</i> để tạo đồng thời hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code>:</p>
+          <div class="math-block"><code>Đien (out-CH₃, out-CH₃)</code> + <code>Đienophin (trans-CN, CN)</code> &nbsp; ⟶ &nbsp; <code>Vòng Xiclohexen [(3,6)-cis-đimetyl ; (4,5)-trans-đixiano]</code></div>
+          <ul>
+            <li><b>Tại cặp tâm <code>(C3, C6)</code> — Quy tắc Out–In–Cis:</b> Khi hai thùy dưới của obitan <code>p<sub>z</sub></code> tại <code>C3</code> và <code>C6</code> cụp đồng bộ xuống dưới để ghép với đienophin, cả hai nhóm <code>–CH₃</code> đang nằm ở vị trí <i>out</i> cùng bị bật ngửa lên mặt trên (cùng mang nét đậm <b>▲</b>: <code>3-lên-CH₃, 6-lên-CH₃</code>). Vậy <code>C3</code> và <code>C6</code> bắt buộc <code>100%</code> ở cấu hình <b><i>cis</i></b> với nhau!</li>
+            <li><b>Tại cặp tâm <code>(C4, C5)</code> — Quy tắc cộng <i>syn</i> và triệt tiêu <i>endo/exo</i>:</b> Vì đienophin cộng <i>syn</i> lên một mặt nối đôi <code>(E)</code> nên hai nhóm <code>–CN</code> giữ nguyên vị trí <b><i>trans</i></b> trên vòng (một nhóm hướng lên <b>▲</b>, một nhóm hướng xuống <b>▽</b>). Hơn nữa, vì hai nhóm <code>–CN</code> nằm <i>trans</i> đối xứng, ở bất kỳ tư thế chồng lấp nào cũng luôn có <b>đúng 1 nhóm <code>–CN</code> hướng vào dưới đien (<i>endo</i> → xuống ▽) và đúng 1 nhóm <code>–CN</code> hướng ra ngoài (<i>exo</i> → lên ▲)</b> — hoàn toàn không tồn tại cặp đồng phân dia <i>endo ≠ exo</i>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Toàn bộ sản phẩm của phản ứng đều có chung một bộ quan hệ lập thể tương đối duy nhất: hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>cis</i> và hai nhóm <code>–CN (C4, C5)</code> nằm <i>trans</i>.</p>
+
+          <p><b>Bước 3 (Kiểm kê toàn bộ 4 tư thế tiếp cận không gian &amp; Xác định cấu hình tuyệt đối R/S):</b> Ta liệt kê đủ <code>2 (mặt đien) × 2 (mặt đienophin) = 4</code> tổ hợp va chạm hình học và rút gọn bằng phép quay cứng vật lý trong không gian 3 chiều:</p>
+          <div class="math-block"><b>Đồng phân (I):</b> <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3R, 4R, 5R, 6S)</code><br/><b>Đồng phân (II):</b> <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3S, 4S, 5S, 6R)</code></div>
+          <ul>
+            <li><b>Khi đienophin tiến vào từ mặt dưới đien (<code>3▲-CH₃, 6▲-CH₃</code>):</b> Mặt thứ nhất của fumaronitril cho <b>Đồng phân (I)</b> <code>(4▽-CN, 5▲-CN)</code>; lật mặt kia của fumaronitril cho <b>Đồng phân (II)</b> <code>(4▲-CN, 5▽-CN)</code>.</li>
+            <li><b>Khi đienophin tiến vào từ mặt trên đien (<code>3▽-CH₃, 6▽-CH₃</code>):</b> Ta thu được <code>(3▽-CH₃, 4▲-CN, 5▽-CN, 6▽-CH₃)</code> và <code>(3▽-CH₃, 4▽-CN, 5▲-CN, 6▽-CH₃)</code>. Thực hiện phép quay cứng cả vòng xiclohexen một góc <code>180°</code> quanh trục nằm trong mặt phẳng vòng đi qua trung điểm <code>C1=C2</code> và trung điểm <code>C4–C5</code> (phép quay này hoán vị <code>C3 ↔ C6</code>, <code>C4 ↔ C5</code> đồng thời đảo <code>▲ ↔ ▽</code>!): cấu trúc thứ nhất biến thành chính xác <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃) =</code> <b>Đồng phân (II)</b>, và cấu trúc thứ hai biến thành chính xác <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃) =</code> <b>Đồng phân (I)</b>!</li>
+            <li><b>Chứng minh (I) và (II) không trùng nhau (không phải <i>meso</i>):</b> Lấy đối xứng gương của <b>(I)</b> qua mặt phẳng trung trực vuông góc với <code>C1=C2</code> và <code>C4–C5</code> (hoán vị <code>3 ↔ 6</code>, <code>4 ↔ 5</code> nhưng giữ nguyên hướng <code>▲/▽</code>), <b>(I)</b> biến thành đúng <b>(II)</b>! Nếu cố quay <b>(I)</b> trong không gian để chồng lên <b>(II)</b>: giữ nguyên <code>(3▲-CH₃, 6▲-CH₃)</code> thì không thể đổi <code>(4▽, 5▲)</code> thành <code>(4▲, 5▽)</code>; còn nếu lật <code>180°</code> vòng thì hai nhóm <code>–CH₃</code> lại lật xuống <code>(3▽, 6▽)</code>! Xác định theo thứ tự ưu tiên Cahn–Ingold–Prelog (tại <code>C3</code>: <code>–C4H(CN)– &gt; –C2H=C1H– &gt; –CH₃ &gt; –H</code>; tại <code>C4</code>: <code>–CN &gt; –C5H(CN)– &gt; –C3H(CH₃)– &gt; –H</code>), <b>(I)</b> là <code>(3R,4R,5R,6S)</code> và <b>(II)</b> là đối quang đảo ngược cả 4 tâm <code>(3S,4S,5S,6R)</code>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 3:</b> Bốn hướng va chạm hội tụ về đúng <b><code>2</code> đồng phân lập thể</b> là cặp đối quang <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code> với tỉ lệ <code>1 : 1</code> (hỗn hợp racemic).</p>
+
+          <p><b>Bước 4 (Kiểm chứng định luật bảo toàn tính phi quang hoạt &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra tính quang hoạt tổng cộng:</b> Hai chất đầu <code>(2E,4E)-hexa-2,4-đien</code> và fumaronitril cùng dung môi đều phi thủ tính (<code>[α] = 0°</code>), nên hai trạng thái chuyển tiếp dẫn tới <b>(I)</b> và <b>(II)</b> là ảnh gương của nhau, có năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> bằng nhau tuyệt đối ⇒ sinh ra hỗn hợp racemic <code>50% (I) : 50% (II)</code> có góc quay cực tổng bằng <code>0°</code> (tuân thủ nghiêm ngặt nguyên lý Pasteur!).</li>
+            <li><b>Kiểm tra đối chứng phổ NMR:</b> Vì hai chất đối quang cho cùng một phổ cộng hưởng từ trong dung môi thường, nhưng bên trong mỗi phân tử <b>(I)</b> không còn mặt phẳng gương hay trục <code>C₂</code> (nhóm điểm <code>C₁</code>!), hai nhóm <code>–CH₃</code> tại <code>C3</code> và <code>C6</code> (một nhóm <i>cis</i> với <code>C4–CN</code> kề nó, một nhóm <i>trans</i> với <code>C5–CN</code> kề nó!) trở thành không tương đương hóa học và cho <b>2 tín hiệu doublet tách biệt</b> trên phổ <code>¹H-NMR</code> — bằng chứng thực nghiệm sắc bén xác nhận sự triệt tiêu đối xứng của sản phẩm!</li>
+          </ul>
+          <p>Vậy phản ứng tạo ra tất cả <b><code>2</code> đồng phân lập thể</b> sản phẩm.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Phân rã bậc tự do tổ hợp 2⁴ = 16 cấu hình bằng 3 toán tử ràng buộc đối xứng liên tiếp):</b> Với <code>4</code> tâm bất đối <code>(C3, C4, C5, C6)</code> trên khung vòng đối xứng hai đầu, không gian cấu hình nhị phân chưa ràng buộc có <code>N₀ = 2⁴ = 16</code> bộ chỉ số <code>(R/S)⁴</code>. Ta áp lần lượt 3 định lý cắt giảm bậc tự do của cơ chế quanh vòng:</p>
+          <ul>
+            <li><b>Ràng buộc 1 (Khóa Out–In–Cis trên đien):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>trans</i> ⇒ giảm một nửa: <code>16 ÷ 2 = 8</code> tổ hợp.</li>
+            <li><b>Ràng buộc 2 (Khóa cộng <i>syn</i> trên đienophin <i>trans</i>):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CN (C4, C5)</code> nằm <i>cis</i> ⇒ giảm tiếp một nửa: <code>8 ÷ 2 = 4</code> trạng thái tiếp cận.</li>
+          </ul>
+
+          <p><b>Bước 2 (Chia cho bậc đối xứng quay thuần túy |C₂| = 2 của cặp tác chất để khử cấu trúc trùng lặp):</b> Trong <code>4</code> trạng thái tiếp cận còn lại, tổ hợp hệ phẳng (đien <code>C<sub>2v</sub></code> + fumaronitril <code>C<sub>2h</sub></code>) có phép quay cứng <code>C₂ (180°)</code> biến mặt trên đien thành mặt dưới đien đồng thời giữ nguyên hình học trạng thái chuyển tiếp, trong khi bản thân sản phẩm có nhóm điểm <code>C₁</code> (bậc quay riêng <code>|G<sub>sp</sub>| = 1</code>, không có mặt phẳng gương <i>meso</i>):</p>
+          <div class="math-block"><code>N<sub>đồng phân</sub></code> = <span class="m-frac"><span class="num">2⁴</span><span class="den">2<sub>(khóa đien)</sub> × 2<sub>(khóa đienophin)</sub> × 2<sub>(quay C₂ trùng nhau)</sub></span></span> = <span class="m-frac"><span class="num">16</span><span class="den">8</span></span> = <b>2 đồng phân</b> &nbsp; (1 cặp đối quang racemic)</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai phương pháp đều khẳng định đáp số chính xác bằng <code>2</code>. Trong các kỳ thi Olimpiada Chemiczna (Ba Lan) và USNCO Part II khi đề bài hỏi liên hoàn cho 3 cặp tác chất khác nhau: (a) <code>(2E,4E) + trans-fumaronitril → 2</code> (1 cặp đối quang); (b) <code>(2E,4E) + cis-maleonitril → 2</code> (nhưng là <b>2 đồng phân dia dạng <i>meso</i> không quang hoạt</b>: một <i>endo</i> và một <i>exo</i>!); (c) <code>(2E,4Z) + trans-fumaronitril → 4</code> (2 cặp đối quang racemic!), phương pháp đếm nhóm điểm đối xứng của <b>Cách 2</b> giúp phân biệt rạch ròi từng trường hợp trong 30 giây mà không bao giờ vẽ nhầm hình chiếu 3D!</p>
+        `,
+        finalAnswerHtml: "Phản ứng tạo ra đúng <code>2</code> đồng phân lập thể sản phẩm (một cặp đối quang racemic: <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code>).",
+        answerCalcHtml: "<code>(2E,4E)-đien (out, out) ⇒ (3,6)-cis</code>; <code>(E)-fumaronitril ⇒ (4,5)-trans</code> (tự cân bằng 1 CN <i>endo</i> + 1 CN <i>exo</i>); sản phẩm thuộc nhóm điểm <code>C₁</code> (phi đối xứng, không <i>meso</i>) ⇒ tồn tại đúng <code>1 cặp đối quang = 2 đồng phân lập thể</code>.",
+        answerVerifyHtml: "Kiểm chứng bằng cấu hình CIP đầy đủ của 4 tâm: đối chiếu gương <code>(3R,4R,5R,6S) ↔ (3S,4S,5S,6R)</code> thấy hai bộ nhãn không trùng nhau dưới phép hoán vị quay trục <code>C₂</code> của khung xiclohexen (quay <code>180°</code> chỉ hoán vị vị trí <code>3↔6, 4↔5</code> giữ nguyên nhãn thành <code>(3S,4R,5R,6R)</code> khác hẳn!), chứng minh chắc chắn có đúng <code>2</code> đồng phân đối quang.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy lập thể không gian cực hiểm ở Bài 2 (Diels–Alder 4 tâm bất đối)</div>
+          <ul>
+            <li><b>Bẫy 1 (Nhân đôi giả tạo cho 2 hướng endo và exo nên ra đáp số sai 4 đồng phân):</b> Học sinh quen thuộc với đienophin <i>cis</i> (như anhiđrit maleic) có hai sản phẩm dia <i>endo ≠ exo</i> nên lấy <code>2 (endo/exo) × 2 (đối quang) = 4</code>! Với đienophin <b><i>trans</i> đối xứng</b> như fumaronitril, hễ một nhóm <code>–CN</code> quay vào <i>endo</i> thì nhóm <code>–CN</code> kia bắt buộc quay ra <i>exo</i>, nên <i>endo</i> ở <code>C4</code> và <i>endo</i> ở <code>C5</code> chỉ là hai đối quang của cùng một cặp duy nhất (đáp số đúng là <code>2</code>, không phải <code>4</code>!).</li>
+            <li><b>Bẫy 2 (Tưởng hai tác chất đều đối xứng nên sản phẩm phải là hợp chất meso duy nhất → đáp số sai 1):</b> Quên mất rằng <code>(3,6)-cis</code> có mặt phẳng gương <code>σ</code>, nhưng <code>(4,5)-trans</code> lại có trục quay <code>C₂</code> (không có mặt phẳng gương <code>σ</code>!) — hai yếu tố đối xứng lệch pha nhau (<code>σ ∩ C₂ = ∅</code>) triệt tiêu sạch cả hai, biến phân tử sản phẩm thành thủ tính (<i>chiral</i>) gồm <code>2</code> đối quang!</li>
+            <li><b>Bẫy 3 (Áp máy móc công thức 2ⁿ = 2⁴ = 16 hoặc 10 đồng phân mà quên tính đặc thù lập thể 100% của cơ chế đồng bộ):</b> Các đồng phân <code>(3,6)-trans</code> hay <code>(4,5)-cis</code> bị cấm hoàn toàn về mặt đối xứng obitan nên không sinh ra một vết nào!</li>
+          </ul>
+        `
+      },
+
+      exam3: {
+        title: "Chuỗi Đóng Vòng Robinson Bất Đối Xứng Xúc Tác L-Proline Tổng Hợp Xeton Wieland–Miescher",
+        exam: "UKChO Round 2 (RSC) & IChO Preparatory",
+        twistSummary: "Theo dõi bảo toàn bộ khung nhị vòng steroid qua chuỗi 2 giai đoạn Cộng hợp liên hợp 1,4-Michael + Ngưng tụ Aldol nội phân tử tách nước (phản ứng Hajos–Parrish–Eder–Sauer–Wiechert).",
+        answerUnit: "g",
+        answerTolerance: {"value": 24.208, "relTol": 0.006, "absTol": 0.1},
+        answerPlaceholder: "Nhập khối lượng xeton Wieland–Miescher theo g (VD: 24.2)...",
+        acceptedAnswers: ["24.2", "24.21"],
+        statementHtml: `
+          <p>Xeton hai vòng <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>, <code>M = 178.0 g/mol</code> — viên gạch nền tảng để tổng hợp toàn phần các hoocmôn steroid và hoạt chất kháng ung thư Taxol) được điều chế từ <code>25.20 g</code> <code>2-metylxiclohexan-1,3-đion</code> (<code>C₇H₁₀O₂</code>, <code>M = 126.0 g/mol</code>) tác dụng với lượng dư metyl vinyl xeton (<code>CH₃–CO–CH=CH₂</code>, <code>MVK</code>) qua chuỗi đóng vòng Robinson hai bước liên tiếp: <b>Bước 1</b> là phản ứng cộng hợp liên hợp 1,4-Michael tạo trixeton trung gian <code>2-metyl-2-(3-oxobutyl)xiclohexan-1,3-đion</code> đạt hiệu suất <code>85.0%</code>; <b>Bước 2</b> là phản ứng ngưng tụ aldol nội phân tử tách một phân tử <code>H₂O</code> dưới xúc tác hữu cơ bất đối xứng amino axit <code>L-proline</code> tạo hệ enon hai vòng <i>Wieland–Miescher</i> đạt hiệu suất tinh chế <code>80.0%</code>.</p>
+          <p>Tính khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được sau hai bước (theo đơn vị <code>g</code>, làm tròn đến 1 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Xác định chất giới hạn: metyl vinyl xeton dùng dư nên mọi phép tính lượng chất phải quy theo <code>2-metylxiclohexan-1,3-đion</code> ban đầu: <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>.",
+          "Kiểm tra tỉ lệ mol hợp thức của chuỗi đóng vòng Robinson: <code>1 mol</code> đixeton (<code>C₇H₁₀O₂</code>) + <code>1 mol MVK (C₄H₆O)</code> → <code>1 mol</code> trixeton trung gian (<code>C₁₁H₁₆O₃</code>) → tách <code>1 mol H₂O</code> cho đúng <code>1 mol</code> xeton <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>)!",
+          "Nhân số mol ban đầu <code>n₀</code> với tích hiệu suất hai bước nối tiếp <code>0.850 × 0.800 = 0.680</code> rồi nhân với khối lượng mol sản phẩm <code>M = 178.0 g/mol</code>!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đóng vòng <b>Robinson</b> (<i>Robinson Annulation</i>, phát minh bởi Sir Robert Robinson năm 1935 — Nobel Hóa học 1947) là chiến lược ghép thêm một vòng xiclohexenon 6 cạnh mới lên một vòng xeton có sẵn chỉ bằng hai phản ứng cacbonyl cổ điển nối đuôi nhau: (1) <b>Cộng 1,4-Michael</b> giữa carbanion enolat bền của <code>2-metylxiclohexan-1,3-đion</code> (<code>pKₐ ≈ 5.2</code>, rất dễ tách proton ở giữa hai nhóm <code>C=O</code>!) vào cacbon <code>β</code> thiếu electron của <code>CH₃–CO–CH=CH₂</code>, sinh ra trixeton đối xứng tiền thủ tính <code>C₁₁H₁₆O₃</code>; và (2) <b>Ngưng tụ Aldol nội phân tử tách nước</b>: phân tử xúc tác <code>L-proline</code> kết hợp với nhóm <code>C=O</code> mạch nhánh tạo trung gian enamin rồi chọn lọc tấn công vào <i>một trong hai</i> nhóm <code>C=O</code> đối xứng gương trên vòng 6 cạnh (phản ứng bất đối xứng hóa <i>Hajos–Parrish–Eder–Sauer–Wiechert</i>, nền tảng giải Nobel Hóa học 2021 về xúc tác hữu cơ!), khép vòng tạo <code>(S)-(+)-Wieland–Miescher ketone</code> (<code>C₁₁H₁₄O₂</code>) kèm tách <code>1</code> phân tử <code>H₂O</code>! Sai lầm phổ biến của học sinh là quên trừ khối lượng phân tử nước tách ra ở bước ngưng tụ aldol (lấy nhầm <code>M = 126 + 70 = 196 g/mol</code> thay vì <code>178 g/mol</code>) hoặc cộng trung bình hai hiệu suất thay vì nhân tích hiệu suất nối tiếp!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Thiết lập phương trình hợp thức từng giai đoạn và kiểm chứng bảo toàn nguyên tố C, H, O):</b> Đối chiếu <code>C₇H₁₀O₂ (126.0) + C₄H₆O (70.0) → C₁₁H₁₆O₃ (196.0) → C₁₁H₁₄O₂ (178.0) + H₂O (18.0)</code> để khẳng định tỉ lệ bảo toàn khung cacbon <code>1 : 1 : 1</code>.</li>
+            <li><b>Mở khóa 2 (Tính số mol sản phẩm trung gian và sản phẩm cuối qua hiệu suất nối tiếp):</b> Xuất phát từ chất hết <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>, áp dụng <code>n₂ = n₀ · η₁ · η₂</code>.</li>
+            <li><b>Mở khóa 3 (Quy ra khối lượng sản phẩm tinh chế và kiểm chứng Độ kinh tế nguyên tử AE):</b> Nhân số mol thực thu với <code>M<sub>WM</sub> = 178.0 g/mol</code> và đối chiếu với khối lượng lý thuyết cực đại khi hiệu suất 100%.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm chứng phương trình bảo toàn nguyên tử &amp; Xác định số mol chất giới hạn):</b> Viết chuỗi phương trình hóa học thu gọn của quy trình đóng vòng Robinson hai bước:</p>
+          <ul>
+            <li><b>Giai đoạn 1 (Cộng hợp liên hợp 1,4-Michael, hiệu suất <code>η₁ = 85.0% = 0.850</code>):</b> <code>C₇H₁₀O₂ + C₄H₆O (dư) ⟶ C₁₁H₁₆O₃</code> (trixeton trung gian có <code>M<sub>TG</sub> = 126.0 + 70.0 = 196.0 g/mol</code>).</li>
+            <li><b>Giai đoạn 2 (Ngưng tụ Aldol nội phân tử tách nước xúc tác <code>L-proline</code>, hiệu suất <code>η₂ = 80.0% = 0.800</code>):</b> <code>C₁₁H₁₆O₃ ⟶ C₁₁H₁₄O₂ + H₂O</code> (xeton <i>Wieland–Miescher</i> có <code>M<sub>WM</sub> = 196.0 − 18.0 = 178.0 g/mol</code>, khớp hoàn toàn dữ kiện đề bài).</li>
+            <li><b>Số mol chất đầu giới hạn <code>2-metylxiclohexan-1,3-đion</code>:</b> Vì metyl vinyl xeton được dùng dư nên toàn bộ lượng sản phẩm tính theo <code>C₇H₁₀O₂</code>: <code>n₀ = m₀ ÷ M₀ = 25.20 g ÷ 126.0 g/mol = 0.2000 mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Lượng chất đầu giới hạn là <code>n₀(C₇H₁₀O₂) = 0.2000 mol</code> và tỉ lệ hợp thức toàn chuỗi là <code>1 mol C₇H₁₀O₂ : 1 mol C₁₁H₁₆O₃ : 1 mol C₁₁H₁₄O₂</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập hệ thức hiệu suất chuỗi phản ứng nối tiếp &amp; Biểu thức khối lượng sản phẩm):</b> Với chuỗi hai phản ứng nối tiếp có tỉ lệ hợp thức <code>1 : 1</code>, số mol trixeton thu được sau Bước 1 là <code>n₁ = n₀ · η₁</code>, và số mol xeton <i>Wieland–Miescher</i> tinh khiết thu được sau Bước 2 là <code>n₂ = n₁ · η₂ = n₀ · (η₁ · η₂)</code>. Nhân với khối lượng mol <code>M<sub>WM</sub></code>, ta có biểu thức chữ tường minh:</p>
+          <div class="math-block"><code>m<sub>WM</sub> = n₂ · M<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code> = (<span class="m-frac"><span class="num">m₀</span><span class="den">M₀</span></span>) · <code>η₁ · η₂ · M<sub>WM</sub></code></div>
+          <ul>
+            <li>Tích <code>η<sub>tổng</sub> = η₁ · η₂</code> là hiệu suất tổng cộng của chuỗi tổng hợp hai bước.</li>
+            <li>Tỉ số <code>m₀ ÷ M₀ = n₀</code> là số mol cực đại theo lý thuyết nếu cả hai bước đạt hiệu suất <code>100%</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Công thức tính không nhảy bước là <code>m<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tuần tự số mol qua từng giai đoạn thực nghiệm rồi nhân với khối lượng mol <code>178.0 g/mol</code>:</p>
+          <div class="math-block"><code>n₁(C₁₁H₁₆O₃)</code> = 0.2000 mol × 0.850 = 0.1700 mol &nbsp; ⇒ &nbsp; <code>n₂(C₁₁H₁₄O₂)</code> = 0.1700 mol × 0.800 = 0.1360 mol</div>
+          <p>(Hoặc qua hiệu suất tổng của chuỗi 2 bước: <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.6800 = 68.0% ⇒ n₂ = 0.2000 × 0.6800 = 0.1360 mol</code>). Khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là:</p>
+          <div class="math-block"><code>m<sub>WM</sub></code> = 0.1360 mol × 178.0 g/mol = 24.208 g ≈ <b>24.2 g</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được là <code>24.2 g</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra cân bằng khối lượng toàn quy trình &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra khối lượng lý thuyết 100% và sự tăng khối lượng khung cacbon:</b> Mặc dù hiệu suất tổng chỉ đạt <code>68.0%</code>, khối lượng sản phẩm <code>24.208 g</code> lại gần xấp xỉ khối lượng chất đầu <code>25.20 g</code> vì mỗi phân tử chất đầu đã gắn thêm mảnh <code>+C₄H₄ (+52.0 g/mol = +70.0 MVK − 18.0 H₂O)</code>, nâng khối lượng lý thuyết <code>100%</code> lên <code>0.2000 × 178.0 = 35.60 g</code> (và <code>24.208 ÷ 35.60 = 0.6800 = 68.0%</code> khớp tuyệt đối!).</li>
+            <li><b>Kiểm tra chỉ số Hóa học xanh (Atom Economy):</b> Độ kinh tế nguyên tử của phản ứng đóng vòng Robinson đạt mức cực cao <code>AE = 178.0 ÷ (126.0 + 70.0) × 100% = 90.82%</code> vì sản phẩm phụ duy nhất tách ra là nước sạch (<code>H₂O</code>), đồng thời xúc tác <code>L-proline</code> chỉ dùng lượng nhỏ (<code>3–5 mol%</code>) mà đạt độ dư đối quang <code>ee &gt; 93%</code>!</li>
+          </ul>
+          <p>Vậy khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là <b><code>24.2 g</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Thiết lập hệ số phóng đại khối lượng khung vòng bảo toàn M<sub>WM</sub> / M₀ không cần qua số mol trung gian):</b> Vì toàn bộ <code>7</code> nguyên tử cacbon của vòng đixeton đầu đi trọn vẹn vào đúng <code>1</code> phân tử hệ nhị vòng <i>Wieland–Miescher</i> (bảo toàn số khung nhị vòng <code>1 : 1</code>), khối lượng sản phẩm lý thuyết cực đại tỉ lệ thuận trực tiếp với khối lượng chất đầu theo hệ số phân tử khối bất biến <code>k<sub>m</sub> = M<sub>WM</sub> ÷ M₀ = 178.0 ÷ 126.0 = 89 ÷ 63</code>.</p>
+
+          <p><b>Bước 2 (Nhân trực tiếp khối lượng đầu với hệ số phân tử khối và tích hiệu suất hai bước):</b></p>
+          <div class="math-block"><code>m<sub>WM</sub></code> = <code>m₀</code> × (<span class="m-frac"><span class="num">M<sub>WM</sub></span><span class="den">M₀</span></span>) × (<code>η₁ · η₂</code>) = 25.20 g × <span class="m-frac"><span class="num">178.0</span><span class="den">126.0</span></span> × (0.850 × 0.800) = 35.60 g × 0.680 = 24.208 g ≈ <b>24.2 g</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Phép giản ước <code>25.20 ÷ 126.0 = 0.2000</code> nằm ẩn ngay trong tỉ số khối lượng của <b>Cách 2</b>, trả về cùng đáp số chính xác <code>24.208 g ≈ 24.2 g</code>. Trong các bài thi tổng hợp toàn phần hợp chất thiên nhiên của UKChO và IChO kéo dài 8–12 bước liên tiếp (<i>Total Synthesis of Steroids / Taxol / Strychnine</i>), bạn tuyệt đối không nên tính khối lượng từng chất trung gian ở giữa: chỉ cần kiểm tra bảo toàn tỉ lệ khung vòng <code>1 : 1</code> rồi áp dụng công thức một dòng <code>m<sub>cuối</sub> = m<sub>đầu</sub> · (M<sub>cuối</sub> ÷ M<sub>đầu</sub>) · ∏ η<sub>i</sub></code> của <b>Cách 2</b> là triệt tiêu hoàn toàn sai số làm tròn qua nhiều chặng!</p>
+        `,
+        finalAnswerHtml: "Khối lượng xeton <i>Wieland–Miescher</i> tinh chế được là <code>24.2 g</code> (chính xác <code>24.208 g</code>, hiệu suất tổng <code>68.0%</code>).",
+        answerCalcHtml: "<code>n₀(C₇H₁₀O₂) = 25.20 ÷ 126.0 = 0.2000 mol</code>; <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.680 ⇒ n(WM) = 0.2000 × 0.680 = 0.1360 mol ⇒ m(WM) = 0.1360 × 178.0 = 24.208 ≈ 24.2 g</code>.",
+        answerVerifyHtml: "Kiểm chứng khối lượng lý thuyết 100%: <code>0.2000 mol × (126.0 + 70.0 − 18.0) g/mol = 35.60 g</code>; qua Bước 1 còn <code>0.1700 mol</code> trixeton (<code>33.32 g</code>), qua Bước 2 tách nước đạt 80% thu <code>0.1360 mol × 178.0 = 24.208 g</code> (tỉ lệ <code>24.208 ÷ 35.60 = 68.0%</code> khớp tuyệt đối).",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy tổng hợp hữu cơ thường gặp nhất ở Bài 3 (Đóng vòng Robinson)</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên tách 1 phân tử H₂O ở bước ngưng tụ aldol thành xeton α,β-không no):</b> Nếu học sinh tự tính phân tử khối sản phẩm bằng cách cộng <code>126.0 + 70.0 = 196.0 g/mol</code> (đây mới là sản phẩm cộng aldol β-hiđroxixeton <code>C₁₁H₁₆O₃</code> chưa tách nước!) sẽ ra đáp số sai <code>0.1360 × 196.0 = 26.66 g</code>!</li>
+            <li><b>Bẫy 2 (Áp nhầm hiệu suất trực tiếp lên khối lượng chất đầu 25.20 × 0.680 mà quên đổi theo khối lượng mol):</b> Bấm <code>25.20 × 0.85 × 0.80 = 17.14 g</code> là sai bản chất hóa học vì hiệu suất phản ứng <code>η%</code> luôn được định nghĩa theo tỉ lệ <b>số mol</b> (<code>n<sub>thực</sub> ÷ n<sub>lý thuyết</sub></code>) chứ không phải tỉ lệ gam trực tiếp giữa hai chất có <code>M</code> khác nhau!</li>
+            <li><b>Bẫy 3 (Tưởng xúc tác bất đối xứng L-proline chỉ chuyển hóa tối đa 50% như phân giải động học racemic):</b> Đixeton đầu và trixeton trung gian là phân tử <b>tiền thủ tính đối xứng (<i>achiral meso-like prochiral</i>)</b> chứ không phải hỗn hợp racemic, nên phản ứng khử đối xứng hóa (<i>desymmetrization</i>) có hiệu suất cực đại lý thuyết là <b><code>100%</code></b> (chứ không bị giới hạn ở trần <code>50%</code>)!</li>
+          </ul>
+        `
+      },
+
+      exam4: {
+        title: "Ưu Thế Số Học Của Chiến Lược Tổng Hợp Hội Tụ (Convergent) So Với Tổng Hợp Tuyến Tính (Linear)",
+        exam: "Baltic & Nordic Chemistry Olympiad (BChO / NChO) & IChO",
+        twistSummary: "Chứng minh định lý Chuỗi Tuyến Tính Dài Nhất (Longest Linear Sequence — LLS) của E. J. Corey: dù tổng số phản ứng tăng từ 6 lên 7 bước, sơ đồ hội tụ vẫn nâng hiệu suất thu nhận dược chất từ 26.21% vọt lên 40.96%!",
+        answerUnit: "%",
+        answerTolerance: {"value": 40.96, "relTol": 0.005, "absTol": 0.1},
+        answerPlaceholder: "Nhập hiệu suất tổng theo nguyên liệu đầu M₁ (VD: 40.96)...",
+        acceptedAnswers: ["40.96", "41.0"],
+        statementHtml: `
+          <p>Trong thiết kế tổng hợp ngược (<i>Retrosynthetic Analysis</i> — giải Nobel Hóa học 1990 của E. J. Corey) để điều chế một phân tử dược chất đích <code>T</code>, nếu đi theo sơ đồ <b>tổng hợp tuyến tính</b> gồm <code>6</code> bước nối tiếp nhau (<code>A₀ ⟶ A₁ ⟶ A₂ ⟶ A₃ ⟶ A₄ ⟶ A₅ ⟶ A₆ = T</code>) với hiệu suất mỗi bước đều bằng <code>80.0%</code> thì hiệu suất tổng cộng chỉ đạt <code>0.800⁶ × 100% = 26.21%</code>. Để khắc phục sự hao hụt lũy tiến này, nhà hóa học thiết kế lại theo sơ đồ <b>tổng hợp hội tụ (<i>convergent synthesis</i>)</b>: điều chế song song mảnh <code>X</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code>) và điều chế độc lập mảnh <code>Y</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₂</code>), sau đó ghép hai mảnh <code>X + Y ⟶ T</code> theo đúng tỉ lệ hợp thức <code>1 : 1</code> ở bước cuối cùng với hiệu suất cũng bằng <code>80.0%</code>.</p>
+          <p>Tính hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code> trong sơ đồ tổng hợp hội tụ trên (theo đơn vị <code>%</code>, làm tròn đến 2 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Tính riêng số mol mảnh <code>X</code> thu được ở cuối Nhánh 1 (sau <code>3</code> bước nối tiếp từ <code>1.00 mol M₁</code>): <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>.",
+          "Tính riêng số mol mảnh <code>Y</code> thu được ở cuối Nhánh 2 (sau <code>3</code> bước độc lập từ <code>1.00 mol M₂</code>): <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code> ⇒ Khi ghép <code>X + Y → T</code> tỉ lệ <code>1 : 1</code>, cả hai mảnh vừa khít không mảnh nào bị thiếu!",
+          "Nhân số mol ở nút ghép <code>0.512 mol</code> với hiệu suất bước ghép cuối <code>80.0%</code>: <code>n(T) = 0.512 × 0.800</code> (chú ý <b>tuyệt đối không</b> nhân <code>0.800³ × 0.800³ × 0.800 = 0.800⁷</code>!)."
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao trong công nghiệp hóa dược hiện đại (như tổng hợp thuốc chống HIV <i>Indinavir</i>, kháng thể liên hợp hay tiền chất <i>Halichondrin B / Eribulin</i> dài trên 60 bước!), không một nhà hóa học nào đi nối từng mẩu nhỏ theo một sợi dây thẳng tắp từ đầu đến cuối? Bởi vì trên dây chuyền <b>tuyến tính</b>, một sự hao hụt <code>20%</code> ở bước thứ 5 hay thứ 6 sẽ <b>phá hủy luôn toàn bộ công sức và khối lượng quý giá</b> đã tích lũy qua cả 4–5 bước trước đó (hiệu suất suy giảm theo hàm mũ <code>h<sup>N</sup></code>)! Ngược lại, trong <b>tổng hợp hội tụ</b> (<i>Convergent Synthesis</i>), hai nửa phân tử phức tạp <code>X</code> và <code>Y</code> được chế tạo độc lập trong hai bình cầu song song: sự hao hụt <code>20%/bước</code> khi làm mảnh <code>Y</code> ở Bình 2 hoàn toàn <b>không làm mất một nguyên tử nào</b> của mảnh <code>X</code> đang nằm an toàn ở Bình 1! Cái bẫy lớn nhất mà hơn một nửa thí sinh chưa học lý thuyết đồ thị tổng hợp mắc phải là thấy tổng cộng có <code>3 + 3 + 1 = 7</code> phản ứng hóa học trong phòng thí nghiệm nên nhắm mắt bấm <code>0.800⁷ = 20.97%</code> (thấp hơn cả tổng hợp tuyến tính 6 bước!), quên mất rằng hai nhánh chạy song song độc lập chứ không phải nối tiếp trên cùng một dòng vật chất!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Theo dõi cân bằng số mol độc lập trên hai nhánh song song M₁ → X và M₂ → Y):</b> Tính chính xác lượng chất thực tế đi tới nút hội tụ từ mỗi bình phản ứng: <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code> và <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>.</li>
+            <li><b>Mở khóa 2 (Kiểm tra bài toán chất giới hạn tại nút ghép hội tụ X + Y → T):</b> Với tỉ lệ hợp thức <code>1 : 1</code>, lượng sản phẩm tối đa trước khi nhân hiệu suất bước ghép được quyết định bởi <code>min[n(X), n(Y)] = 0.512 mol</code>, sau đó nhân hiệu suất bước ghép <code>0.800</code>.</li>
+            <li><b>Mở khóa 3 (Khái quát hóa bằng Định lý Chuỗi Tuyến Tính Dài Nhất LLS và định lượng hệ số vượt trội so với sơ đồ tuyến tính):</b> Đối chiếu <code>H<sub>hội tụ</sub> = 0.800⁴ = 40.96%</code> với <code>H<sub>tuyến tính</sub> = 0.800⁶ = 26.21%</code> để làm rõ mức tăng sản lượng gấp <code>1.5625</code> lần.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân tách cấu trúc đồ thị cây phản ứng &amp; Kiểm tra lượng nguyên liệu đầu hai nhánh):</b> Sơ đồ tổng hợp hội tụ dược chất đích <code>T</code> gồm hai nhánh điều chế song song độc lập hội tụ về một nút ghép cuối cùng:</p>
+          <ul>
+            <li><b>Nhánh 1 (Điều chế mảnh <code>X</code> từ nguyên liệu chuẩn <code>M₁</code>):</b> Xuất phát từ <code>n₀(M₁) = 1.00 mol</code>, đi qua <code>k₁ = 3</code> bước nối tiếp (<code>M₁ ⟶ X₁ ⟶ X₂ ⟶ X</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
+            <li><b>Nhánh 2 (Điều chế mảnh <code>Y</code> từ nguyên liệu phụ trợ <code>M₂</code>):</b> Xuất phát độc lập từ <code>n₀(M₂) = 1.00 mol</code>, đi qua <code>k₂ = 3</code> bước nối tiếp (<code>M₂ ⟶ Y₁ ⟶ Y₂ ⟶ Y</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
+            <li><b>Bước ghép hội tụ cuối cùng:</b> Phản ứng <code>X + Y ⟶ T</code> theo tỉ lệ hợp thức <code>1 : 1 : 1</code> với hiệu suất <code>h<sub>ghép</sub> = 80.0% = 0.800</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Mặc dù toàn sơ đồ thực hiện tổng cộng <code>3 + 3 + 1 = 7</code> phản ứng riêng rẽ, mỗi nguyên tử của nguyên liệu đầu <code>M₁</code> chỉ phải trải qua đúng <code>3 + 1 = 4</code> bước biến đổi hóa học để đi tới phân tử đích <code>T</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình số mol từng nhánh &amp; Điều kiện chất giới hạn tại nút ghép X + Y ⟶ T):</b> Trên mỗi nhánh đơn tuyến tính riêng biệt, số mol chất thu được bằng số mol đầu nhân tích hiệu suất các bước của riêng nhánh đó. Tại nút ghép tỉ lệ <code>1 : 1</code>, số mol phản ứng lý thuyết bị chặn bởi giá trị nhỏ hơn trong hai lượng <code>n(X)</code> và <code>n(Y)</code>:</p>
+          <div class="math-block"><code>n(X) = n₀(M₁) · h³</code>; &nbsp;&nbsp; <code>n(Y) = n₀(M₂) · h³</code> &nbsp; ⇒ &nbsp; <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code></div>
+          <p>Theo định nghĩa chuẩn IUPAC của hóa tổng hợp hữu cơ, hiệu suất tổng thu nhận dược chất đích <code>T</code> tính trên nguyên liệu đầu <code>M₁</code> (với tỉ lệ hợp thức <code>1 mol M₁</code> cấu thành nên <code>1 mol T</code>) là:</p>
+          <div class="math-block"><code>H<sub>hội tụ</sub>(theo M₁)</code> = <span class="m-frac"><span class="num">n(T)</span><span class="den">n₀(M₁)</span></span> × 100%</div>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ thức tổng quát tại nút ghép hai nhánh song song tỉ lệ <code>1 : 1</code> là <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tường minh số mol của mảnh <code>X</code> và mảnh <code>Y</code> đem vào bình ghép cuối cùng:</p>
+          <div class="math-block"><code>n(X)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol<br/><code>n(Y)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol</div>
+          <p>Vì <code>n(X) = n(Y) = 0.5120 mol</code> khớp đúng tỉ lệ hợp thức <code>1 : 1</code>, cả hai mảnh cùng phản ứng vừa đủ (<code>min[0.5120, 0.5120] = 0.5120 mol</code>). Nhân với hiệu suất bước ghép <code>h<sub>ghép</sub> = 0.800</code> rồi chia cho <code>n₀(M₁) = 1.00 mol</code>:</p>
+          <div class="math-block"><code>n(T)</code> = 0.5120 mol × 0.800 = 0.4096 mol &nbsp; ⇒ &nbsp; <code>H<sub>hội tụ</sub></code> = <span class="m-frac"><span class="num">0.4096 mol</span><span class="den">1.00 mol</span></span> × 100% = <b>40.96%</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Hiệu suất tổng thu nhận dược chất <code>T</code> theo nguyên liệu đầu <code>M₁</code> đạt chính xác <code>40.96%</code>.</p>
+
+          <p><b>Bước 4 (Đối chiếu định lượng với sơ đồ tuyến tính, Kiểm tra giới hạn bảo toàn &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Định lượng lợi ích đột phá của chiến lược hội tụ:</b> So với sơ đồ tuyến tính 6 bước (<code>H<sub>tuyến tính</sub> = 0.800⁶ = 0.262144 = 26.21%</code>), thiết kế hội tụ thu được <code>0.4096 mol</code> thay vì <code>0.2621 mol</code> dược chất <code>T</code> từ cùng <code>1.00 mol M₁</code> — tăng thêm <code>+14.75</code> điểm phần trăm tuyệt đối, tương đương sản lượng thuốc tăng gấp <code>0.4096 ÷ 0.262144 = 1 ÷ 0.800² = 1.5625 lần</code> (tăng <code>+56.25%</code> lượng thuốc thu hồi!).</li>
+            <li><b>Kiểm tra tính đối xứng hai nguyên liệu:</b> Nếu tính hiệu suất theo <code>1.00 mol M₂</code> (hoặc tính theo tổng số cặp mol <code>(M₁, M₂)</code> nạp vào theo đúng hợp thức <code>M₁ + M₂ → T</code>), kết quả cũng đều bằng <code>0.4096 ÷ 1.00 = 40.96%</code>, hoàn toàn nhất quán về mặt bảo toàn khung phân tử.</li>
+          </ul>
+          <p>Vậy hiệu suất tổng thu nhận dược chất <code>T</code> trong sơ đồ hội tụ là <b><code>40.96%</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Áp dụng Định lý Chuỗi Tuyến Tính Dài Nhất — Longest Linear Sequence LLS trên đồ thị cây tổng hợp):</b> Trong lý thuyết đồ thị tổng hợp ngược (<i>Corey Retrosynthetic Tree Theory</i>), một quy trình tổng hợp không chu trình là một cây có gốc tại sản phẩm đích <code>T</code> và các lá là nguyên liệu đầu <code>M₁, M₂...</code>. Khi các nhánh phụ được cung cấp đủ lượng hợp thức không gây thiếu hụt tại nút ghép, hiệu suất tổng tính từ một lá chính <code>M₁</code> tới gốc <code>T</code> <b>chỉ phụ thuộc vào độ sâu đường đi <code>L<sub>LLS</sub></code> nối từ <code>M₁</code> tới <code>T</code></b>, hoàn toàn độc lập với số bước nằm trên các nhánh song song khác!</p>
+
+          <p><b>Bước 2 (Đếm độ dài đường đi L<sub>LLS</sub> từ M₁ tới T và tính lũy thừa phân số tối giản):</b> Đường đi duy nhất của các nguyên tử thuộc <code>M₁</code> là <code>M₁ → X₁ → X₂ → X → T</code> gồm đúng <code>L<sub>LLS</sub> = 3 + 1 = 4</code> cạnh liên tiếp, mỗi cạnh có hệ số truyền <code>h = 4/5 = 0.800</code>:</p>
+          <div class="math-block"><code>H<sub>hội tụ</sub> = h<sup>L<sub>LLS</sub></sup></code> × 100% = (<span class="m-frac"><span class="num">4</span><span class="den">5</span></span>)⁴ × 100% = <span class="m-frac"><span class="num">256</span><span class="den">625</span></span> × 100% = <b>40.96%</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách cho kết quả trùng khít tuyệt đối <code>256/625 = 40.96%</code>. Trong các đề thi BChO và IChO vẽ sơ đồ tổng hợp toàn phần phức tạp gồm 3–4 nhánh phụ chập vào nhau ở nhiều tầng khác nhau, <b>Định lý LLS của Cách 2</b> cho phép bạn chỉ dùng bút tô đậm đường đi từ nguyên liệu đắt tiền nhất tới sản phẩm cuối, đếm số mũi tên trên đường tô đậm đó để bấm máy trong 5 giây — với một chốt kiểm tra duy nhất là luôn xác nhận nhánh phụ không bị thiếu mol tại nút ghép (như đã kiểm chứng ở Cách 1)!</p>
+        `,
+        finalAnswerHtml: "Hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol M₁</code> trong sơ đồ hội tụ là <code>40.96%</code> (cao gấp <code>1.5625</code> lần sơ đồ tuyến tính <code>26.21%</code>).",
+        answerCalcHtml: "<code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>; <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>; ghép <code>1 : 1</code> hiệu suất <code>80.0% ⇒ n(T) = 0.512 × 0.800 = 0.4096 mol ⇒ H = (0.4096 ÷ 1.00) × 100% = 40.96%</code>.",
+        answerVerifyHtml: "Kiểm chứng qua Định lý Chuỗi Tuyến Tính Dài Nhất (<code>LLS = 3 + 1 = 4</code> bước từ <code>M₁</code> tới <code>T</code>): <code>H = 0.800⁴ × 100% = (4/5)⁴ × 100% = 256/625 × 100% = 40.96%</code>; tỉ số vượt trội so với tuyến tính 6 bước là <code>0.800⁴ ÷ 0.800⁶ = 1 ÷ 0.64 = 1.5625</code> lần.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy tư duy sơ đồ tổng hợp đa bước thường gặp ở Bài 4</div>
+          <ul>
+            <li><b>Bẫy 1 (Nhân gộp tất cả 7 mũi tên phản ứng của cả hai nhánh song song thành 0.800⁷):</b> Thấy Nhánh 1 có 3 bước, Nhánh 2 có 3 bước và bước ghép cuối là 7 bước nên bấm <code>0.800⁷ × 100% = 20.97%</code>! Sai lầm này coi hai bình phản ứng độc lập như nối tiếp nhau, dẫn tới nghịch lý phi lý là tổng hợp hội tụ lại tệ hơn tổng hợp tuyến tính!</li>
+            <li><b>Bẫy 2 (Quên nhân hiệu suất 80.0% của bước ghép cuối cùng X + Y → T):</b> Dừng lại ở hiệu suất tạo mảnh <code>X</code> là <code>0.800³ × 100% = 51.20%</code> mà quên bước ghép nối thứ tư để tạo ra <code>T</code>.</li>
+            <li><b>Bẫy 3 (Chia nhầm cho tổng số mol M₁ + M₂ = 2.00 mol dẫn tới đáp số sai 20.48%):</b> Phản ứng tổng quát có phương trình hợp thức <code>1 M₁ + 1 M₂ → 1 T</code> (cứ 1 mol <code>M₁</code> và 1 mol <code>M₂</code> tạo tối đa lý thuyết <b><code>1.00 mol T</code></b> chứ không phải <code>2.00 mol T</code>!), nên dù tính theo <code>M₁</code>, theo <code>M₂</code> hay theo <code>n<sub>lý thuyết</sub>(T) = 1.00 mol</code> thì mẫu số vẫn là <code>1.00 mol</code> và hiệu suất vẫn là <code>40.96%</code>!</li>
+          </ul>
+        `
+      }
+    },
+
+    /* ======================================================================
+       408: GIẢI MÃ PHỔ CỘNG HƯỞNG TỪ ¹H-NMR & ¹³C-NMR (δ ppm, TÁCH VẠCH & J)
+       ====================================================================== */
+    {
+      id: 408,
+      grade: 4,
+      domain: "lab",
+      curriculumRank: 8,
+      traditions: ["intl", "ru_eu", "latam", "vn"],
+      topic: "Dạng 8: Giải Mã Phổ Cộng Hưởng Từ Hạt Nhân ¹H-NMR & ¹³C-NMR (qNMR, Tách Vạch Spin & J-Coupling)",
+      shortTitle: "Giải Mã Phổ Cộng Hưởng Từ ¹H-NMR & ¹³C-NMR (δ ppm, Tách Vạch & J)",
+      title: "Phân Tích Định Lượng Tuyệt Đối Bằng Cộng Hưởng Từ Hạt Nhân (qNMR) Qua Chuẩn Nội Đimetyl Sunfon",
+      exam: "IChO Preparatory & Olimpiada Iberoamericana de Química (OIAQ)",
+      stars: 5,
+      vizId: "chem_408_nmr",
+      vizTitle: "Phổ Kế Cộng Hưởng Từ ¹H-NMR / ¹³C-NMR: Tích Phân qNMR, Quy Đổi Hz ↔ ppm, Tautome & Cây Tách Vạch ABX",
+      vizGuideHtml: "Thay đổi tần số từ trường máy phổ (<code>100–600 MHz</code>), tỉ lệ tích phân hoặc hằng số ghép <code>³J<sub>trans</sub> / ³J<sub>cis</sub></code> để quan sát cây tách vạch đa bội và khoảng cách đỉnh theo <code>Hz</code> và <code>ppm</code>.",
+      answerUnit: "mg",
+      answerTolerance: {"value": 87.0, "relTol": 0.005, "absTol": 0.3},
+      answerPlaceholder: "Nhập khối lượng metyl pivalat theo mg (VD: 87.0)...",
+      acceptedAnswers: ["87", "87.0"],
+      statementHtml: `
+        <p>Trong kỹ thuật phân tích định lượng cộng hưởng từ hạt nhân (<b><code>qNMR</code></b> — phương pháp định lượng sơ cấp được Dược điển Quốc tế công nhận vì không cần dựng đường chuẩn của chính chất cần đo), người ta cân chính xác hỗn hợp gồm <code>47.0 mg</code> chất chuẩn nội tinh khiết đimetyl sunfon <code>(CH₃)₂SO₂</code> (<code>M<sub>std</sub> = 94.0 g/mol</code>, cho một vạch đơn <i>singlet</i> sắc nét tương ứng <code>6H</code> tại <code>δ = 3.00 ppm</code>) cùng với <code>m</code> (<code>mg</code>) este tinh khiết metyl pivalat <code>(CH₃)₃C–COOCH₃</code> (<code>C₆H₁₂O₂</code>, <code>M<sub>X</sub> = 116.0 g/mol</code>, nhóm <i>tert</i>-butyl cho một vạch đơn <i>singlet</i> tương ứng <code>9H</code> tại <code>δ = 1.20 ppm</code>) rồi hòa tan hoàn toàn vào cùng một ống dung môi đơteri hóa <code>CDCl₃</code>. Sau khi ghi phổ <code>¹H-NMR</code> ở chế độ hồi phục từ hóa đầy đủ, tỉ lệ diện tích tích phân giữa hai đỉnh đo được là <code>I(1.20 ppm) : I(3.00 ppm) = 2.25 : 1.00</code>.</p>
+        <p>Tính khối lượng <code>m</code> của este metyl pivalat có trong mẫu hỗn hợp trên (theo đơn vị <code>mg</code>).</p>
+      `,
+      hints: [
+        "Trong phổ <code>¹H-NMR</code> định lượng, diện tích tích phân <code>I</code> của một vạch tỉ lệ thuận với <b>tổng số mol hạt nhân <code>¹H</code> tạo nên riêng vạch đó</b>: <code>I ∝ N · n</code> (với <code>N</code> là số nguyên tử H tương đương của vạch đó trong 1 phân tử, và <code>n</code> là số mol phân tử chất)!",
+        "Đừng lấy tổng <code>12H</code> của toàn phân tử <code>C₆H₁₂O₂</code>! Vạch <code>δ = 1.20 ppm</code> chỉ thuộc về nhóm <i>tert</i>-butyl <code>(CH₃)₃C–</code> có <code>N<sub>X</sub> = 9</code> proton (3 proton còn lại của <code>–OCH₃</code> nằm ở vạch khác tại <code>δ ≈ 3.65 ppm</code>)!",
+        "Tính số milimol chuẩn nội <code>n<sub>std</sub> = 47.0 ÷ 94.0 = 0.500 mmol</code>, rồi từ <code>I<sub>X</sub> ÷ I<sub>std</sub> = (9 · n<sub>X</sub>) ÷ (6 · n<sub>std</sub>) = 2.25</code> giải ra <code>n<sub>X</sub></code> và <code>m = n<sub>X</sub> · 116.0</code>!"
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khác hoàn toàn với quang phổ hấp thụ UV–Vis hay hồng ngoại IR (nơi mỗi chất có hệ số hấp thụ mol <code>ε</code> phụ thuộc phức tạp vào cấu trúc đám mây electron, bắt buộc phải có chất chuẩn đúng y hệt chất phân tích để lập đường chuẩn), quang phổ cộng hưởng từ proton <b><code>¹H-NMR</code></b> khi ghi với thời gian chờ hồi phục đủ dài (<code>d₁ ≥ 5 T₁</code>) sở hữu một đặc tính vật lý lượng tử vô giá: <b>mọi hạt nhân <code>¹H</code> dù nằm trong bất kỳ phân tử hữu cơ nào cũng có đáp ứng diện tích tích phân bằng nhau tuyệt đối <code>1 : 1</code>!</b> Nhờ đó, một chất chuẩn nội rẻ tiền, bền vững, không bay hơi như đimetyl sunfon <code>(CH₃)₂SO₂</code> có thể định lượng chính xác hàng nghìn dược chất mới lạ mà chưa từng có mẫu chuẩn đối chiếu! Bí quyết duy nhất quyết định thắng bại ở bài toán <code>qNMR</code> là phân biệt rạch ròi giữa <b>tổng số nguyên tử H trong công thức phân tử</b> (<code>12H</code> của <code>C₆H₁₂O₂</code>) với <b>số nguyên tử H tương đương đóng góp vào đúng đỉnh phổ đang lấy tích phân</b> (<code>N<sub>X</sub> = 9H</code> của nhóm <code>(CH₃)₃C–</code> tại <code>1.20 ppm</code> vs <code>N<sub>std</sub> = 6H</code> của hai nhóm metyl đối xứng trong <code>(CH₃)₂SO₂</code> tại <code>3.00 ppm</code>)!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Quy đổi khối lượng chuẩn nội sang số milimol phân tử n<sub>std</sub>):</b> Dùng đơn vị đồng bộ <code>mg</code> và <code>mg/mmol</code> (trị số bằng <code>g/mol</code>) để tính ngay <code>n<sub>std</sub> = 47.0 mg ÷ 94.0 mg/mmol = 0.500 mmol</code> mà không cần nhân chia <code>10⁻³</code> rườm rà.</li>
+          <li><b>Mở khóa 2 (Chuẩn hóa diện tích tích phân về "diện tích trên 1 proton" I ÷ N):</b> Áp dụng định luật cơ bản của <code>qNMR</code>: <code>n<sub>X</sub> ÷ n<sub>std</sub> = (I<sub>X</sub> ÷ N<sub>X</sub>) ÷ (I<sub>std</sub> ÷ N<sub>std</sub>)</code> với <code>N<sub>X</sub> = 9</code> và <code>N<sub>std</sub> = 6</code>.</li>
+          <li><b>Mở khóa 3 (Nhân số milimol n<sub>X</sub> với M<sub>X</sub> = 116.0 mg/mmol và kiểm chứng ngược tỉ số proton):</b> Tính khối lượng <code>m (mg)</code> của metyl pivalat và đối chiếu tổng số milimol hạt nhân <code>¹H</code> ở hai đỉnh.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: "Cách 1: Định luật bảo toàn đáp ứng hạt nhân ¹H ★",
+          title: "Thiết lập tỉ lệ tổng số milimol proton cộng hưởng tại từng vạch đặc trưng",
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đồng bộ đơn vị miligam – milimol &amp; Gán số proton tương đương của từng đỉnh):</b> Kiểm kê đầy đủ các thông số cấu trúc và khối lượng của hai hợp chất tinh khiết cùng nằm trong một ống đo <code>CDCl₃</code> (có cùng thể tích dung dịch <code>V</code>):</p>
+            <ul>
+              <li><b>Chất chuẩn nội đimetyl sunfon <code>(CH₃)₂SO₂</code>:</b> Khối lượng <code>m<sub>std</sub> = 47.0 mg</code>; khối lượng mol <code>M<sub>std</sub> = 94.0 g/mol = 94.0 mg/mmol</code> ⇒ số milimol chuẩn nội là <code>n<sub>std</sub> = 47.0 mg ÷ 94.0 mg/mmol = 0.500 mmol</code>. Hai nhóm <code>–CH₃</code> đối xứng hoàn toàn qua nhóm <code>–SO₂–</code> và không có proton lân cận nên tất cả <code>N<sub>std</sub> = 6</code> proton cùng cộng hưởng tại một vạch <i>singlet</i> duy nhất <code>δ = 3.00 ppm</code>.</li>
+              <li><b>Chất phân tích metyl pivalat <code>(CH₃)₃C–COOCH₃</code> (<code>C₆H₁₂O₂</code>):</b> Khối lượng cần tìm <code>m (mg)</code>; khối lượng mol <code>M<sub>X</sub> = 116.0 g/mol = 116.0 mg/mmol</code>. Ba nhóm metyl trong gốc <i>tert</i>-butyl <code>(CH₃)₃C–</code> gắn vào cacbon bậc bốn không mang H nên tương đương hóa học và từ học hoàn toàn, cho vạch <i>singlet</i> tại <code>δ = 1.20 ppm</code> ứng với đúng <code>N<sub>X</sub> = 9</code> proton (nhóm <code>–OCH₃</code> gồm <code>3H</code> còn lại cho một vạch <i>singlet</i> tách biệt ở <code>δ ≈ 3.65 ppm</code>, không nằm trong tích phân ở <code>1.20 ppm</code>!).</li>
+              <li><b>Tỉ số tích phân thực nghiệm:</b> <code>I<sub>X</sub>(1.20 ppm) : I<sub>std</sub>(3.00 ppm) = 2.25 : 1.00</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Chuẩn nội có <code>n<sub>std</sub> = 0.500 mmol</code> (<code>N<sub>std</sub> = 6H</code> tại <code>3.00 ppm</code>), chất phân tích có <code>N<sub>X</sub> = 9H</code> tại <code>1.20 ppm</code> và <code>M<sub>X</sub> = 116.0 mg/mmol</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng định luật tỉ lệ tuyến tính qNMR &amp; Lập phương trình chữ tìm số mol n<sub>X</sub>):</b> Khi xung kích thích và thời gian hồi phục từ hóa dọc được thiết lập chuẩn xác, diện tích tích phân <code>I<sub>k</sub></code> của mỗi cụm đỉnh tỉ lệ thuận với nồng độ mol hạt nhân <code>¹H</code> thuộc cụm đó trong ống đo. Vì cả hai chất nằm chung trong cùng một thể tích dung dịch <code>V</code> nên thể tích <code>V</code> tự giản ước, cho diện tích tỉ lệ trực tiếp với số milimol proton <code>n<sub>H</sub> = N · n</code>:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">I<sub>X</sub>(1.20 ppm)</span><span class="den">I<sub>std</sub>(3.00 ppm)</span></span> = <span class="m-frac"><span class="num">N<sub>X</sub> · n<sub>X</sub></span><span class="den">N<sub>std</sub> · n<sub>std</sub></span></span> &nbsp; ⇒ &nbsp; <code>n<sub>X</sub> = n<sub>std</sub></code> · (<span class="m-frac"><span class="num">I<sub>X</sub></span><span class="den">I<sub>std</sub></span></span>) · (<span class="m-frac"><span class="num">N<sub>std</sub></span><span class="den">N<sub>X</sub></span></span>)</div>
+            <ul>
+              <li>Tỉ số <code>I<sub>X</sub> ÷ I<sub>std</sub></code> là tỉ số diện tích đo trực tiếp trên phổ đồ.</li>
+              <li>Nhân tử hiệu chỉnh đối xứng <code>N<sub>std</sub> ÷ N<sub>X</sub> = 6 ÷ 9 = 2 ÷ 3</code> quy đổi từ tỉ lệ số hạt nhân <code>¹H</code> về tỉ lệ số phân tử hai chất!</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Khối lượng chất phân tích được xác định bởi <code>m = n<sub>X</sub> · M<sub>X</sub> = n<sub>std</sub> · (I<sub>X</sub> ÷ I<sub>std</sub>) · (N<sub>std</sub> ÷ N<sub>X</sub>) · M<sub>X</sub></code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Thay <code>n<sub>std</sub> = 0.500 mmol</code>, <code>I<sub>X</sub> ÷ I<sub>std</sub> = 2.25 ÷ 1.00 = 2.25</code> và <code>N<sub>std</sub> ÷ N<sub>X</sub> = 6 ÷ 9</code> vào biểu thức của <code>n<sub>X</sub></code>:</p>
+            <div class="math-block"><code>n<sub>X</sub></code> = 0.500 mmol × <span class="m-frac"><span class="num">2.25</span><span class="den">1.00</span></span> × <span class="m-frac"><span class="num">6</span><span class="den">9</span></span> = 0.500 × 2.25 × <span class="m-frac"><span class="num">2</span><span class="den">3</span></span> = 0.500 × 1.500 = 0.750 mmol</div>
+            <p>Nhân số milimol metyl pivalat <code>n<sub>X</sub> = 0.750 mmol</code> với khối lượng mol <code>M<sub>X</sub> = 116.0 mg/mmol</code>:</p>
+            <div class="math-block"><code>m</code> = <code>n<sub>X</sub> · M<sub>X</sub></code> = 0.750 mmol × 116.0 mg/mmol = <b>87.0 mg</b></div>
+            <p>✅ <b>Chốt Bước 3:</b> Khối lượng este metyl pivalat có trong mẫu hỗn hợp bằng đúng <code>87.0 mg</code>.</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra cân bằng milimol proton &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Thử lại tỉ lệ diện tích từ lượng chất vừa tìm được:</b> <code>87.0 mg</code> metyl pivalat (<code>0.750 mmol</code>) cung cấp cho đỉnh <code>1.20 ppm</code> tổng cộng <code>9 × 0.750 = 6.75 mmol</code> proton <code>¹H</code>; trong khi <code>47.0 mg</code> đimetyl sunfon (<code>0.500 mmol</code>) cung cấp cho đỉnh <code>3.00 ppm</code> tổng cộng <code>6 × 0.500 = 3.00 mmol</code> proton <code>¹H</code>. Lập tỉ số <code>6.75 ÷ 3.00 = 2.25 : 1.00</code> (trùng khớp 100% dữ kiện máy đo!).</li>
+              <li><b>Kiểm tra đỉnh đối chứng nội phân tử thứ ba trên cùng phổ đồ:</b> Với <code>0.750 mmol</code> metyl pivalat, vạch <i>singlet</i> của nhóm metoxi <code>–OCH₃ (3H)</code> ở <code>δ ≈ 3.65 ppm</code> chứa <code>3 × 0.750 = 2.25 mmol ¹H</code>, nên diện tích tích phân của nó so với chuẩn nội phải bằng <code>2.25 ÷ 3.00 = 0.75</code> (và <code>I(1.20) : I(3.65) = 2.25 : 0.75 = 3 : 1 = 9H : 3H</code> hoàn toàn tự nhất quán!).</li>
+            </ul>
+            <p>Vậy khối lượng metyl pivalat trong mẫu là <b><code>m = 87.0 mg</code></b>.</p>
+          `
+        },
+        {
+          tab: "Cách 2: Công thức Dược điển chuẩn hóa 1-Proton",
+          title: "Chuẩn hóa diện tích đơn vị i = I / N và dùng công thức một dòng của Dược điển USP / Ph. Eur.",
+          bodyHtml: `
+            <p><b>Bước 1 (Chuẩn hóa diện tích mỗi vạch phổ về diện tích đơn vị trên 1 proton i<sub>1H</sub> = I ÷ N):</b> Trong thực hành kiểm nghiệm <code>qNMR</code> của Dược điển Mỹ (<i>USP &lt;761&gt;</i>) và Châu Âu, ngay khi đọc phổ ta chia lập tức diện tích mỗi cụm cho số proton <code>N</code> tạo ra cụm đó để thu được "trọng số mol phân tử tương đối" <code>i<sub>1H</sub></code>:</p>
+            <ul>
+              <li>Với chuẩn nội <code>(CH₃)₂SO₂ (6H)</code>: <code>i<sub>std</sub> = 1.00 ÷ 6 = 1/6</code> đơn vị diện tích trên mỗi proton.</li>
+              <li>Với metyl pivalat tại <code>1.20 ppm (9H)</code>: <code>i<sub>X</sub> = 2.25 ÷ 9 = 0.250 = 1/4</code> đơn vị diện tích trên mỗi proton.</li>
+            </ul>
+
+            <p><b>Bước 2 (Áp dụng phương trình khối lượng trực tiếp Dược điển không qua bước tính số mol):</b> Vì tỉ số <code>i<sub>X</sub> ÷ i<sub>std</sub> = (1/4) ÷ (1/6) = 6/4 = 1.50</code> chính là tỉ số mol <code>n<sub>X</sub> ÷ n<sub>std</sub></code>, nhân thẳng với tỉ số phân tử khối và <code>m<sub>std</sub></code>:</p>
+            <div class="math-block"><code>m</code> = <code>m<sub>std</sub></code> × (<span class="m-frac"><span class="num">i<sub>X</sub></span><span class="den">i<sub>std</sub></span></span>) × (<span class="m-frac"><span class="num">M<sub>X</sub></span><span class="den">M<sub>std</sub></span></span>) = 47.0 mg × 1.50 × <span class="m-frac"><span class="num">116.0</span><span class="den">94.0</span></span> = (<span class="m-frac"><span class="num">47.0</span><span class="den">94.0</span></span>) × 1.50 × 116.0 = 0.500 × 174.0 = <b>87.0 mg</b></div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách dẫn tới cùng đáp số chính xác <code>87.0 mg</code>. Ưu điểm lớn nhất của phép chuẩn hóa <code>i<sub>1H</sub> = I ÷ N</code> ở <b>Cách 2</b> phát huy khi mẫu thử Olympiad là hỗn hợp <b>3 đến 4 chất hữu cơ đồng thời</b> trong cùng một ống <code>CDCl₃</code>: chỉ cần viết chỉ số <code>i<sub>1H</sub> = I ÷ N</code> ngay trên đỉnh mỗi vạch phổ, tỉ lệ các con số <code>i<sub>1H</sub></code> đó chính là <b>tỉ lệ số mol trực tiếp</b> của cả 4 chất trong hỗn hợp mà không sợ bao giờ nhân chéo nhầm <code>N<sub>X</sub></code> với <code>N<sub>std</sub></code>!</p>
+          `
+        }
+      ],
+      finalAnswerHtml: "Khối lượng este metyl pivalat có trong mẫu là <code>m = 87.0 mg</code> (tương ứng <code>0.750 mmol</code>).",
+      answerCalcHtml: "<code>n<sub>std</sub> = 47.0 ÷ 94.0 = 0.500 mmol (6H)</code>; <code>n<sub>X</sub> = 0.500 × (2.25 ÷ 1.00) × (6 ÷ 9) = 0.750 mmol ⇒ m = 0.750 × 116.0 = 87.0 mg</code>.",
+      answerVerifyHtml: "Kiểm chứng bằng tổng số milimol proton cộng hưởng: <code>n<sub>H</sub>(1.20 ppm) = 9 × (87.0 ÷ 116.0) = 6.75 mmol H</code>; <code>n<sub>H</sub>(3.00 ppm) = 6 × (47.0 ÷ 94.0) = 3.00 mmol H ⇒ I(1.20) : I(3.00) = 6.75 : 3.00 = 2.25 : 1.00</code> (khớp 100%).",
+      trapHtml: `
+        <div class="trap-title">⚠️ Các bẫy sai lầm chí mạng thường gặp ở Bài 1 (Định lượng qNMR chuẩn nội)</div>
+        <ul>
+          <li><b>Bẫy 1 (Lấy tổng 12H trong công thức C₆H₁₂O₂ thay vì 9H của riêng đỉnh tert-butyl tại 1.20 ppm):</b> Thay nhầm <code>N<sub>X</sub> = 12</code> khiến <code>n<sub>X</sub> = 0.500 × 2.25 × (6 ÷ 12) = 0.5625 mmol</code>, dẫn tới đáp số sai <code>65.25 mg</code>! Luôn nhớ quy tắc sắt đá: tích phân của đỉnh nào chỉ đếm số proton tạo ra <i>riêng đỉnh đó</i>!</li>
+          <li><b>Bẫy 2 (Nhân ngược tỉ số số proton N<sub>X</sub> / N<sub>std</sub> = 9 / 6 thay vì 6 / 9):</b> Phân tử càng có nhiều H tương đương trên một đỉnh (<code>9H</code> so với <code>6H</code>) thì cùng 1 mol chất đã cho đỉnh to gấp <code>1.5</code> lần rồi, nên muốn tìm số mol phải chia cho <code>9</code> và nhân với <code>6</code>! Nếu nhân ngược <code>0.500 × 2.25 × (9/6)</code> sẽ ra đáp số sai <code>195.75 mg</code>!</li>
+          <li><b>Bẫy 3 (Quên nhân phân tử khối mà cho rằng diện tích tích phân tỉ lệ với khối lượng gam):</b> Lấy thẳng <code>47.0 × 2.25 × (6/9) = 70.5 mg</code> (bỏ sót tỉ số <code>M<sub>X</sub> / M<sub>std</sub> = 116.0 / 94.0</code>).</li>
+        </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong thực tế kiểm nghiệm độ tinh khiết dược chất (<code>P<sub>X</sub>%</code>) khi đã cân trước cả khối lượng mẫu thô <code>m<sub>mẫu</sub></code>, công thức <code>qNMR</code> tổng quát là <code>P<sub>X</sub>% = (m<sub>tính theo qNMR</sub> ÷ m<sub>mẫu cân thực tế</sub>) × P<sub>std</sub>%</code> — cho phép phát hiện ngay lượng tạp chất trơ hoặc dung môi tồn dư không hiện trên phổ UV!</p>
+      `,
+
+      exam2: {
+        title: "Quy Đổi Hằng Số Ghép Spin J (Hz) Sang Độ Rộng Cụm Vạch Quartet Δδ (ppm) Theo Tần Số Từ Trường",
+        exam: "International Mendeleev Olympiad (IMChO) & VChO Ngày 2",
+        twistSummary: "Phân biệt bất biến nội tại J (Hz) không phụ thuộc từ trường với khoảng rộng biểu kiến Δδ (ppm) co giãn tỉ lệ nghịch với tần số máy phổ f₀ = 400 MHz trên cụm 4 vạch có 3 khoảng kề nhau.",
+        answerUnit: "ppm",
+        answerTolerance: {"value": 0.054, "relTol": 0.01, "absTol": 0.001},
+        answerPlaceholder: "Nhập khoảng cách Δδ giữa hai vạch ngoài cùng theo ppm (VD: 0.054)...",
+        acceptedAnswers: ["0.054"],
+        statementHtml: `
+          <p>Trên máy quang phổ cộng hưởng từ hạt nhân <code>¹H-NMR</code> hoạt động ở tần số Larmor cơ sở <code>f₀ = 400 MHz</code> (<code>400 × 10⁶ Hz</code>), tín hiệu của nhóm metylen <code>–O–CH₂–</code> trong phân tử etyl axetat (<code>CH₃COOCH₂CH₃</code>) bị tách vạch spin–spin bậc nhất bởi <code>3</code> proton tương đương của nhóm <code>–CH₃</code> kề bên thành một cụm <code>4</code> vạch đối xứng (<i>quartet</i>, tỉ lệ cường độ tam giác Pascal <code>1 : 3 : 3 : 1</code>) có tâm tại độ dịch chuyển hóa học <code>δ₀ = 4.120 ppm</code>. Khoảng cách tần số giữa hai vạch kề nhau bất kỳ trong cụm <i>quartet</i> bằng hằng số ghép spin <code>³J = 7.2 Hz</code>.</p>
+          <p>Tính khoảng cách độ dịch chuyển hóa học <code>Δδ</code> giữa hai vạch ngoài cùng (vạch thứ nhất và vạch thứ tư) của cụm <i>quartet</i> này trên thang đo <code>ppm</code>.</p>
+        `,
+        hints: [
+          "Cẩn thận bẫy 'trồng cây – khoảng cách'! Một cụm <i>quartet</i> có <code>4</code> vạch thẳng đứng cách đều nhau (Vạch 1 – Vạch 2 – Vạch 3 – Vạch 4) thì giữa vạch số 1 và vạch số 4 có đúng <b><code>4 − 1 = 3</code> khoảng cách kề nhau</b> (chứ không phải 4 khoảng!): <code>Δν₁₄ = 3 × J</code>!",
+          "Hiểu đúng định nghĩa đơn vị <code>ppm</code> (<i>parts per million</i> = phần triệu tần số máy): trên máy <code>f₀ = 400 MHz = 400 × 10⁶ Hz</code>, mỗi <code>1.000 ppm</code> tương ứng với đúng <code>400 Hz</code>!",
+          "Tính tổng khoảng tần số <code>Δν₁₄ = 3 × 7.2 = 21.6 Hz</code> rồi chia cho <code>400 Hz/ppm</code> để thu được <code>Δδ (ppm)</code>!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao trên mọi phổ đồ <code>¹H-NMR</code> quốc tế, vị trí tâm cụm vạch luôn báo cáo theo đơn vị không thứ nguyên <b><code>δ (ppm)</code></b>, còn hằng số tách vạch ghép spin <b><code>J</code></b> lại bắt buộc báo cáo theo đơn vị tần số tuyệt đối <b><code>Hz</code></b>? Bởi vì độ dịch chuyển hóa học bắt nguồn từ dòng điện cảm ứng che chắn của đám mây electron tỷ lệ thuận với từ trường ngoài <code>B₀</code> (nên chia <code>Δν ÷ f₀ × 10⁶</code> ra <code>ppm</code> giúp <code>δ₀ = 4.120 ppm</code> trở thành hằng số giống hệt nhau trên cả máy <code>100 MHz</code> lẫn máy <code>800 MHz</code>!). Trái lại, tương tác ghép spin–spin gián tiếp qua liên kết cộng hóa trị (<i>Fermi contact coupling</i>) là tương tác từ nội phân tử giữa các hạt nhân với nhau, nên khoảng tách <code>³J = 7.2 Hz</code> là <b>bất biến vật lý tuyệt đối theo Hz</b> không hề thay đổi theo nam châm máy đo! Hệ quả là khi chiếu cụm <i>quartet</i> rộng <code>3J = 21.6 Hz</code> lên trục <code>δ (ppm)</code> của máy <code>400 MHz</code> (<code>1 ppm = 400 Hz</code>), bề rộng biểu kiến trên thang <code>ppm</code> bằng <code>21.6 ÷ 400 = 0.054 ppm</code> (và nếu nâng lên máy siêu dẫn <code>800 MHz</code>, bề rộng <code>Δδ</code> co gọn lại một nửa còn <code>0.027 ppm</code>, giúp tách rời hoàn toàn các cụm vạch từng bị chồng chập ở máy từ trường thấp!). Hai bẫy kinh điển nhất là nhân nhầm <code>4 × J</code> thay vì <code>(4 − 1) × J = 3J</code> và quên thừa số <code>10⁶</code> khi đổi <code>MHz ↔ ppm</code>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Đếm chính xác số khoảng ghép spin giữa hai vạch biên của cụm quartet):</b> Áp dụng quy tắc <code>n + 1 = 4</code> vạch tương ứng với <code>(4 − 1) = 3</code> khoảng cách đều <code>J</code>, suy ra tổng độ rộng tần số <code>Δν₁₄ = 3 · J = 21.6 Hz</code>.</li>
+            <li><b>Mở khóa 2 (Thiết lập hệ thức quy đổi chuẩn giữa độ lệch tần số Δν (Hz) và độ lệch hóa học Δδ (ppm)):</b> Từ định nghĩa IUPAC <code>δ (ppm) = [(ν − ν<sub>TMS</sub>) ÷ f₀] × 10⁶</code>, rút ra <code>Δδ (ppm) = Δν (Hz) ÷ f₀ (MHz)</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm chứng độc lập bằng cách dựng tọa độ δ của cả 4 vạch quanh tâm 4.120 ppm):</b> Tính cụ thể <code>δ₁, δ₂, δ₃, δ₄</code> ứng với 4 trạng thái spin tổng <code>M<sub>I</sub> ∈ {−3/2, −1/2, +1/2, +3/2}</code> của nhóm <code>–CH₃</code> rồi lấy <code>δ₄ − δ₁</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Đồng bộ hóa tần số Larmor chuẩn SI &amp; Cấu trúc bội của cụm quartet):</b> Xét cụm tín hiệu cộng hưởng của nhóm <code>–O–CH₂–</code> trong etyl axetat trên máy phổ <code>¹H-NMR</code>:</p>
+          <ul>
+            <li><b>Tần số hoạt động danh định của phổ kế:</b> <code>f₀ = 400 MHz = 400 × 10⁶ Hz</code>.</li>
+            <li><b>Độ bội và hằng số ghép spin bậc ba:</b> Do ghép với <code>n = 3</code> proton tương đương của nhóm <code>–CH₃</code> lân cận (mỗi hạt nhân <code>¹H</code> có spin <code>I = 1/2</code>), tín hiệu tách thành <code>n + 1 = 4</code> vạch cách đều nhau (cụm <i>quartet</i> cường độ <code>1 : 3 : 3 : 1</code>) có tâm tại <code>δ₀ = 4.120 ppm</code> và khoảng cách giữa hai vạch liền kề là <code>J = 7.2 Hz = 7.2 s⁻¹</code>.</li>
+            <li><b>Số khoảng cách giữa hai vạch ngoài cùng:</b> Xếp 4 vạch theo thứ tự tần số tăng dần <code>ν₁ &lt; ν₂ &lt; ν₃ &lt; ν₄</code>, giữa vạch biên thứ nhất (<code>ν₁</code>) và vạch biên thứ tư (<code>ν₄</code>) có đúng <code>4 − 1 = 3</code> khoảng liền kề: <code>(ν₂ − ν₁) + (ν₃ − ν₂) + (ν₄ − ν₃)</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Khoảng cách tần số tổng cộng giữa vạch số 1 và vạch số 4 gồm đúng <code>3</code> khoảng hằng số ghép <code>J</code> trên máy phổ có <code>f₀ = 400 × 10⁶ Hz</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng định nghĩa thang đo độ dịch chuyển hóa học IUPAC δ (ppm) &amp; Lập hệ thức chữ):</b> Theo định nghĩa chuẩn IUPAC, độ dịch chuyển hóa học <code>δ</code> (tính theo phần triệu, <code>ppm</code>) của một vạch có tần số <code>ν (Hz)</code> so với chất chuẩn <code>TMS</code> (<code>ν<sub>TMS</sub></code>) trên máy tần số <code>f₀ (Hz)</code> là <code>δ = [(ν − ν<sub>TMS</sub>) ÷ f₀] × 10⁶</code>. Lấy hiệu số độ dịch chuyển hóa học giữa vạch ngoài cùng thứ tư và vạch ngoài cùng thứ nhất, số hạng <code>ν<sub>TMS</sub></code> tự triệt tiêu:</p>
+          <div class="math-block"><code>Δδ = δ₄ − δ₁</code> = <span class="m-frac"><span class="num">ν₄ − ν₁</span><span class="den">f₀ (Hz)</span></span> × 10⁶ = <span class="m-frac"><span class="num">3 · J (Hz)</span><span class="den">f₀ (MHz) × 10⁶ Hz/MHz</span></span> × 10⁶ = <span class="m-frac"><span class="num">3 · J (Hz)</span><span class="den">f₀ (MHz)</span></span></div>
+          <ul>
+            <li>Tử số <code>Δν₁₄ = ν₄ − ν₁ = 3 · J</code> là bề rộng toàn cụm <i>quartet</i> theo đơn vị <code>Hz</code>.</li>
+            <li>Nhờ <code>1 MHz = 10⁶ Hz</code> khớp khít với nhân tử <code>10⁶</code> của đơn vị phần triệu (<code>ppm</code>), tỉ số <code>Hz ÷ MHz</code> cho trực tiếp giá trị theo đơn vị <code>ppm</code> (tức trên máy <code>400 MHz</code>, cứ <code>1.000 ppm</code> ứng với đúng <code>400 Hz</code>!).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Công thức quy đổi chính xác cho bề rộng hai vạch biên của cụm <i>quartet</i> là <code>Δδ (ppm) = (3 · J) ÷ f₀(MHz)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính khoảng cách tần số <code>Δν₁₄</code> theo <code>Hz</code> rồi chia cho hệ số quy đổi <code>400 Hz/ppm</code>:</p>
+          <div class="math-block"><code>Δν₁₄ = 3 · J</code> = 3 × 7.2 Hz = 21.6 Hz</div>
+          <div class="math-block"><code>Δδ</code> = <span class="m-frac"><span class="num">21.6 Hz</span><span class="den">400 × 10⁶ Hz</span></span> × 10⁶ ppm = <span class="m-frac"><span class="num">21.6</span><span class="den">400</span></span> ppm = <b>0.054 ppm</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Khoảng cách độ dịch chuyển hóa học giữa hai vạch ngoài cùng của cụm <i>quartet</i> là <code>Δδ = 0.054 ppm</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng bảng tọa độ 4 đỉnh thực tế trên phổ đồ &amp; Kiểm tra giới hạn vật lý):</b></p>
+          <ul>
+            <li><b>Phục hồi tọa độ chính xác cả 4 vạch quanh tâm <code>δ₀ = 4.120 ppm</code>:</b> Một khoảng kề nhau có độ rộng <code>δ<sub>J</sub> = 7.2 ÷ 400 = 0.018 ppm</code>. Vì cụm 4 vạch đối xứng qua tâm <code>4.120 ppm</code> tại các vị trí <code>δ₀ − 1.5δ<sub>J</sub></code>, <code>δ₀ − 0.5δ<sub>J</sub></code>, <code>δ₀ + 0.5δ<sub>J</sub></code>, <code>δ₀ + 1.5δ<sub>J</sub></code>, bốn đỉnh xuất hiện lần lượt tại: <code>δ₁ = 4.093 ppm</code>, <code>δ₂ = 4.111 ppm</code>, <code>δ₃ = 4.129 ppm</code> và <code>δ₄ = 4.147 ppm</code>. Kiểm tra lại: trung bình cộng <code>(4.093 + 4.111 + 4.129 + 4.147) ÷ 4 = 4.120 ppm</code> ✓; hiệu số hai vạch biên <code>4.147 − 4.093 = 0.054 ppm</code> ✓!</li>
+            <li><b>Kiểm tra điều kiện xấp xỉ phổ bậc nhất (<i>First-Order Condition</i>):</b> Nhóm <code>–CH₃</code> của etyl axetat cộng hưởng ở <code>δ(CH₃) ≈ 1.26 ppm</code> ⇒ hiệu tần số giữa hai nhóm ghép cặp với nhau là <code>Δν₀ = (4.12 − 1.26) × 400 = 1144 Hz</code>, thỏa mãn <code>Δν₀ ÷ J = 1144 ÷ 7.2 ≈ 159 ≫ 10</code>, chứng minh cụm <i>quartet</i> tuân theo tách vạch bậc nhất lý tưởng <code>1 : 3 : 3 : 1</code> mà không bị méo hiệu ứng mái nhà (<i>roofing effect</i>)!</li>
+          </ul>
+          <p>Vậy khoảng cách <code>Δδ</code> giữa hai vạch ngoài cùng của cụm <i>quartet</i> là <b><code>0.054 ppm</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Biểu diễn dịch chuyển từng vạch theo số lượng tử từ spin tổng M<sub>I</sub> của 3 proton hàng xóm –CH₃):</b> Ba proton của nhóm <code>–CH₃</code> có tổng hình chiếu spin dọc từ trường nhận 4 giá trị rời rạc <code>M<sub>I</sub> ∈ {−3/2, −1/2, +1/2, +3/2}</code> (ứng với tổ hợp <code>βββ</code> có 1 cách; <code>αββ, βαβ, ββα</code> có 3 cách; <code>ααβ, αβα, βαα</code> có 3 cách; <code>ααα</code> có 1 cách → giải thích từ gốc tỉ lệ <code>1 : 3 : 3 : 1</code>!). Độ dịch tần số của mỗi vạch là <code>ν(M<sub>I</sub>) = ν₀ + J · M<sub>I</sub></code>, hay đổi ngay một khoảng <code>δ<sub>J</sub> = J ÷ f₀(MHz) = 7.2 ÷ 400 = 0.018 ppm</code> để viết phương trình tọa độ <code>δ(M<sub>I</sub>) = δ₀ + δ<sub>J</sub> · M<sub>I</sub></code>.</p>
+
+          <p><b>Bước 2 (Tính hiệu trực tiếp giữa hai trạng thái cực trị song song ααα (M<sub>I</sub> = +3/2) và βββ (M<sub>I</sub> = −3/2)):</b></p>
+          <div class="math-block"><code>Δδ = δ(+3/2) − δ(−3/2)</code> = [4.120 + <span class="m-frac"><span class="num">3</span><span class="den">2</span></span>(0.018)] − [4.120 − <span class="m-frac"><span class="num">3</span><span class="den">2</span></span>(0.018)] = 4.147 − 4.093 = <b>0.054 ppm</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều dẫn tới kết quả chính xác <code>0.054 ppm</code>. Trong các đề thi thực chiến IMChO và VChO Ngày 2, đề bài thường in bảng danh sách đỉnh máy xuất ra (ví dụ: <i>"4.15, 4.13, 4.11, 4.09 (2H, q)"</i>) và bắt học sinh làm bài toán ngược tìm <code>δ₀</code> và hằng số ghép <code>J (Hz)</code> để phân biệt liên kết <i>cis/trans</i> hay cấu dạng ghế axial/equatorial: nắm vững biểu diễn tọa độ spin <code>δ(M<sub>I</sub>) = δ₀ + (J/f₀)M<sub>I</sub></code> của <b>Cách 2</b> giúp bạn lấy hiệu hai vạch biên chia <code>3</code> rồi nhân <code>f₀</code> (giảm sai số làm tròn của máy in đi 3 lần so với trừ hai vạch sát nhau!). </p>
+        `,
+        finalAnswerHtml: "Khoảng cách độ dịch chuyển hóa học giữa hai vạch ngoài cùng của cụm <i>quartet</i> là <code>Δδ = 0.054 ppm</code> (ứng với <code>3J = 21.6 Hz</code> trên máy <code>400 MHz</code>).",
+        answerCalcHtml: "<code>4 vạch quartet ⇒ 3 khoảng J ⇒ Δν₁₄ = 3 × 7.2 = 21.6 Hz</code>; trên máy <code>f₀ = 400 MHz</code> (<code>1 ppm = 400 Hz</code>): <code>Δδ = 21.6 ÷ 400 = 0.054 ppm</code>.",
+        answerVerifyHtml: "Dựng 4 vạch quanh tâm <code>4.120 ppm</code> với bước nhảy <code>7.2 ÷ 400 = 0.018 ppm</code>: <code>4.093, 4.111, 4.129, 4.147 ppm ⇒ δ₄ − δ₁ = 4.147 − 4.093 = 0.054 ppm</code> và trung bình cộng đúng bằng <code>4.120 ppm</code>.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy phổ học cực kỳ phổ biến ở Bài 2 (Tách vạch &amp; Quy đổi Hz ↔ ppm)</div>
+          <ul>
+            <li><b>Bẫy 1 (Nhân 4 × J thay vì 3 × J cho cụm 4 vạch quartet, hoặc chỉ lấy 1 × J):</b> Nhầm "4 vạch" thành "4 khoảng" nên tính <code>4 × 7.2 ÷ 400 = 0.072 ppm</code>, hoặc đọc sót chữ "hai vạch ngoài cùng" nên lấy <code>1 × 7.2 ÷ 400 = 0.018 ppm</code>! Hãy luôn nhớ: cụm <code>m</code> vạch cách đều luôn có bề rộng biên là <code>(m − 1) · J</code>!</li>
+            <li><b>Bẫy 2 (Dùng nhầm giá trị tâm δ₀ = 4.120 ppm nhân hoặc chia vào công thức tính Δδ):</b> Giá trị tâm <code>δ₀ = 4.120 ppm</code> chỉ quyết định cụm vạch nằm ở đâu trên trục ngang, hoàn toàn triệt tiêu khi tính khoảng rộng <code>Δδ = δ₄ − δ₁</code>!</li>
+            <li><b>Bẫy 3 (Nhân 400 thay vì chia 400 hoặc nhầm 1 MHz = 10³ Hz):</b> Bấm <code>21.6 × 400 = 8640</code> hoặc lệch lũy thừa <code>10³</code> ra <code>54 ppm</code> (vượt quá cả toàn bộ thang đo <code>0 – 12 ppm</code> của phổ <code>¹H-NMR</code> thông thường!).</li>
+          </ul>
+        `
+      },
+
+      exam3: {
+        title: "Xác Định Thành Phần Cân Bằng Tautome Hóa Keto–Enol Của Axetylaxeton Từ Phổ ¹H-NMR",
+        exam: "IChO Official Competition & VChO Ngày 2",
+        twistSummary: "Tận dụng thang thời gian chậm của NMR để ghi nhận đồng thời cả hai dạng đồng phân động Keto (–CH₂–, 2H) và Enol chelat liên kết hiđro nội phân tử (=CH–, 1H) mà không cần tách hóa học!",
+        answerUnit: "%",
+        answerTolerance: {"value": 85.0, "relTol": 0.005, "absTol": 0.2},
+        answerPlaceholder: "Nhập phần trăm số mol dạng Enol lúc cân bằng (VD: 85.0)...",
+        acceptedAnswers: ["85", "85.0"],
+        statementHtml: `
+          <p>Phổ cộng hưởng từ <code>¹H-NMR</code> của axetylaxeton (<code>pentan-2,4-đion</code>, <code>C₅H₈O₂</code>) ghi trong dung môi ít phân cực <code>CDCl₃</code> ở <code>298 K</code> cho thấy sự đồng tồn tại ở trạng thái cân bằng nhiệt động của hai dạng đồng phân tautome: dạng <b>Keto</b> <code>CH₃–CO–CH₂–CO–CH₃</code> (nhóm metylen hoạt động <code>–CH₂–</code> ở giữa gồm <code>2H</code> cho vạch đơn <i>singlet</i> tại <code>δ = 3.60 ppm</code>) và dạng <b>Enol</b> tạo vòng chelat 6 cạnh bền nhờ liên kết hiđro nội phân tử <code>CH₃–C(OH)=CH–CO–CH₃</code> (proton vinylic <code>=CH–</code> gồm <code>1H</code> cho vạch đơn <i>singlet</i> tại <code>δ = 5.50 ppm</code>). Kết quả lấy tích phân hai đỉnh đặc trưng này trên cùng một phổ đồ thu được <code>I(5.50 ppm) = 17.0</code> đơn vị diện tích và <code>I(3.60 ppm) = 6.0</code> đơn vị diện tích.</p>
+          <p>Tính phần trăm số mol của dạng <b>Enol</b> tại trạng thái cân bằng trong dung dịch <code>CDCl₃</code> ở <code>298 K</code> (theo đơn vị <code>%</code>).</p>
+        `,
+        hints: [
+          "Vì sao ta không thể chuẩn độ bằng nước brom để đo cân bằng Keto–Enol chính xác? Vì vừa nhỏ <code>Br₂</code> ăn bớt Enol thì Keto lập tức chuyển sang Enol theo nguyên lý Le Chatelier! Trong khi đó phép đo <code>¹H-NMR</code> không xâm lấn nên chụp ảnh tức thời tỉ lệ thực lúc cân bằng!",
+          "Chuẩn hóa diện tích tích phân về số proton của từng đỉnh: vạch Enol ở <code>5.50 ppm (=CH–)</code> do <b><code>1H</code></b> tạo ra nên đại lượng tỉ lệ với số mol Enol là <code>17.0 ÷ 1 = 17.0</code>; còn vạch Keto ở <code>3.60 ppm (–CH₂–)</code> do <b><code>2H</code></b> tạo ra nên đại lượng tỉ lệ với số mol Keto chỉ bằng <code>6.0 ÷ 2 = 3.0</code>!",
+          "Tính phần trăm số mol dạng Enol: <code>%Enol = [17.0 ÷ (17.0 + 3.0)] × 100%</code>."
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Ở các monoxeton thông thường như axeton <code>CH₃COCH₃</code>, dạng Keto chiếm hơn <code>99.999%</code> vì liên kết đôi <code>C=O</code> cộng với <code>C–H</code> bền hơn nhiều so với <code>C=C</code> cộng <code>O–H</code>. Thế nhưng ở <code>β</code>-đixeton như <i>axetylaxeton</i> (<code>pentan-2,4-đion</code>) hòa tan trong dung môi không tạo liên kết hiđro cạnh tranh như <code>CDCl₃</code>, cân bằng lại đảo chiều ngoạn mục nghiêng hẳn sang dạng <b><i>cis</i>-Enol</b> nhờ <b>hai động lực cộng hưởng đồng thời</b>: (1) hình thành hệ liên hợp <code>π</code> phẳng kéo dài <code>HO–C=CH–C=O</code> và (2) khép vòng chelat 6 cạnh phẳng không sức căng qua liên kết hiđro nội phân tử cực mạnh <code>O–H···O=C</code> (đẩy proton <code>–OH</code> enol dịch chuyển xuống tận vùng trường cực thấp <code>δ ≈ 15.4 ppm</code>!). Đặc biệt hơn, tốc độ trao đổi proton chuyển hóa <code>Keto ⇌ Enol</code> (<code>~0.1–1 s⁻¹</code>) đủ nhanh để bạn không thể chưng cất tách riêng hai lọ ở nhiệt độ phòng, nhưng lại <b>chậm hơn rất nhiều so với thang thời gian cộng hưởng từ</b> (<code>Δν ≈ 760 Hz</code>), giúp phổ <code>¹H-NMR</code> "đóng băng" và hiện rõ hai bộ tín hiệu sắc nét cạnh nhau như hai hợp chất độc lập! Sai lầm duy nhất cần cảnh giác tuyệt đối là quên chia đôi diện tích vạch <code>–CH₂– (2H)</code> của dạng Keto (lấy nhầm <code>17 ÷ (17 + 6) = 73.9%</code>)!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Gán đúng số hạt nhân ¹H tương đương trên mỗi phân tử cho hai vạch chỉ thị):</b> Mỗi phân tử Enol đóng góp đúng <code>N<sub>Enol</sub> = 1</code> proton vào đỉnh vinylic <code>=CH– (5.50 ppm)</code>; mỗi phân tử Keto đóng góp đúng <code>N<sub>Keto</sub> = 2</code> proton vào đỉnh metylen <code>–CH₂– (3.60 ppm)</code>.</li>
+            <li><b>Mở khóa 2 (Chuẩn hóa diện tích về đại lượng tỉ lệ trực tiếp với nồng độ mol cân bằng [Enol] và [Keto]):</b> Chia diện tích mỗi đỉnh cho số proton của đỉnh đó: <code>[Enol] ∝ I(5.50) ÷ 1 = 17.0</code> và <code>[Keto] ∝ I(3.60) ÷ 2 = 3.0</code>.</li>
+            <li><b>Mở khóa 3 (Tính phần trăm mol %Enol, hằng số cân bằng K<sub>enol</sub> và năng lượng tự do chuẩn Δ<sub>r</sub>G°):</b> Lấy <code>17.0 ÷ (17.0 + 3.0) × 100%</code> và kiểm chứng tính hợp lý nhiệt động học của vòng chelat nội phân tử ở <code>298 K</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Viết phương trình cân bằng tautome hóa &amp; Xác định hệ số proton của từng tín hiệu):</b> Trong ống đo <code>CDCl₃</code> ở nhiệt độ không đổi <code>T = 298 K</code>, axetylaxeton thiết lập cân bằng đồng phân hóa động tỉ lệ phân tử <code>1 : 1</code>:</p>
+          <ul>
+            <li><b>Phương trình cân bằng tautome:</b> <code>CH₃–CO–CH₂–CO–CH₃ (Keto) ⇌ CH₃–C(OH)=CH–CO–CH₃ (Enol vòng liên kết H nội phân tử)</code>.</li>
+            <li><b>Đỉnh đại diện cho dạng Enol tại <code>δ = 5.50 ppm</code>:</b> Thuộc về nhóm methin vinylic <code>=CH–</code> chứa <code>N<sub>Enol</sub> = 1</code> proton trên mỗi phân tử Enol, có diện tích tích phân <code>I<sub>Enol</sub> = I(5.50 ppm) = 17.0</code>.</li>
+            <li><b>Đỉnh đại diện cho dạng Keto tại <code>δ = 3.60 ppm</code>:</b> Thuộc về nhóm metylen <code>–CH₂–</code> kẹp giữa hai nhóm cacbonyl chứa <code>N<sub>Keto</sub> = 2</code> proton tương đương trên mỗi phân tử Keto, có diện tích tích phân <code>I<sub>Keto</sub> = I(3.60 ppm) = 6.0</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Trên cùng một phổ đồ, tín hiệu <code>5.50 ppm</code> có trọng số <code>N<sub>Enol</sub> = 1H/phân tử</code> (<code>I = 17.0</code>) và tín hiệu <code>3.60 ppm</code> có trọng số <code>N<sub>Keto</sub> = 2H/phân tử</code> (<code>I = 6.0</code>).</p>
+
+          <p><b>Bước 2 (Thiết lập hệ thức liên hệ giữa diện tích tích phân ¹H-NMR và nồng độ mol cân bằng):</b> Vì cả hai dạng đồng phân cùng hòa tan đồng thể trong một ống mẫu nên diện tích tích phân của mỗi vạch tỉ lệ thuận với tích của nồng độ mol dạng đồng phân nhân số proton tương đương tạo ra vạch đó (<code>I<sub>k</sub> = c<sub>máy</sub> · N<sub>k</sub> · [Dạng k]</code>, với <code>c<sub>máy</sub></code> là hằng số khuếch đại chung của cùng một lần quét phổ):</p>
+          <div class="math-block"><code>[Enol]</code> = <span class="m-frac"><span class="num">1</span><span class="den">c<sub>máy</sub></span></span> · <span class="m-frac"><span class="num">I(5.50 ppm)</span><span class="den">N<sub>Enol</sub></span></span>; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>[Keto]</code> = <span class="m-frac"><span class="num">1</span><span class="den">c<sub>máy</sub></span></span> · <span class="m-frac"><span class="num">I(3.60 ppm)</span><span class="den">N<sub>Keto</sub></span></span></div>
+          <p>Thay vào định nghĩa phần trăm số mol (cũng bằng phần trăm nồng độ mol trong cùng thể tích <code>V</code>) của dạng Enol tại trạng thái cân bằng, hằng số máy <code>1 ÷ c<sub>máy</sub></code> tự giản ước hoàn toàn:</p>
+          <div class="math-block"><code>%Enol</code> = <span class="m-frac"><span class="num">[Enol]</span><span class="den">[Enol] + [Keto]</span></span> × 100% = <span class="m-frac"><span class="num">I(5.50) ÷ 1</span><span class="den">[I(5.50) ÷ 1] + [I(3.60) ÷ 2]</span></span> × 100%</div>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ thức chuẩn hóa chính xác là <code>%Enol = [I(5.50)/1] ÷ [I(5.50)/1 + I(3.60)/2] × 100%</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số):</b> Tính diện tích chuẩn hóa trên <code>1</code> proton (đại diện cho số phần mol tương đối) của từng dạng tautome:</p>
+          <div class="math-block"><code>i<sub>Enol</sub></code> = <span class="m-frac"><span class="num">17.0</span><span class="den">1</span></span> = 17.0 &nbsp; (phần mol); &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>i<sub>Keto</sub></code> = <span class="m-frac"><span class="num">6.0</span><span class="den">2</span></span> = 3.0 &nbsp; (phần mol)</div>
+          <p>Tổng số phần mol của cả hai dạng đồng phân trong dung dịch bằng <code>17.0 + 3.0 = 20.0</code>. Phần trăm số mol của dạng Enol tại cân bằng là:</p>
+          <div class="math-block"><code>%Enol</code> = <span class="m-frac"><span class="num">17.0</span><span class="den">17.0 + 3.0</span></span> × 100% = <span class="m-frac"><span class="num">17.0</span><span class="den">20.0</span></span> × 100% = 0.850 × 100% = <b>85.0%</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Tại trạng thái cân bằng trong <code>CDCl₃</code> ở <code>298 K</code>, dạng <b>Enol</b> chiếm <code>85.0%</code> số mol (dạng Keto chỉ chiếm <code>15.0%</code>).</p>
+
+          <p><b>Bước 4 (Thử lại toàn diện trên cả 4 cụm đỉnh của phổ đồ &amp; Đối chiếu nhiệt động học):</b></p>
+          <ul>
+            <li><b>Dự đoán và kiểm chứng toàn bộ phổ đồ <code>¹H-NMR</code> của hỗn hợp <code>85% Enol : 15% Keto</code>:</b> Với <code>17</code> phần mol Enol và <code>3</code> phần mol Keto, trên cùng thang tích phân đó: đỉnh <code>–OH</code> chelat của Enol (<code>1H</code> tại <code>δ ≈ 15.4 ppm</code>) sẽ có tích phân đúng bằng <code>17.0</code>; đỉnh <code>=CH– (1H, 5.50 ppm)</code> bằng <code>17.0</code>; đỉnh <code>–CH₂– (2H, 3.60 ppm)</code> của Keto bằng <code>2 × 3.0 = 6.0</code>; hai nhóm <code>–CH₃</code> của Enol (tương đương nhau do proton nhảy cực nhanh giữa hai oxy, <code>6H</code> tại <code>δ ≈ 2.05 ppm</code>) có tích phân <code>6 × 17.0 = 102.0</code>; và hai nhóm <code>–CH₃</code> của Keto (<code>6H</code> tại <code>δ ≈ 2.24 ppm</code>) có tích phân <code>6 × 3.0 = 18.0</code>. Tổng tích phân toàn phổ = <code>17 + 17 + 102 + 6 + 18 = 160.0</code> đơn vị, chia cho <code>20.0</code> phần mol bằng đúng <code>8.0 H/phân tử</code> (khớp 100% công thức <code>C₅H₈O₂</code>!).</li>
+            <li><b>Kiểm chứng nhiệt động học dung môi:</b> Hằng số cân bằng <code>K<sub>enol</sub> = 85.0 ÷ 15.0 = 17/3 ≈ 5.67</code> ứng với <code>Δ<sub>r</sub>G° = −RT ln(5.67) = −4.30 kJ/mol</code> ở <code>298 K</code> — hoàn toàn phù hợp với hiệu ứng bền hóa liên hợp + liên kết hiđro nội phân tử trong <code>CDCl₃</code>!</li>
+          </ul>
+          <p>Vậy phần trăm số mol dạng <b>Enol</b> tại trạng thái cân bằng là <b><code>85.0%</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tính trực tiếp hằng số cân bằng tautome hóa K<sub>enol</sub> = [Enol] ÷ [Keto] trước khi quy ra phần mol):</b> Đối với cân bằng đồng phân hóa <code>Keto ⇌ Enol</code> có tỉ lượng <code>1 : 1</code>, hằng số cân bằng nhiệt động không thứ nguyên được xác định trực tiếp từ tỉ số hai tích phân đã chia số proton:</p>
+          <div class="math-block"><code>K<sub>enol</sub></code> = <span class="m-frac"><span class="num">[Enol]</span><span class="den">[Keto]</span></span> = <span class="m-frac"><span class="num">I(5.50) ÷ 1</span><span class="den">I(3.60) ÷ 2</span></span> = <span class="m-frac"><span class="num">2 · I(5.50)</span><span class="den">I(3.60)</span></span> = <span class="m-frac"><span class="num">2 × 17.0</span><span class="den">6.0</span></span> = <span class="m-frac"><span class="num">34.0</span><span class="den">6.0</span></span> = <span class="m-frac"><span class="num">17</span><span class="den">3</span></span> ≈ 5.667</div>
+
+          <p><b>Bước 2 (Chuyển từ hằng số cân bằng K<sub>enol</sub> sang phần trăm đồng phân Enol và Δ<sub>r</sub>G°):</b> Với mọi cân bằng <code>A ⇌ B</code>, phần mol của sản phẩm <code>B</code> luôn bằng <code>K ÷ (1 + K)</code>:</p>
+          <div class="math-block"><code>%Enol</code> = <span class="m-frac"><span class="num">K<sub>enol</sub></span><span class="den">1 + K<sub>enol</sub></span></span> × 100% = <span class="m-frac"><span class="num">17 ÷ 3</span><span class="den">1 + (17 ÷ 3)</span></span> × 100% = <span class="m-frac"><span class="num">17</span><span class="den">20</span></span> × 100% = <b>85.0%</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều dẫn tới phân số tối giản <code>17/20 = 85.0%</code>. Trong các đề thi IChO tích hợp Hóa lý – Hóa hữu cơ (ví dụ đo phổ <code>¹H-NMR</code> của <code>pentan-2,4-đion</code> ở hai nhiệt độ <code>298 K</code> và <code>338 K</code> rồi bắt tính biến thiên enthalpy <code>Δ<sub>r</sub>H°</code> và entropy <code>Δ<sub>r</sub>S°</code> của quá trình enol hóa qua phương trình Van 't Hoff <code>ln(K₂/K₁) = −(Δ<sub>r</sub>H°/R)(1/T₂ − 1/T₁)</code>!), tính trực tiếp <code>K<sub>enol</sub> = 2·I<sub>enol</sub> / I<sub>keto</sub></code> theo <b>Cách 2</b> là con đường chuẩn mực và trực diện nhất!</p>
+        `,
+        finalAnswerHtml: "Tại trạng thái cân bằng trong <code>CDCl₃</code> ở <code>298 K</code>, dạng <b>Enol</b> chiếm <code>85.0%</code> số mol (hằng số cân bằng <code>K<sub>enol</sub> = 17/3 ≈ 5.67</code>).",
+        answerCalcHtml: "<code>i<sub>Enol</sub> = I(5.50) ÷ 1 = 17.0</code>; <code>i<sub>Keto</sub> = I(3.60) ÷ 2 = 3.0 ⇒ %Enol = 17.0 ÷ (17.0 + 3.0) × 100% = (17 ÷ 20) × 100% = 85.0%</code>.",
+        answerVerifyHtml: "Kiểm chứng bảo toàn toàn bộ <code>8H</code> của <code>C₅H₈O₂</code>: <code>85% Enol (1H OH + 1H =CH– + 6H CH₃) + 15% Keto (2H –CH₂– + 6H CH₃)</code> cho tỉ số hai vạch chỉ thị <code>(0.85 × 1) : (0.15 × 2) = 0.85 : 0.30 = 17.0 : 6.0</code> khớp tuyệt đối đề bài.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy phổ học &amp; Cấu trúc thường gặp ở Bài 3 (Tautome Keto–Enol trên ¹H-NMR)</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên chia 2 cho diện tích đỉnh –CH₂– gồm 2 proton của dạng Keto):</b> Lấy trực tiếp hai con số tích phân thô <code>17.0 ÷ (17.0 + 6.0) × 100% = 73.9%</code>! Đây là lỗi mất điểm phổ biến số 1 trong các đề thi IChO và UKChO về cân bằng đồng phân!</li>
+            <li><b>Bẫy 2 (Đếm nhầm dạng Enol có 2 proton ở vị trí giữa hoặc cộng luôn cả proton –OH vào đỉnh 5.50 ppm):</b> Khi chuyển từ <code>–CH₂–CO–</code> sang <code>=CH–C(OH)–</code>, một trong hai proton ở <code>C3</code> đã nhảy sang nguyên tử oxy tạo nhóm <code>–OH</code> chelat (cộng hưởng riêng ở tít vùng trường thấp <code>δ ≈ 15.4 ppm</code>!), nên tại cacbon <code>C3</code> của Enol chỉ còn đúng <b><code>1H</code></b> vinylic ở <code>5.50 ppm</code>!</li>
+            <li><b>Bẫy 3 (Ngộ nhận mọi dung môi đều cho 85% Enol như CDCl₃):</b> Nếu đổi dung môi từ <code>CDCl₃</code> sang nước nặng <code>D₂O</code> phân cực tạo liên kết hiđro mạnh với cả hai nhóm <code>C=O</code> của dạng Keto (đồng thời trao đổi mất tín hiệu <code>–OH</code> và làm biến mất chậm vạch <code>–CH₂–</code> thành <code>–CD₂–</code>!), dạng <b>Keto</b> lại thắng thế chiếm tới <code>~84%</code>!</li>
+          </ul>
+        `
+      },
+
+      exam4: {
+        title: "Giải Mã Cây Tách Vạch Kép Của Kép (Doublet of Doublets — dd) Hệ Spin Vinyl ABX Trong Stiren",
+        exam: "UKChO Round 2 (RSC) & IChO Official Competition",
+        twistSummary: "Dựng cây tách vạch nhị phân hai tầng với hai hằng số ghép không tương đương ³J(trans) = 17.6 Hz và ³J(cis) = 10.8 Hz để tìm khoảng cách giữa hai vạch phía trong gần tâm nhất Δν₂₃ = J(trans) − J(cis).",
+        answerUnit: "Hz",
+        answerTolerance: {"value": 6.8, "relTol": 0.005, "absTol": 0.05},
+        answerPlaceholder: "Nhập khoảng cách tần số giữa hai vạch trong theo Hz (VD: 6.8)...",
+        acceptedAnswers: ["6.8"],
+        statementHtml: `
+          <p>Trong phân tử stiren (<code>C₆H₅–CH<sub>X</sub>=CH<sub>A</sub>H<sub>B</sub></code>), ba proton trên nhóm vinyl tạo thành hệ spin không tương đương <code>ABX</code> điển hình: proton methin <code>H<sub>X</sub></code> (gắn trực tiếp cạnh vòng benzen, cộng hưởng quanh <code>δ ≈ 6.72 ppm</code>) ghép spin bậc ba đồng thời nhưng <b>không bằng nhau</b> với proton ở vị trí <i>trans</i> đối diện qua nối đôi là <code>H<sub>A</sub></code> (hằng số ghép <code>³J<sub>trans</sub> = 17.6 Hz</code>) và với proton ở vị trí <i>cis</i> cùng phía nối đôi là <code>H<sub>B</sub></code> (hằng số ghép <code>³J<sub>cis</sub> = 10.8 Hz</code>). Kết quả là tín hiệu của <code>H<sub>X</sub></code> không tách thành vạch ba <i>triplet</i> mà tách thành một cụm vạch <b>kép của kép</b> (<i>doublet of doublets — <code>dd</code></i>) gồm <code>4</code> vạch đơn có tỉ lệ cường độ xấp xỉ <code>1 : 1 : 1 : 1</code>.</p>
+          <p>Tính khoảng cách tần số <code>Δν</code> giữa <b>hai vạch nằm ở phía trong gần tâm cụm <code>dd</code> nhất</b> (tức khoảng cách giữa Vạch 2 và Vạch 3 khi xếp <code>4</code> vạch của cụm <code>dd</code> theo thứ tự tần số tăng dần, theo đơn vị <code>Hz</code>).</p>
+        `,
+        hints: [
+          "Chọn tâm cộng hưởng gốc chưa tách vạch của <code>H<sub>X</sub></code> làm mốc tọa độ <code>0.0 Hz</code> để vẽ cây tách vạch 2 tầng đối xứng cực kỳ trực quan!",
+          "<b>Tầng 1 (ghép lớn hơn <code>³J<sub>trans</sub> = 17.6 Hz</code>):</b> Vạch gốc <code>0.0 Hz</code> tách đôi đối xứng sang hai bên một lượng <code>±(17.6 ÷ 2) = ±8.8 Hz</code> (cho 2 nhánh tại <code>−8.8 Hz</code> và <code>+8.8 Hz</code>).",
+          "<b>Tầng 2 (ghép nhỏ hơn <code>³J<sub>cis</sub> = 10.8 Hz</code>):</b> Mỗi nhánh trên lại tách đôi đối xứng thêm <code>±(10.8 ÷ 2) = ±5.4 Hz</code>! Viết đủ 4 tọa độ tần số từ âm sang dương rồi lấy hiệu số giữa Vạch số 3 và Vạch số 2!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Quy tắc học vẹt sơ cấp <i>"có <code>n</code> proton lân cận thì tách thành <code>n + 1</code> vạch"</i> thực chất chỉ là trường hợp suy biến đặc biệt khi tất cả <code>n</code> proton hàng xóm đều ghép spin <b>bằng nhau hoàn toàn</b> (<code>J₁ = J₂</code>)! Trong nhóm vinyl <code>–CH<sub>X</sub>=CH<sub>A</sub>H<sub>B</sub></code> của stiren, sự quay quanh liên kết đôi <code>C=C</code> bị khóa cứng: góc nhị diện giữa <code>H<sub>X</sub></code> và <code>H<sub>A</sub></code> (<i>trans</i>) bằng <code>180°</code> cho sự xen phủ obitan qua 3 liên kết đạt cực đại theo quy luật Karplus (<code>³J<sub>trans</sub> = 17.6 Hz</code>), lớn hơn hẳn góc nhị diện <code>0°</code> giữa <code>H<sub>X</sub></code> và <code>H<sub>B</sub></code> (<i>cis</i>, <code>³J<sub>cis</sub> = 10.8 Hz</code>). Do đó quy tắc tổng quát đúng phải là <b>quy tắc nhân cây nhị phân</b> <code>(n<sub>A</sub> + 1)(n<sub>B</sub> + 1) = (1 + 1)(1 + 1) = 4</code> vạch đều nhau <code>1 : 1 : 1 : 1</code> (cụm <b><code>dd</code></b>)! Bẫy nguy hiểm nhất trong mọi đề thi UKChO Round 2 và IChO khi đọc phổ <code>dd</code> thực tế là: học sinh nhìn khoảng hở giữa Vạch 2 và Vạch 3 ở chính giữa cụm <code>dd</code> rồi ngỡ rằng khoảng hở đó là một hằng số ghép <code>J</code>! Thực ra, hai nhánh bên trong tiến lại gần nhau từ hai phía (<code>−J<sub>trans</sub>/2 + J<sub>cis</sub>/2</code> và <code>+J<sub>trans</sub>/2 − J<sub>cis</sub>/2</code>), nên khoảng cách giữa chúng bằng <b>hiệu hai hằng số ghép <code>J<sub>trans</sub> − J<sub>cis</sub> = 6.8 Hz</code></b> (và nếu cho <code>J<sub>cis</sub></code> tiến dần tới bằng <code>J<sub>trans</sub></code>, khoảng cách này co về <code>0 Hz</code>, làm Vạch 2 và Vạch 3 chập làm một đỉnh cao gấp đôi tạo thành vạch ba <i>triplet</i> <code>1 : 2 : 1</code>)!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Thiết lập hệ quy chiếu tần số tương đối Δν lấy tâm cụm dd làm gốc 0.0 Hz):</b> Đưa bài toán về trục tọa độ đối xứng quanh <code>ν₀</code> để thấy rõ vị trí 4 đỉnh mà không phụ thuộc vào tần số MHz của máy đo.</li>
+            <li><b>Mở khóa 2 (Triển khai cây tách vạch hai tầng liên tiếp ±J<sub>trans</sub>/2 rồi ±J<sub>cis</sub>/2):</b> Xác định chính xác tọa độ của cả 4 vạch: <code>−14.2 Hz, −3.4 Hz, +3.4 Hz, +14.2 Hz</code> theo đúng trật tự tăng dần.</li>
+            <li><b>Mở khóa 3 (Lấy hiệu tọa độ hai vạch trong ν₃ − ν₂ và kiểm chứng quy tắc trích xuất J₁, J₂ trên phổ thực nghiệm):</b> Tính <code>(+3.4) − (−3.4) = 6.8 Hz</code> và kiểm tra ngược <code>ν₂ − ν₁ = 10.8 Hz</code>, <code>ν₃ − ν₁ = 17.6 Hz</code>, <code>ν₄ − ν₁ = 28.4 Hz</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm tra tính không tương đương của hệ spin ABX &amp; Chọn gốc tọa độ tần số):</b> Xét hạt nhân quan sát <code>H<sub>X</sub></code> trong nhóm vinyl <code>C₆H₅–CH<sub>X</sub>=CH<sub>A</sub>H<sub>B</sub></code> của stiren:</p>
+          <ul>
+            <li><b>Hai đối tác ghép spin bậc ba không tương đương:</b> Proton <i>trans</i> <code>H<sub>A</sub></code> (<code>n<sub>A</sub> = 1</code>) có hằng số ghép lớn <code>J₁ = ³J<sub>trans</sub> = 17.6 Hz</code>; proton <i>cis</i> <code>H<sub>B</sub></code> (<code>n<sub>B</sub> = 1</code>) có hằng số ghép nhỏ hơn <code>J₂ = ³J<sub>cis</sub> = 10.8 Hz</code> (thỏa mãn bất đẳng thức <code>J₁ &gt; J₂ &gt; 0</code>).</li>
+            <li><b>Số vạch và tỉ lệ cường độ bậc nhất:</b> Tổng số vạch thành phần là <code>(1 + 1) × (1 + 1) = 4</code> vạch đơn có tỉ lệ diện tích <code>1 : 1 : 1 : 1</code> (ký hiệu phổ học: <code>dd</code>).</li>
+            <li><b>Chọn hệ trục tần số tương đối:</b> Gọi <code>ν₀</code> là tần số cộng hưởng Larmor của <code>H<sub>X</sub></code> khi chưa có tương tác ghép spin; ta đặt độ lệch tần số <code>f = ν − ν₀</code> (lấy tâm cụm <code>dd</code> làm gốc <code>f = 0.0 Hz</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Tâm cụm <code>dd</code> đặt tại <code>f = 0.0 Hz</code>, chịu hai phép tách đôi đối xứng độc lập với <code>J₁ = 17.6 Hz</code> và <code>J₂ = 10.8 Hz</code>.</p>
+
+          <p><b>Bước 2 (Xây dựng cây tách vạch nhị phân hai tầng &amp; Lập biểu thức chữ cho tọa độ 4 đỉnh):</b> Trong phép tách vạch bậc nhất, mỗi phép ghép spin với hằng số <code>J</code> chia một mức tần số thành hai nhánh dịch chuyển đối xứng <code>−J ÷ 2</code> và <code>+J ÷ 2</code>:</p>
+          <ul>
+            <li><b>Tầng 1 (Tách bởi hằng số ghép lớn <code>J₁ = ³J<sub>trans</sub></code>):</b> Vạch gốc <code>0</code> tách thành hai nhánh mẹ tại <code>f<sub>trái</sub> = −J₁ ÷ 2</code> và <code>f<sub>phải</sub> = +J₁ ÷ 2</code>.</li>
+            <li><b>Tầng 2 (Tách tiếp mỗi nhánh mẹ bởi hằng số ghép nhỏ <code>J₂ = ³J<sub>cis</sub></code>):</b> Mỗi nhánh mẹ tách tiếp một lượng <code>±J₂ ÷ 2</code>, sinh ra 4 đỉnh có tọa độ đại số sắp xếp chặt chẽ theo thứ tự tăng dần (vì <code>J₁ &gt; J₂ &gt; 0</code> nên <code>−J₁/2 + J₂/2 &lt; 0 &lt; +J₁/2 − J₂/2</code>, hai nhánh con không cắt chéo qua tâm!):</li>
+          </ul>
+          <div class="math-block"><code>f₁ = −(J₁ + J₂) ÷ 2</code> &nbsp; &lt; &nbsp; <code>f₂ = −(J₁ − J₂) ÷ 2</code> &nbsp; &lt; &nbsp; <code>f₃ = +(J₁ − J₂) ÷ 2</code> &nbsp; &lt; &nbsp; <code>f₄ = +(J₁ + J₂) ÷ 2</code></div>
+          <p>Khoảng cách tần số giữa hai vạch nằm ở phía trong gần tâm cụm <code>dd</code> nhất (Vạch số 2 tại <code>f₂</code> và Vạch số 3 tại <code>f₃</code>) là:</p>
+          <div class="math-block"><code>Δν₂₃ = ν₃ − ν₂ = f₃ − f₂</code> = [<span class="m-frac"><span class="num">+(J₁ − J₂)</span><span class="den">2</span></span>] − [<span class="m-frac"><span class="num">−(J₁ − J₂)</span><span class="den">2</span></span>] = <code>J₁ − J₂ = ³J<sub>trans</sub> − ³J<sub>cis</sub></code></div>
+          <p>✅ <b>Chốt Bước 2:</b> Với mọi cụm <code>dd</code> có <code>J₁ &gt; J₂</code>, khoảng cách giữa hai vạch trong cùng luôn bằng hiệu dương <code>Δν₂₃ = J₁ − J₂</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi số học tuần tự từng tầng cây tách vạch &amp; Thay số kèm đơn vị):</b> Tính tường minh tọa độ từng tầng để đối chiếu trực tiếp với biểu thức chữ:</p>
+          <ul>
+            <li><b>Sau Tầng 1 (<code>±17.6 ÷ 2 = ±8.8 Hz</code>):</b> Hai nhánh mẹ nằm tại <code>−8.8 Hz</code> và <code>+8.8 Hz</code>.</li>
+            <li><b>Sau Tầng 2 (<code>±10.8 ÷ 2 = ±5.4 Hz</code>):</b> Bốn vạch con của cụm <code>dd</code> nằm lần lượt tại:</li>
+          </ul>
+          <div class="math-block">Vạch 1: <code>f₁</code> = −8.8 − 5.4 = −14.2 Hz; &nbsp;&nbsp;&nbsp;&nbsp; Vạch 2: <code>f₂</code> = −8.8 + 5.4 = −3.4 Hz<br/>Vạch 3: <code>f₃</code> = +8.8 − 5.4 = +3.4 Hz; &nbsp;&nbsp;&nbsp;&nbsp; Vạch 4: <code>f₄</code> = +8.8 + 5.4 = +14.2 Hz</div>
+          <p>Lấy hiệu tọa độ giữa hai vạch phía trong (Vạch 3 và Vạch 2):</p>
+          <div class="math-block"><code>Δν₂₃ = f₃ − f₂</code> = (+3.4 Hz) − (−3.4 Hz) = 17.6 Hz − 10.8 Hz = <b>6.8 Hz</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Khoảng cách tần số giữa hai vạch phía trong gần tâm cụm <code>dd</code> nhất bằng <code>6.8 Hz</code>.</p>
+
+          <p><b>Bước 4 (Kiểm chứng toàn bộ ma trận khoảng cách 4 vạch &amp; Giới hạn suy biến thành triplet):</b></p>
+          <ul>
+            <li><b>Kiểm tra quy tắc đọc hằng số ghép thật trên phổ <code>dd</code> thực nghiệm:</b> Từ dãy 4 tọa độ <code>(−14.2; −3.4; +3.4; +14.2) Hz</code>, khoảng cách giữa Vạch 1 và Vạch 2 bằng <code>(−3.4) − (−14.2) = 10.8 Hz = ³J<sub>cis</sub></code> ✓; khoảng cách giữa Vạch 1 và Vạch 3 (chứ không phải Vạch 2!) bằng <code>(+3.4) − (−14.2) = 17.6 Hz = ³J<sub>trans</sub></code> ✓; và khoảng cách hai vạch biên ngoài cùng Vạch 1 đến Vạch 4 bằng <code>(+14.2) − (−14.2) = 28.4 Hz = J<sub>trans</sub> + J<sub>cis</sub></code> ✓!</li>
+            <li><b>Kiểm tra giới hạn vật lý liên tục khi <code>J₂ → J₁</code>:</b> Nếu hai proton hàng xóm trở nên tương đương (<code>J₂ = J₁</code>), công thức <code>Δν₂₃ = J₁ − J₂</code> cho <code>Δν₂₃ = 0 Hz</code>: Vạch 2 và Vạch 3 trùng khít tại tâm <code>0.0 Hz</code> với cường độ cộng gộp <code>1 + 1 = 2</code>, biến cụm <code>dd (1 : 1 : 1 : 1)</code> thành cụm <i>triplet</i> chuẩn <code>(1 : 2 : 1)</code> một cách hoàn hảo!</li>
+          </ul>
+          <p>Vậy khoảng cách tần số giữa hai vạch nằm ở phía trong gần tâm cụm <code>dd</code> nhất là <b><code>6.8 Hz</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Thiết lập biểu thức năng lượng giao thoa từ Hamiltonian spin bậc nhất theo 4 tổ hợp trạng thái spin α/β của cặp H<sub>A</sub>, H<sub>B</sub>):</b> Mỗi proton lân cận <code>H<sub>A</sub></code> và <code>H<sub>B</sub></code> đóng vai trò một nam châm vi mô định hướng song song (<code>α, m = +1/2</code>) hoặc đối song song (<code>β, m = −1/2</code>) với từ trường ngoài, làm dịch chuyển tần số của <code>H<sub>X</sub></code> một lượng <code>f(m<sub>A</sub>, m<sub>B</sub>) = J<sub>AX</sub> · m<sub>A</sub> + J<sub>BX</sub> · m<sub>B</sub></code>. Có đúng <code>2 × 2 = 4</code> tổ hợp đồng xác suất (<code>25%</code> mỗi trạng thái → giải thích từ gốc tỉ lệ <code>1 : 1 : 1 : 1</code>!):</p>
+          <ul>
+            <li>Hai nam châm cùng ngược chiều <code>(β<sub>A</sub>, β<sub>B</sub>)</code>: trường nội cộng hưởng âm cực đại <code>f₁ = −8.8 − 5.4 = −14.2 Hz</code> (biên trái).</li>
+            <li>Hai nam châm <b>ngược chiều nhau triệt tiêu bớt nhau</b> <code>(β<sub>A</sub>, α<sub>B</sub>)</code> và <code>(α<sub>A</sub>, β<sub>B</sub>)</code>: cho chính <b>hai vạch nằm sát tâm nhất</b> là <code>f₂ = −J<sub>AX</sub>/2 + J<sub>BX</sub>/2</code> và <code>f₃ = +J<sub>AX</sub>/2 − J<sub>BX</sub>/2</code>!</li>
+            <li>Hai nam châm cùng thuận chiều <code>(α<sub>A</sub>, α<sub>B</sub>)</code>: trường nội cộng hưởng dương cực đại <code>f₄ = +8.8 + 5.4 = +14.2 Hz</code> (biên phải).</li>
+          </ul>
+
+          <p><b>Bước 2 (Tính hiệu trực tiếp giữa hai trạng thái spin đối kháng (α<sub>A</sub>, β<sub>B</sub>) và (β<sub>A</sub>, α<sub>B</sub>)):</b></p>
+          <div class="math-block"><code>Δν₂₃ = f(α<sub>A</sub>, β<sub>B</sub>) − f(β<sub>A</sub>, α<sub>B</sub>)</code> = (+<span class="m-frac"><span class="num">17.6</span><span class="den">2</span></span> − <span class="m-frac"><span class="num">10.8</span><span class="den">2</span></span>) − (−<span class="m-frac"><span class="num">17.6</span><span class="den">2</span></span> + <span class="m-frac"><span class="num">10.8</span><span class="den">2</span></span>) = |17.6 − 10.8| = <b>6.8 Hz</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Công thức tổ hợp spin <code>f = ∑ J<sub>k</sub> m<sub>k</sub></code> ở <b>Cách 2</b> hoàn toàn bất biến đối với thứ tự vẽ cây (dù bạn tách bởi <code>10.8 Hz</code> trước rồi <code>17.6 Hz</code> sau hay ngược lại thì 4 trạng thái <code>(±1/2, ±1/2)</code> vẫn bất biến 100%!). Khi đề thi UKChO Round 2 hoặc IChO nâng lên cụm <b>8 vạch <code>ddd</code></b> (ghép với 3 proton không tương đương <code>J₁ &gt; J₂ &gt; J₃</code> trong vòng epoxit, đường vòng ghế piranozơ hay stiren thế), viết tổ hợp dấu <code>(±J₁ ± J₂ ± J₃)/2</code> của <b>Cách 2</b> tìm được ngay tọa độ cả 8 vạch chỉ trong 15 giây mà không cần vẽ sơ đồ cây 3 tầng rối mắt!</p>
+        `,
+        finalAnswerHtml: "Khoảng cách tần số giữa hai vạch phía trong gần tâm cụm <code>dd</code> nhất (Vạch 2 và Vạch 3) là <code>Δν = 6.8 Hz</code> (<code>= ³J<sub>trans</sub> − ³J<sub>cis</sub></code>).",
+        answerCalcHtml: "Tọa độ 4 vạch <code>dd</code> quanh tâm: <code>±(17.6 ÷ 2) ± (10.8 ÷ 2) = ±8.8 ± 5.4 ⇒ −14.2; −3.4; +3.4; +14.2 Hz ⇒ Δν₂₃ = (+3.4) − (−3.4) = 17.6 − 10.8 = 6.8 Hz</code>.",
+        answerVerifyHtml: "Kiểm tra tổng 3 khoảng kề nhau của cụm <code>dd</code>: <code>(ν₂ − ν₁) + (ν₃ − ν₂) + (ν₄ − ν₃) = 10.8 + 6.8 + 10.8 = 28.4 Hz</code>, đúng bằng bề rộng biên tổng hai hằng số ghép <code>J<sub>trans</sub> + J<sub>cis</sub> = 17.6 + 10.8 = 28.4 Hz</code>!",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy giải phổ đa bội bậc cao kinh điển nhất ở Bài 4 (Hệ spin ABX cụm dd)</div>
+          <ul>
+            <li><b>Bẫy 1 (Tưởng khoảng cách giữa hai vạch kề nhau số 2 và số 3 cũng bằng J<sub>cis</sub> = 10.8 Hz hoặc bằng trung bình cộng 14.2 Hz):</b> Quên mất hai nhánh bên trong mọc ngược chiều nhau tiến về tâm nên khoảng hở giữa chúng bị thu hẹp còn <code>J₁ − J₂ = 6.8 Hz</code>! Ngược lại, khi đọc phổ thực nghiệm có 4 vạch cách nhau <code>10.8 – 6.8 – 10.8 Hz</code>, tuyệt đối không được báo cáo <code>J = 6.8 Hz</code> mà phải lấy <code>ν₃ − ν₁ = 10.8 + 6.8 = 17.6 Hz</code>!</li>
+            <li><b>Bẫy 2 (Quên nhân 2 khi lấy hiệu từ tâm f₃ = +3.4 Hz nên trả lời sai 3.4 Hz):</b> Giá trị <code>(17.6 − 10.8) ÷ 2 = 3.4 Hz</code> chỉ là khoảng cách từ <i>tâm ảo <code>0.0 Hz</code></i> tới Vạch 3, còn khoảng cách từ Vạch 2 (<code>−3.4 Hz</code>) tới Vạch 3 (<code>+3.4 Hz</code>) phải gấp đôi bằng <code>6.8 Hz</code>!</li>
+            <li><b>Bẫy 3 (Cộng thay vì trừ hai hằng số ghép J₁ + J₂ = 28.4 Hz):</b> Con số <code>28.4 Hz</code> là khoảng cách giữa <b>hai vạch ngoài cùng</b> (Vạch 1 và Vạch 4), không phải hai vạch nằm ở phía trong gần tâm nhất!</li>
+          </ul>
+        `
+      }
     }
   ];
 
@@ -2229,6 +2906,40 @@
         2: '<b>Bài 2 (Cụm đồng vị M / M+2 / M+4):</b> Khai triển tích đa thức đồng vị <code>(3 + x)ᵐ(1 + x)ⁿ</code> cho hợp chất chứa <code>m</code> nguyên tử Clo và <code>n</code> nguyên tử Brom.',
         3: '<b>Bài 3 (DBE dược chất chứa C, H, Cl, N, O):</b> Cộng halogen cùng <code>H</code>, trừ <code>N</code> và bỏ qua <code>O</code> trong công thức <code>DBE</code>; kiểm chứng bằng Quy tắc Nitơ.',
         4: '<b>Bài 4 (Dịch chuyển đồng vị IR C–H → C–D):</b> Tính tỉ số căn bậc hai của hai khối lượng rút gọn <code>√(μ<sub>CH</sub> / μ<sub>CD</sub>) = √(7/13)</code>.'
+      }
+    },
+    407: {
+      name: 'Phản Ứng Quanh Vòng Diels–Alder [4+2] (Endo/Exo, Woodward–Hoffmann), Đóng Vòng Robinson & Tổng Hợp Hội Tụ',
+      formulaHtml: `
+        ${frac('k<sub>endo</sub>', 'k<sub>exo</sub>')} = exp(${frac('ΔΔG<sup>‡</sup>', 'R · T')}); &nbsp;&nbsp;
+        <b>Robinson:</b> <code>1,4-Michael + Aldol (−H₂O)</code>; &nbsp;&nbsp;
+        <b>Hội tụ:</b> <code>H<sub>conv</sub> = h<sup>L<sub>LLS</sub></sup></code>
+      `,
+      symbolsHtml: '<code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo)</code>: năng lượng bền hóa trạng thái chuyển tiếp <i>endo</i> nhờ tương tác quỹ đạo thứ cấp HOMO–LUMO; <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code>: đóng vòng đồng bộ cùng mặt (<i>suprafacial</i>); <code>L<sub>LLS</sub></code>: số bước trên chuỗi tuyến tính dài nhất.',
+      operationHtml: 'Phản ứng Diels–Alder là quá trình cộng hợp quanh vòng đồng bộ một bước giữa đien liên hợp ở cấu dạng phẳng <i>s-cis</i> (<code>4e π</code>) và đienophin (<code>2e π</code>, hoạt hóa mạnh khi gắn nhóm hút electron làm hạ mức <code>LUMO</code>). Cơ chế đồng bộ bảo toàn <code>100%</code> cấu hình tương đối của cả đien (quy tắc <b>Out–In–Cis</b>) lẫn đienophin (cộng <i>syn</i>), đồng thời ưu tiên động học hướng <i>endo</i>. Trong chiến lược tổng hợp đa bước, đóng vòng Robinson kiến tạo khung xiclohexenon hai vòng với độ kinh tế nguyên tử <code>&gt; 90%</code>, còn sơ đồ <b>tổng hợp hội tụ</b> rút ngắn chuỗi tuyến tính dài nhất <code>L<sub>LLS</sub></code> giúp tăng vọt hiệu suất thu hồi so với sơ đồ tuyến tính.',
+      applicationsHtml: 'Tổng hợp toàn phần steroid (xeton Wieland–Miescher), prostaglandin, thuốc kháng virus cúm Oseltamivir (Tamiflu), hoạt chất chống ung thư Taxol / Eribulin và vật liệu polymer tự liền vết nứt dựa trên cân bằng Diels–Alder / retro-Diels–Alder.',
+      examFormulas: {
+        1: '<b>Bài 1 (Động học Eyring Endo/Exo):</b> Đổi <code>ΔΔG<sup>‡</sup></code> sang <code>J/mol</code> để tính <code>r = exp(ΔΔG<sup>‡</sup> / RT)</code> rồi chuẩn hóa <code>%endo = 100% × r / (1 + r)</code>.',
+        2: '<b>Bài 2 (Đối xứng lập thể 4 tâm bất đối):</b> Khóa <code>(3,6)-cis</code> từ đien <code>(2E,4E)</code> và <code>(4,5)-trans</code> từ đienophin <code>(E)</code> tạo phân tử thủ tính nhóm điểm <code>C₁</code> (<code>2</code> đối quang racemic).',
+        3: '<b>Bài 3 (Đóng vòng Robinson Wieland–Miescher):</b> Bảo toàn khung <code>1 : 1</code> qua cộng Michael và ngưng tụ aldol tách <code>1 H₂O</code> (<code>M = 126 + 70 − 18 = 178 g/mol</code>).',
+        4: '<b>Bài 4 (Tổng hợp Hội tụ vs Tuyến tính):</b> Tính riêng số mol từng nhánh song song tới nút ghép rồi nhân hiệu suất bước ghép (<code>H = h⁴ = 40.96% &gt; h⁶ = 26.21%</code>).'
+      }
+    },
+    408: {
+      name: 'Phổ Cộng Hưởng Từ Hạt Nhân ¹H-NMR & ¹³C-NMR: Định Lượng qNMR, Quy Đổi Hz ↔ ppm & Cây Tách Vạch Đa Bội',
+      formulaHtml: `
+        <b>qNMR:</b> ${frac('n<sub>X</sub>', 'n<sub>std</sub>')} = (${frac('I<sub>X</sub>', 'I<sub>std</sub>')}) · (${frac('N<sub>std</sub>', 'N<sub>X</sub>')}); &nbsp;&nbsp;
+        <code>Δδ (ppm)</code> = ${frac('Δν (Hz)', 'f₀ (MHz)')}; &nbsp;&nbsp;
+        <b>Cụm dd:</b> <code>Δν₂₃ = |J₁ − J₂|</code>
+      `,
+      symbolsHtml: '<code>δ (ppm)</code>: độ dịch chuyển hóa học so với chuẩn <code>TMS (0.00 ppm)</code>; <code>I</code>: diện tích tích phân vạch phổ; <code>N</code>: số hạt nhân <code>¹H</code> tương đương đóng góp vào vạch đó; <code>J (Hz)</code>: hằng số ghép spin–spin (độc lập với từ trường ngoài <code>B₀</code>); <code>f₀ (MHz)</code>: tần số Larmor của máy phổ.',
+      operationHtml: 'Số lượng cụm tín hiệu trên phổ <code>¹H-NMR</code> và <code>¹³C-NMR</code> (phổ khử ghép rộng dải proton <code>¹³C{¹H}</code>) phản ánh số nhóm hạt nhân không tương đương hóa học theo đối xứng phân tử. Trên phổ <code>¹H-NMR</code>: (1) vị trí <code>δ (ppm)</code> cho biết môi trường điện tử che chắn/khử chắn; (2) diện tích tích phân <code>I</code> tỉ lệ thuận tuyệt đối với số mol proton <code>N · n</code>; và (3) cấu trúc tách vạch tuân theo cây nhị phân tổng quát <code>∏(n<sub>k</sub> + 1)</code> với các hằng số ghép đặc trưng cấu trúc hình học (<code>³J<sub>trans</sub> 12–18 Hz &gt; ³J<sub>cis</sub> 6–12 Hz</code>; <code>³J<sub>aa</sub> 8–13 Hz &gt; ³J<sub>ee</sub> 1–5 Hz</code> theo góc nhị diện Karplus).',
+      applicationsHtml: 'Giải mã cấu trúc không gian 3D của hợp chất thiên nhiên và dược chất mới, định lượng độ tinh khiết chuẩn sơ cấp <code>qNMR</code> trong Dược điển Quốc tế, đo cân bằng động tautome/cấu dạng và nền tảng vật lý của chụp cộng hưởng từ hạt nhân y sinh <b>MRI</b>.',
+      examFormulas: {
+        1: '<b>Bài 1 (Định lượng qNMR chuẩn nội):</b> Chuẩn hóa diện tích mỗi đỉnh về 1 proton <code>i = I / N</code> rồi áp dụng <code>m<sub>X</sub> = m<sub>std</sub> · (i<sub>X</sub> / i<sub>std</sub>) · (M<sub>X</sub> / M<sub>std</sub>)</code>.',
+        2: '<b>Bài 2 (Bề rộng cụm Quartet Hz → ppm):</b> Cụm <code>4</code> vạch có <code>3</code> khoảng <code>J</code> nên <code>Δδ₁₄ = 3J ÷ f₀(MHz)</code>.',
+        3: '<b>Bài 3 (Cân bằng Tautome Keto–Enol):</b> Chia tích phân vạch <code>=CH– (Enol)</code> cho <code>1</code> và vạch <code>–CH₂– (Keto)</code> cho <code>2</code> trước khi tính phần trăm mol.',
+        4: '<b>Bài 4 (Cây tách vạch dd hệ ABX Stiren):</b> Bốn vạch tại <code>±J₁/2 ± J₂/2</code> cho khoảng cách hai vạch trong bằng <code>|J₁ − J₂|</code> và hai vạch biên ngoài bằng <code>J₁ + J₂</code>.'
       }
     }
   };
@@ -2390,6 +3101,58 @@
           howToThinkHtml: 'Hai quy luật cốt lõi của định luật Hooke hồng ngoại: (1) Liên kết càng bội thì lò xo càng cứng (<code>k<sub>ba</sub> &gt; k<sub>đôi</sub> &gt; k<sub>đơn</sub></code> ⇒ <code>ν̃(C≡C ~2150) &gt; ν̃(C=C ~1650) &gt; ν̃(C–C ~1100 cm⁻¹)</code>); (2) Nguyên tử càng nhẹ thì khối lượng rút gọn <code>μ</code> càng nhỏ nên số sóng càng cao (<code>C–H ~3000 &gt; C–D ~2216 &gt; C–Cl ~750 cm⁻¹</code>)!',
           theoryApplyHtml: 'Tỉ số <code>√(μ₁ / μ₂)</code> khử sạch mọi hệ số chuyển đổi đơn vị u sang kg hay tốc độ ánh sáng <code>c</code>!',
           extensionHtml: '<b>Bài toán mở rộng:</b> Liên kết <code>¹²C≡¹⁴N</code> trong hợp chất nitril hấp thụ tại <code>2250 cm⁻¹</code>. Nếu đánh dấu đồng vị kép thành <code>¹³C≡¹⁵N</code> (lấy <code>m = 13.0, 15.0 u</code>), đỉnh hấp thụ IR dịch xuống bao nhiêu <code>cm⁻¹</code>? (Đáp số: <code>μ₁ = 84/13, μ₂ = 195/28 ⇒ ν̃₂ = 2250 × √[(84/13)/(195/28)] = 2167 cm⁻¹</code>!).'
+        }
+      }
+    },
+    407: {
+      theoryConditionsHtml: 'Điều kiện tiên quyết để phản ứng Diels–Alder <code>[4+2]</code> xảy ra thuận lợi dưới kích thích nhiệt: (1) Đien liên hợp bắt buộc phải quay được về cấu dạng phẳng <b><i>s-cis</i></b> (các đien bị khóa cứng ở cấu dạng <i>s-trans</i> ngoài vòng không thể đóng vòng <code>[4+2]</code>, trong khi đien bị khóa cứng ở cấu dạng <i>s-cis</i> như <i>xiclopenta-1,3-đien</i> hay <i>furan</i> phản ứng cực nhanh ngay ở nhiệt độ phòng!); (2) Trong phản ứng nhu cầu điện tử thường (<i>Normal Electron-Demand Diels–Alder</i>), nhóm đẩy electron (<code>–OCH₃, –OSiMe₃</code> như đien Danishefsky) nâng mức <code>HOMO</code> của đien và nhóm hút electron (<code>–CHO, –CN, –COOR</code>) hạ mức <code>LUMO</code> của đienophin giúp thu hẹp khe năng lượng <code>ΔE<sub>HOMO–LUMO</sub></code>.',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Phản ứng đóng vòng <i>Bioorthogonal Inverse-Electron-Demand Diels–Alder</i> (<code>IEDDA</code> giữa vòng <i>1,2,4,5-tetrazine</i> và <i>trans-cyclooctene</i>) có hằng số tốc độ kỷ lục <code>k &gt; 10⁵ M⁻¹·s⁻¹</code> ngay bên trong tế bào sống mà không cần xúc tác kim loại độc, đang được ứng dụng để gắn thuốc phóng xạ/huỳnh quang trực tiếp lên kháng thể tiêu diệt khối u trúng đích (nền tảng Hóa học Click sinh trực giao — Nobel Hóa học 2022)!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Gặp bài toán tỉ lệ sản phẩm cạnh tranh từ độ chênh rào năng lượng tự do <code>ΔΔG<sup>‡</sup></code>: bước đầu tiên luôn là kiểm tra đơn vị <code>J/mol</code> của cả tử (<code>ΔΔG<sup>‡</sup></code>) và mẫu (<code>RT</code>), sau đó nhẩm ngay mốc chuẩn ở <code>298–300 K</code>: <code>ΔΔG<sup>‡</sup> ≈ 5.7 kJ/mol ↔ tỉ lệ 10 : 1 (~91%)</code>!',
+          theoryApplyHtml: 'Phân biệt rạch ròi: <code>ΔΔG<sup>‡</sup></code> (hiệu hai đỉnh đồi trạng thái chuyển tiếp) quyết định tỉ lệ <b>kiểm soát động học</b> thông qua <code>k₁/k₂ = exp(ΔΔG<sup>‡</sup>/RT)</code>; còn <code>ΔG°</code> (hiệu hai thung lũng sản phẩm) quyết định tỉ lệ <b>kiểm soát nhiệt động</b> thông qua <code>K₁/K₂ = exp(−ΔΔG°/RT)</code>!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu thực hiện cùng phản ứng ở Bài 1 ở nhiệt độ khô đá – axeton lạnh sâu <code>T = 200 K</code> (giả sử <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol</code> hầu như không đổi theo nhiệt độ), phần trăm đồng phân <i>endo</i> thu được tăng hay giảm và bằng bao nhiêu? (Đáp số: Nhiệt độ càng thấp chọn lọc động học càng sắc nét: <code>r = exp[5480 / (8.314 × 200)] = 27.0 ⇒ %endo = 27 / 28 × 100% = 96.4%</code>!).'
+        },
+        2: {
+          howToThinkHtml: 'Quy trình 3 câu hỏi vàng giải mọi bài toán lập thể Diels–Alder trong 20 giây:<br/>1) Trên <b>đien <i>s-cis</i></b>: hai nhóm thế đầu mạch là <i>(out, out) / (in, in)</i> → <b>cis</b>, hay <i>(out, in)</i> → <b>trans</b>?<br/>2) Trên <b>đienophin</b>: <i>cis (Z)</i> → giữ nguyên <b>cis</b> (có tách cặp <i>endo ≠ exo</i>), hay <i>trans (E)</i> → giữ nguyên <b>trans</b>?<br/>3) Ghép lên vòng 6 cạnh rồi tìm mặt phẳng gương <code>σ</code>: nếu có <code>σ</code> là <b>meso (1 chất)</b>, không có <code>σ</code> là <b>cặp đối quang (2 chất)</b>!',
+          theoryApplyHtml: 'Với đien đối xứng <code>C<sub>2v</sub></code> cộng đienophin <i>trans</i> đối xứng <code>C<sub>2h</sub></code>, hai chế độ tiếp cận <i>endo-trái/exo-phải</i> và <i>exo-trái/endo-phải</i> luôn là hai chất đối quang gương của nhau!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Thay <code>(E)-fumaronitril</code> ở Bài 2 bằng đồng phân <i>cis</i> là <code>(Z)-maleonitril</code>, phản ứng với <code>(2E,4E)-hexa-2,4-đien</code> tạo ra bao nhiêu đồng phân lập thể và chúng có tính quang hoạt không? (Đáp số: Vẫn tạo ra <b><code>2</code> đồng phân lập thể</b>, nhưng cả hai đều là hợp chất <b><i>meso</i> không quang hoạt</b> quan hệ đồng phân dia với nhau: một đồng phân <i>endo</i> <code>all-cis</code> và một đồng phân <i>exo</i> <code>cis-anti-cis</code>!).'
+        },
+        3: {
+          howToThinkHtml: 'Khi gặp chuỗi đóng vòng Robinson (hoặc Aldol), luôn kiểm tra xem đề bài dừng ở sản phẩm cộng <b>β-hiđroxixeton</b> (chưa tách nước) hay đi tới hệ <b>enon liên hợp α,β-không no</b> (đã tách <code>−18 g/mol H₂O</code>)! Tên gọi "ngưng tụ aldol" hoặc công thức <code>C₁₁H₁₄O₂</code> có <code>DBE = 5</code> (2 vòng + 2 C=O + 1 C=C) xác nhận chắc chắn đã tách nước!',
+          theoryApplyHtml: 'Phản ứng Hajos–Parrish xúc tác bởi <code>(S)-proline</code> tự nhiên chọn lọc tấn công vào 1 trong 2 nhóm cacbonyl tiền thủ tính (<i>enantiotopic carbonyls</i>) thông qua trạng thái chuyển tiếp Zimmerman–Traxler có liên kết hiđro từ nhóm <code>–COOH</code> của proline.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu thay xúc tác <code>L-proline</code> (tức <code>(S)-proline</code>) ở Bài 3 bằng đối quang nhân tạo <code>D-proline</code> (<code>(R)-proline</code>) với cùng điều kiện và hiệu suất, khối lượng sản phẩm và góc quay cực riêng <code>[α]<sub>D</sub></code> của xeton <i>Wieland–Miescher</i> thu được thay đổi thế nào? (Đáp số: Khối lượng tinh chế giữ nguyên <code>24.2 g</code>, nhưng thu được chất đối quang <code>(R)-(−)-Wieland–Miescher ketone</code> có góc quay cực bằng nhau về độ lớn và ngược dấu hoàn toàn!).'
+        },
+        4: {
+          howToThinkHtml: 'Luôn vẽ sơ đồ nhánh như một "dòng sông hợp lưu": hiệu suất dọc theo cùng một nhánh thì <b>nhân nối tiếp</b>, còn hai nhánh chảy song song tới ngã ba sông thì phải <b>so sánh lượng mol <code>min(n<sub>X</sub>, n<sub>Y</sub>)</code></b> tại ngã ba rồi mới nhân hiệu suất đoạn sông chính cuối cùng!',
+          theoryApplyHtml: 'Định lý <code>H = h<sup>LLS</sup></code> chứng minh vì sao chia một chuỗi tuyến tính <code>2n</code> bước thành 2 nhánh hội tụ cân đối sẽ khuếch đại hiệu suất lên gấp <code>1 ÷ h<sup>n−1</sup></code> lần!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu phân tử lớn gồm 4 mảnh ghép đối xứng bậc hai: bước 1 điều chế song song 4 mảnh <code>A, B, C, D</code> (mỗi mảnh tốn 2 bước, <code>80%/bước</code>); bước 2 ghép song song <code>A+B → AB</code> và <code>C+D → CD</code> (<code>80%/bước</code>); bước 3 ghép <code>AB + CD → T</code> (<code>80%</code>). Chuỗi <code>LLS</code> dài mấy bước và hiệu suất đạt bao nhiêu so với tổng hợp tuyến tính 11 bước cùng số phản ứng? (Đáp số: Tổng cộng có tới <code>4×2 + 2 + 1 = 11</code> phản ứng, tuyến tính 11 bước chỉ đạt <code>0.80¹¹ = 8.59%</code>, trong khi sơ đồ hội tụ nhị phân 2 tầng có <code>LLS = 2 + 1 + 1 = 4</code> bước đạt <code>0.80⁴ = 40.96%</code> — cao gấp gần <b><code>4.8</code> lần</b>!).'
+        }
+      }
+    },
+    408: {
+      theoryConditionsHtml: 'Quy tắc tách vạch đơn giản bậc nhất (<i>First-Order Splitting</i>: tam giác Pascal <code>n + 1</code> hoặc cây nhị phân <code>∏(n<sub>k</sub> + 1)</code> với các vạch đối xứng) chỉ nghiệm đúng nghiêm ngặt khi hiệu tần số cộng hưởng giữa các hạt nhân ghép cặp lớn hơn nhiều so với hằng số ghép của chúng (<b><code>Δν₀ ÷ J ≥ 10</code></b>). Khi <code>Δν₀ ÷ J</code> nhỏ (cỡ <code>1–4</code>, như hệ hai proton thơm <i>para</i> thế gần giống nhau tạo hệ <code>AB</code> có 4 vạch dạng "mái nhà" nghiêng về phía nhau!), cường độ các vạch trong tăng vọt còn các vạch ngoài yếu hẳn đi (<i>second-order roofing effect</i>). Ngoài ra, các proton tương đương hóa học và từ học (như 6H của benzen hay 12H của <code>TMS</code>) dù ghép với nhau về mặt lượng tử nhưng <b>không bao giờ tự gây tách vạch lẫn nhau</b> trên phổ quan sát!',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Kỹ thuật <b>NMR hai chiều (2D-NMR: COSY, HSQC, HMBC, NOESY)</b> trên các phổ kế nam châm siêu dẫn <code>800–1200 MHz</code> làm lạnh bằng heli lỏng cho phép dựng trực tiếp bản đồ liên kết cộng hóa trị và khoảng cách không gian xuyên qua chân không (hiệu ứng Overhauser hạt nhân <code>NOE ∝ 1/r⁶</code> cho các proton cách nhau <code>&lt; 5 Å</code>), giải mã cấu trúc cuộn xoắn 3D của protein và phức hợp thuốc–thụ thể ngay trong dung dịch sinh lý!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Ba bước bất khả chiến bại cho mọi bài toán <code>qNMR</code>: (1) Khoanh tròn đúng nhóm chức tạo ra đỉnh phổ đang xét để đếm chính xác <code>N</code> (đừng lấy tổng H của cả công thức phân tử!); (2) Tính ngay chỉ số "diện tích trên 1H" <code>i = I ÷ N</code> cho từng đỉnh; (3) Tỉ số <code>i<sub>A</sub> : i<sub>B</sub></code> chính là tỉ số mol <code>n<sub>A</sub> : n<sub>B</sub></code>!',
+          theoryApplyHtml: 'Để chọn chất chuẩn nội <code>qNMR</code> lý tưởng (như đimetyl sunfon, axit maleic hoặc 1,3,5-trimetoxibenzen), đỉnh của chuẩn nội phải là vạch đơn <i>singlet</i> nằm ở vùng trống không chồng lấn với bất kỳ đỉnh nào của mẫu phân tích.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu mẫu metyl pivalat đem cân ở Bài 1 có khối lượng cân thực tế trên cân phân tích là <code>90.0 mg</code> (do lẫn một ít muối vô cơ ẩm không có tín hiệu ở <code>1.20 ppm</code> và không ảnh hưởng chuẩn nội), hãy tính độ tinh khiết phần trăm khối lượng của mẫu metyl pivalat đó! (Đáp số: Khối lượng metyl pivalat nguyên chất xác định từ <code>qNMR</code> là <code>87.0 mg ⇒ Độ tinh khiết = (87.0 ÷ 90.0) × 100% = 96.67%</code>!).'
+        },
+        2: {
+          howToThinkHtml: 'Khắc cốt ghi tâm quy đổi 1 giây: trên máy phổ <b><code>F</code> (MHz)</b>, <b><code>1 ppm = F (Hz)</code></b>! (Máy <code>300 MHz → 1 ppm = 300 Hz</code>; máy <code>400 MHz → 1 ppm = 400 Hz</code>; máy <code>500 MHz → 1 ppm = 500 Hz</code>!). Và cụm <code>m</code> vạch cách đều có tổng độ rộng từ vạch đầu tới vạch cuối bằng <b><code>(m − 1) × J</code></b>!',
+          theoryApplyHtml: 'Khi đổi máy đo từ <code>400 MHz</code> lên <code>600 MHz</code>: tâm <code>δ₀ = 4.120 ppm</code> <b>KHÔNG ĐỔI</b>, hằng số ghép <code>J = 7.2 Hz</code> <b>KHÔNG ĐỔI</b>, nhưng tần số tâm tính bằng Hz tăng <code>1.5</code> lần và độ rộng biểu kiến <code>Δδ (ppm)</code> của cụm quartet co hẹp <code>1.5</code> lần (chỉ còn <code>21.6 ÷ 600 = 0.036 ppm</code>)!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Cũng trong phân tử etyl axetat trên máy <code>400 MHz</code>, tín hiệu của nhóm <code>–CH₃</code> đầu mạch etyl (cộng hưởng tại tâm <code>δ = 1.260 ppm</code>) bị tách thành cụm bội gì và hai vạch ngoài cùng của nó cách nhau bao nhiêu <code>ppm</code>? (Đáp số: Ghép tương hỗ với <code>2H</code> của <code>–OCH₂–</code> với cùng hằng số ghép <code>³J = 7.2 Hz</code> tạo cụm 3 vạch <b><i>triplet</i> (<code>1 : 2 : 1</code>)</b> có <code>3 − 1 = 2</code> khoảng ⇒ <code>Δδ₁₃ = (2 × 7.2) ÷ 400 = 0.036 ppm</code>!).'
+        },
+        3: {
+          howToThinkHtml: 'Khi dùng tích phân <code>¹H-NMR</code> xác định tỉ lệ 2 chất đồng phân cân bằng (Keto/Enol, <i>cis/trans</i>, anome <i>α/β</i> đường glucozơ, hay hỗn hợp sản phẩm <i>endo/exo</i> ở Chuyên đề 407!), luôn lập bảng 3 cột: <code>[Dạng đồng phân | Số H của đỉnh chọn (N) | Mức mol chuẩn hóa i = I / N]</code> trước khi cộng mẫu số!',
+          theoryApplyHtml: 'Liên kết giữa phổ <code>¹H-NMR</code> và phổ <code>¹³C-NMR</code> của axetylaxeton trong <code>CDCl₃</code>: dạng Keto đối xứng <code>C<sub>2v</sub></code> cho <code>3</code> vạch <code>¹³C</code> (<code>C=O ~202 ppm</code>, <code>CH₂ ~58 ppm</code>, <code>CH₃ ~31 ppm</code>); dạng Enol có proton nhảy nhanh đối xứng hóa hai đầu trên thang thời gian NMR nên cũng chỉ cho <code>3</code> vạch <code>¹³C</code> (<code>C=O/C–OH trung bình ~191 ppm</code>, <code>=CH– ~100 ppm</code>, <code>CH₃ ~24 ppm</code>)!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nhỏ vài giọt nước nặng <code>D₂O</code> lắc đều vào ống <code>CDCl₃</code> chứa axetylaxeton rồi đo lại phổ <code>¹H-NMR</code> sau vài giờ, những tín hiệu nào sẽ biến mất do phản ứng trao đổi đồng vị hiđro – đơteri (<code>H/D exchange</code>)? (Đáp số: Các proton có tính axit linh động trao đổi hết thành <code>²D</code> không hiện trên phổ <code>¹H-NMR</code>, gồm đỉnh <code>–OH (15.4 ppm)</code>, đỉnh <code>–CH₂– (3.60 ppm → –CD₂–)</code> và thông qua cân bằng tautome kéo theo cả đỉnh <code>=CH– (5.50 ppm → =CD–)</code> cũng tắt dần, chỉ còn lại các nhóm <code>–CH₃</code>!).'
+        },
+        4: {
+          howToThinkHtml: 'Quy tắc vàng để <b>đọc ngược 2 hằng số ghép <code>J₁, J₂</code></b> từ bất kỳ cụm 4 vạch <code>dd (1 : 1 : 1 : 1)</code> nào cho sẵn 4 tọa độ <code>ν₁ &lt; ν₂ &lt; ν₃ &lt; ν₄</code>:<br/>• Hằng số ghép nhỏ <b><code>J₂ = ν₂ − ν₁</code></b> (bằng luôn <code>ν₄ − ν₃</code> — phép kiểm tra đối xứng!).<br/>• Hằng số ghép lớn <b><code>J₁ = ν₃ − ν₁</code></b> (bằng luôn <code>ν₄ − ν₂</code> — lấy vạch 1 tới vạch 3, <i>bỏ nhảy qua vạch 2</i>!).<br/>Tuyệt đối không bao giờ lấy khoảng giữa <code>ν₃ − ν₂</code> làm hằng số ghép <code>J</code>!',
+          theoryApplyHtml: 'Trong hệ vinyl <code>C₆H₅–CH<sub>X</sub>=CH<sub>A</sub>H<sub>B</sub></code> của stiren, ngoài <code>³J<sub>trans</sub> = 17.6 Hz</code> và <code>³J<sub>cis</sub> = 10.8 Hz</code>, hai proton gắn cùng một cacbon đầu mạch <code>H<sub>A</sub></code> và <code>H<sub>B</sub></code> còn ghép geminal bậc hai rất nhỏ với nhau (<code>²J<sub>AB</sub> ≈ 1.1 Hz</code>), nên trên phổ phân giải cao cả <code>H<sub>A</sub></code> lẫn <code>H<sub>B</sub></code> cũng đều là các cụm <code>dd</code> sắc nét!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Cho một proton <code>H<sub>M</sub></code> ghép không tương đương với hai proton lân cận có <code>J₁ = 12.0 Hz</code> và <code>J₂ = 12.0 Hz</code> (hai hằng số ghép tình cờ bằng nhau!). Hỏi tín hiệu của <code>H<sub>M</sub></code> hiện lên gồm mấy vạch, tỉ lệ cường độ bao nhiêu và khoảng cách giữa hai vạch biên là bao nhiêu Hz? (Đáp số: <code>Δν₂₃ = 12.0 − 12.0 = 0 Hz</code> nên Vạch 2 và Vạch 3 chập khít tại tâm, hiện thành cụm <b><code>3</code> vạch (<i>triplet</i> biểu kiến, <code>1 : 2 : 1</code>)</b> có hai vạch biên cách nhau <code>12.0 + 12.0 = 24.0 Hz</code>!).'
         }
       }
     }

@@ -3221,4 +3221,1717 @@
       '🎯 <b>Bước 4/4:</b> Tại <code>m = 2.00 u (²D)</code>, đỉnh phổ dừng tại <b>ν̃₂ = 2216 cm⁻¹</b>!'
     ]
   };
+
+  /* ========================================================================
+     ENGINE 307: TÍNH CHẤT TẬP HỢP DUNG DỊCH (ΔTf, Π), VAN 'T HOFF & ĐIME HÓA
+     ======================================================================== */
+
+  // 307-1 Primary: Cryoscopy C2H6O2 in 500 g H2O reaching -9.30 °C (155 g)
+  function createCryoscopy307Lab(mountEl) {
+    let stage = 0;
+    let massG = 62;
+    const ui = mountShell(mountEl, 'Khối lượng etylen glicol m(C₂H₆O₂)', 20, 200, 1, massG, 'g');
+    const stageVals = [62, 93, 124, 186, 155];
+
+    function render() {
+      ui.valEl.textContent = massG + ' g';
+      const mol = massG / 62.0;
+      const molality = mol / 0.500;
+      const dtf = 1.86 * molality;
+      const tf = -dtf;
+      const tfTxt = (tf < 0 ? '−' : '') + Math.abs(tf).toFixed(2);
+      const safe = tf <= -9.295;
+
+      // Left Cooling Cell (x = 14..186)
+      const liqAlpha = clamp(0.18 + (massG / 200) * 0.42, 0.18, 0.62).toFixed(2);
+      const mercY = clamp(162 - ((tf + 14) / 20) * 76, 86, 166);
+      const iceFlakes = !safe ? `
+        <polygon points="74,154 79,147 84,154 79,161" fill="rgba(56,189,248,0.45)" stroke="#0284c7" stroke-width="1"/>
+        <polygon points="100,158 105,151 110,158 105,165" fill="rgba(56,189,248,0.45)" stroke="#0284c7" stroke-width="1"/>
+      ` : '';
+
+      const leftSvg = `
+        <rect x="14" y="42" width="172" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="100" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Bình Nghiệm Lạnh (500 g H₂O)</text>
+        <rect x="44" y="76" width="112" height="98" rx="8" fill="rgba(148,163,184,0.14)" stroke="var(--muted)" stroke-width="1.1" stroke-dasharray="3,2"/>
+        <path d="M 58 84 L 58 164 Q 58 170 64 170 L 122 170 Q 128 170 128 164 L 128 84" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+        <rect x="60" y="114" width="66" height="54" rx="4" fill="rgba(16,185,129,${liqAlpha})"/>
+        ${iceFlakes}
+        <rect x="136" y="74" width="8" height="92" rx="4" fill="var(--card)" stroke="var(--fg)" stroke-width="1.3"/>
+        <circle cx="140" cy="166" r="6.5" fill="#dc2626"/>
+        <rect x="138.2" y="${mercY.toFixed(1)}" width="3.6" height="${(166 - mercY).toFixed(1)}" fill="#dc2626"/>
+        <text x="100" y="194" text-anchor="middle" font-size="9.3" font-weight="800" fill="var(--fg)">m = ${massG} g • b = ${molality.toFixed(2)} mol/kg</text>
+        <text x="100" y="214" text-anchor="middle" font-size="9.7" font-weight="900" fill="${safe ? '#059669' : '#d97706'}">T(đông) = ${tfTxt} °C</text>
+      `;
+
+      // Right Cooling Curve T(t) (x = 196..506)
+      const gx0 = 240, gx1 = 492, gy1 = 92, gy0 = 196;
+      const mapT = (tVal) => clamp(gy1 + ((6 - tVal) / 20) * (gy0 - gy1), gy1 + 2, gy0 - 2);
+      const yZero = mapT(0);
+      const yTarget = mapT(-9.30);
+      const yCur = mapT(tf);
+      const yDip = clamp(yCur + 5, gy1 + 4, gy0 - 2);
+
+      const eqLines = [
+        'Chuẩn H₂O: 0.00 °C | Đích chống đông: −9.30 °C',
+        'ΔTf = 0.00 − (−9.30) = 9.30 °C (chất không điện ly i = 1)',
+        'Nồng độ molan cần đạt: b = 9.30 ÷ 1.86 = 5.00 mol/kg',
+        'Số mol trong 0.500 kg nước: n = 5.00 × 0.500 = 2.50 mol',
+        'Khớp chuẩn −9.30 °C tại m = 2.50 × 62.0 = 155 g'
+      ];
+
+      const rightSvg = `
+        <rect x="196" y="42" width="310" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="351" y="58" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">Đường Cong Nguội Lạnh &amp; Hạ Điểm Đông Đặc ΔTf</text>
+        <text x="351" y="76" text-anchor="middle" font-size="9.2" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <text x="${gx0 - 6}" y="${(yZero + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.0°</text>
+        <text x="${gx0 - 6}" y="${(yTarget + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#dc2626">−9.3°</text>
+        <polyline points="${gx0},${mapT(5).toFixed(1)} 286,${yZero.toFixed(1)} 486,${yZero.toFixed(1)}" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4,3"/>
+        <line x1="${gx0}" y1="${yTarget.toFixed(1)}" x2="${gx1}" y2="${yTarget.toFixed(1)}" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5,3"/>
+        <polyline points="${gx0},${mapT(5).toFixed(1)} 304,${yDip.toFixed(1)} 322,${yCur.toFixed(1)} 486,${yCur.toFixed(1)}" fill="none" stroke="${safe ? '#059669' : '#d97706'}" stroke-width="2.5"/>
+        <circle cx="404" cy="${yCur.toFixed(1)}" r="4.8" fill="${safe ? '#059669' : '#d97706'}" stroke="#fff" stroke-width="1.4"/>
+        ${stage >= 1 ? `<line x1="454" y1="${yZero.toFixed(1)}" x2="454" y2="${yTarget.toFixed(1)}" stroke="#7c3aed" stroke-width="1.8"/>` : ''}
+        <text x="364" y="216" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Thời gian làm lạnh t • ΔTf(thử) = ${dtf.toFixed(2)} °C</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo m(C₂H₆O₂) để hạ thềm đông đặc từ 0.00 °C xuống vạch −9.30 °C',
+        'Bước 1: Etylen glicol không điện ly (i = 1) có độ hạ điểm đông đặc ΔTf = 9.30 °C',
+        'Bước 2: Từ ΔTf = Kf · b suy ra nồng độ molan b = 9.30 ÷ 1.86 = 5.00 mol/kg',
+        'Bước 3: Nhân với 0.500 kg nước được n = 2.50 mol C₂H₆O₂ (M = 62.0 g/mol)'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('b = 5.00 mol/kg ⇒ n = 2.50 mol ⇒ Khối lượng etylen glicol m = 155 g')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Nghiệm lạnh C₂H₆O₂ / 500 g H₂O (Kf = 1.86)', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Nghiệm lạnh két nước:</b> Với <code>m = ${massG} g C₂H₆O₂</code> trong <code>0.500 kg H₂O</code>, nồng độ molan là <code>b = ${molality.toFixed(2)} mol/kg</code> ⇒ điểm bắt đầu đóng băng <code>Tf = ${tfTxt} °C</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Cần hòa tan đúng <b>155 g</b> etylen glicol (<code>2.50 mol</code>) vào <code>500 g</code> nước để hạ điểm đông đặc tới <code>−9.30 °C</code>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      massG = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      massG = stageVals[stage];
+      ui.slider.value = String(massG);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 307-2 Variant: Semipermeable membrane osmometer measuring enzyme molar mass (36.0 kDa)
+  function createOsmometer307Lab(mountEl) {
+    let stage = 0;
+    let mKda = 24.0;
+    const ui = mountShell(mountEl, 'Khối lượng mol giả định M(enzyme)', 15.0, 60.0, 0.5, mKda, 'kDa');
+    const stageVals = [24.0, 30.0, 45.0, 33.0, 36.0];
+
+    function render() {
+      ui.valEl.textContent = mKda.toFixed(1) + ' kDa';
+      const piAtm = (18.0 / (mKda * 1000)) * 0.0820 * 300;
+      const dh = clamp((piAtm / 0.030) * 52, 6, 54);
+      const targetDh = (0.0123 / 0.030) * 52;
+      const hit = Math.abs(mKda - 36.0) < 0.3;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="190" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="109" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Ống Thẩm Thấu Màng Bán Thấm</text>
+        <path d="M 56 76 L 56 154 Q 56 172 74 172 L 144 172 Q 162 172 162 154 L 162 76" fill="none" stroke="var(--fg)" stroke-width="2"/>
+        <path d="M 78 76 L 78 148 Q 78 152 84 152 L 134 152 Q 140 152 140 148 L 140 76" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+        <rect x="58" y="132" width="18" height="36" fill="rgba(56,189,248,0.28)"/>
+        <rect x="142" y="${(132 - dh).toFixed(1)}" width="18" height="${(36 + dh).toFixed(1)}" fill="rgba(16,185,129,0.34)"/>
+        <rect x="76" y="154" width="66" height="16" fill="rgba(56,189,248,0.26)"/>
+        <line x1="109" y1="151" x2="109" y2="173" stroke="#d97706" stroke-width="2.4" stroke-dasharray="3,2"/>
+        <line x1="136" y1="${(132 - targetDh).toFixed(1)}" x2="168" y2="${(132 - targetDh).toFixed(1)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <circle cx="151" cy="144" r="3.2" fill="#059669"/><circle cx="149" cy="126" r="3.2" fill="#059669"/><circle cx="153" cy="110" r="3.2" fill="#059669"/>
+        <text x="109" y="194" text-anchor="middle" font-size="9.4" font-weight="850" fill="var(--fg)">M(thử) = ${mKda.toFixed(1)} kDa</text>
+        <text x="109" y="214" text-anchor="middle" font-size="9.5" font-weight="900" fill="${hit ? '#059669' : '#0284c7'}">Π = ${piAtm.toFixed(4)} atm</text>
+      `;
+
+      const gx0 = 256, gx1 = 492, gy1 = 92, gy0 = 196;
+      const mapM = (m) => gx0 + ((m - 15) / 45) * (gx1 - gx0);
+      const mapP = (p) => clamp(gy0 - (p / 0.032) * (gy0 - gy1), gy1 + 2, gy0 - 2);
+      const pts = [];
+      for (let m = 15; m <= 60; m += 1.5) {
+        const p = (18.0 / (m * 1000)) * 24.6;
+        pts.push(`${mapM(m).toFixed(1)},${mapP(p).toFixed(1)}`);
+      }
+      const eqLines = [
+        'Mốc áp suất thẩm thấu đo được: Π = 0.0123 atm ở 300 K',
+        'c = Π ÷ (RT) = 0.0123 ÷ (0.0820 × 300) = 5.00 × 10⁻⁴ M',
+        'Số mol enzyme trong 0.100 L: n = 5.00 × 10⁻⁵ mol',
+        'Khối lượng mol: M = 1.80 g ÷ (5.00 × 10⁻⁵ mol)',
+        'Khớp cột áp thực nghiệm tại M = 36000 g/mol = 36.0 kDa'
+      ];
+
+      const rightSvg = `
+        <rect x="214" y="42" width="292" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="360" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Đường Cong Thẩm Thấu Π(M) = (m ÷ MV)·RT</text>
+        <text x="360" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <text x="${gx0 - 5}" y="${(mapP(0.028) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">0.028</text>
+        <text x="${gx0 - 5}" y="${(mapP(0.0123) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="850" fill="#dc2626">0.0123</text>
+        <line x1="${gx0}" y1="${mapP(0.0123).toFixed(1)}" x2="${gx1}" y2="${mapP(0.0123).toFixed(1)}" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5,3"/>
+        <polyline points="${pts.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.3"/>
+        <circle cx="${mapM(mKda).toFixed(1)}" cy="${mapP(piAtm).toFixed(1)}" r="5" fill="${hit ? '#059669' : '#d97706'}" stroke="#fff" stroke-width="1.4"/>
+        <text x="360" y="216" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Trục M: 15.0 ⟶ 60.0 kDa (1 kDa = 1000 g/mol)</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo M(enzyme) để cột áp thẩm thấu khớp vạch đỏ Π = 0.0123 atm',
+        'Bước 1: Van \'t Hoff Π = cRT với RT = 24.60 L·atm/mol ⇒ c = 5.00 × 10⁻⁴ M',
+        'Bước 2: Lượng chất trong V = 100.0 mL = 0.100 L là n = 5.00 × 10⁻⁵ mol',
+        'Bước 3: Khối lượng mol M = 1.80 ÷ (5.00 × 10⁻⁵) = 36000 g/mol → đổi kDa'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('c = 0.500 mM ⇒ n = 50.0 μmol ⇒ M(enzyme) = 36000 g/mol = 36.0 kDa')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Thẩm thấu kế Enzyme (1.80 g / 100 mL)', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Đo thẩm thấu đại phân tử:</b> Tại <code>M = ${mKda.toFixed(1)} kDa</code>, dung dịch <code>18.0 g/L</code> sinh ra áp suất thẩm thấu <code>Π = ${piAtm.toFixed(4)} atm</code> ở <code>300 K</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Enzyme có khối lượng mol phân tử chính xác <b>M = 36.0 kDa</b> (<code>36000 g/mol</code>).`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      mKda = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      mKda = stageVals[stage];
+      ui.slider.value = String(mKda);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 307-3 Variant: Weak acid HA freezing-point Van 't Hoff i = 1 + alpha (5.0%)
+  function createWeakAcidCryo307Lab(mountEl) {
+    let stage = 0;
+    let alphaPct = 12.0;
+    const ui = mountShell(mountEl, 'Độ điện ly khảo sát α', 0.0, 20.0, 0.5, alphaPct, '%');
+    const stageVals = [12.0, 0.0, 10.0, 8.0, 5.0];
+
+    function render() {
+      ui.valEl.textContent = alphaPct.toFixed(1) + ' %';
+      const alpha = alphaPct / 100;
+      const iVal = 1 + alpha;
+      const bTot = 0.200 * iVal;
+      const dtf = 1.86 * bTot;
+      const wHA = Math.round(132 * (1 - alpha));
+      const wIon = Math.max(4, Math.round(132 * alpha));
+      const hit = Math.abs(alphaPct - 5.0) < 0.2;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="192" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="110" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Vi Mô Phân Ly HA ⇌ H⁺ + A⁻</text>
+        <text x="28" y="82" font-size="9.2" font-weight="800" fill="var(--fg)">Phân tử HA dư: ${(0.200 * (1 - alpha)).toFixed(3)} m</text>
+        <rect x="28" y="90" width="${wHA}" height="12" rx="4" fill="#0284c7"/>
+        <text x="28" y="120" font-size="9.2" font-weight="800" fill="#d97706">Ion H⁺ sinh ra: ${(0.200 * alpha).toFixed(3)} m</text>
+        <rect x="28" y="128" width="${wIon}" height="12" rx="4" fill="#d97706"/>
+        <text x="28" y="158" font-size="9.2" font-weight="800" fill="#059669">Ion A⁻ sinh ra: ${(0.200 * alpha).toFixed(3)} m</text>
+        <rect x="28" y="166" width="${wIon}" height="12" rx="4" fill="#059669"/>
+        <text x="110" y="196" text-anchor="middle" font-size="9.4" font-weight="900" fill="#7c3aed">Hệ số i = 1 + α = ${iVal.toFixed(3)}</text>
+        <text x="110" y="215" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Tổng hạt: ${bTot.toFixed(3)} mol/kg</text>
+      `;
+
+      const gx0 = 256, gx1 = 492, gy1 = 92, gy0 = 196;
+      const mapA = (a) => gx0 + (a / 20) * (gx1 - gx0);
+      const mapD = (d) => clamp(gy0 - ((d - 0.365) / 0.085) * (gy0 - gy1), gy1 + 2, gy0 - 2);
+      const eqLines = [
+        'Đo đông đặc: Tf = −0.3906 °C ⇒ ΔTf = 0.3906 °C',
+        'Chưa phân ly (α = 0): ΔTf° = 0.3720 °C',
+        'Hệ số thực tế: i = 0.3906 ÷ 0.3720 = 1.050',
+        'HA tách đôi cho i = 1 + α ⇒ α = i − 1',
+        'Giao điểm thực nghiệm đạt tại α = 5.0%'
+      ];
+
+      const rightSvg = `
+        <rect x="214" y="42" width="292" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="360" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Đồ Thị Van 't Hoff ΔTf = (1 + α)·Kf·b</text>
+        <text x="360" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <text x="${gx0 - 4}" y="${(mapD(0.440) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">0.44</text>
+        <text x="${gx0 - 4}" y="${(mapD(0.372) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.372</text>
+        <line x1="${gx0}" y1="${mapD(0.3906).toFixed(1)}" x2="${gx1}" y2="${mapD(0.3906).toFixed(1)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <line x1="${mapA(0).toFixed(1)}" y1="${mapD(0.3720).toFixed(1)}" x2="${mapA(20).toFixed(1)}" y2="${mapD(0.4464).toFixed(1)}" stroke="#0284c7" stroke-width="2.3"/>
+        <circle cx="${mapA(alphaPct).toFixed(1)}" cy="${mapD(dtf).toFixed(1)}" r="5" fill="${hit ? '#059669' : '#d97706'}" stroke="#fff" stroke-width="1.4"/>
+        <text x="372" y="216" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">α = ${alphaPct.toFixed(1)}% • ΔTf(thử) = ${dtf.toFixed(4)} °C</text>
+      `;
+
+      const strips = [
+        'Bước 0: Trượt độ điện ly α để khớp đường Van \'t Hoff với vạch ΔTf = 0.3906 °C',
+        'Bước 1: Nếu chưa phân ly (i = 1), độ hạ nền là ΔTf° = 1.86 × 0.200 = 0.3720 °C',
+        'Bước 2: Hệ số Van \'t Hoff thực nghiệm: i = 0.3906 ÷ 0.3720 = 1.050',
+        'Bước 3: Với cân bằng HA ⇌ H⁺ + A⁻ (ν = 2): i = 1 + α ⇒ α = 1.050 − 1 = 0.050'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('i = 0.3906 ÷ 0.3720 = 1.050 ⇒ Độ điện ly của axit HA là α = 5.0%')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Nghiệm lạnh axit yếu HA 0.200 mol/kg', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Phân tích điện ly:</b> Ở <code>α = ${alphaPct.toFixed(1)}%</code>, hệ số Van 't Hoff là <code>i = ${iVal.toFixed(3)}</code> làm điểm đông đặc hạ xuống <code>−${dtf.toFixed(4)} °C</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Độ điện ly của axit yếu <code>HA</code> ở nồng độ <code>0.200 mol/kg</code> bằng <b>α = 5.0%</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      alphaPct = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      alphaPct = stageVals[stage];
+      ui.slider.value = String(alphaPct);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 307-4 Variant: Cyclic H-bonded CH3COOH dimerization in benzene i = 1 - beta/2 (90%)
+  function createDimerCryo307Lab(mountEl) {
+    let stage = 0;
+    let betaPct = 40;
+    const ui = mountShell(mountEl, 'Phần trăm đime hóa β', 0, 100, 2, betaPct, '%');
+    const stageVals = [40, 10, 60, 80, 90];
+
+    function render() {
+      ui.valEl.textContent = betaPct + ' %';
+      const beta = betaPct / 100;
+      const iVal = 1 - beta / 2;
+      const dtf = 2.560 * iVal;
+      const ringOp = clamp(0.25 + 0.72 * beta, 0.25, 0.98).toFixed(2);
+      const hit = betaPct === 90;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="202" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="115" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Đime Vòng (CH₃COOH)₂ Trong Benzen</text>
+        <g opacity="${ringOp}">
+          <polygon points="56,124 84,96 146,96 174,124 146,152 84,152" fill="rgba(245,158,11,0.10)" stroke="var(--fg)" stroke-width="1.6"/>
+          <line x1="94" y1="96" x2="136" y2="96" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="3,2"/>
+          <line x1="94" y1="152" x2="136" y2="152" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="3,2"/>
+          <circle cx="56" cy="124" r="10" fill="#334155"/><text x="56" y="127.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">C</text>
+          <circle cx="174" cy="124" r="10" fill="#334155"/><text x="174" y="127.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">C</text>
+          <text x="115" y="90" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">C=O ··· H–O</text>
+          <text x="115" y="168" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">O–H ··· O=C</text>
+        </g>
+        <text x="115" y="194" text-anchor="middle" font-size="9.4" font-weight="900" fill="#7c3aed">i = 1 − β/2 = ${iVal.toFixed(3)}</text>
+        <text x="115" y="214" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Đang xét: β = ${betaPct}% đime hóa</text>
+      `;
+
+      const gx0 = 266, gx1 = 492, gy1 = 92, gy0 = 196;
+      const mapB = (b) => gx0 + (b / 100) * (gx1 - gx0);
+      const mapD = (d) => clamp(gy0 - ((d - 1.15) / 1.55) * (gy0 - gy1), gy1 + 2, gy0 - 2);
+      const eqLines = [
+        '6.00 g CH₃COOH / 200 g benzen • Đo ΔTf = 1.408 °C',
+        'Nồng độ danh định b₀ = 0.500 mol/kg ⇒ ΔTf° = 2.560 °C',
+        'Hệ số Van \'t Hoff thu gọn: i = 1.408 ÷ 2.560 = 0.550',
+        'Ghép đôi 2 monome → 1 đime: i = 1 − β/2 = 0.550',
+        'Khớp vạch thực nghiệm 1.408 °C tại độ đime hóa β = 90%'
+      ];
+
+      const rightSvg = `
+        <rect x="224" y="42" width="282" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="365" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Sự Sụt Giảm ΔTf Khi Tạo Đime Vòng</text>
+        <text x="365" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <text x="${gx0 - 5}" y="${(mapD(2.56) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">2.56</text>
+        <text x="${gx0 - 5}" y="${(mapD(1.408) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="850" fill="#dc2626">1.41</text>
+        <line x1="${gx0}" y1="${mapD(1.408).toFixed(1)}" x2="${gx1}" y2="${mapD(1.408).toFixed(1)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+        <line x1="${mapB(0).toFixed(1)}" y1="${mapD(2.560).toFixed(1)}" x2="${mapB(100).toFixed(1)}" y2="${mapD(1.280).toFixed(1)}" stroke="#0284c7" stroke-width="2.3"/>
+        <circle cx="${mapB(betaPct).toFixed(1)}" cy="${mapD(dtf).toFixed(1)}" r="5" fill="${hit ? '#059669' : '#d97706'}" stroke="#fff" stroke-width="1.4"/>
+        <text x="376" y="216" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">β: 0% ⟶ 100% • ΔTf(thử) = ${dtf.toFixed(3)} °C</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo độ đime hóa β để hạ số hạt tự do trong benzen tới ΔTf = 1.408 °C',
+        'Bước 1: Nếu tồn tại hoàn toàn dạng đơn phân (β = 0): ΔTf° = 5.12 × 0.500 = 2.560 °C',
+        'Bước 2: Hai cầu liên kết hiđro ghép đôi phân tử làm i giảm còn 1.408 ÷ 2.560 = 0.550',
+        'Bước 3: Giải phương trình bảo toàn hạt 1 − β/2 = 0.550 ⇒ β/2 = 0.450'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('i = 0.550 = 1 − β/2 ⇒ Phần trăm CH₃COOH đã đime hóa là β = 90%')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Đime hóa CH₃COOH trong benzen (Kf = 5.12)', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Hiệp hợp phân tử trong dung môi không phân cực:</b> Tại <code>β = ${betaPct}%</code>, hệ số <code>i = ${iVal.toFixed(3)}</code> cho <code>ΔTf = ${dtf.toFixed(3)} °C</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Có đúng <b>90%</b> số phân tử <code>CH₃COOH</code> ban đầu đã kết đôi thành đime vòng <code>(CH₃COOH)₂</code>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      betaPct = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      betaPct = stageVals[stage];
+      ui.slider.value = String(betaPct);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 308: GIẢN ĐỒ ORBITAL PHÂN TỬ (MO), TỪ TÍNH & CHU TRÌNH BORN–HABER
+     ======================================================================== */
+
+  function drawSpinArrowSvg(x, yCenter, up, col) {
+    const yTop = yCenter - 5.5, yBot = yCenter + 5.5;
+    if (up) {
+      return `<line x1="${x}" y1="${yBot}" x2="${x}" y2="${yTop}" stroke="${col}" stroke-width="1.7"/><polyline points="${x - 2.6},${yTop + 3.2} ${x},${yTop} ${x + 2.6},${yTop + 3.2}" fill="none" stroke="${col}" stroke-width="1.6"/>`;
+    }
+    return `<line x1="${x}" y1="${yTop}" x2="${x}" y2="${yBot}" stroke="${col}" stroke-width="1.7"/><polyline points="${x - 2.6},${yBot - 3.2} ${x},${yBot} ${x + 2.6},${yBot - 3.2}" fill="none" stroke="${col}" stroke-width="1.6"/>`;
+  }
+
+  function drawOrbitalSlot(x, y, w, h, nElec, strokeCol) {
+    let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3.5" fill="var(--card)" stroke="${strokeCol}" stroke-width="1.4"/>`;
+    const yc = y + h / 2;
+    if (nElec >= 1) s += drawSpinArrowSvg(x + (nElec === 1 ? w / 2 : w * 0.34), yc, true, strokeCol);
+    if (nElec >= 2) s += drawSpinArrowSvg(x + w * 0.66, yc, false, '#dc2626');
+    return s;
+  }
+
+  // 308-1 Primary: Interactive MO diagram for O₂⁺ / O₂ / O₂⁻ / O₂²⁻, bond order of O₂⁻ (1.5)
+  function createDioxygenMOLab(mountEl) {
+    let stage = 0;
+    let spIdx = 1; // 0: O₂⁺, 1: O₂, 2: O₂⁻, 3: O₂²⁻
+    const btns = `
+      <button type="button" class="btn-strip-action" data-oxy="0">O₂⁺</button>
+      <button type="button" class="btn-strip-action" data-oxy="1">O₂</button>
+      <button type="button" class="btn-strip-action" data-oxy="2">O₂⁻</button>
+      <button type="button" class="btn-strip-action" data-oxy="3">O₂²⁻</button>
+    `;
+    const ui = mountShell(mountEl, 'Chọn tiểu phân họ Oxy', 0, 3, 1, spIdx, '', btns);
+    const species = [
+      { name: 'O₂⁺ (Đioxyl)', totE: 11, na: 3, piStar: [1, 0], unp: 1, boTxt: '2.5', lenPm: 112 },
+      { name: 'O₂ (Oxy phân tử)', totE: 12, na: 4, piStar: [1, 1], unp: 2, boTxt: '2.0', lenPm: 121 },
+      { name: 'O₂⁻ (Superoxit)', totE: 13, na: 5, piStar: [2, 1], unp: 1, boTxt: '1.5', lenPm: 134 },
+      { name: 'O₂²⁻ (Peoxit)', totE: 14, na: 6, piStar: [2, 2], unp: 0, boTxt: '1.0', lenPm: 149 }
+    ];
+    const stageVals = [1, 0, 3, 2, 2];
+
+    function render() {
+      const sp = species[spIdx];
+      ui.valEl.textContent = sp.name.split(' ')[0];
+      const hideTargetBo = (spIdx === 2 && stage < 4);
+      const boShow = hideTargetBo ? '(8 − 5) ÷ 2 = ?' : sp.boTxt;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="280" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="154" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Giản Đồ MO Phân Lớp 2p: ${sp.name}</text>
+        <line x1="68" y1="142" x2="136" y2="80" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="240" y1="142" x2="172" y2="80" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="68" y1="142" x2="114" y2="118" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="240" y1="142" x2="194" y2="118" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="68" y1="142" x2="114" y2="164" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="240" y1="142" x2="194" y2="164" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="68" y1="142" x2="136" y2="200" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="240" y1="142" x2="172" y2="200" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,2"/>
+
+        <rect x="30" y="135" width="38" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+        <rect x="240" y="135" width="38" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+        <text x="49" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(O)</text>
+        <text x="259" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(O⁻)</text>
+
+        ${drawOrbitalSlot(136, 72, 36, 16, 0, '#dc2626')}
+        <text x="180" y="84" font-size="9.2" font-weight="850" fill="#dc2626">σ*₂p</text>
+
+        ${drawOrbitalSlot(114, 110, 36, 16, sp.piStar[0], '#d97706')}
+        ${drawOrbitalSlot(158, 110, 36, 16, sp.piStar[1], '#d97706')}
+        <text x="200" y="122" font-size="9.2" font-weight="900" fill="#d97706">π*₂p</text>
+
+        ${drawOrbitalSlot(114, 156, 36, 16, 2, '#0284c7')}
+        ${drawOrbitalSlot(158, 156, 36, 16, 2, '#0284c7')}
+        <text x="200" y="168" font-size="9.2" font-weight="900" fill="#0284c7">π₂p</text>
+
+        ${drawOrbitalSlot(136, 192, 36, 16, 2, '#059669')}
+        <text x="180" y="204" font-size="9.2" font-weight="900" fill="#059669">σ₂p</text>
+        <text x="154" y="224" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Lõi hóa trị dưới: (σ₂s)²(σ*₂s)² đã bão hòa</text>
+      `;
+
+      const rightSvg = `
+        <rect x="304" y="42" width="202" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="405" y="60" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">Kiểm Toán MO &amp; Từ Tính</text>
+        <text x="405" y="82" text-anchor="middle" font-size="9.4" font-weight="850" fill="#0284c7">Tổng e hóa trị: ${sp.totE} electron</text>
+        <text x="405" y="102" text-anchor="middle" font-size="9.3" font-weight="800" fill="#059669">Tổng e liên kết: Nb = 8 e</text>
+        <text x="405" y="122" text-anchor="middle" font-size="9.3" font-weight="800" fill="#dc2626">Phản liên kết: Na = ${sp.na} e</text>
+        <text x="405" y="144" text-anchor="middle" font-size="9.3" font-weight="850" fill="#7c3aed">${sp.unp > 0 ? 'Thuận từ (' + sp.unp + ' e độc thân)' : 'Nghịch từ (0 e độc thân)'}</text>
+        <text x="405" y="166" text-anchor="middle" font-size="9.2" font-weight="750" fill="var(--muted)">Độ dài d(O–O) ≈ ${sp.lenPm} pm</text>
+        <rect x="318" y="180" width="174" height="40" rx="7" fill="var(--card)" stroke="${stage === 4 ? '#059669' : '#0284c7'}" stroke-width="1.4"/>
+        <text x="405" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">Bậc liên kết (Nb − Na) ÷ 2</text>
+        <text x="405" y="214" text-anchor="middle" font-size="10.2" font-weight="900" fill="${stage === 4 ? '#059669' : '#0284c7'}">BO = ${boShow}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Ở O₂ trung hòa (12 e hóa trị), mức π*₂p chứa 2 e độc thân cùng chiều spin',
+        'Bước 1: Bớt 1e ở π*₂p tạo O₂⁺ làm BO tăng lên 2.5 và liên kết co ngắn (112 pm)',
+        'Bước 2: Nhận 2e tạo peoxit O₂²⁻ làm đầy (π*₂p)⁴ nên nghịch từ và BO giảm còn 1.0',
+        'Bước 3: Với superoxit O₂⁻ (13 e hóa trị), electron thứ 13 đi vào tạo (π*₂p)³'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Superoxit O₂⁻ có Nb = 8, Na = 5 (hoặc 6 và 3 ở 2p) ⇒ Bậc liên kết = 1.5')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Giản đồ MO họ oxy: O₂⁺, O₂, O₂⁻, O₂²⁻', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Phân tích ${sp.name}:</b> Phân lớp <code>π*₂p</code> hiện chứa <code>${sp.piStar[0] + sp.piStar[1]}</code> electron • Tính chất: <b>${sp.unp > 0 ? 'Thuận từ' : 'Nghịch từ'}</b>.`
+        : `<b>Kết luận nghiệm thu:</b> Ion superoxit <code>O₂⁻</code> thuận từ (<code>1 e</code> độc thân) và có <b>bậc liên kết = 1.5</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      spIdx = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    mountEl.querySelectorAll('[data-oxy]').forEach(b => {
+      b.addEventListener('click', () => {
+        spIdx = parseInt(b.getAttribute('data-oxy'), 10) || 0;
+        ui.slider.value = String(spIdx);
+        render();
+      });
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      spIdx = stageVals[stage];
+      ui.slider.value = String(spIdx);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 308-2 Variant: 2s-2p orbital mixing MO diagram of B2 (2.83 uB)
+  function createBoronMixingMOLab(mountEl) {
+    let stage = 0;
+    let mixPct = 0;
+    const ui = mountShell(mountEl, 'Cường độ trộn lẫn năng lượng 2s–2p', 0, 100, 5, mixPct, '%');
+    const stageVals = [0, 35, 70, 95, 100];
+
+    function render() {
+      ui.valEl.textContent = mixPct + ' %';
+      const inverted = mixPct >= 50;
+      const ySigma = Math.round(166 - (mixPct / 100) * 56); // shifts 166 to 110
+      const yPi = Math.round(114 + (mixPct / 100) * 48);    // shifts 114 to 162
+      const unp = inverted ? 2 : 0;
+
+      // Ensure label y positions never collide during crossing around mixPct ~ 50%
+      const lblSigmaY = Math.abs((ySigma + 12) - (yPi + 12)) < 18 ? (ySigma < yPi ? ySigma + 4 : ySigma + 20) : ySigma + 12;
+      const lblPiY = Math.abs((ySigma + 12) - (yPi + 12)) < 18 ? (yPi >= ySigma ? yPi + 20 : yPi + 4) : yPi + 12;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="151" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Đảo Mức σ₂p / π₂p Trong Đibo B₂ (6 e hóa trị)</text>
+        <rect x="28" y="136" width="34" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+        <rect x="240" y="136" width="34" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+        <text x="45" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(B)</text>
+        <text x="257" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(B)</text>
+
+        ${drawOrbitalSlot(133, ySigma, 36, 16, inverted ? 0 : 2, '#7c3aed')}
+        <text x="198" y="${lblSigmaY}" font-size="9.2" font-weight="900" fill="#7c3aed">σ₂p</text>
+
+        ${drawOrbitalSlot(111, yPi, 36, 16, inverted ? 1 : 0, '#059669')}
+        ${drawOrbitalSlot(155, yPi, 36, 16, inverted ? 1 : 0, '#059669')}
+        <text x="74" y="${lblPiY}" font-size="9.2" font-weight="900" fill="#059669">π₂p</text>
+
+        <text x="151" y="202" text-anchor="middle" font-size="9.2" font-weight="850" fill="${inverted ? '#059669' : '#d97706'}">${inverted ? 'Đã đảo mức: (π₂p_x)¹(π₂p_y)¹ thấp hơn σ₂p!' : 'Chưa trộn s–p: σ₂p nằm dưới π₂p (giả định)'}</text>
+        <text x="151" y="222" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Lớp dưới (σ₂s)²(σ*₂s)² chiếm 4 electron</text>
+      `;
+
+      const muTxt = !inverted
+        ? 'μs = 0.00 μB (sai thực nghiệm!)'
+        : (stage === 4 ? 'μs = 2.83 μB' : (stage === 3 ? 'μs = √(2 × 4) = √8 μB' : 'μs = √[n(n + 2)] = ? μB'));
+
+      const rightSvg = `
+        <rect x="298" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="402" y="60" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">Mômen Từ Spin Phân Tử B₂</text>
+        <text x="402" y="82" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">Tổng electron B₂: 10 e (6 e hóa trị)</text>
+        <text x="402" y="104" text-anchor="middle" font-size="9.3" font-weight="800" fill="#0284c7">Còn 2 electron điền vào vùng 2p</text>
+        <text x="402" y="126" text-anchor="middle" font-size="9.3" font-weight="850" fill="#7c3aed">Trộn lẫn 2s–2p: ${mixPct}%</text>
+        <text x="402" y="148" text-anchor="middle" font-size="9.4" font-weight="900" fill="${inverted ? '#059669' : '#dc2626'}">Số e độc thân: n = ${unp}</text>
+        <text x="402" y="170" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Công thức: μs = √[n(n + 2)]</text>
+        <rect x="312" y="182" width="180" height="38" rx="7" fill="var(--card)" stroke="${stage === 4 ? '#059669' : '#0284c7'}" stroke-width="1.4"/>
+        <text x="402" y="205" text-anchor="middle" font-size="9.8" font-weight="900" fill="${stage === 4 ? '#059669' : '#0284c7'}">${muTxt}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Bỏ qua trộn 2s–2p (0%) sẽ xếp 2e vào σ₂p làm B₂ nghịch từ (trái thực tế!)',
+        'Bước 1: Ở đầu chu kỳ 2, hiệu E(2p) − E(2s) nhỏ gây tương tác đẩy mạnh σ₂s–σ₂p',
+        'Bước 2: Khi trộn mạnh (≥ 50%), mức σ₂p bị đẩy cao hơn cặp suy biến π₂p_x = π₂p_y',
+        'Bước 3: Quy tắc Hund xếp 2e độc thân vào (π₂p_x)¹(π₂p_y)¹ ⇒ n = 2 ⇒ μs = √[2(2+2)]'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('B₂ có cấu hình (π₂p_x)¹(π₂p_y)¹ với n = 2 ⇒ Mômen từ spin μs = 2.83 μB')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Trộn lẫn 2s–2p & Từ tính MO phân tử B₂', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Hiệu ứng trộn lẫn s–p:</b> Kéo thanh trộn lẫn vượt <code>50%</code> để quan sát mức <code>σ₂p</code> vượt lên trên cặp suy biến <code>π₂p</code> làm xuất hiện <code>n = 2</code> spin độc thân.`
+        : `<b>Kết luận nghiệm thu:</b> Đibo <code>B₂</code> thuận từ ở trạng thái cơ bản với <code>n = 2</code> và <b>μs = √8 ≈ 2.83 μB</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      mixPct = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      mixPct = stageVals[stage];
+      ui.slider.value = String(mixPct);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 308-3 Variant: Born-Haber thermodynamic energy staircase for MgO (3845 kJ/mol)
+  function createBornHaberMgOLab(mountEl) {
+    let stage = 0;
+    let stepCur = 1;
+    const ui = mountShell(mountEl, 'Quét bậc năng lượng Born–Haber', 1, 6, 1, stepCur, '');
+    const stageVals = [1, 2, 4, 5, 6];
+
+    function render() {
+      ui.valEl.textContent = 'Bậc ' + stepCur + '/6';
+      const mapH = (h) => clamp(206 - ((h + 750) / 4250) * 134, 68, 210);
+      const yMgO = mapH(-602), yRef = mapH(0), ySub = mapH(148), yIon = mapH(2337);
+      const yAtom = mapH(2586), yO1 = mapH(2445), yO2 = mapH(3243);
+
+      const leftSvg = `
+        <rect x="14" y="42" width="290" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="159" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Bậc Thang Enthalpy Chu Trình MgO (kJ/mol)</text>
+
+        <line x1="28" y1="${yRef.toFixed(1)}" x2="96" y2="${yRef.toFixed(1)}" stroke="var(--fg)" stroke-width="2"/>
+        <line x1="28" y1="${yMgO.toFixed(1)}" x2="112" y2="${yMgO.toFixed(1)}" stroke="#059669" stroke-width="2.4"/>
+        <line x1="82" y1="${ySub.toFixed(1)}" x2="132" y2="${ySub.toFixed(1)}" stroke="#0284c7" stroke-width="2" opacity="${stepCur >= 1 ? '1' : '0.3'}"/>
+        <line x1="118" y1="${yIon.toFixed(1)}" x2="174" y2="${yIon.toFixed(1)}" stroke="#0284c7" stroke-width="2" opacity="${stepCur >= 2 ? '1' : '0.3'}"/>
+        <line x1="160" y1="${yAtom.toFixed(1)}" x2="212" y2="${yAtom.toFixed(1)}" stroke="#d97706" stroke-width="2" opacity="${stepCur >= 3 ? '1' : '0.3'}"/>
+        <line x1="198" y1="${yO1.toFixed(1)}" x2="248" y2="${yO1.toFixed(1)}" stroke="#7c3aed" stroke-width="2" opacity="${stepCur >= 4 ? '1' : '0.3'}"/>
+        <line x1="226" y1="${yO2.toFixed(1)}" x2="292" y2="${yO2.toFixed(1)}" stroke="#dc2626" stroke-width="2.5" opacity="${stepCur >= 5 ? '1' : '0.3'}"/>
+
+        <line x1="238" y1="${yO1.toFixed(1)}" x2="238" y2="${yO2.toFixed(1)}" stroke="#dc2626" stroke-width="2.2" opacity="${stepCur >= 5 ? '1' : '0.25'}"/>
+        ${stepCur >= 6 || stage >= 3 ? `<line x1="274" y1="${yMgO.toFixed(1)}" x2="274" y2="${yO2.toFixed(1)}" stroke="#059669" stroke-width="2.6" stroke-dasharray="4,2"/>` : ''}
+
+        <text x="150" y="78" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">${stepCur >= 5 ? 'Đỉnh Mg²⁺(k) + O²⁻(k): +3243 kJ' : 'Đang leo bậc nguyên tử hóa &amp; ion hóa'}</text>
+        <text x="148" y="102" text-anchor="middle" font-size="9.0" font-weight="850" fill="#dc2626">${stepCur >= 5 ? 'Bẫy O⁻ + e → O²⁻: +798 (THU NHIỆT!)' : 'Chú ý dấu của ΔegH₁ và ΔegH₂'}</text>
+        <text x="98" y="176" font-size="9.0" font-weight="800" fill="var(--fg)">0: Mg(r) + ½O₂(k)</text>
+        <text x="98" y="218" font-size="9.1" font-weight="900" fill="#059669">−602: MgO(r) bền</text>
+      `;
+
+      const ulTxt = stage === 4 ? 'UL = 3845 kJ/mol' : (stage === 3 ? 'UL = 3243 − (−602) kJ/mol' : 'UL(phân ly mạng) = ? kJ/mol');
+      const rightSvg = `
+        <rect x="314" y="42" width="192" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="410" y="60" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Sổ Cái Kiểm Toán Born–Haber</text>
+        <text x="410" y="80" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">• ΔsubH°(Mg) = +148 kJ/mol</text>
+        <text x="410" y="98" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">• I₁ + I₂ = +738 + 1451 = +2189</text>
+        <text x="410" y="116" text-anchor="middle" font-size="9.1" font-weight="850" fill="#d97706">• ½ D(O=O) = 498 ÷ 2 = +249</text>
+        <text x="410" y="134" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">• ΔegH₁(O → O⁻) = −141 (tỏa)</text>
+        <text x="410" y="152" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">• ΔegH₂(O⁻ → O²⁻) = +798 (thu!)</text>
+        <text x="410" y="172" text-anchor="middle" font-size="9.2" font-weight="850" fill="#059669">• ΔfH°(MgO, r) = −602 kJ/mol</text>
+        <rect x="326" y="184" width="168" height="36" rx="7" fill="var(--card)" stroke="${stage === 4 ? '#059669' : '#0284c7'}" stroke-width="1.4"/>
+        <text x="410" y="206" text-anchor="middle" font-size="9.6" font-weight="900" fill="${stage === 4 ? '#059669' : '#0284c7'}">${ulTxt}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Mốc đơn chất Mg(r) + ½O₂(k) = 0 và đáy tinh thể MgO(r) ở −602 kJ/mol',
+        'Bước 1: Chú ý hệ số ½ cho oxy: nguyên tử hóa 1 mol O(k) cần ½ × 498 = +249 kJ/mol',
+        'Bước 2: Đẩy thêm 1e vào O⁻ chịu lực đẩy Coulomb nên ΔegH₂ = +798 kJ/mol (thu nhiệt!)',
+        'Bước 3: Đỉnh khí ion Mg²⁺(k) + O²⁻(k) đạt +3243 kJ/mol ⇒ UL = +3243 − (−602)'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Đỉnh khí ion +3243 − đáy MgO (−602) ⇒ Năng lượng mạng lưới UL = 3845 kJ/mol')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Chu trình nhiệt Born–Haber mạng lưới MgO', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Định luật Hess chu trình tinh thể:</b> Cẩn thận hai bẫy dấu kinh điển: <code>½D(O=O) = +249 kJ/mol</code> và quá trình gắn electron thứ hai <code>O⁻ → O²⁻</code> thu nhiệt mạnh <code>+798 kJ/mol</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Năng lượng phân ly mạng lưới tinh thể của <code>MgO</code> là <b>UL = 3845 kJ/mol</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      stepCur = parseInt(ui.slider.value, 10) || 1;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      stepCur = stageVals[stage];
+      ui.slider.value = String(stepCur);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 308-4 Variant: Cambridge C3L6 Born-Haber disproportionation 2 MgCl(s) to Mg(s) + MgCl2(s) (-392 kJ/mol)
+  function createMgClParadoxLab(mountEl) {
+    let stage = 0;
+    let stepCur = 0;
+    const ui = mountShell(mountEl, 'Bước giải mã nghịch lý MgCl(r)', 0, 4, 1, stepCur, '');
+    const stageVals = [0, 1, 2, 3, 4];
+
+    function render() {
+      ui.valEl.textContent = 'Mức ' + stepCur + '/4';
+      const showParadox = Math.max(stage, stepCur) >= 1;
+      const showCompare = Math.max(stage, stepCur) >= 2;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="234" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="131" y="60" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Chu Trình Tạo Muối Giả Định MgCl(r)</text>
+        <text x="131" y="82" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">• Thăng hoa Mg: +148 kJ/mol</text>
+        <text x="131" y="102" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">• Ion hóa I₁(Mg): +738 kJ/mol</text>
+        <text x="131" y="122" text-anchor="middle" font-size="9.1" font-weight="800" fill="#d97706">• Nguyên tử hóa ½Cl₂: +121 kJ/mol</text>
+        <text x="131" y="142" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">• Gắn e vào Cl(k): −349 kJ/mol</text>
+        <text x="131" y="162" text-anchor="middle" font-size="9.1" font-weight="850" fill="#059669">• Tạo mạng MgCl(r): −783 kJ/mol</text>
+        <rect x="28" y="176" width="206" height="44" rx="7" fill="var(--card)" stroke="#0284c7" stroke-width="1.3"/>
+        <text x="131" y="194" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">${showParadox ? 'ΔfH°(MgCl, r) = −125 kJ/mol < 0!' : 'Cộng 5 số hạng để tìm ΔfH°(MgCl)'}</text>
+        <text x="131" y="213" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">${showParadox ? 'Nghịch lý: Bền hơn Mg + ½Cl₂!' : 'Liệu ΔfH°(MgCl) dương hay âm?'}</text>
+      `;
+
+      const drTxt = stage === 4
+        ? 'ΔrH° = −392 kJ/mol'
+        : (stage === 3 ? 'ΔrH° = −642 − 2×(−125) kJ/mol' : 'ΔrH°(tự oxi hóa–khử) = ?');
+
+      const rightSvg = `
+        <rect x="258" y="42" width="248" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="382" y="60" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Thác Nhiệt Động Tự Phân Hủy 2 MgCl(r)</text>
+        <line x1="278" y1="84" x2="366" y2="84" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <text x="434" y="87" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">0: 2Mg + Cl₂</text>
+
+        <line x1="278" y1="112" x2="386" y2="112" stroke="#0284c7" stroke-width="2.4"/>
+        <text x="444" y="115" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">${showCompare ? '2MgCl: −250 kJ' : '2 MgCl(r)'}</text>
+
+        <line x1="332" y1="116" x2="332" y2="162" stroke="#dc2626" stroke-width="2.6"/>
+        <polyline points="327,156 332,164 337,156" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+
+        <line x1="278" y1="168" x2="386" y2="168" stroke="#059669" stroke-width="2.6"/>
+        <text x="444" y="171" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">${showCompare ? 'Mg + MgCl₂: −642' : 'Mg + MgCl₂(r)'}</text>
+
+        <rect x="272" y="182" width="220" height="38" rx="7" fill="var(--card)" stroke="${stage === 4 ? '#059669' : '#dc2626'}" stroke-width="1.4"/>
+        <text x="382" y="205" text-anchor="middle" font-size="9.8" font-weight="900" fill="${stage === 4 ? '#059669' : '#dc2626'}">${drTxt}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kiểm tra vì sao MgCl(r) không bền dù năng lượng ion hóa I₁(Mg) khá thấp',
+        'Bước 1: Bất ngờ 1: ΔfH°(MgCl, r) = 148 + 738 + 121 − 349 − 783 = −125 kJ/mol (< 0!)',
+        'Bước 2: Nhưng 2 mol MgCl(r) (−250 kJ) cao hơn hẳn hố thế Mg(r) + MgCl₂(r) (−642 kJ)!',
+        'Bước 3: Định luật Hess cho 2MgCl(r) → Mg(r) + MgCl₂(r): ΔrH° = −642 − 2 × (−125)'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Phản ứng 2MgCl(r) → Mg(r) + MgCl₂(r) tỏa nhiệt dữ dội: ΔrH° = −392 kJ/mol')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Nghịch lý nhiệt động tự phân hủy MgCl(r)', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Bài toán kinh điển Cambridge C3L6:</b> Một chất có <code>ΔfH° &lt; 0</code> vẫn tự hủy hoàn toàn nếu tồn tại kênh tự oxi hóa – khử dẫn xuống trạng thái mạng lưới ion hóa trị hai bền hơn nhiều.`
+        : `<b>Kết luận nghiệm thu:</b> Biến thiên enthalpy chuẩn của phản ứng tự phân hủy <code>2MgCl(r) → Mg(r) + MgCl₂(r)</code> là <b>−392 kJ/mol</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      stepCur = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      stepCur = stageVals[stage];
+      ui.slider.value = String(stepCur);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 407: ĐÓNG VÒNG DIELS–ALDER [4+2], ROBINSON & TỔNG HỢP HỘI TỤ
+     ======================================================================== */
+
+  // 407-1 Primary: Diels-Alder Endo vs Exo kinetic energy profile (ddG‡ = 5.48 kJ/mol at 300 K, 90.0%)
+  function createDielsAlderEndoLab(mountEl) {
+    let stage = 0;
+    let ddg = 2.48;
+    const ui = mountShell(mountEl, 'Chênh lệch rào hoạt hóa ΔΔG‡', 0.00, 8.00, 0.04, ddg, 'kJ/mol');
+    const stageVals = [2.48, 3.60, 4.48, 6.40, 5.48];
+
+    function render() {
+      ui.valEl.textContent = ddg.toFixed(2) + ' kJ/mol';
+      const rt = 0.008314 * 300; // 2.4942 kJ/mol
+      const ratio = Math.exp(ddg / rt);
+      const pctEndo = (ratio / (ratio + 1)) * 100;
+      const hit = Math.abs(ddg - 5.48) < 0.05;
+
+      // Reaction profile curves
+      const exoPts = [], endoPts = [];
+      const yPeakExo = 96;
+      const yPeakEndo = clamp(96 + ddg * 5.8, 96, 146);
+      for (let i = 0; i <= 48; i++) {
+        const u = i / 48;
+        const x = 34 + u * 238;
+        const base = 174 + u * 14;
+        const bumpExo = (base - yPeakExo) * Math.exp(-Math.pow((u - 0.48) / 0.20, 2));
+        const bumpEndo = (base - yPeakEndo) * Math.exp(-Math.pow((u - 0.48) / 0.20, 2));
+        exoPts.push(`${x.toFixed(1)},${(base - bumpExo).toFixed(1)}`);
+        endoPts.push(`${x.toFixed(1)},${(base - bumpEndo).toFixed(1)}`);
+      }
+
+      const leftSvg = `
+        <rect x="14" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="151" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Giản Đồ Năng Lượng Tự Do Diels–Alder (300 K)</text>
+        <text x="151" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--muted)">Đỏ đứt: TS(exo) • Xanh liền: TS(endo) thấp hơn</text>
+        <polyline points="${exoPts.join(' ')}" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-dasharray="4,3"/>
+        <polyline points="${endoPts.join(' ')}" fill="none" stroke="#059669" stroke-width="2.5"/>
+        <line x1="148" y1="${yPeakExo.toFixed(1)}" x2="148" y2="${yPeakEndo.toFixed(1)}" stroke="#7c3aed" stroke-width="2.2"/>
+        <circle cx="148" cy="${yPeakExo.toFixed(1)}" r="3.5" fill="#dc2626"/>
+        <circle cx="148" cy="${yPeakEndo.toFixed(1)}" r="3.8" fill="#059669"/>
+        <text x="151" y="216" text-anchor="middle" font-size="9.2" font-weight="850" fill="#7c3aed">ΔΔG‡ = ${ddg.toFixed(2)} kJ/mol • RT = 2.494 kJ/mol</text>
+      `;
+
+      const wEndo = Math.round(172 * (pctEndo / 100));
+      const rightSvg = `
+        <rect x="298" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="402" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Tương Tác Quỹ Đạo Thứ Cấp Endo</text>
+        <path d="M 336 94 L 368 78 L 436 78 L 468 94" fill="none" stroke="#0284c7" stroke-width="2.4"/>
+        <path d="M 356 116 L 448 116" fill="none" stroke="#059669" stroke-width="2.4"/>
+        <ellipse cx="374" cy="97" rx="7" ry="13" fill="rgba(124,58,237,0.22)" stroke="#7c3aed" stroke-width="1.3"/>
+        <ellipse cx="430" cy="97" rx="7" ry="13" fill="rgba(124,58,237,0.22)" stroke="#7c3aed" stroke-width="1.3"/>
+        <text x="402" y="138" text-anchor="middle" font-size="9.1" font-weight="850" fill="#7c3aed">Xen phủ thứ cấp C=O bền hóa TS(endo)</text>
+        <text x="402" y="158" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">k(endo) / k(exo) = ${ratio.toFixed(2)} : 1</text>
+        <rect x="316" y="168" width="172" height="14" rx="5" fill="#dc2626" opacity="0.78"/>
+        <rect x="316" y="168" width="${wEndo}" height="14" rx="5" fill="#059669"/>
+        <text x="402" y="200" text-anchor="middle" font-size="9.6" font-weight="900" fill="${hit ? '#059669' : 'var(--fg)'}">${stage === 4 ? 'Hỗn hợp động học: Endo = 90.0%' : 'Endo = ' + pctEndo.toFixed(1) + '% | Exo = ' + (100 - pctEndo).toFixed(1) + '%'}</text>
+        <text x="402" y="220" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">${stage >= 1 ? 'Eyring: k(endo)/k(exo) = exp(ΔΔG‡ ÷ RT)' : 'Trượt ΔΔG‡ khảo sát chọn lọc động học'}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo ΔΔG‡ quan sát sự hạ thấp đỉnh TS(endo) nhờ tương tác quỹ đạo thứ cấp',
+        'Bước 1: Đổi sang hệ SI ở T = 300 K: RT = 8.314 × 300 = 2494.2 J/mol = 2.4942 kJ/mol',
+        'Bước 2: Theo phương trình Eyring, tỉ số tốc độ k(endo)/k(exo) = exp(ΔΔG‡ ÷ RT)',
+        'Bước 3: Thay ΔΔG‡ = 5480 J/mol được số mũ 2.1971 ⇒ k(endo)/k(exo) = 9.00 : 1'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('k(endo) : k(exo) = 9.00 : 1 ⇒ Phần trăm sản phẩm Endo đạt 90.0%')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Động học Diels–Alder Endo/Exo ở 300 K', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Kiểm soát động học Pericyclic:</b> Ở <code>ΔΔG‡ = ${ddg.toFixed(2)} kJ/mol</code> (<code>300 K</code>), hướng <i>endo</i> nhanh gấp <code>${ratio.toFixed(2)}</code> lần hướng <i>exo</i>.`
+        : `<b>Kết luận nghiệm thu:</b> Khi <code>ΔΔG‡ = 5.48 kJ/mol</code> ở <code>300 K</code>, sản phẩm <i>endo</i> chiếm đúng <b>90.0%</b> số mol.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      ddg = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      ddg = stageVals[stage];
+      ui.slider.value = String(ddg);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 407-2 Variant: Concerted syn Diels-Alder stereochemistry of (2E,4E)-hexa-2,4-diene + fumaronitrile (2)
+  // Strict Stage-0 Firewall: zero ASCII '2' in rendered Stage-0 text!
+  function createSynDielsAlderStereoLab(mountEl) {
+    let stage = 0;
+    let phi = 35;
+    const ui = mountShell(mountEl, 'Góc nghiêng quan sát lập thể φ', -45, 45, 5, phi, '°');
+    const stageVals = [35, 15, -20, 25, 30];
+
+    function render() {
+      ui.valEl.textContent = phi + ' °';
+      const skew = Math.round(phi * 0.24);
+      const cx = 128, cy = 138;
+
+      const leftSub1 = stage === 0
+        ? 'Đien (E,E) s-cis + Fumaronitril trans'
+        : 'Hai nhóm CH₃ cùng phía (cis) • Hai CN ngược phía';
+      const leftSub2 = stage === 0
+        ? 'Góc nhìn φ = ' + phi + '° • Bốn tâm bất đối mới'
+        : 'Bốn tâm lập thể mới C3, C4, C5, C6 trên vòng';
+
+      const leftSvg = `
+        <rect x="14" y="42" width="238" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="133" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Đóng Vòng Đồng Bộ Syn Xiclohexen</text>
+        <polygon points="${cx - 42},${cy - 17} ${cx - 5 + skew},${cy - 31} ${cx + 38 + skew},${cy - 16} ${cx + 38 - skew},${cy + 17} ${cx - 5 - skew},${cy + 31} ${cx - 42},${cy + 16}" fill="rgba(2,132,199,0.08)" stroke="var(--fg)" stroke-width="2.1"/>
+        <line x1="${cx - 36}" y1="${cy - 12}" x2="${cx - 36}" y2="${cy + 12}" stroke="#0284c7" stroke-width="2.4"/>
+
+        <polygon points="${cx - 5 + skew},${cy - 31} ${cx - 11 + skew},${cy - 48} ${cx + 1 + skew},${cy - 48}" fill="#059669"/>
+        <text x="${cx - 5 + skew}" y="${cy - 52}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">Me(▲)</text>
+
+        <polygon points="${cx - 5 - skew},${cy + 31} ${cx - 11 - skew},${cy + 46} ${cx + 1 - skew},${cy + 46}" fill="#059669"/>
+        <text x="${cx - 5 - skew}" y="${cy + 56}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">Me(▲)</text>
+
+        <polygon points="${cx + 38 + skew},${cy - 16} ${cx + 60 + skew},${cy - 24} ${cx + 60 + skew},${cy - 14}" fill="#dc2626"/>
+        <text x="${cx + 68 + skew}" y="${cy - 17}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">CN</text>
+
+        <line x1="${cx + 38 - skew}" y1="${cy + 17}" x2="${cx + 62 - skew}" y2="${cy + 24}" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="2.5,2"/>
+        <text x="${cx + 68 - skew}" y="${cy + 28}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#7c3aed">CN</text>
+
+        <text x="133" y="218" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">${stage === 0 ? leftSub1 : leftSub2}</text>
+      `;
+
+      let rightRows;
+      if (stage === 0) {
+        rightRows = [
+          { y: 82, col: 'var(--fg)', txt: '• Tiếp cận mặt trên tạo cấu hình A' },
+          { y: 104, col: '#0284c7', txt: '• Tiếp cận mặt dưới tạo ảnh gương B' },
+          { y: 126, col: '#dc2626', txt: '• Nhóm CN dạng trans phá mặt gương σ' },
+          { y: 148, col: '#7c3aed', txt: '• Phép quay trục đối xứng của fumaronitril:' },
+          { y: 170, col: 'var(--muted)', txt: 'Biến hướng endo trùng khít hướng exo!' },
+          { y: 192, col: '#059669', txt: '• Xoay góc φ để kiểm tra tính bất đối' },
+          { y: 214, col: '#d97706', txt: 'Chuyển bước để chốt số đồng phân lập thể!' }
+        ];
+      } else {
+        rightRows = [
+          { y: 82, col: '#059669', txt: '• (2E,4E) out–out khóa cis-(3-Me, 6-Me)' },
+          { y: 104, col: '#dc2626', txt: '• Fumaronitril khóa trans-(4-CN, 5-CN)' },
+          { y: 126, col: '#7c3aed', txt: stage >= 2 ? '• Vòng chỉ có trục C₂, KHÔNG có mặt σ!' : '• Đang kiểm tra mặt phẳng đối xứng gương σ' },
+          { y: 148, col: '#0284c7', txt: stage >= 3 ? '• (3R,4R,5R,6S) ≠ ảnh gương (3S,4S,5S,6R)' : '• So sánh tấn công mặt trên vs mặt dưới' },
+          { y: 170, col: 'var(--muted)', txt: stage >= 3 ? '• Đảo endo/exo trùng nhau do đối xứng C₂' : '• Kiểm tra xem endo/exo có khác nhau không' },
+          { y: 194, col: stage === 4 ? '#059669' : '#d97706', txt: stage === 4 ? '⇒ Tạo đúng 1 cặp đối quang raxemic (±)' : '• Loại trừ bẫy meso và bẫy nhân đôi endo/exo' },
+          { y: 216, col: stage === 4 ? '#059669' : '#0284c7', txt: stage === 4 ? 'Tổng số sản phẩm = 2 đồng phân lập thể' : 'Đang tổng hợp số lượng đồng phân...' }
+        ];
+      }
+
+      const rightSvg = `
+        <rect x="262" y="42" width="244" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="384" y="60" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Phép Thử Đối Xứng Gương &amp; Đếm Đồng Phân</text>
+        ${rightRows.map(r => `<text x="384" y="${r.y}" text-anchor="middle" font-size="9.1" font-weight="850" fill="${r.col}">${r.txt}</text>`).join('')}
+      `;
+
+      const strips = [
+        'Bước 0: Khảo sát cộng đồng bộ syn của fumaronitril trans vào hệ đien (E,E) s-cis',
+        'Bước 1: Hai nhóm metyl out–out trên (2E,4E)-hexa-2,4-đien luôn ở cùng phía (cis-3,6)',
+        'Bước 2: Hai nhóm –CN trans ở C4, C5 phá mặt gương σ làm phân tử có tính thủ tính',
+        'Bước 3: Do fumaronitril đối xứng C₂, endo trùng exo ⇒ chỉ tạo 1 cặp đối quang'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Cặp đối quang (3R,4R,5R,6S) & (3S,4S,5S,6R) ⇒ Tạo đúng 2 đồng phân lập thể')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Lập thể đóng vòng Diels–Alder đồng bộ Syn', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Đối xứng quỹ đạo Woodward–Hoffmann:</b> Phản ứng đóng vòng diễn ra đồng bộ <i>syn</i> giữ nguyên cấu hình tương đối của cả đien và đienophin.`
+        : `<b>Kết luận nghiệm thu:</b> Phản ứng chỉ tạo ra <b>2</b> đồng phân lập thể (một cặp đối quang raxemic, không có đồng phân <i>meso</i>).`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      phi = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      phi = stageVals[stage];
+      ui.slider.value = String(phi);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 407-3 Variant: Two-step L-proline Robinson annulation to Wieland-Miescher ketone (24.2 g)
+  function createRobinsonWMLab(mountEl) {
+    let stage = 0;
+    let stepCur = 0;
+    const ui = mountShell(mountEl, 'Giai đoạn tổng hợp Robinson', 0, 4, 1, stepCur, '');
+    const stageVals = [0, 1, 2, 3, 4];
+
+    function render() {
+      ui.valEl.textContent = 'Bước ' + stepCur + '/4';
+      const lv = Math.max(stage, stepCur);
+
+      const card1 = `
+        <rect x="14" y="42" width="152" height="192" rx="10" fill="var(--card-alt)" stroke="#0284c7" stroke-width="1.3"/>
+        <text x="90" y="58" text-anchor="middle" font-size="9.5" font-weight="900" fill="#0284c7">Nguyên Liệu Đion</text>
+        <polygon points="90,78 112,91 112,117 90,130 68,117 68,91" fill="rgba(2,132,199,0.10)" stroke="var(--fg)" stroke-width="1.8"/>
+        <line x1="112" y1="91" x2="128" y2="83" stroke="#dc2626" stroke-width="2.1"/>
+        <line x1="68" y1="91" x2="52" y2="83" stroke="#dc2626" stroke-width="2.1"/>
+        <line x1="90" y1="78" x2="90" y2="65" stroke="#059669" stroke-width="2.2"/>
+        <text x="90" y="152" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--fg)">C₇H₁₀O₂ (M = 126.0)</text>
+        <text x="90" y="172" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">m₀ = 25.20 g (+ MVK dư)</text>
+        <text x="90" y="192" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">2-metyl-1,3-đion</text>
+        <text x="90" y="214" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">${lv >= 1 ? 'n₀ = 0.200 mol' : 'n₀ = 25.20 ÷ 126 = ?'}</text>
+      `;
+
+      const card2 = `
+        <rect x="184" y="42" width="152" height="192" rx="10" fill="var(--card-alt)" stroke="#d97706" stroke-width="1.3"/>
+        <text x="260" y="58" text-anchor="middle" font-size="9.5" font-weight="900" fill="#d97706">1. Cộng Michael</text>
+        <polygon points="248,82 270,95 270,121 248,134 226,121 226,95" fill="rgba(245,158,11,0.10)" stroke="var(--fg)" stroke-width="1.8"/>
+        <polyline points="248,82 268,70 288,80 304,70" fill="none" stroke="#d97706" stroke-width="2.1"/>
+        <text x="260" y="152" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--fg)">Triketon 1,5-đixeton</text>
+        <text x="260" y="172" text-anchor="middle" font-size="9.1" font-weight="850" fill="#d97706">Hiệu suất h₁ = 85.0%</text>
+        <text x="260" y="192" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Gắn mạch 3-oxobutyl</text>
+        <text x="260" y="214" text-anchor="middle" font-size="9.4" font-weight="900" fill="#d97706">${lv >= 2 ? 'n₁ = 0.170 mol' : 'n₁ = n₀ × 0.85 = ?'}</text>
+      `;
+
+      const card3 = `
+        <rect x="354" y="42" width="152" height="192" rx="10" fill="var(--card-alt)" stroke="#059669" stroke-width="1.4"/>
+        <text x="430" y="58" text-anchor="middle" font-size="9.5" font-weight="900" fill="#059669">2. Aldol L-Proline</text>
+        <polygon points="416,82 436,94 436,120 416,132 396,120 396,94" fill="rgba(16,185,129,0.12)" stroke="var(--fg)" stroke-width="1.8"/>
+        <polygon points="436,94 456,82 476,94 476,120 456,132 436,120" fill="rgba(16,185,129,0.18)" stroke="#059669" stroke-width="1.9"/>
+        <line x1="454" y1="127" x2="471" y2="117" stroke="#059669" stroke-width="1.8"/>
+        <polygon points="436,94 432,74 440,74" fill="#dc2626"/>
+        <text x="430" y="152" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--fg)">C₁₁H₁₄O₂ (M = 178.0)</text>
+        <text x="430" y="172" text-anchor="middle" font-size="9.1" font-weight="850" fill="#7c3aed">Hiệu suất h₂ = 80.0%</text>
+        <text x="430" y="192" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">${lv >= 3 ? 'n₂ = 0.136 mol' : 'Tách H₂O tạo enon'}</text>
+        <text x="430" y="214" text-anchor="middle" font-size="9.8" font-weight="900" fill="#059669">${stage === 4 ? 'm = 24.2 g' : 'm(Wieland) = ? g'}</text>
+      `;
+
+      const arrows = `
+        <line x1="168" y1="134" x2="181" y2="134" stroke="var(--fg)" stroke-width="2"/>
+        <polyline points="177,130 182,134 177,138" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+        <line x1="338" y1="134" x2="351" y2="134" stroke="var(--fg)" stroke-width="2"/>
+        <polyline points="347,130 352,134 347,138" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+      `;
+
+      const strips = [
+        'Bước 0: Tổng hợp bất đối xứng xeton hai vòng Wieland–Miescher xúc tác L-proline',
+        'Bước 1: Đổi chất đầu: n₀ = 25.20 ÷ 126.0 = 0.200 mol 2-metyl-1,3-đion (MVK dư)',
+        'Bước 2: Cộng Michael (h₁ = 85.0%) thu được n₁ = 0.200 × 0.85 = 0.170 mol triketon',
+        'Bước 3: Đóng vòng aldol tách H₂O (h₂ = 80.0%) cho n₂ = 0.136 mol C₁₁H₁₄O₂ (M = 178)'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('n = 0.200 × 0.85 × 0.80 = 0.136 mol ⇒ Khối lượng xeton Wieland–Miescher = 24.2 g')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Chuỗi Robinson tổng hợp Wieland–Miescher', 'Bước ' + stage + '/4')}
+        ${card1}
+        ${card2}
+        ${card3}
+        ${arrows}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Đóng vòng Robinson (Hajos–Parrish–Eder–Sauer–Wiechert):</b> Gồm cộng hợp Michael tạo 1,5-đixeton nối tiếp ngưng tụ aldol nội phân tử tách <code>1 H₂O</code> tạo khung xiclohexenon hai vòng.`
+        : `<b>Kết luận nghiệm thu:</b> Khối lượng xeton <i>Wieland–Miescher</i> tinh chế được là <b>24.2 g</b> (<code>24.208 g</code>).`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      stepCur = parseInt(ui.slider.value, 10) || 0;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      stepCur = stageVals[stage];
+      ui.slider.value = String(stepCur);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 407-4 Variant: Convergent tree vs 6-step linear synthesis yield comparator (40.96%)
+  function createConvergentSynthLab(mountEl) {
+    let stage = 0;
+    let hStep = 65;
+    const ui = mountShell(mountEl, 'Hiệu suất mỗi bước đơn lẻ h', 50, 95, 5, hStep, '%');
+    const stageVals = [65, 75, 80, 85, 80];
+
+    function render() {
+      ui.valEl.textContent = hStep + ' %';
+      const f = hStep / 100;
+      const linPct = Math.pow(f, 6) * 100;
+      const convPct = Math.pow(f, 4) * 100;
+      const fragMol = Math.pow(f, 3);
+
+      // Linear 7 nodes
+      const linNodes = [0, 1, 2, 3, 4, 5, 6].map(k => {
+        const x = 36 + k * 41;
+        const op = clamp(Math.pow(f, k), 0.22, 1).toFixed(2);
+        return `
+          ${k < 6 ? `<line x1="${x + 8}" y1="98" x2="${x + 33}" y2="98" stroke="#d97706" stroke-width="1.8"/>` : ''}
+          <circle cx="${x}" cy="98" r="8" fill="#d97706" fill-opacity="${op}" stroke="var(--fg)" stroke-width="1"/>
+        `;
+      }).join('');
+
+      // Convergent binary tree nodes
+      const convSvg = `
+        <line x1="48" y1="150" x2="188" y2="150" stroke="#0284c7" stroke-width="1.8"/>
+        <line x1="48" y1="184" x2="188" y2="184" stroke="#0284c7" stroke-width="1.8"/>
+        <line x1="196" y1="150" x2="262" y2="167" stroke="#059669" stroke-width="2.2"/>
+        <line x1="196" y1="184" x2="262" y2="167" stroke="#059669" stroke-width="2.2"/>
+        ${[0, 1, 2, 3].map(k => `<circle cx="${44 + k * 49}" cy="150" r="7.5" fill="${k === 3 ? '#0284c7' : '#38bdf8'}" stroke="var(--fg)" stroke-width="1"/>`).join('')}
+        ${[0, 1, 2, 3].map(k => `<circle cx="${44 + k * 49}" cy="184" r="7.5" fill="${k === 3 ? '#0284c7' : '#38bdf8'}" stroke="var(--fg)" stroke-width="1"/>`).join('')}
+        <circle cx="270" cy="167" r="10.5" fill="#059669" stroke="#fff" stroke-width="1.5"/>
+        <text x="270" y="170.5" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">T</text>
+      `;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="292" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="160" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Tuyến Tính (6 Bước) vs Cây Hội Tụ (3 + 1)</text>
+        <text x="160" y="78" text-anchor="middle" font-size="9.0" font-weight="800" fill="#d97706">Tuyến tính nối tiếp: H(tuyến) = h⁶</text>
+        ${linNodes}
+        <text x="160" y="130" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0284c7">Hội tụ song song: M₁ → X (3 bước) &amp; M₂ → Y (3 bước)</text>
+        ${convSvg}
+        <text x="160" y="216" text-anchor="middle" font-size="9.1" font-weight="850" fill="#059669">${stage >= 2 ? 'Tại h = ' + hStep + '%: n(X) = n(Y) = ' + fragMol.toFixed(4) + ' mol' : 'Chuỗi dài nhất từ M₁ chỉ qua 4 bước phản ứng!'}</text>
+      `;
+
+      const hLinBar = clamp(Math.round(linPct * 1.15), 6, 98);
+      const hConvBar = clamp(Math.round(convPct * 1.15), 10, 102);
+
+      const rightSvg = `
+        <rect x="316" y="42" width="190" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="411" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">So Sánh Hiệu Suất (h = ${hStep}%)</text>
+        <line x1="336" y1="180" x2="486" y2="180" stroke="var(--fg)" stroke-width="1.3"/>
+        <rect x="352" y="${180 - hLinBar}" width="38" height="${hLinBar}" rx="4" fill="#d97706" opacity="0.88"/>
+        <rect x="432" y="${180 - hConvBar}" width="38" height="${hConvBar}" rx="4" fill="#059669"/>
+        <text x="371" y="76" text-anchor="middle" font-size="9.0" font-weight="850" fill="#d97706">Tuyến (h⁶)</text>
+        <text x="451" y="76" text-anchor="middle" font-size="9.0" font-weight="900" fill="#059669">Hội tụ (h⁴)</text>
+        <text x="411" y="198" text-anchor="middle" font-size="9.2" font-weight="850" fill="#d97706">Tuyến tính: ${linPct.toFixed(2)}%</text>
+        <text x="411" y="218" text-anchor="middle" font-size="9.5" font-weight="900" fill="#059669">${stage === 4 ? 'Hội tụ (h=80%): 40.96%' : 'Hội tụ (theo M₁): ' + convPct.toFixed(2) + '%'}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo hiệu suất đơn bước h để so sánh sơ đồ hội tụ với chuỗi tuyến tính 6 bước',
+        'Bước 1: Nhánh M₁ (1.00 mol) qua 3 bước (80%/bước) cho n(X) = 0.80³ = 0.5120 mol',
+        'Bước 2: Nhánh M₂ (1.00 mol) độc lập cung cấp n(Y) = 0.80³ = 0.5120 mol (tỉ lệ 1 : 1)',
+        'Bước 3: Ghép hội tụ X + Y → T ở bước cuối (80%) cho n(T) = 0.5120 × 0.80 = 0.4096 mol'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('H(hội tụ) = 0.80⁴ × 100% = 40.96% (cao gấp 1.56 lần sơ đồ tuyến tính 26.21%)')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Tổng hợp Hội tụ vs Tuyến tính (6 bước)', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Chiến lược tổng hợp toàn phần dược chất:</b> Ở <code>h = ${hStep}%</code>/bước, sơ đồ tuyến tính còn <code>${linPct.toFixed(2)}%</code> trong khi sơ đồ hội tụ đạt <code>${convPct.toFixed(2)}%</code> tính theo <code>1.00 mol M₁</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Hiệu suất tổng thu nhận dược chất <code>T</code> theo <code>1.00 mol M₁</code> đạt <b>40.96%</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      hStep = parseInt(ui.slider.value, 10) || 65;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      hStep = stageVals[stage];
+      ui.slider.value = String(hStep);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 408: GIẢI MÃ PHỔ CỘNG HƯỞNG TỪ HẠT NHÂN ¹H-NMR (qNMR, J & dd)
+     ======================================================================== */
+
+  // 408-1 Primary: Quantitative 1H-NMR (qNMR) methyl pivalate vs (CH3)2SO2 (87.0 mg)
+  function createQNmrLab(mountEl) {
+    let stage = 0;
+    let massMg = 58.0;
+    const ui = mountShell(mountEl, 'Khối lượng metyl pivalat m(este)', 30.0, 120.0, 1.0, massMg, 'mg');
+    const stageVals = [58.0, 69.0, 104.0, 76.0, 87.0];
+
+    function render() {
+      ui.valEl.textContent = massMg.toFixed(1) + ' mg';
+      const nStd = 47.0 / 94.0; // 0.500 mmol
+      const nEst = massMg / 116.0;
+      const ratioI = (nEst * 9) / (nStd * 6); // I(1.20) / I(3.00)
+      const hit = Math.abs(massMg - 87.0) < 0.4;
+
+      const gx0 = 30, gx1 = 296, gy0 = 192;
+      const mapD = (d) => gx0 + ((4.2 - d) / 4.2) * (gx1 - gx0);
+      const xOme = mapD(3.65), xStd = mapD(3.00), xPiv = mapD(1.20), xTms = mapD(0.05);
+      const hStd = 44;
+      const hPiv = clamp(Math.round(hStd * ratioI * 0.92), 18, 102);
+      const hTarget = Math.round(hStd * 2.25 * 0.92);
+      const hOme = clamp(Math.round(hPiv / 3), 8, 36);
+
+      const specPts = [
+        `${gx0},${gy0}`,
+        `${(xOme - 4).toFixed(1)},${gy0}`, `${xOme.toFixed(1)},${gy0 - hOme}`, `${(xOme + 4).toFixed(1)},${gy0}`,
+        `${(xStd - 5).toFixed(1)},${gy0}`, `${xStd.toFixed(1)},${gy0 - hStd}`, `${(xStd + 5).toFixed(1)},${gy0}`,
+        `${(xPiv - 6).toFixed(1)},${gy0}`, `${xPiv.toFixed(1)},${gy0 - hPiv}`, `${(xPiv + 6).toFixed(1)},${gy0}`,
+        `${(xTms - 3).toFixed(1)},${gy0}`, `${xTms.toFixed(1)},${gy0 - 10}`, `${gx1},${gy0}`
+      ].join(' ');
+
+      const leftSvg = `
+        <rect x="14" y="42" width="300" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="164" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Phổ Định Lượng qNMR Trong CDCl₃</text>
+        <text x="164" y="76" text-anchor="middle" font-size="9.2" font-weight="850" fill="${hit ? '#059669' : '#0284c7'}">Tỉ số tích phân I(1.20) : I(3.00) = ${ratioI.toFixed(2)} : 1.00</text>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${(xPiv - 18).toFixed(1)}" y1="${gy0 - hTarget}" x2="${(xPiv + 18).toFixed(1)}" y2="${gy0 - hTarget}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <polyline points="${specPts}" fill="none" stroke="#059669" stroke-width="2.1"/>
+        <path d="M ${(xStd - 14).toFixed(1)} ${gy0 - 12} Q ${xStd.toFixed(1)} ${gy0 - 12} ${(xStd + 14).toFixed(1)} ${gy0 - 34}" fill="none" stroke="#7c3aed" stroke-width="1.7"/>
+        <path d="M ${(xPiv - 16).toFixed(1)} ${gy0 - 12} Q ${xPiv.toFixed(1)} ${gy0 - 12} ${(xPiv + 16).toFixed(1)} ${gy0 - Math.min(92, 12 + Math.round(22 * ratioI))}" fill="none" stroke="#d97706" stroke-width="1.8"/>
+        <text x="${xStd.toFixed(1)}" y="214" text-anchor="middle" font-size="9.0" font-weight="850" fill="#7c3aed">3.00 (6H)</text>
+        <text x="${xPiv.toFixed(1)}" y="214" text-anchor="middle" font-size="9.0" font-weight="900" fill="#059669">1.20 (9H)</text>
+        <text x="${(xTms - 4).toFixed(1)}" y="214" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">0 ppm</text>
+      `;
+
+      const rightSvg = `
+        <rect x="324" y="42" width="182" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="415" y="60" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Kiểm Toán Chuẩn Nội</text>
+        <text x="415" y="82" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">Chuẩn (CH₃)₂SO₂: 47.0 mg</text>
+        <text x="415" y="102" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--fg)">${stage >= 1 ? 'n(chuẩn) = 47÷94 = 0.500 mmol' : 'M(chuẩn) = 94.0 • N = 6H'}</text>
+        <text x="415" y="122" text-anchor="middle" font-size="9.1" font-weight="800" fill="#059669">Pivalat: M = 116.0 (N = 9H)</text>
+        <text x="415" y="142" text-anchor="middle" font-size="9.1" font-weight="850" fill="#dc2626">Đích đo: I₁ / I₀ = 2.25 : 1.00</text>
+        <text x="415" y="164" text-anchor="middle" font-size="9.0" font-weight="800" fill="#0284c7">${stage >= 2 ? 'n(X)/0.500 = (2.25/9)÷(1/6)' : 'Phải chia diện tích I cho số H!'}</text>
+        <text x="415" y="186" text-anchor="middle" font-size="9.2" font-weight="900" fill="#d97706">${stage >= 3 ? '⇒ n(pivalat) = 0.750 mmol' : 'Đang thử m = ' + massMg.toFixed(1) + ' mg'}</text>
+        <text x="415" y="212" text-anchor="middle" font-size="9.8" font-weight="900" fill="${stage === 4 ? '#059669' : '#0284c7'}">${stage === 4 ? 'm = 87.0 mg' : 'Khớp vạch đỏ 2.25!'}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Trượt m(pivalat) để đỉnh t-butyl 1.20 ppm (9H) khớp vạch chuẩn I = 2.25',
+        'Bước 1: Số mol chuẩn nội (CH₃)₂SO₂ (6H): n(chuẩn) = 47.0 ÷ 94.0 = 0.500 mmol',
+        'Bước 2: Quy tắc qNMR: diện tích tích phân I tỉ lệ với tích (số mol × số proton H)',
+        'Bước 3: n(este) = 0.500 × (2.25 ÷ 9) ÷ (1.00 ÷ 6) = 0.500 × 1.50 = 0.750 mmol'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('n(pivalat) = 0.750 mmol × 116.0 mg/mmol ⇒ Khối lượng m = 87.0 mg')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Phổ định lượng qNMR: Pivalat & (CH₃)₂SO₂', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Phân tích định lượng qNMR:</b> Với <code>m = ${massMg.toFixed(1)} mg</code> metyl pivalat, tỉ lệ tích phân <code>I(1.20 ppm) : I(3.00 ppm)</code> đạt <code>${ratioI.toFixed(2)} : 1.00</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Mẫu chứa chính xác <b>87.0 mg</b> metyl pivalat (<code>0.750 mmol</code>).`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      massMg = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      massMg = stageVals[stage];
+      ui.slider.value = String(massMg);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 408-2 Variant: 400 MHz 1H-NMR ethyl quartet 1:3:3:1 splitting 3J = 21.6 Hz (0.054 ppm)
+  function createQuartetJLab(mountEl) {
+    let stage = 0;
+    let f0 = 300;
+    const ui = mountShell(mountEl, 'Tần số máy cộng hưởng từ f₀', 200, 600, 50, f0, 'MHz');
+    const stageVals = [300, 500, 250, 600, 400];
+
+    function render() {
+      ui.valEl.textContent = f0 + ' MHz';
+      const dPpm = 21.6 / f0;
+      const gapPx = (7.2 / f0) * 2500; // visual contraction as f0 increases!
+      const cxQ = 350, gy0 = 190;
+      const xs = [-1.5, -0.5, 0.5, 1.5].map(k => cxQ + k * gapPx);
+      const hs = [30, 90, 90, 30];
+
+      const curvePts = [`214,${gy0}`];
+      for (let px = 216; px <= 484; px += 2) {
+        let yDrop = 0;
+        for (let k = 0; k < 4; k++) {
+          yDrop += hs[k] / (1 + Math.pow((px - xs[k]) / 3.2, 2));
+        }
+        curvePts.push(`${px},${(gy0 - yDrop).toFixed(1)}`);
+      }
+      curvePts.push(`486,${gy0}`);
+
+      const leftSvg = `
+        <rect x="14" y="42" width="172" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="100" y="58" text-anchor="middle" font-size="9.5" font-weight="900" fill="var(--fg)">Tam Giác Pascal (–CH₂–)</text>
+        <text x="100" y="82" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Chưa ghép: 1</text>
+        <text x="100" y="106" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">Ghép 1H: 1 : 1</text>
+        <text x="100" y="130" text-anchor="middle" font-size="9.2" font-weight="800" fill="#7c3aed">Ghép 2H: 1 : 2 : 1</text>
+        <text x="100" y="154" text-anchor="middle" font-size="9.4" font-weight="900" fill="#059669">Ghép 3H: 1 : 3 : 3 : 1</text>
+        <text x="100" y="182" text-anchor="middle" font-size="9.2" font-weight="850" fill="#dc2626">J(kề nhau) = 7.2 Hz</text>
+        <text x="100" y="210" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">J(Hz) độc lập với từ trường!</text>
+      `;
+
+      const eqLines = [
+        'Đếm số khoảng cách J giữa vạch số 1 và vạch số 4!',
+        'Bẫy hàng rào: 4 vạch quartet chỉ tạo ra ĐÚNG 3 khoảng J!',
+        'Độ rộng toàn cụm: Δν = 3 × 7.2 Hz = 21.6 Hz (mọi máy)',
+        'Quy đổi thang hóa học: Δδ (ppm) = Δν (Hz) ÷ f₀ (MHz)',
+        'Tại f₀ = 400 MHz: Δδ(vạch 1–4) = 21.6 ÷ 400 = 0.054 ppm'
+      ];
+
+      const footSub = stage === 0
+        ? 'Thử f₀ = ' + f0 + ' MHz • Tăng f₀ làm cụm co hẹp trên ppm'
+        : 'Tại f₀ = ' + f0 + ' MHz ⇒ Khoảng vạch 1–4: Δδ = ' + dPpm.toFixed(3) + ' ppm';
+
+      const rightSvg = `
+        <rect x="196" y="42" width="310" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="351" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Cụm Quartet –OCH₂– (Tâm 4.120 ppm, ${f0} MHz)</text>
+        <text x="351" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="214" y1="${gy0}" x2="486" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polyline points="${curvePts.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+        <line x1="${xs[0].toFixed(1)}" y1="92" x2="${xs[3].toFixed(1)}" y2="92" stroke="#dc2626" stroke-width="1.8"/>
+        <line x1="${xs[0].toFixed(1)}" y1="88" x2="${xs[0].toFixed(1)}" y2="152" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <line x1="${xs[3].toFixed(1)}" y1="88" x2="${xs[3].toFixed(1)}" y2="152" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <text x="351" y="214" text-anchor="middle" font-size="9.2" font-weight="850" fill="${stage === 4 ? '#059669' : 'var(--muted)'}">${footSub}</text>
+      `;
+
+      const strips = [
+        'Bước 0: Đổi tần số máy f₀ (MHz): J (Hz) cố định nhưng bề rộng Δδ (ppm) co giãn',
+        'Bước 1: Giữa 4 đỉnh cụm quartet (vạch 1..4) chỉ có (4 − 1) = 3 khoảng tách J đều nhau',
+        'Bước 2: Khoảng cách tần số hai vạch ngoài cùng là Δν = 3 × 7.2 = 21.6 Hz',
+        'Bước 3: Quy đổi 1 ppm = f₀(MHz) Hz ⇒ Δδ(ngoài) = Δν(Hz) ÷ f₀(MHz)'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Δν(vạch 1–4) = 3J = 21.6 Hz ⇒ Trên máy 400 MHz: Δδ = 21.6 ÷ 400 = 0.054 ppm')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Tách vạch Quartet 1:3:3:1 trên NMR 400 MHz', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Quy đổi phổ học NMR:</b> Hằng số ghép spin <code>J = 7.2 Hz</code> là bản chất nội tại phân tử; khi nâng từ trường <code>f₀</code>, khoảng <code>Δδ (ppm)</code> thu hẹp lại.`
+        : `<b>Kết luận nghiệm thu:</b> Khoảng cách độ dịch chuyển hóa học giữa hai vạch ngoài cùng trên máy <code>400 MHz</code> là <b>0.054 ppm</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      f0 = parseInt(ui.slider.value, 10) || 300;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      f0 = stageVals[stage];
+      ui.slider.value = String(f0);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 408-3 Variant: Acetylacetone Keto (3.60 ppm, 2H) vs H-bonded Enol (5.50 ppm, 1H) (85%)
+  function createKetoEnolNmrLab(mountEl) {
+    let stage = 0;
+    let enolPct = 50;
+    const ui = mountShell(mountEl, 'Phần trăm số mol dạng Enol', 10, 95, 1, enolPct, '%');
+    const stageVals = [50, 65, 74, 80, 85];
+
+    function render() {
+      ui.valEl.textContent = enolPct + ' %';
+      const ketoPct = 100 - enolPct;
+      // Scale simulated integrals so total proton-weighted sum matches (17 + 6 = 23 at 85:15, scale factor 0.20)
+      const iEnolSim = enolPct * 0.20;           // 1H * enolPct * 0.2 (at 85% gives 17.0)
+      const iKetoSim = ketoPct * 2 * 0.20;       // 2H * ketoPct * 0.2 (at 15% gives 6.0)
+      const hit = enolPct === 85;
+
+      const leftSvg = `
+        <rect x="14" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="118" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Vòng Chelat Nội Phân Tử Enol</text>
+        <polygon points="118,74 150,92 150,122 118,138 86,122 86,92" fill="rgba(16,185,129,0.12)" stroke="#059669" stroke-width="2"/>
+        <line x1="94" y1="90" x2="142" y2="90" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="3,2"/>
+        <text x="118" y="85" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">O–H ··· O=C</text>
+        <text x="118" y="156" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">Enol: =CH– (1H, 5.50 ppm)</text>
+        <text x="118" y="175" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">Keto: –CH₂– (2H, 3.60 ppm)</text>
+        <text x="118" y="194" text-anchor="middle" font-size="9.0" font-weight="850" fill="#dc2626">Đo phổ: I(5.50)=17.0 | I(3.60)=6.0</text>
+        <text x="118" y="214" text-anchor="middle" font-size="9.2" font-weight="850" fill="var(--fg)">Thử: ${enolPct}% Enol : ${ketoPct}% Keto</text>
+      `;
+
+      const gy0 = 190, xEn = 304, xKe = 434;
+      const hEn = clamp(Math.round(iEnolSim * 5.2), 10, 96);
+      const hKe = clamp(Math.round(iKetoSim * 5.2), 10, 96);
+      const hEnTarg = Math.round(17.0 * 5.2);
+      const hKeTarg = Math.round(6.0 * 5.2);
+
+      const eqLines = [
+        `Mô phỏng: I(5.50) = ${iEnolSim.toFixed(1)} | I(3.60) = ${iKetoSim.toFixed(1)}`,
+        'Enol góp 1H (5.50 ppm) • Keto góp 2H (3.60 ppm)',
+        'Bẫy 73.9% SAI! Chuẩn hóa: (17÷1) : (6÷2)',
+        'Tỉ lệ mol thực n(Enol) : n(Keto) = 17.0 : 3.0',
+        'Khớp tích phân 17.0 : 6.0 tại 85% Enol!'
+      ];
+
+      const rightSvg = `
+        <rect x="232" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="369" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Đối Chiếu Tích Phân ¹H-NMR (CDCl₃)</text>
+        <text x="369" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${hit ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="252" y1="${gy0}" x2="488" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="${xEn - 18}" y1="${gy0 - hEnTarg}" x2="${xEn + 18}" y2="${gy0 - hEnTarg}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <line x1="${xKe - 18}" y1="${gy0 - hKeTarg}" x2="${xKe + 18}" y2="${gy0 - hKeTarg}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <polyline points="252,${gy0} ${xEn - 6},${gy0} ${xEn},${gy0 - hEn} ${xEn + 6},${gy0} ${xKe - 6},${gy0} ${xKe},${gy0 - hKe} ${xKe + 6},${gy0} 488,${gy0}" fill="none" stroke="#059669" stroke-width="2.3"/>
+        <text x="${xEn}" y="214" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">5.50 ppm (1H)</text>
+        <text x="${xKe}" y="214" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">3.60 ppm (2H)</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo %Enol để hai đỉnh 5.50 và 3.60 ppm khớp vạch chuẩn đỏ 17.0 : 6.0',
+        'Bước 1: Trọng số proton: vạch 5.50 ppm đại diện 1H; vạch 3.60 ppm đại diện 2H',
+        'Bước 2: Chuẩn hóa tích phân cho 1H: n(Enol) : n(Keto) = (17.0÷1) : (6.0÷2) = 17 : 3',
+        'Bước 3: Phần trăm mol Enol = 17.0 ÷ (17.0 + 3.0) × 100% = 17.0 ÷ 20.0 × 100%'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('n(Enol) : n(Keto) = 17.0 : 3.0 ⇒ Phần trăm dạng Enol tại cân bằng = 85%')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Cân bằng Keto–Enol Axetylaxeton qua ¹H-NMR', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Hằng số tautome hóa Keto–Enol:</b> Dạng <b>Enol</b> chiếm ưu thế vượt trội trong <code>CDCl₃</code> nhờ hệ liên hợp <code>C=C–C=O</code> và liên kết hiđro nội phân tử vòng 6 cạnh bền vững.`
+        : `<b>Kết luận nghiệm thu:</b> Tại trạng thái cân bằng, dạng <b>Enol</b> chiếm <b>85%</b> số mol (<code>K = 17/3 ≈ 5.67</code>).`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      enolPct = parseInt(ui.slider.value, 10) || 50;
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      enolPct = stageVals[stage];
+      ui.slider.value = String(enolPct);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  // 408-4 Variant: Styrene vinyl H_X ABX Doublet-of-Doublets (dd) J_trans = 17.6 Hz, J_cis = 10.8 Hz (6.8 Hz)
+  function createStyreneAbxLab(mountEl) {
+    let stage = 0;
+    let jCis = 8.4;
+    const ui = mountShell(mountEl, 'Hằng số ghép cis ³J(cis)', 4.0, 15.0, 0.4, jCis, 'Hz');
+    const stageVals = [8.4, 9.6, 12.0, 10.0, 10.8];
+
+    function render() {
+      ui.valEl.textContent = jCis.toFixed(1) + ' Hz';
+      const jTrans = 17.6;
+      const innerGap = Math.abs(jTrans - jCis);
+      const cxT = 351;
+      const mapHz = (hz) => cxT + hz * 7.4; // -18..+18 Hz fits 218..484
+
+      const bL = -jTrans / 2, bR = jTrans / 2;
+      const f1 = bL - jCis / 2, f2 = bL + jCis / 2, f3 = bR - jCis / 2, f4 = bR + jCis / 2;
+      const sorted = [f1, f2, f3, f4].sort((a, b) => a - b);
+
+      const leftSvg = `
+        <rect x="14" y="42" width="172" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="100" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Hệ Vinyl ABX Stiren</text>
+        <line x1="74" y1="106" x2="124" y2="106" stroke="var(--fg)" stroke-width="2.4"/>
+        <line x1="74" y1="112" x2="124" y2="112" stroke="var(--fg)" stroke-width="2.4"/>
+        <line x1="74" y1="108" x2="48" y2="86" stroke="var(--muted)" stroke-width="1.8"/>
+        <line x1="74" y1="110" x2="48" y2="132" stroke="#059669" stroke-width="2.1"/>
+        <line x1="124" y1="108" x2="150" y2="86" stroke="#0284c7" stroke-width="2.1"/>
+        <line x1="124" y1="110" x2="150" y2="132" stroke="#7c3aed" stroke-width="2.1"/>
+        <text x="38" y="86" text-anchor="middle" font-size="9.0" font-weight="850" fill="var(--muted)">Ph</text>
+        <text x="38" y="138" text-anchor="middle" font-size="9.2" font-weight="900" fill="#059669">Hₓ</text>
+        <text x="160" y="86" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">Hₐ</text>
+        <text x="160" y="138" text-anchor="middle" font-size="9.2" font-weight="900" fill="#7c3aed">Hᵦ</text>
+        <text x="100" y="158" text-anchor="middle" font-size="9.1" font-weight="850" fill="#0284c7">³J(trans, Hₓ–Hₐ) = 17.6 Hz</text>
+        <text x="100" y="177" text-anchor="middle" font-size="9.1" font-weight="850" fill="#7c3aed">³J(cis, Hₓ–Hᵦ) = ${jCis.toFixed(1)} Hz</text>
+        <text x="100" y="196" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">Tách vạch kép của kép (dd)</text>
+        <text x="100" y="215" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">Cường độ 1 : 1 : 1 : 1</text>
+      `;
+
+      const eqLines = [
+        'Kéo ³J(cis) quan sát khoảng cách vạch trong 2 & 3',
+        'Tầng 1 (trans 17.6 Hz): tách đôi tại ±8.8 Hz',
+        'Tầng 2 (cis 10.8 Hz): tách thành ±14.2 & ±3.4 Hz',
+        'Khoảng 2 vạch trong: Δν₂₃ = J(trans) − J(cis)',
+        'J(trans)=17.6 & J(cis)=10.8 ⇒ Δν(2–3) = 6.8 Hz'
+      ];
+
+      const rightSvg = `
+        <rect x="196" y="42" width="310" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+        <text x="351" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Cây Tách Vạch Kép Của Kép (dd) Của Hₓ</text>
+        <text x="351" y="76" text-anchor="middle" font-size="9.0" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+
+        <line x1="${cxT}" y1="86" x2="${mapHz(bL).toFixed(1)}" y2="114" stroke="#0284c7" stroke-width="1.7"/>
+        <line x1="${cxT}" y1="86" x2="${mapHz(bR).toFixed(1)}" y2="114" stroke="#0284c7" stroke-width="1.7"/>
+
+        <line x1="${mapHz(bL).toFixed(1)}" y1="114" x2="${mapHz(f1).toFixed(1)}" y2="146" stroke="#7c3aed" stroke-width="1.6"/>
+        <line x1="${mapHz(bL).toFixed(1)}" y1="114" x2="${mapHz(f2).toFixed(1)}" y2="146" stroke="#7c3aed" stroke-width="1.6"/>
+        <line x1="${mapHz(bR).toFixed(1)}" y1="114" x2="${mapHz(f3).toFixed(1)}" y2="146" stroke="#7c3aed" stroke-width="1.6"/>
+        <line x1="${mapHz(bR).toFixed(1)}" y1="114" x2="${mapHz(f4).toFixed(1)}" y2="146" stroke="#7c3aed" stroke-width="1.6"/>
+
+        <line x1="214" y1="192" x2="488" y2="192" stroke="var(--fg)" stroke-width="1.3"/>
+        ${sorted.map((hz, idx) => {
+          const x = mapHz(hz).toFixed(1);
+          const inner = (idx === 1 || idx === 2);
+          return `<line x1="${x}" y1="148" x2="${x}" y2="192" stroke="${inner ? '#dc2626' : '#059669'}" stroke-width="2.6"/>`;
+        }).join('')}
+
+        <line x1="${mapHz(sorted[1]).toFixed(1)}" y1="170" x2="${mapHz(sorted[2]).toFixed(1)}" y2="170" stroke="#dc2626" stroke-width="2.0"/>
+        <text x="351" y="214" text-anchor="middle" font-size="9.2" font-weight="900" fill="${stage === 4 ? '#059669' : '#dc2626'}">Khoảng vạch trong (2 ↔ 3): Δν = ${innerGap.toFixed(1)} Hz</text>
+      `;
+
+      const strips = [
+        'Bước 0: Kéo thanh ³J(cis) quan sát cụm 4 vạch 1 : 1 : 1 : 1 (kép của kép — dd)',
+        'Bước 1: Tầng tách lớn ³J(trans) = 17.6 Hz đẩy hai tâm phụ ra ±8.8 Hz quanh ν₀',
+        'Bước 2: Tầng tách nhỏ ³J(cis) = 10.8 Hz đưa hai vạch trong về −3.4 Hz và +3.4 Hz',
+        'Bước 3: Khoảng cách giữa hai vạch trong cùng (2 & 3) bằng |³J(trans) − ³J(cis)|'
+      ];
+      const foot = stage === 4
+        ? bottomStage4Badge('Δν(vạch 2 ↔ vạch 3) = ³J(trans) − ³J(cis) = 17.6 − 10.8 = 6.8 Hz')
+        : bottomHintStrip(strips[stage]);
+
+      ui.svg.innerHTML = `
+        ${topBanner('Cây tách vạch Kép của Kép (dd) Stiren Hₓ', 'Bước ' + stage + '/4')}
+        ${leftSvg}
+        ${rightSvg}
+        ${foot}
+      `;
+      ui.readout.innerHTML = stage < 4
+        ? `<b>Phân tích cây tách vạch nhị cấp ABX:</b> Hai vạch ngoài cùng cách nhau <code>J(trans) + J(cis)</code>, còn hai vạch trong cùng cách nhau <code>|J(trans) − J(cis)| = ${innerGap.toFixed(1)} Hz</code>.`
+        : `<b>Kết luận nghiệm thu:</b> Hai vạch trong cùng của cụm <code>dd</code> proton <code>Hₓ</code> cách nhau đúng <b>6.8 Hz</b>.`;
+    }
+
+    ui.slider.addEventListener('input', () => {
+      jCis = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      jCis = stageVals[stage];
+      ui.slider.value = String(jCis);
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ĐĂNG KÝ 16 NEW GLOBAL LABS (307, 308, 407, 408 — 4 PRIMARY + 12 VARIANTS)
+     ======================================================================== */
+
+  // --- TOPIC 307 ---
+  window.VIZ_REGISTRY.chem_307_collig = createCryoscopy307Lab;
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_307_collig = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đường cong nguội lạnh của nước nguyên chất (<code>0.00 °C</code>) và dung dịch chống đông <code>C₂H₆O₂</code> trong <code>500 g H₂O</code>.',
+    '👣 <b>Bước 1/4:</b> Etylen glicol không điện ly (<code>i = 1</code>); để đông đặc ở <code>−9.30 °C</code> cần độ hạ điểm đông đặc <code>ΔTf = 9.30 °C</code>.',
+    '🔎 <b>Bước 2/4:</b> Từ <code>ΔTf = Kf · b</code> suy ra nồng độ molan cần đạt: <code>b = 9.30 ÷ 1.86 = 5.00 mol/kg</code>.',
+    '📐 <b>Bước 3/4:</b> Trong <code>0.500 kg</code> nước cần hòa tan <code>n = 5.00 × 0.500 = 2.50 mol C₂H₆O₂</code> (<code>M = 62.0 g/mol</code>).',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng etylen glicol cần hòa tan là <b>m = 2.50 × 62.0 = 155 g</b>!'
+  ];
+
+  window.VARIANT_VIZ_REGISTRY['307-2'] = createOsmometer307Lab;
+  window.VARIANT_STAGE_CAPTIONS['307-2'] = {
+    title: 'Thẩm Thấu Kế Màng Bán Thấm Xác Định Khối Lượng Phân Tử Enzyme (Π = cRT)',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Ống chữ U ngăn bằng màng bán thấm chứa <code>1.80 g</code> enzyme trong <code>100.0 mL</code> dung dịch ở <code>300 K</code>.',
+      '👣 <b>Bước 1/4:</b> Từ <code>Π = 0.0123 atm</code> và <code>RT = 24.60 L·atm/mol</code> tìm được <code>c = 5.00 × 10⁻⁴ mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Tính số mol đại phân tử enzyme trong <code>0.100 L</code>: <code>n = 5.00 × 10⁻⁵ mol</code>.',
+      '📐 <b>Bước 3/4:</b> Lập tỉ số khối lượng mol <code>M = 1.80 ÷ (5.00 × 10⁻⁵) = 36000 g/mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Quy đổi sang kilodalton thu được <b>M = 36.0 kDa</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['307-3'] = createWeakAcidCryo307Lab;
+  window.VARIANT_STAGE_CAPTIONS['307-3'] = {
+    title: 'Xác Định Độ Điện Ly α Của Axit Yếu HA Qua Độ Hạ Điểm Đông Đặc Van \'t Hoff',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Khảo sát sự phân ly một phần <code>HA ⇌ H⁺ + A⁻</code> ở nồng độ molan <code>b = 0.200 mol/kg</code>.',
+      '👣 <b>Bước 1/4:</b> Mốc giả định chưa phân ly (<code>α = 0</code>) cho <code>ΔTf° = 1.86 × 0.200 = 0.3720 °C</code>.',
+      '🔎 <b>Bước 2/4:</b> Thực nghiệm đo được <code>ΔTf = 0.3906 °C</code> ứng với hệ số Van \'t Hoff <code>i = 0.3906 ÷ 0.3720 = 1.050</code>.',
+      '📐 <b>Bước 3/4:</b> Với axit đơn chức phân ly thành <code>2</code> ion, <code>i = 1 + α ⇒ α = 1.050 − 1 = 0.050</code>.',
+      '🎯 <b>Bước 4/4:</b> Độ điện ly của axit yếu <code>HA</code> bằng <b>α = 5.0%</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['307-4'] = createDimerCryo307Lab;
+  window.VARIANT_STAGE_CAPTIONS['307-4'] = {
+    title: 'Đime Hóa Vòng Liên Kết Hiđro Kép Của CH₃COOH Trong Benzen (i = 1 − β/2)',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Cấu trúc vòng đime 8 cạnh <code>(CH₃COOH)₂</code> bền hóa nhờ hai cầu liên kết hiđro trong benzen khan.',
+      '👣 <b>Bước 1/4:</b> Nồng độ molan danh định <code>b₀ = (6.00/60.0) ÷ 0.200 = 0.500 mol/kg ⇒ ΔTf° = 2.560 °C</code>.',
+      '🔎 <b>Bước 2/4:</b> Độ hạ điểm đông đặc thực tế chỉ đạt <code>1.408 °C</code> ⇒ <code>i = 1.408 ÷ 2.560 = 0.550</code>.',
+      '📐 <b>Bước 3/4:</b> Cứ <code>2</code> phân tử gộp thành <code>1</code> đime nên <code>i = 1 − β/2 = 0.550 ⇒ β/2 = 0.450</code>.',
+      '🎯 <b>Bước 4/4:</b> Phần trăm axit axetic tham gia đime hóa đạt <b>β = 90%</b>!'
+    ]
+  };
+
+  // --- TOPIC 308 ---
+  window.VIZ_REGISTRY.chem_308_moborn = createDioxygenMOLab;
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_308_moborn = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ năng lượng MO của <code>O₂</code> trung hòa với <code>2</code> electron độc thân trên mức phản liên kết <code>π*₂p</code>.',
+    '👣 <b>Bước 1/4:</b> Đối chiếu ion <code>O₂⁺</code> (<code>BO = 2.5</code>): mất bớt electron phản liên kết giúp liên kết bền và ngắn hơn.',
+    '🔎 <b>Bước 2/4:</b> Đối chiếu ion peoxit <code>O₂²⁻</code> (<code>BO = 1.0</code>): lấp đầy <code>(π*₂p)⁴</code> làm phân tử nghịch từ.',
+    '📐 <b>Bước 3/4:</b> Chuyển sang ion superoxit <code>O₂⁻</code> (<code>13</code> e hóa trị): cấu hình <code>(σ₂s)²(σ*₂s)²(σ₂p)²(π₂p)⁴(π*₂p)³</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Bậc liên kết của ion <code>O₂⁻</code> bằng <b>(8 − 5) ÷ 2 = 1.5</b>!'
+  ];
+
+  window.VARIANT_VIZ_REGISTRY['308-2'] = createBoronMixingMOLab;
+  window.VARIANT_STAGE_CAPTIONS['308-2'] = {
+    title: 'Hiệu Ứng Trộn Lẫn Orbital 2s–2p & Mômen Từ Spin Của Phân Tử Đibo (B₂)',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Mô hình giả định chưa trộn lẫn <code>2s–2p</code> sẽ đặt <code>σ₂p</code> dưới <code>π₂p</code> và dự đoán sai <code>B₂</code> nghịch từ.',
+      '👣 <b>Bước 1/4:</b> Tương tác đẩy giữa các MO cùng đối xứng <code>σ₂s</code> và <code>σ₂p</code> nâng năng lượng của <code>σ₂p</code> lên cao.',
+      '🔎 <b>Bước 2/4:</b> Cặp orbital liên kết suy biến <code>π₂p_x = π₂p_y</code> trở thành mức nhận <code>2</code> electron ngoài cùng của <code>B₂</code>.',
+      '📐 <b>Bước 3/4:</b> Quy tắc Hund buộc <code>2</code> electron đứng độc thân song song <code>(π₂p_x)¹(π₂p_y)¹ ⇒ n = 2</code>.',
+      '🎯 <b>Bước 4/4:</b> Mômen từ chỉ do spin là <b>μs = √[2(2 + 2)] = √8 ≈ 2.83 μB</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['308-3'] = createBornHaberMgOLab;
+  window.VARIANT_STAGE_CAPTIONS['308-3'] = {
+    title: 'Giản Đồ Bậc Thang Nhiệt Động Born–Haber & Năng Lượng Mạng Lưới Tinh Thể MgO',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Mốc chuẩn đơn chất <code>Mg(r) + ½O₂(k)</code> ở <code>0 kJ/mol</code> và tinh thể <code>MgO(r)</code> ở <code>−602 kJ/mol</code>.',
+      '👣 <b>Bước 1/4:</b> Thăng hoa, ion hóa hai nấc <code>Mg → Mg²⁺</code> và cắt <code>½</code> mol liên kết đôi <code>O=O (+249 kJ/mol)</code>.',
+      '🔎 <b>Bước 2/4:</b> Bước gắn electron thứ hai <code>O⁻(k) + e⁻ → O²⁻(k)</code> thu nhiệt rất mạnh (<code>+798 kJ/mol</code>)!',
+      '📐 <b>Bước 3/4:</b> Đỉnh trạng thái ion khí <code>Mg²⁺(k) + O²⁻(k)</code> nằm tại <code>+3243 kJ/mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Năng lượng phân ly mạng lưới của <code>MgO</code> đạt <b>UL = 3243 − (−602) = 3845 kJ/mol</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['308-4'] = createMgClParadoxLab;
+  window.VARIANT_STAGE_CAPTIONS['308-4'] = {
+    title: 'Giải Mã Nghịch Lý Nhiệt Động Muối Giả Định MgCl(r) Qua Tự Oxi Hóa – Khử',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Khảo sát chu trình Born–Haber ước tính cho tinh thể muối hóa trị một giả định <code>MgCl(r)</code>.',
+      '👣 <b>Bước 1/4:</b> Cộng 5 quá trình thành phần thu được <code>ΔfH°(MgCl, r) = −125 kJ/mol &lt; 0</code> (tỏa nhiệt so với đơn chất!).',
+      '🔎 <b>Bước 2/4:</b> Đặt <code>2 mol MgCl(r) (−250 kJ)</code> cạnh hệ <code>Mg(r) + MgCl₂(r) (−642 kJ)</code> sâu hơn vượt trội.',
+      '📐 <b>Bước 3/4:</b> Tính enthalpy tự phân hủy <code>2MgCl(r) → Mg(r) + MgCl₂(r)</code> theo định luật Hess.',
+      '🎯 <b>Bước 4/4:</b> Phản ứng tỏa nhiệt dữ dội với <b>ΔrH° = −642 − 2×(−125) = −392 kJ/mol</b>!'
+    ]
+  };
+
+  // --- TOPIC 407 ---
+  window.VIZ_REGISTRY.chem_407_diels = createDielsAlderEndoLab;
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_407_diels = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ năng lượng tự do so sánh hai trạng thái chuyển tiếp <i>endo</i> và <i>exo</i> ở <code>300 K</code>.',
+    '👣 <b>Bước 1/4:</b> Tương tác quỹ đạo thứ cấp HOMO–LUMO hạ thấp đỉnh hoạt hóa <code>TS(endo)</code> một lượng <code>ΔΔG‡ = 5.480 kJ/mol</code>.',
+    '🔎 <b>Bước 2/4:</b> Tính tích nhiệt năng <code>RT = 8.314 × 300 = 2494.2 J/mol</code> để đưa vào phương trình Eyring.',
+    '📐 <b>Bước 3/4:</b> Tỉ số tốc độ <code>k(endo) / k(exo) = exp(5480 ÷ 2494.2) = exp(2.1971) = 9.00</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phần trăm sản phẩm <i>endo</i> trong hỗn hợp động học bằng <b>90.0%</b>!'
+  ];
+
+  window.VARIANT_VIZ_REGISTRY['407-2'] = createSynDielsAlderStereoLab;
+  window.VARIANT_STAGE_CAPTIONS['407-2'] = {
+    title: 'Hóa Lập Thể Đóng Vòng Diels–Alder Đồng Bộ Syn & Đối Xứng Trục Quay C₂',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Vòng xiclohexen hình thành từ phản ứng cộng đồng bộ <i>syn</i> giữa đien <code>(E,E) s-cis</code> và fumaronitril <i>trans</i>.',
+      '👣 <b>Bước 1/4:</b> Hai nhóm metyl <i>out–out</i> trên <code>(2E,4E)-hexa-2,4-đien</code> bị khóa chặt ở vị trí <i>cis</i> (cùng hướng lên hoặc cùng hướng xuống).',
+      '🔎 <b>Bước 2/4:</b> Hai nhóm <code>–CN</code> <i>trans</i> giữ nguyên cấu hình ngược phía ở <code>C4, C5</code>, triệt tiêu hoàn toàn mặt phẳng đối xứng gương <code>σ</code>.',
+      '📐 <b>Bước 3/4:</b> Do đienophin có trục đối xứng <code>C₂</code>, hướng <i>endo</i> và <i>exo</i> trùng làm một; tấn công hai mặt cho đúng <code>1</code> cặp đối quang.',
+      '🎯 <b>Bước 4/4:</b> Phản ứng sinh ra chính xác <b>2</b> đồng phân lập thể (hỗn hợp raxemic)!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['407-3'] = createRobinsonWMLab;
+  window.VARIANT_STAGE_CAPTIONS['407-3'] = {
+    title: 'Chuỗi Đóng Vòng Robinson Xúc Tác L-Proline Tổng Hợp Xeton Wieland–Miescher',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Dây chuyền 2 bước biến đổi <code>2-metylxiclohexan-1,3-đion</code> và <code>MVK</code> thành khung tiền chất steroid hai vòng.',
+      '👣 <b>Bước 1/4:</b> Khối lượng đầu <code>25.20 g</code> ứng với <code>n₀ = 25.20 ÷ 126.0 = 0.200 mol</code> đion.',
+      '🔎 <b>Bước 2/4:</b> Bước cộng Michael (<code>85.0%</code>) tạo ra <code>n₁ = 0.200 × 0.850 = 0.170 mol</code> triketon trung gian.',
+      '📐 <b>Bước 3/4:</b> Bước đóng vòng aldol bất đối xứng xúc tác <code>L-proline</code> (<code>80.0%</code>) tạo <code>n₂ = 0.136 mol C₁₁H₁₄O₂</code>.',
+      '🎯 <b>Bước 4/4:</b> Khối lượng xeton <i>Wieland–Miescher</i> tinh chế được là <b>0.136 × 178.0 = 24.2 g</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['407-4'] = createConvergentSynthLab;
+  window.VARIANT_STAGE_CAPTIONS['407-4'] = {
+    title: 'Định Lý Cây Tổng Hợp Hội Tụ (Convergent) So Với Dây Chuyền Tuyến Tính 6 Bước',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> So sánh trực quan sự hao hụt lũy tiến trên chuỗi tuyến tính <code>6</code> bước với kiến trúc nhị phân hội tụ.',
+      '👣 <b>Bước 1/4:</b> Mảnh <code>X</code> tổng hợp từ <code>1.00 mol M₁</code> qua <code>3</code> bước (<code>80%/bước</code>) đạt <code>0.80³ = 0.5120 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Mảnh <code>Y</code> điều chế song song độc lập từ <code>1.00 mol M₂</code> cũng sẵn sàng <code>0.5120 mol</code> để ghép <code>1 : 1</code>.',
+      '📐 <b>Bước 3/4:</b> Bước ghép cuối <code>X + Y → T</code> (<code>80%</code>) thu được <code>n(T) = 0.5120 × 0.80 = 0.4096 mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Hiệu suất tổng theo <code>M₁</code> đạt <b>40.96%</b> (vượt xa mức <code>26.21%</code> của chuỗi tuyến tính)!'
+    ]
+  };
+
+  // --- TOPIC 408 ---
+  window.VIZ_REGISTRY.chem_408_nmr = createQNmrLab;
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_408_nmr = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Phổ định lượng <code>¹H-NMR</code> gồm vạch chuẩn nội <code>(CH₃)₂SO₂</code> tại <code>3.00 ppm (6H)</code> và metyl pivalat tại <code>1.20 ppm (9H)</code>.',
+    '👣 <b>Bước 1/4:</b> Tính số mol chất chuẩn nội: <code>n(chuẩn) = 47.0 mg ÷ 94.0 mg/mmol = 0.500 mmol</code>.',
+    '🔎 <b>Bước 2/4:</b> Chuẩn hóa diện tích tích phân trên mỗi proton: <code>(I_este ÷ 9) : (I_chuẩn ÷ 6) = (2.25 ÷ 9) : (1.00 ÷ 6) = 1.50</code>.',
+    '📐 <b>Bước 3/4:</b> Số mol metyl pivalat trong ống đo là <code>n(este) = 0.500 × 1.50 = 0.750 mmol</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng metyl pivalat là <b>m = 0.750 × 116.0 = 87.0 mg</b>!'
+  ];
+
+  window.VARIANT_VIZ_REGISTRY['408-2'] = createQuartetJLab;
+  window.VARIANT_STAGE_CAPTIONS['408-2'] = {
+    title: 'Tam Giác Pascal Cụm Quartet 1:3:3:1 & Quy Đổi Hằng Số Ghép J (Hz) Sang Δδ (ppm)',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Cụm <code>4</code> vạch <code>quartet</code> của nhóm <code>–OCH₂–</code> tại <code>4.120 ppm</code> co giãn trên thang <code>ppm</code> khi đổi tần số máy <code>f₀</code>.',
+      '👣 <b>Bước 1/4:</b> Giữa vạch ngoài cùng thứ nhất và vạch ngoài cùng thứ tư có đúng <code>3</code> khoảng tách <code>J</code> (tránh bẫy nhân <code>4</code>!).',
+      '🔎 <b>Bước 2/4:</b> Hiệu tần số hai vạch ngoài cùng là <code>Δν = 3 × 7.2 Hz = 21.6 Hz</code> không đổi trên mọi máy NMR.',
+      '📐 <b>Bước 3/4:</b> Chia cho tần số cộng hưởng <code>f₀ = 400 MHz</code> (<code>1 ppm = 400 Hz</code>).',
+      '🎯 <b>Bước 4/4:</b> Khoảng cách độ dịch chuyển hóa học hai vạch ngoài cùng là <b>Δδ = 21.6 ÷ 400 = 0.054 ppm</b>!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['408-3'] = createKetoEnolNmrLab;
+  window.VARIANT_STAGE_CAPTIONS['408-3'] = {
+    title: 'Đo Cân Bằng Tautome Hóa Keto–Enol Của Axetylaxeton Qua Tích Phân ¹H-NMR',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Hai tín hiệu đặc trưng trong <code>CDCl₃</code>: dạng <b>Enol</b> vòng chelat ở <code>5.50 ppm (1H)</code> và dạng <b>Keto</b> ở <code>3.60 ppm (2H)</code>.',
+      '👣 <b>Bước 1/4:</b> Xác định trọng số proton: vạch <code>=CH–</code> chỉ đại diện <code>1H</code>, còn vạch <code>–CH₂–</code> đại diện cho <code>2H</code>.',
+      '🔎 <b>Bước 2/4:</b> Quy đổi tích phân thực nghiệm về tỉ lệ mol: <code>n(Enol) : n(Keto) = (17.0 ÷ 1) : (6.0 ÷ 2) = 17.0 : 3.0</code>.',
+      '📐 <b>Bước 3/4:</b> Thiết lập phần trăm mol <code>%Enol = 17.0 ÷ (17.0 + 3.0) × 100%</code>.',
+      '🎯 <b>Bước 4/4:</b> Dạng <b>Enol</b> bền vững chiếm tới <b>85%</b> hỗn hợp cân bằng!'
+    ]
+  };
+
+  window.VARIANT_VIZ_REGISTRY['408-4'] = createStyreneAbxLab;
+  window.VARIANT_STAGE_CAPTIONS['408-4'] = {
+    title: 'Cây Tách Vạch Nhị Cấp Kép Của Kép (dd) Hệ Vinyl ABX Trong Phân Tử Stiren',
+    caps: [
+      '🖼️ <b>Bước 0/4:</b> Proton <code>Hₓ</code> của stiren ghép không tương đương với <code>Hₐ (trans)</code> và <code>Hᵦ (cis)</code> tạo cụm <code>4</code> vạch <code>1:1:1:1</code>.',
+      '👣 <b>Bước 1/4:</b> Tầng tách thứ nhất bởi <code>³J(trans) = 17.6 Hz</code> đẩy hai nhánh ra vị trí <code>−8.8 Hz</code> và <code>+8.8 Hz</code>.',
+      '🔎 <b>Bước 2/4:</b> Tầng tách thứ hai bởi <code>³J(cis) = 10.8 Hz</code> chia tiếp mỗi nhánh <code>±5.4 Hz</code> thành <code>−14.2, −3.4, +3.4, +14.2 Hz</code>.',
+      '📐 <b>Bước 3/4:</b> Hai vạch nằm gần tâm nhất (vạch số 2 và vạch số 3) nằm tại <code>−3.4 Hz</code> và <code>+3.4 Hz</code>.',
+      '🎯 <b>Bước 4/4:</b> Khoảng cách tần số giữa hai vạch trong cùng bằng <b>17.6 − 10.8 = 6.8 Hz</b>!'
+    ]
+  };
 })();

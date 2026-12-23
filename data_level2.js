@@ -2055,6 +2055,688 @@
         answerVerifyHtml: 'Kiểm chứng công thức phèn chua chuẩn <code>KAl(SO₄)₂·12H₂O</code>: <code>M = 39 + 27 + 2(96) + 12(18) = 258 + 216 = 474 g/mol</code>; bảo toàn điện tích nước lọc: <code>0.050 (K⁺) + 0.160 (Na⁺) = 2 × 0.100 (SO₄²⁻) + 0.010 (AlO₂⁻) = 0.210 mol</code> (khớp 100%).',
         altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của bài toán Phèn Chua KAl(SO₄)₂·xH₂O</div><ul><li><b>Bẫy 1 (Đếm thiếu nhóm sunfat thứ hai trong KAl(SO₄)₂):</b> Cộng phân tử khối muối khan thành <code>39 + 27 + 96 = 162 g/mol</code> (quên chỉ số <code>2</code> ngoài ngoặc của <code>(SO₄)₂</code>!), dẫn tới <code>(474 − 162) ÷ 18 ≈ 17.33</code> lẻ và tưởng mình giải sai số mol!</li><li><b>Bẫy 2 (Nhầm giữa công thức đơn 12H₂O và công thức muối đôi 24H₂O):</b> Trong sách giáo khoa cũ đôi khi viết phèn chua dưới dạng muối kép gấp đôi <code>K₂SO₄·Al₂(SO₄)₃·24H₂O</code>; một số bạn học thuộc vẹt con số <code>24</code> nên điền ngay đáp số sai <code>24</code> mà không nhìn công thức đề cho là <code>KAl(SO₄)₂·xH₂O</code> (chỉ có <code>1 K</code> và <code>1 Al</code> nên <code>x = 12</code>!).</li><li><b>Bẫy 3 (Chuyển vế nhầm dấu khi giải ngược phương trình nhánh phải):</b> Từ <code>0.16 = 4a − 0.04</code> lại chuyển vế nhầm thành <code>4a = 0.16 − 0.04 = 0.12 ⟹ a = 0.03 mol</code>, dẫn tới <code>M = 790</code> và đáp số sai <code>x ≈ 29.56</code>.</li></ul>'
       }
+    },
+
+    /* ======================================================================
+       CHUYÊN ĐỀ 207: ĐỊNH LUẬT QUANG PHỔ HẤP THỤ BEER–LAMBERT (A = ε·l·c) & ĐƯỜNG CHUẨN
+       ====================================================================== */
+    {
+      id: 207,
+      grade: 2,
+      domain: 'lab',
+      curriculumRank: 7,
+      traditions: ['asia', 'eu_cont', 'uk_eu'],
+      topic: 'Dạng 7: Định Luật Quang Phổ Hấp Thụ Beer–Lambert (A = ε·l·c) & Đường Chuẩn',
+      shortTitle: 'Định Luật Quang Phổ Hấp Thụ Beer–Lambert (A = ε·l·c) & Đường Chuẩn',
+      title: 'Định Lượng Quang Phổ Hấp Thụ UV–Vis Dung Dịch KMnO₄ Tại Bước Sóng Cực Đại 525 nm',
+      exam: 'IJSO — International Junior Science Olympiad & EOES — European Olympiad of Experimental Science',
+      stars: 4,
+      vizId: 'chem_207_beer',
+      vizTitle: 'Phòng Thí Nghiệm Quang Phổ Hấp Thụ UV–Vis Cuvette & Đường Chuẩn Beer–Lambert',
+      vizGuideHtml: 'Điều chỉnh bước sóng đơn sắc λ, bề dày cuvette thạch anh l và nồng độ dung dịch KMnO₄ để quan sát chùm tia ló I/I₀ suy giảm hàm mũ song hành cùng đường chuẩn tuyến tính A = ε·l·c.',
+      answerUnit: 'μM',
+      answerTolerance: { value: 150, relTol: 0.005, absTol: 0.5 },
+      answerPlaceholder: 'Nhập nồng độ cₓ của mẫu dung dịch KMnO₄ (μM)...',
+      acceptedAnswers: ['150'],
+      statementHtml: `
+        <p>Để xác định nồng độ dung dịch thuốc tím <code>KMnO₄</code> bằng máy quang phổ hấp thụ phân tử <code>UV–Vis</code> ở bước sóng hấp thụ cực đại <code>λ = 525 nm</code> (ánh sáng đơn sắc vùng lục bổ sung với màu tím hồng của ion <code>MnO₄⁻</code>) với cuvette thủy tinh quang học có bề dày <code>l = 1.00 cm</code>: dung dịch chuẩn có nồng độ <code>c₀ = 200 μM</code> (tức <code>2.00 × 10⁻⁴ mol/L</code>) cho độ hấp thụ quang <code>A₀ = 0.480</code>. Tiến hành đo một mẫu dung dịch <code>KMnO₄</code> chưa biết nồng độ trong cùng cuvette và ở cùng điều kiện máy (đã hiệu chỉnh mẫu trắng nước cất <code>A<sub>blank</sub> = 0</code>) thu được độ hấp thụ quang <code>Aₓ = 0.360</code>.</p>
+        <p>Tính nồng độ <code>cₓ</code> của mẫu dung dịch <code>KMnO₄</code> chưa biết (theo đơn vị <code>μM</code>).</p>
+      `,
+      hints: [
+        'Theo định luật Beer–Lambert <code>A = ε × l × c</code>, ở vùng dung dịch loãng độ hấp thụ quang <code>A</code> tỉ lệ thuận bậc nhất với cả bề dày quang học <code>l</code> lẫn nồng độ mol chất hấp thụ <code>c</code>.',
+        'Từ dung dịch chuẩn đã biết <code>c₀ = 2.00 × 10⁻⁴ mol/L</code>, <code>l = 1.00 cm</code> và <code>A₀ = 0.480</code>, bạn có thể tính hệ số hấp thụ mol <code>ε = A₀ ÷ (l × c₀)</code> của ion <code>MnO₄⁻</code> tại <code>525 nm</code>.',
+        'Hoặc nhanh hơn: vì mẫu chưa biết và mẫu chuẩn đo ở cùng bước sóng <code>λ = 525 nm</code> và dùng cùng cuvette <code>l = 1.00 cm</code>, tỉ số <code>Aₓ ÷ A₀</code> bằng đúng tỉ số nồng độ <code>cₓ ÷ c₀</code>!'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi một chùm tia sáng đơn sắc bước sóng <code>λ = 525 nm</code> (màu lục) truyền qua dung dịch <code>KMnO₄</code>, các anion <code>MnO₄⁻</code> hấp thụ năng lượng photon để kích thích chuyển dịch điện tích phối tử – kim loại (<code>LMCT: O²⁻ → Mn⁷⁺</code>), làm dung dịch hiện màu tím hồng đặc trưng và khiến cường độ chùm tia ló <code>I</code> yếu hơn chùm tia tới <code>I₀</code>. Điểm tinh túy của quang phổ học nằm ở chỗ: cường độ tia ló <code>I</code> giảm theo hàm mũ đối với nồng độ, nên người ta lấy logarit thập phân định nghĩa <b>độ hấp thụ quang (Absorbance)</b> <code>A = log₁₀(I₀ ÷ I) = ε · l · c</code> để biến quan hệ phi tuyến thành một <b>đường thẳng đi qua gốc tọa độ</b>! Nhờ tính tuyến tính tuyệt đẹp này ở vùng dung dịch loãng (<code>A ∈ [0.1 ; 1.0]</code>), chỉ cần một điểm chuẩn <code>(c₀, A₀)</code> là khóa chặt hệ số góc <code>k = ε · l</code> của toàn bộ phép đo!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Chuẩn hóa đơn vị nồng độ vi lượng &amp; Kiểm tra vùng tuyến tính):</b> Quy đổi <code>c₀ = 200 μM = 200 × 10⁻⁶ mol/L = 2.00 × 10⁻⁴ mol/L</code>; cả hai giá trị <code>A₀ = 0.480</code> và <code>Aₓ = 0.360</code> đều nằm trọn trong khoảng tuyến tính chuẩn mực của định luật Beer–Lambert.</li>
+          <li><b>Mở khóa 2 (Trích xuất hệ số hấp thụ mol đặc trưng ε tại 525 nm):</b> Từ mẫu chuẩn <code>A₀ = ε · l · c₀</code>, chia <code>0.480</code> cho tích <code>(1.00 cm × 2.00 × 10⁻⁴ mol/L)</code> tìm được hằng số vật lý đặc trưng <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> của ion <code>MnO₄⁻</code>.</li>
+          <li><b>Mở khóa 3 (Giải ngược nồng độ mẫu cₓ &amp; Đổi về đơn vị đích μM):</b> Thay <code>Aₓ = 0.360</code> và <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> vào <code>cₓ = Aₓ ÷ (ε · l)</code> thu được <code>1.50 × 10⁻⁴ mol/L</code>, nhân <code>10⁶</code> chốt kết quả <code>150 μM</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Định luật Beer–Lambert & Hệ số hấp thụ mol ε ★',
+          title: 'Xác định hệ số hấp thụ mol ε từ dung dịch chuẩn rồi giải nồng độ mẫu phân tích',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện quang phổ, Đổi đơn vị nồng độ SI/Molar &amp; Thiết lập mô hình gốc):</b></p>
+            <ul>
+              <li>Bước sóng ánh sáng đơn sắc cố định tại đỉnh hấp thụ cực đại của <code>MnO₄⁻</code>: <code>λ<sub>max</sub> = 525 nm</code>; bề dày quang học của cuvette dùng chung cho cả hai lần đo: <code>l = 1.00 cm</code>.</li>
+              <li>Thông số dung dịch chuẩn <code>KMnO₄</code>: nồng độ <code>c₀ = 200 μM</code>; thực hiện đổi đơn vị sang mol trên lít (<code>mol/L</code>, biết <code>1 μM = 10⁻⁶ mol/L</code>): <code>c₀ = 200 × 10⁻⁶ mol/L = 2.00 × 10⁻⁴ mol/L</code>; độ hấp thụ quang đo được <code>A₀ = 0.480</code> (đại lượng không thứ nguyên, đã trừ mẫu trắng dung môi nước cất).</li>
+              <li>Thông số mẫu dung dịch <code>KMnO₄</code> cần phân tích: độ hấp thụ quang <code>Aₓ = 0.360</code>, nồng độ cần tìm <code>cₓ</code> (biểu diễn theo đơn vị <code>μM</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Phép đo thực hiện ở cùng <code>λ = 525 nm</code> và <code>l = 1.00 cm</code> với cặp dữ liệu chuẩn <code>(c₀ = 2.00 × 10⁻⁴ mol/L ; A₀ = 0.480)</code> và mẫu thử <code>Aₓ = 0.360</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng Định luật Beer–Lambert &amp; Lập hệ thức chữ tường minh):</b></p>
+            <p>Với chùm sáng đơn sắc truyền qua dung dịch đồng nhất, loãng (<code>c ≤ 10⁻² mol/L</code>, không có phản ứng trùng hợp hay phân ly làm thay đổi dạng tồn tại của <code>MnO₄⁻</code>), độ hấp thụ quang <code>A</code> tuân theo <b>Định luật Beer–Lambert</b>:</p>
+            <div class="math-block">A = log₁₀<span class="m-frac"><span class="num">I₀</span><span class="den">I</span></span> = ε × l × c &nbsp;⟹&nbsp; ε = <span class="m-frac"><span class="num">A₀</span><span class="den">l × c₀</span></span> &nbsp;&nbsp;và&nbsp;&nbsp; cₓ = <span class="m-frac"><span class="num">Aₓ</span><span class="den">ε × l</span></span></div>
+            <ul>
+              <li><code>A₀, Aₓ</code>: độ hấp thụ quang (mật độ quang, không có đơn vị) của dung dịch chuẩn và dung dịch mẫu.</li>
+              <li><code>l</code> (<code>cm</code>): chiều dài quãng đường tia sáng đi qua lòng dung dịch bên trong cuvette (<code>l = 1.00 cm</code>).</li>
+              <li><code>ε</code> (<code>L·mol⁻¹·cm⁻¹</code>): hệ số hấp thụ mol phân tử — hằng số đặc trưng chỉ phụ thuộc vào bản chất cấu tử <code>MnO₄⁻</code> và bước sóng <code>λ = 525 nm</code>, giữ nguyên không đổi giữa hai lần đo.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Hệ số hấp thụ mol được khóa bởi <code>ε = A₀ ÷ (l × c₀)</code> và nồng độ mẫu là <code>cₓ = Aₓ ÷ (ε × l)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+            <p>Trước hết, thay số liệu của dung dịch chuẩn vào biểu thức để tìm hệ số hấp thụ mol <code>ε</code> của <code>KMnO₄</code> ở <code>525 nm</code>:</p>
+            <div class="math-block">ε = <span class="m-frac"><span class="num">0.480</span><span class="den">1.00 cm × (2.00 × 10⁻⁴ mol·L⁻¹)</span></span> = <span class="m-frac"><span class="num">0.480</span><span class="den">2.00 × 10⁻⁴</span></span> = 2400 L·mol⁻¹·cm⁻¹</div>
+            <p>Tiếp theo, thay <code>Aₓ = 0.360</code>, <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> và <code>l = 1.00 cm</code> để giải tìm nồng độ mol <code>cₓ</code> rồi quy đổi về đơn vị micromol trên lít (<code>μM</code>):</p>
+            <div class="math-block">cₓ = <span class="m-frac"><span class="num">0.360</span><span class="den">2400 L·mol⁻¹·cm⁻¹ × 1.00 cm</span></span> = 1.50 × 10⁻⁴ mol/L = (1.50 × 10⁻⁴) × 10⁶ μM = 150 μM</div>
+            <p>✅ <b>Chốt Bước 3:</b> Nồng độ dung dịch <code>KMnO₄</code> trong mẫu chưa biết bằng <code>cₓ = 150 μM</code> (tức <code>1.50 × 10⁻⁴ mol/L</code>).</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra thứ nguyên / Giới hạn vật lí &amp; Kết luận):</b></p>
+            <p>Ta kiểm định chéo kết quả từ cả ba góc độ vật lý – hóa phân tích:</p>
+            <ul>
+              <li><b>Kiểm tra thứ nguyên:</b> Tích <code>ε × l × cₓ = (L·mol⁻¹·cm⁻¹) × (cm) × (mol·L⁻¹) = 1</code> (mọi đơn vị thể tích, số mol và chiều dài triệt tiêu hoàn toàn, trả về đúng đại lượng không thứ nguyên cho hàm logarit <code>A</code>).</li>
+              <li><b>Thử lại định lượng &amp; chiều đơn điệu:</b> Vì <code>Aₓ = 0.360 &lt; A₀ = 0.480</code> (mẫu thử nhạt màu tím hơn mẫu chuẩn, cho ánh sáng lục truyền qua nhiều hơn: <code>Tₓ = 10⁻⁰·³⁶⁰ ≈ 43.65% &gt; T₀ = 10⁻⁰·⁴⁸⁰ ≈ 33.11%</code>), nồng độ mẫu bắt buộc nhỏ hơn <code>200 μM</code>; thay ngược <code>2400 × 1.00 × 1.50 × 10⁻⁴ = 0.360 = Aₓ</code> (khớp <code>100%</code>!).</li>
+            </ul>
+            <p>Vậy nồng độ của mẫu dung dịch <code>KMnO₄</code> là <code>cₓ = 150 μM</code>.</p>
+          `
+        },
+        {
+          tab: 'Cách 2: Tỉ số tuyến tính đường chuẩn khử trực tiếp ε·l',
+          title: 'Lập tỉ số bất biến Aₓ / A₀ = cₓ / c₀ trên đường chuẩn đi qua gốc tọa độ',
+          bodyHtml: `
+            <p><b>Bước 1 (Nhận diện cụm bất biến quang học k = ε × l trên đường chuẩn đơn điểm):</b></p>
+            <p>Trong thực hành máy quang phổ <code>UV–Vis</code>, khi cả dung dịch chuẩn và dung dịch mẫu đều chứa cùng một cấu tử hấp thụ <code>MnO₄⁻</code>, được đo tại cùng bước sóng cố định <code>λ = 525 nm</code> (nên <code>ε</code> như nhau) và đựng trong cùng một cuvette dày <code>l = 1.00 cm</code> (nên <code>l</code> như nhau, đã trừ nền mẫu trắng <code>A = 0</code> tại <code>c = 0</code>), tích số <code>k = ε × l</code> là một hằng số hệ số góc chung cho cả hai phép đo: <code>A = k × c</code>.</p>
+
+            <p><b>Bước 2 (Chia tỉ số vế theo vế giữ nguyên đơn vị μM không cần qua bước đổi 10⁻⁶):</b></p>
+            <p>Lập tỉ số trực tiếp giữa phương trình Beer–Lambert của mẫu thử (<code>Aₓ = ε · l · cₓ</code>) và của mẫu chuẩn (<code>A₀ = ε · l · c₀</code>), cả hai thông số trung gian <code>ε</code> và <code>l</code> đồng thời tự triệt tiêu:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">Aₓ</span><span class="den">A₀</span></span> = <span class="m-frac"><span class="num">ε × l × cₓ</span><span class="den">ε × l × c₀</span></span> = <span class="m-frac"><span class="num">cₓ</span><span class="den">c₀</span></span> &nbsp;⟹&nbsp; cₓ = c₀ × <span class="m-frac"><span class="num">Aₓ</span><span class="den">A₀</span></span> = 200 μM × <span class="m-frac"><span class="num">0.360</span><span class="den">0.480</span></span> = 200 × <span class="m-frac"><span class="num">3</span><span class="den">4</span></span> = 150 μM</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cách 1 là nền tảng bắt buộc khi đề bài yêu cầu báo cáo hằng số vật lý <code>ε</code> (<code>2400 L·mol⁻¹·cm⁻¹</code>) hoặc khi mẫu thử được đo trong một cuvette có bề dày khác mẫu chuẩn (<code>lₓ ≠ l₀</code>). Ngược lại, trong các vòng thi tốc độ <b>IJSO / EOES</b> khi dùng chung cuvette, Cách 2 giúp tính thẳng <code>cₓ = 150 μM</code> trong 5 giây và miễn nhiễm hoàn toàn với lỗi bấm nhầm lũy thừa <code>10⁻⁶ ↔ 10⁻⁴</code> khi đổi qua lại giữa <code>μM</code> và <code>mol/L</code>!</p>
+          `
+        }
+      ],
+      finalAnswerHtml: 'Nồng độ của mẫu dung dịch <code>KMnO₄</code> chưa biết là <code>cₓ = 150 μM</code> (<code>1.50 × 10⁻⁴ mol/L</code>).',
+      answerCalcHtml: '<code>ε = A₀ ÷ (l · c₀) = 0.480 ÷ (1.00 × 2.00 × 10⁻⁴) = 2400 L·mol⁻¹·cm⁻¹ ⟹ cₓ = Aₓ ÷ (ε · l) = 0.360 ÷ 2400 = 1.50 × 10⁻⁴ mol/L = 150 μM</code>.',
+      answerVerifyHtml: 'Kiểm chứng chéo bằng tỉ số đường chuẩn tuyến tính: <code>cₓ ÷ c₀ = 150 ÷ 200 = 0.750</code> và <code>Aₓ ÷ A₀ = 0.360 ÷ 0.480 = 0.750</code> (khớp tuyệt đối 100%, hệ số hấp thụ mol <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> đúng bằng giá trị thực nghiệm chuẩn của <code>MnO₄⁻</code> tại <code>525 nm</code>).',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Quang phổ UV–Vis IJSO / EOES thường gặp</div><ul><li><b>Bẫy 1 (Đảo ngược tỉ số A₀ / Aₓ khi nhân chéo):</b> Nhìn thấy <code>A</code> giảm từ <code>0.480</code> xuống <code>0.360</code> nhưng lại lập nhầm tỉ lệ nghịch <code>cₓ = 200 × (0.480 ÷ 0.360)</code> dẫn tới đáp số sai <code>266.7 μM</code>! Hãy nhớ: dung dịch càng đặc thì màu càng đậm và hấp thụ ánh sáng càng mạnh (<code>A</code> tỉ lệ thuận với <code>c</code>).</li><li><b>Bẫy 2 (Sai lệch bậc lũy thừa 10⁻⁶ vs 10⁻³ khi đổi đơn vị μM):</b> Nhầm tiền tố micro (<code>μ = 10⁻⁶</code>) với mili (<code>m = 10⁻³</code>), hoặc sau khi tính đúng <code>cₓ = 1.50 × 10⁻⁴ mol/L</code> lại quên đổi sang <code>μM</code> nên nhập đáp số sai <code>0.00015</code> hoặc <code>0.15</code>!</li><li><b>Bẫy 3 (Quên vùng giới hạn tuyến tính Beer–Lambert ở dung dịch quá đặc):</b> Trong thực nghiệm EOES, nếu mẫu <code>KMnO₄</code> quá đặc làm <code>A &gt; 2.0</code> (chỉ dưới <code>1%</code> ánh sáng lọt qua đến đầu thu, đường chuẩn bị cong do ánh sáng lạc và tương tác tĩnh điện giữa các ion), tuyệt đối không được ngoại suy thẳng mà phải <b>pha loãng chính xác</b> mẫu sao cho <code>A</code> rơi về vùng tối ưu <code>0.2 – 0.8</code> rồi mới đo!</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Tại sao đo dung dịch thuốc tím <code>KMnO₄</code> (màu tím đỏ) lại chiếu chùm tia đơn sắc <code>λ = 525 nm</code> (màu lục) mà không chiếu tia màu tím? Bởi vì mắt ta nhìn thấy dung dịch có màu tím chính là do dung dịch <i>cho tia tím đi qua</i> và <b>hấp thụ mạnh nhất màu bổ sung của nó là màu lục (<code>525 nm</code>)</b>! Chọn đúng đỉnh <code>λ<sub>max</sub></code> giúp độ nhạy <code>ε</code> đạt cực đại và giảm thiểu sai số khi khe bước sóng dao động nhẹ.</p>',
+      exam2: {
+        title: 'Bẫy Phi Tuyến Của Độ Truyền Qua Ánh Sáng T% Khi Tăng Gấp Ba Bề Dày Cuvette',
+        exam: 'IJSO — International Junior Science Olympiad (Experimental Test) & Olimpiada Chemiczna Jr (Ba Lan)',
+        twistSummary: 'Độ hấp thụ quang A tỉ lệ bậc nhất với bề dày cuvette l, nhưng độ truyền qua T = I / I₀ = 10⁻ᴬ lại suy giảm theo quy luật hàm mũ lũy thừa!',
+        answerUnit: '%',
+        answerTolerance: { value: 12.5, relTol: 0.005, absTol: 0.05 },
+        answerPlaceholder: 'Nhập độ truyền qua ánh sáng T₂ theo đơn vị %...',
+        acceptedAnswers: ['12.5'],
+        statementHtml: `
+          <p>Một dung dịch phức màu xanh của ion <code>Cu²⁺</code> đựng trong cuvette chuẩn có bề dày quang học <code>l₁ = 1.00 cm</code> cho độ truyền qua ánh sáng đơn sắc là <code>T₁ = I₁ / I₀ = 50.0%</code> (tức đúng một nửa cường độ chùm sáng đơn sắc ban đầu bị dung dịch hấp thụ, nửa còn lại truyền qua đến đầu thu quang điện). Nếu giữ nguyên dung dịch đó nhưng rót sang một cuvette dài hơn có bề dày <code>l₂ = 3.00 cm</code> và đo ở cùng bước sóng đơn sắc (bỏ qua phản xạ ở thành thủy tinh cuvette, biết <code>A = −log₁₀(T) = ε · l · c</code>).</p>
+          <p>Tính độ truyền qua ánh sáng <code>T₂</code> bây giờ bằng bao nhiêu phần trăm (<code>%</code>)?</p>
+        `,
+        hints: [
+          'Cảnh giác tuyệt đối: <code>1.00 cm</code> hấp thụ <code>50%</code> chùm sáng <b>KHÔNG</b> có nghĩa là <code>3.00 cm</code> sẽ hấp thụ <code>3 × 50% = 150%</code> hay truyền qua <code>50% ÷ 3 = 16.7%</code>! Đại lượng tỉ lệ thuận với bề dày <code>l</code> là độ hấp thụ quang <code>A = −log₁₀(T)</code>, không phải <code>T</code>!',
+          'Đổi <code>T₁ = 50.0%</code> ra số thập phân không thứ nguyên <code>T₁ = 0.500</code> để tính <code>A₁ = −log₁₀(0.500)</code>, rồi dùng tỉ lệ tuyến tính <code>A₂ = (l₂ ÷ l₁) × A₁ = 3 A₁</code>.',
+          'Từ <code>A₂ = 3 A₁</code>, giải ngược <code>T₂ = 10<sup>−A₂</sup> = (10<sup>−A₁</sup>)³ = (T₁)³</code> rồi nhân <code>100%</code> (hoặc hình dung chùm sáng đi qua 3 lớp dung dịch <code>1 cm</code> nối tiếp nhau, mỗi lớp giữ lại một nửa phần ánh sáng đi vào nó!).'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là câu hỏi "sát thủ" nổi tiếng nhất trong đề thi thực nghiệm <b>IJSO</b> nhằm phân biệt học sinh hiểu bản chất vật lý của sự hấp thụ photon với học sinh làm toán tam suất máy móc! Nếu <code>1 cm</code> dung dịch hấp thụ <code>50%</code> số photon tới, tại sao <code>2 cm</code> không hấp thụ hết <code>100%</code> và <code>3 cm</code> không hấp thụ... <code>150%</code>? Bởi vì xác suất một photon bị bắt giữ khi đi qua một lát dung dịch chỉ tính trên <b>số photon còn sống sót đi vào lát đó</b>! Lớp <code>1 cm</code> đầu tiên chặn <code>50%</code> của <code>I₀</code>, chỉ còn <code>50% I₀</code> đi vào lớp <code>1 cm</code> thứ hai; lớp thứ hai lại chặn một nửa của phần còn lại đó (tức <code>25% I₀</code>), để lọt <code>25% I₀</code> sang lớp thứ ba; và lớp thứ ba chặn tiếp một nửa nữa, để lọt đúng <code>12.5% I₀</code> ra ngoài! Đó chính là nguồn gốc vật lý vì sao định luật Beer–Lambert phải có hàm <code>−log₁₀(T) = ε · l · c</code>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Quy đổi T₁% sang tỉ số cường độ thập phân chuẩn):</b> Đổi <code>T₁ = 50.0%</code> thành phân số không thứ nguyên <code>T₁ = 50.0 ÷ 100 = 0.500 = 1/2</code> trước khi đưa vào biểu thức logarit <code>A₁ = −log₁₀(T₁)</code>.</li>
+            <li><b>Mở khóa 2 (Áp dụng tính tuyến tính của độ hấp thụ quang A theo bề dày l):</b> Vì giữ nguyên dung dịch (<code>c = const</code>) và cùng bước sóng (<code>ε = const</code>), khi bề dày tăng gấp <code>3</code> lần (<code>l₂ = 3.00 cm = 3 l₁</code>) thì độ hấp thụ quang tăng đúng gấp <code>3</code> lần: <code>A₂ = 3 A₁</code>.</li>
+            <li><b>Mở khóa 3 (Biến đổi mũ logarit tìm độ truyền qua T₂%):</b> Dùng tính chất <code>−log₁₀(T₂) = 3 × [−log₁₀(T₁)] = −log₁₀(T₁³)</code> suy ra thẳng <code>T₂ = T₁³ = (0.500)³ = 0.125 = 12.5%</code> chính xác tuyệt đối không sai số làm tròn!</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện quang học, Chuẩn hóa thang đo độ truyền qua T &amp; Đặt ẩn):</b></p>
+          <ul>
+            <li>Ở lần đo thứ nhất với cuvette dày <code>l₁ = 1.00 cm</code>: độ truyền qua phần trăm là <code>T₁(%) = 50.0%</code>. Quy đổi sang độ truyền qua thập phân chuẩn (tỉ số không thứ nguyên giữa cường độ tia ló <code>I₁</code> và cường độ tia tới <code>I₀</code>): <code>T₁ = I₁ ÷ I₀ = 50.0 ÷ 100 = 0.500</code>.</li>
+            <li>Ở lần đo thứ hai với cuvette dày <code>l₂ = 3.00 cm</code>: dùng <b>cùng dung dịch phức <code>Cu²⁺</code></b> (nồng độ mol <code>c</code> không đổi) và đo tại <b>cùng bước sóng đơn sắc</b> (hệ số hấp thụ mol <code>ε</code> không đổi).</li>
+            <li>Hệ thức liên hệ giữa độ hấp thụ quang <code>A</code> và độ truyền qua thập phân <code>T</code>: <code>A = −log₁₀(T) ⟺ T = 10<sup>−A</sup></code>. Cần xác định <code>T₂(%) = T₂ × 100%</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Giữ nguyên <code>ε</code> và <code>c</code>, tăng bề dày quang học từ <code>l₁ = 1.00 cm</code> (với <code>T₁ = 0.500</code>) lên <code>l₂ = 3.00 cm</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng Định luật Beer–Lambert lập tỉ số tuyến tính cho A₁ và A₂):</b></p>
+          <p>Mặc dù độ truyền qua <code>T</code> phụ thuộc phi tuyến vào bề dày cuvette, độ hấp thụ quang <code>A</code> tuân theo định luật Beer–Lambert tuyến tính nghiêm ngặt đối với <code>l</code>:</p>
+          <div class="math-block">A₁ = −log₁₀(T₁) = ε × l₁ × c &nbsp;&nbsp;và&nbsp;&nbsp; A₂ = −log₁₀(T₂) = ε × l₂ × c &nbsp;⟹&nbsp; <span class="m-frac"><span class="num">A₂</span><span class="den">A₁</span></span> = <span class="m-frac"><span class="num">l₂</span><span class="den">l₁</span></span></div>
+          <p>Biến đổi phương trình logarit bằng quy tắc đưa thừa số vào số mũ (<code>k · log₁₀(x) = log₁₀(x<sup>k</sup>)</code>) để rút ra công thức chữ tường minh của <code>T₂</code> theo <code>T₁</code>:</p>
+          <div class="math-block">−log₁₀(T₂) = <span class="m-frac"><span class="num">l₂</span><span class="den">l₁</span></span> × [−log₁₀(T₁)] = −log₁₀[(T₁)<sup>l₂ / l₁</sup>] &nbsp;⟹&nbsp; T₂ = (T₁)<sup>l₂ / l₁</sup></div>
+          <ul>
+            <li>Tỉ số bề dày quang học <code>k = l₂ ÷ l₁</code> đóng vai trò là <b>số mũ lũy thừa</b> của độ truyền qua thập phân <code>T₁</code> (chứ tuyệt đối không phải hệ số nhân hay hệ số chia tuyến tính!).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Độ hấp thụ quang nhân lên theo tỉ số <code>A₂ = (l₂ ÷ l₁) · A₁</code>, kéo theo độ truyền qua thập phân tuân theo luật lũy thừa <code>T₂ = (T₁)<sup>l₂ / l₁</sup></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số tính T₂%):</b></p>
+          <p>Tính tỉ số bề dày quang học giữa hai cuvette:</p>
+          <div class="math-block">k = <span class="m-frac"><span class="num">l₂</span><span class="den">l₁</span></span> = <span class="m-frac"><span class="num">3.00 cm</span><span class="den">1.00 cm</span></span> = 3</div>
+          <p>(Nếu tính tường minh qua giá trị số của độ hấp thụ quang: <code>A₁ = −log₁₀(0.500) = log₁₀(2) ≈ 0.30103</code>, suy ra <code>A₂ = 3 × A₁ = 3 × log₁₀(2) = log₁₀(2³) = log₁₀(8) ≈ 0.90309</code>). Thay <code>T₁ = 0.500</code> và <code>k = 3</code> vào biểu thức tìm độ truyền qua <code>T₂</code> rồi đổi sang phần trăm:</p>
+          <div class="math-block">T₂ = 10<sup>−A₂</sup> = (0.500)³ = 0.500 × 0.500 × 0.500 = 0.125 &nbsp;⟹&nbsp; T₂(%) = 0.125 × 100% = 12.5%</div>
+          <p>✅ <b>Chốt Bước 3:</b> Trong cuvette dày <code>3.00 cm</code>, độ hấp thụ quang tăng lên <code>A₂ ≈ 0.903</code> và độ truyền qua giảm xuống còn đúng <code>T₂ = 12.5%</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào định nghĩa gốc, Kiểm tra giới hạn vật lí &amp; Kết luận):</b></p>
+          <p>Kiểm chứng tính tự nhất quán vật lý của nghiệm <code>T₂ = 12.5%</code>:</p>
+          <ul>
+            <li><b>Kiểm tra giới hạn biên vật lý:</b> Dù tăng bề dày <code>l</code> lên lớn đến đâu (<code>l → +∞</code>), hàm mũ <code>T = (0.500)<sup>l</sup></code> luôn nằm chặt trong khoảng vật lý hợp lệ <code>0% &lt; T &lt; 100%</code> (không bao giờ xảy ra nghịch lý truyền qua âm!).</li>
+            <li><b>Thử lại tỉ số định luật Beer–Lambert:</b> <code>[−log₁₀(0.125)] ÷ [−log₁₀(0.500)] = [log₁₀(8)] ÷ [log₁₀(2)] = [3 log₁₀(2)] ÷ [log₁₀(2)] = 3 = l₂ ÷ l₁</code> (khớp tuyệt đối <code>100%</code>!).</li>
+          </ul>
+          <p>Vậy độ truyền qua ánh sáng <code>T₂</code> khi đo trong cuvette dày <code>3.00 cm</code> là <code>12.5%</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Mô hình hóa cuvette 3.00 cm thành 3 lớp dung dịch 1.00 cm ghép nối tiếp):</b></p>
+          <p>Theo định luật suy giảm bức xạ Bouguer–Lambert, ta chia chiều dài <code>l₂ = 3.00 cm</code> của dung dịch đồng nhất thành <code>3</code> lát mỏng liên tiếp nhau, mỗi lát có bề dày đúng bằng <code>l₁ = 1.00 cm</code>. Vì bản chất dung dịch ở mọi lát giống hệt nhau, cứ đi qua một lát dày <code>1.00 cm</code> thì cường độ chùm sáng ló ra khỏi lát đó luôn bằng <code>50.0%</code> (tức bằng <code>1/2</code>) cường độ chùm sáng đi vào mặt trước của chính lát đó!</p>
+
+          <p><b>Bước 2 (Truy vết cường độ chùm sáng I₀ qua từng lát 1 cm không cần bấm máy tính logarit):</b></p>
+          <p>Gọi <code>I₀</code> là cường độ chùm sáng đơn sắc chiếu vào mặt trước cuvette, ta theo dõi cường độ còn lại sau từng chặng <code>1.00 cm</code>:</p>
+          <div class="math-block">I₀ <span class="chem-arrow"><span class="cond">lát 1 (1 cm)</span><span class="arr">⟶</span></span> <span class="m-frac"><span class="num">1</span><span class="den">2</span></span> I₀ <span class="chem-arrow"><span class="cond">lát 2 (1 cm)</span><span class="arr">⟶</span></span> <span class="m-frac"><span class="num">1</span><span class="den">4</span></span> I₀ <span class="chem-arrow"><span class="cond">lát 3 (1 cm)</span><span class="arr">⟶</span></span> <span class="m-frac"><span class="num">1</span><span class="den">8</span></span> I₀ = 0.125 I₀ &nbsp;⟹&nbsp; T₂ = 12.5%</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Mô hình ghép lát nối tiếp ở Cách 2 cho kết quả <code>12.5%</code> nhẩm trong 3 giây giống hệt quy luật <b>chu kỳ bán rã phóng xạ</b> (mỗi <code>1.00 cm</code> đóng vai trò là một "bề dày một nửa" <i>half-value layer</i> làm cường độ chùm sáng giảm đi một nửa: <code>100% → 50% → 25% → 12.5%</code>!). Khi tỉ số <code>l₂ ÷ l₁</code> (hoặc <code>c₂ ÷ c₁</code>) là số nguyên <code>2, 3, 4</code>, dùng Cách 2 vừa nhanh gấp bội vừa không sợ sai số làm tròn <code>log₁₀(2) ≈ 0.30</code>; còn khi tỉ số lẻ (ví dụ <code>l₂ = 2.45 cm</code>), công thức tổng quát <code>T₂ = (T₁)<sup>2.45</sup></code> ở Cách 1 giải quyết trọn vẹn mọi trường hợp!</p>
+        `,
+        finalAnswerHtml: 'Độ truyền qua ánh sáng trong cuvette dày <code>3.00 cm</code> là <code>T₂ = 12.5%</code> (ứng với <code>87.5%</code> ánh sáng bị hấp thụ).',
+        answerCalcHtml: '<code>T₁ = 50.0% = 0.500 ⟹ A₁ = −log₁₀(0.500); A₂ = (3.00 ÷ 1.00) × A₁ = 3 A₁ ⟹ T₂ = 10<sup>−3A₁</sup> = (T₁)³ = (0.500)³ = 0.125 = 12.5%</code>.',
+        answerVerifyHtml: 'Kiểm chứng từng lát dày <code>1.00 cm</code> nối tiếp: sau <code>1 cm</code> còn <code>50.0%</code>, sau <code>2 cm</code> còn <code>50.0% × 0.5 = 25.0%</code>, sau <code>3 cm</code> còn <code>25.0% × 0.5 = 12.5%</code>; kiểm tra <code>A₂ = −log₁₀(0.125) ≈ 0.90309 = 3 × 0.30103 = 3 A₁</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy phi tuyến kinh điển của Độ Truyền Qua T% trong đề thi IJSO</div><ul><li><b>Bẫy 1 (Ngộ nhận T% tỉ lệ nghịch bậc nhất với bề dày l):</b> Thấy cuvette dày gấp <code>3</code> lần liền lấy <code>50.0% ÷ 3</code> dẫn tới đáp số sai <code>16.67%</code>! (Hoặc ngây thơ nhân <code>3 × 50% = 150%</code> ánh sáng bị hấp thụ — phi vật lý!). Luôn khắc cốt ghi tâm: chỉ có <code>A</code> mới tuyến tính với <code>l</code> và <code>c</code>!</li><li><b>Bẫy 2 (Thay trực tiếp con số phần trăm 50 vào hàm −log₁₀(T) mà quên chia 100):</b> Tính sai <code>A₁ = −log₁₀(50) = −1.699</code> thay vì <code>−log₁₀(0.500) = +0.301</code>! Nếu dùng thang <code>%T</code> thì công thức đúng phải là <code>A = 2 − log₁₀(%T)</code> (vì <code>−log₁₀(%T ÷ 100) = log₁₀(100) − log₁₀(%T) = 2 − log₁₀(%T)</code>).</li><li><b>Bẫy 3 (Trả lời nhầm phần trăm ánh sáng BỊ HẤP THỤ thay vì phần trăm TRUYỀN QUA):</b> Sau khi tính đúng <code>T₂ = 12.5%</code> truyền qua, một số thí sinh lại lấy <code>100% − 12.5%</code> và điền nhầm đáp số sai <code>87.5%</code> (độ tắt/phần hấp thụ)!</li></ul>'
+      },
+      exam3: {
+        title: 'Quy Trình Pha Loãng Hai Cấp Định Lượng Hàm Lượng Mangan Trong Mẫu Thép Hợp Kim',
+        exam: "RSC Schools' Analyst Competition (Anh Quốc) & EOES — European Olympiad of Experimental Science",
+        twistSummary: 'Truy ngược nồng độ đo quang ở Bình 2 (100.0 mL) qua hệ số pha loãng về toàn bộ Bình 1 (250.0 mL) để tính phần trăm khối lượng Mn trong mẫu thép.',
+        answerUnit: '%',
+        answerTolerance: { value: 1.0, relTol: 0.01, absTol: 0.01 },
+        answerPlaceholder: 'Nhập phần trăm khối lượng mangan %m(Mn) trong mẫu thép...',
+        acceptedAnswers: ['1', '1.0', '1.00'],
+        statementHtml: `
+          <p>Trong cuộc thi phân tích thực nghiệm <i>RSC Schools' Analyst</i>, để xác định hàm lượng mangan trong hợp kim thép, học sinh hòa tan hoàn toàn <code>0.550 g</code> mẫu thép trong axit <code>HNO₃</code> nóng, dùng <code>KIO₄</code> oxi hóa định lượng toàn bộ mangan (<code>M<sub>Mn</sub> = 55.0 g/mol</code>) thành ion pemanganat màu tím <code>MnO₄⁻</code> rồi chuyển vào bình định mức <code>250.0 mL</code>, thêm nước cất đến vạch (<b>Bình 1</b>). Vì dung dịch Bình 1 khá đậm màu, học sinh dùng pipet bầu hút chính xác <code>25.0 mL</code> dung dịch từ Bình 1 cho vào bình định mức <code>100.0 mL</code> rồi pha loãng bằng nước cất đến vạch (<b>Bình 2</b>). Đem dung dịch Bình 2 đo quang ở <code>525 nm</code> trong cuvette dày <code>l = 1.00 cm</code> (biết hệ số hấp thụ mol của <code>MnO₄⁻</code> là <code>ε = 2400 L·mol⁻¹·cm⁻¹</code>) thu được độ hấp thụ quang <code>A = 0.240</code>.</p>
+          <p>Tính phần trăm khối lượng mangan (<code>%m<sub>Mn</sub></code>) có trong mẫu thép hợp kim ban đầu.</p>
+        `,
+        hints: [
+          'Bước đầu tiên: áp dụng định luật Beer–Lambert <code>c₂ = A ÷ (ε × l)</code> cho phép đo quang để tìm nồng độ mol của <code>MnO₄⁻</code> trong <b>Bình 2</b> (<code>100.0 mL</code>).',
+          'Truy ngược về <b>Bình 1</b>: khi hút <code>25.0 mL</code> từ Bình 1 pha thành <code>100.0 mL</code> Bình 2 (pha loãng gấp <code>4</code> lần), nồng độ Bình 1 là <code>c₁ = c₂ × (100.0 ÷ 25.0)</code>; sau đó nhân với thể tích toàn bộ Bình 1 (<code>0.2500 L</code>) mới ra tổng số mol <code>MnO₄⁻</code> của cả mẫu thép!',
+          'Bảo toàn nguyên tố Mangan: <code>n(Mn trong 0.550 g thép) = n(MnO₄⁻ toàn Bình 1)</code>, nhân với <code>55.0 g/mol</code> rồi chia cho <code>0.550 g</code> nhân <code>100%</code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là bài toán xương sống của mọi phòng thí nghiệm kiểm định luyện kim và môi trường chuẩn quốc tế (<i>RSC Schools' Analyst / ISO Steel Analysis</i>)! Trong mẫu thép hợp kim, sắt chiếm gần <code>98–99%</code> còn mangan chỉ chiếm khoảng <code>0.5–1.5%</code> để tăng độ cứng chống mài mòn. Khi oxi hóa hoàn toàn <code>Mn²⁺</code> không màu bằng kali peiođat (<code>2Mn²⁺ + 5IO₄⁻ + 3H₂O ⟶ 2MnO₄⁻ + 5IO₃⁻ + 6H⁺</code>), chỉ riêng mangan biến thành ion tím hồng <code>MnO₄⁻</code> hấp thụ cực mạnh ở <code>525 nm</code>! Sơ đồ chuẩn bị mẫu gồm <b>hai tầng thể tích</b> mà thí sinh cực dễ nhầm lẫn nếu không vẽ mũi tên truy ngược: <code>0.550 g thép ⟶ Bình 1 (250.0 mL) ⟶ trích 25.0 mL (chỉ bằng 1/10 lượng mẫu!) ⟶ pha thành Bình 2 (100.0 mL) ⟶ rót 3 mL vào cuvette đo A = 0.240</code>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Giải nồng độ tại điểm cuối máy đo quang — Bình 2):</b> Chia <code>A = 0.240</code> cho <code>(ε × l) = 2400 × 1.00</code> tìm ngay nồng độ trong cuvette (cũng chính là nồng độ của Bình 2): <code>c₂ = 1.00 × 10⁻⁴ mol/L</code>.</li>
+            <li><b>Mở khóa 2 (Nhân hệ số pha loãng &amp; Quy về toàn bộ thể tích Bình 1):</b> Bình 1 đặc gấp <code>100.0 ÷ 25.0 = 4.00</code> lần Bình 2 nên <code>c₁ = 4.00 × 10⁻⁴ mol/L</code>; nhân với thể tích toàn bộ Bình 1 là <code>V₁ = 0.2500 L</code> thu được tổng số mol <code>n(MnO₄⁻) = 1.00 × 10⁻⁴ mol</code>.</li>
+            <li><b>Mở khóa 3 (Bảo toàn nguyên tố Mangan tính phần trăm khối lượng):</b> Toàn bộ <code>Mn</code> trong <code>0.550 g</code> thép nằm trọn trong Bình 1 nên <code>m(Mn) = 1.00 × 10⁻⁴ × 55.0 = 0.00550 g</code>, chia cho <code>0.550 g</code> chốt <code>%m<sub>Mn</sub> = 1.00%</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt sơ đồ phân tích hai bình định mức &amp; Đổi toàn bộ thể tích sang đơn vị Lít):</b></p>
+          <ul>
+            <li>Khối lượng mẫu thép hợp kim đem phân tích: <code>m<sub>thép</sub> = 0.550 g</code>; khối lượng mol nguyên tử Mangan: <code>M<sub>Mn</sub> = 55.0 g/mol</code>.</li>
+            <li><b>Bình định mức 1 (dung dịch gốc chứa 100% lượng Mn của mẫu thép):</b> thể tích <code>V₁ = 250.0 mL = 0.2500 L</code>, nồng độ mol <code>c₁</code> (<code>mol/L</code>).</li>
+            <li><b>Thao tác trích mẫu &amp; pha loãng sang Bình định mức 2:</b> thể tích pipet hút ra từ Bình 1 là <code>V<sub>hút</sub> = 25.0 mL = 0.0250 L</code>; định mức thành thể tích Bình 2 là <code>V₂ = 100.0 mL = 0.1000 L</code>, nồng độ mol <code>c₂</code> (<code>mol/L</code>).</li>
+            <li>Thông số đo quang trên dung dịch Bình 2 ở <code>λ = 525 nm</code>: bề dày cuvette <code>l = 1.00 cm</code>, hệ số hấp thụ mol <code>ε = 2400 L·mol⁻¹·cm⁻¹</code>, độ hấp thụ quang <code>A = 0.240</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Máy đo quang đo trực tiếp nồng độ <code>c₂</code> của Bình 2 (<code>0.1000 L</code>), được pha từ <code>0.0250 L</code> trích ra trong tổng số <code>0.2500 L</code> của Bình 1.</p>
+
+          <p><b>Bước 2 (Thiết lập chuỗi phương trình Beer–Lambert, Bảo toàn pha loãng &amp; Bảo toàn nguyên tố Mn):</b></p>
+          <p>Áp dụng Định luật Beer–Lambert cho dung dịch trong Bình 2 để xác định nồng độ <code>c₂</code>:</p>
+          <div class="math-block">A = ε × l × c₂ &nbsp;⟹&nbsp; c₂ = <span class="m-frac"><span class="num">A</span><span class="den">ε × l</span></span></div>
+          <p>Áp dụng bảo toàn số mol chất tan trong thao tác pha loãng (<code>c₁ × V<sub>hút</sub> = c₂ × V₂</code>) để tìm <code>c₁</code>, sau đó nhân với <code>V₁</code> và áp dụng <b>Định luật Bảo toàn Nguyên tố Mangan</b> (<code>Mn (thép) ⟶ Mn²⁺ ⟶ MnO₄⁻</code> với tỉ lệ nguyên tử <code>1 : 1</code>) để lập biểu thức tổng số mol <code>n(Mn)</code> trong toàn bộ <code>0.550 g</code> mẫu thép:</p>
+          <div class="math-block">c₁ = c₂ × <span class="m-frac"><span class="num">V₂</span><span class="den">V<sub>hút</sub></span></span> &nbsp;⟹&nbsp; n(Mn) = n₁(MnO₄⁻) = c₁ × V₁ = c₂ × <span class="m-frac"><span class="num">V₂</span><span class="den">V<sub>hút</sub></span></span> × V₁</div>
+          <ul>
+            <li>Tỉ số không thứ nguyên <code>DF = V₂ ÷ V<sub>hút</sub> = 100.0 ÷ 25.0 = 4.00</code> là <b>hệ số pha loãng</b> từ Bình 1 sang Bình 2.</li>
+            <li>Phần trăm khối lượng Mangan trong mẫu thép: <code>%m<sub>Mn</sub> = [n(Mn) × M<sub>Mn</sub> ÷ m<sub>thép</sub>] × 100%</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Tổng số mol Mangan trong mẫu thép được quyết định bởi hệ thức <code>n(Mn) = [A ÷ (ε × l)] × (V₂ ÷ V<sub>hút</sub>) × V₁</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi số học tuần tự từng chặng không nhảy bước &amp; Tính %m<sub>Mn</sub>):</b></p>
+          <p>Tính nồng độ mol của ion <code>MnO₄⁻</code> trong Bình 2 từ kết quả đo quang:</p>
+          <div class="math-block">c₂ = <span class="m-frac"><span class="num">0.240</span><span class="den">2400 L·mol⁻¹·cm⁻¹ × 1.00 cm</span></span> = 1.00 × 10⁻⁴ mol/L</div>
+          <p>Truy ngược nồng độ <code>c₁</code> và tổng số mol <code>n(Mn)</code> có trong toàn bộ <code>0.2500 L</code> dung dịch Bình 1:</p>
+          <div class="math-block">c₁ = (1.00 × 10⁻⁴ mol/L) × <span class="m-frac"><span class="num">100.0 mL</span><span class="den">25.0 mL</span></span> = 4.00 × 10⁻⁴ mol/L &nbsp;⟹&nbsp; n(Mn) = (4.00 × 10⁻⁴ mol/L) × 0.2500 L = 1.00 × 10⁻⁴ mol</div>
+          <p>Tính khối lượng Mangan nguyên chất và phần trăm khối lượng Mangan trong <code>0.550 g</code> mẫu thép hợp kim:</p>
+          <div class="math-block">m(Mn) = (1.00 × 10⁻⁴ mol) × 55.0 g/mol = 0.00550 g &nbsp;⟹&nbsp; %m<sub>Mn</sub> = <span class="m-frac"><span class="num">0.00550 g</span><span class="den">0.550 g</span></span> × 100% = 1.00%</div>
+          <p>✅ <b>Chốt Bước 3:</b> Mẫu thép hợp kim chứa đúng <code>0.00550 g</code> (<code>5.50 mg</code>) mangan, chiếm <code>%m<sub>Mn</sub> = 1.00%</code> về khối lượng.</p>
+
+          <p><b>Bước 4 (Thử lại bằng diễn trình xuôi từ mẫu thép &amp; Kiểm chứng lý do kỹ thuật pha loãng):</b></p>
+          <p>Ta kiểm tra ngược từ mẫu thép chứa <code>1.00% Mn</code> để thấy rõ cả sự chính xác số học lẫn ý nghĩa thiết kế quy trình:</p>
+          <ul>
+            <li><b>Kiểm tra xuôi từng bước:</b> <code>0.550 g</code> thép <code>1.00% Mn</code> chứa <code>5.50 mg Mn = 1.00 × 10⁻⁴ mol</code> → pha vào <code>0.2500 L</code> Bình 1 cho <code>c₁ = 4.00 × 10⁻⁴ M</code> → pha loãng <code>4</code> lần sang Bình 2 cho <code>c₂ = 1.00 × 10⁻⁴ M</code> → độ hấp thụ <code>A = 2400 × 1.00 × 1.00 × 10⁻⁴ = 0.240</code> (khớp <code>100%</code>!).</li>
+            <li><b>Ý nghĩa thực nghiệm:</b> Nếu đo trực tiếp Bình 1 không pha loãng thì <code>A₁ = 0.960</code> (sát ranh giới trên), còn với các mác thép giàu mangan (<code>2–3% Mn</code>) thì <code>A₁ ≈ 2.0–2.9</code> sẽ vượt ngưỡng tuyến tính; việc pha loãng <code>4</code> lần đưa <code>A</code> về vùng <code>0.240 – 0.720</code> cực kỳ chuẩn xác!</li>
+          </ul>
+          <p>Vậy phần trăm khối lượng mangan trong mẫu thép hợp kim là <code>1.00%</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tư duy Phân số mẫu trích — Aliquot Fraction trong Hóa phân tích công nghiệp):</b></p>
+          <p>Thay vì tính qua nồng độ trung gian <code>c₁</code>, nhà hóa phân tích theo dõi trực tiếp <b>tỉ phần mẫu thép</b> đi vào Bình 2: Bình 1 (<code>250.0 mL</code>) chứa toàn bộ lượng mangan của <code>0.550 g</code> thép; khi pipet hút ra đúng <code>25.0 mL</code> từ Bình 1 đưa sang Bình 2, ta đã lấy ra đúng phân số <code>f = 25.0 ÷ 250.0 = 1/10</code> tổng lượng mẫu! Nghĩa là toàn bộ Bình 2 (<code>V₂ = 0.1000 L</code>) chứa chính xác lượng mangan tương ứng với <code>m<sub>thép hiệu dụng</sub> = (1/10) × 0.550 g = 0.0550 g</code> mẫu thép!</p>
+
+          <p><b>Bước 2 (Tính thẳng số mol Mn trong Bình 2 và chia cho khối lượng mẫu hiệu dụng 0.0550 g):</b></p>
+          <p>Từ <code>c₂ = A ÷ (ε · l) = 0.240 ÷ 2400 = 1.00 × 10⁻⁴ mol/L</code>, tổng số mol <code>MnO₄⁻</code> đang nằm trong toàn bộ <code>0.1000 L</code> Bình 2 là <code>n₂ = c₂ × V₂ = 1.00 × 10⁻⁵ mol</code>, suy ra ngay:</p>
+          <div class="math-block">%m<sub>Mn</sub> = <span class="m-frac"><span class="num">n₂ × M<sub>Mn</sub></span><span class="den">f × m<sub>thép</sub></span></span> × 100% = <span class="m-frac"><span class="num">(1.00 × 10⁻⁵ mol) × 55.0 g/mol</span><span class="den">0.0550 g</span></span> × 100% = <span class="m-frac"><span class="num">5.50 × 10⁻⁴</span><span class="den">0.0550</span></span> × 100% = 1.00%</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Phương pháp <b>tỉ phần mẫu trích (Aliquot Fraction <code>f = V<sub>hút</sub> ÷ V₁ = 1/10</code>)</b> ở Cách 2 là vũ khí bí mật của các đội tuyển <i>RSC Schools' Analyst</i> và <i>IChO Thực nghiệm</i> khi gặp chuỗi pha loãng 3–4 bình nối tiếp (ví dụ trích <code>10 mL / 250 mL</code> rồi lại trích <code>25 mL / 100 mL</code> ⇒ chỉ cần nhân hai phân số trích <code>f = (10/250) × (25/100) = 1/100</code> mẫu gốc là ra thẳng đáp số mà không bao giờ nhân nhầm thành chia!).</p>
+        `,
+        finalAnswerHtml: 'Phần trăm khối lượng mangan trong mẫu thép hợp kim là <code>%m<sub>Mn</sub> = 1.00%</code>.',
+        answerCalcHtml: '<code>c₂ = 0.240 ÷ (2400 × 1.00) = 1.00 × 10⁻⁴ M ⟹ c₁ = 1.00 × 10⁻⁴ × (100.0 ÷ 25.0) = 4.00 × 10⁻⁴ M ⟹ n(Mn) = 4.00 × 10⁻⁴ × 0.2500 = 1.00 × 10⁻⁴ mol ⟹ %m(Mn) = (1.00 × 10⁻⁴ × 55.0 ÷ 0.550) × 100% = 1.00%</code>.',
+        answerVerifyHtml: 'Kiểm chứng bằng thể tích tương đương toàn mẫu <code>V<sub>eq</sub> = V₁ × (V₂ ÷ V<sub>hút</sub>) = 0.2500 L × (100.0 ÷ 25.0) = 1.000 L</code>: <code>n(Mn) = c₂ × V<sub>eq</sub> = 1.00 × 10⁻⁴ mol</code>, tương ứng <code>5.50 mg Mn</code> trên <code>550 mg</code> thép = đúng <code>1.00%</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Ba bẫy tính toán pha loãng làm rớt điểm nhiều nhất tại RSC Schools\' Analyst</div><ul><li><b>Bẫy 1 (Quên hệ số trích mẫu 250.0 / 25.0 = 10 lần — lỗi phổ biến số 1!):</b> Thí sinh tính số mol trong Bình 2 là <code>n₂ = c₂ × 0.100 L = 1.00 × 10⁻⁵ mol</code> rồi ngỡ đó là tổng số mol của cả cục thép <code>0.550 g</code>, dẫn tới đáp số sai <code>0.10%</code> (nhỏ hơn thực tế 10 lần vì mới tính trên <code>25.0 mL</code> trích ra chứ chưa nhân cho cả bình gốc <code>250.0 mL</code>!).</li><li><b>Bẫy 2 (Quên hệ số pha loãng 100.0 / 25.0 = 4 lần hoặc nhân ngược thành chia 4):</b> Lấy thẳng <code>c₂ = 1.00 × 10⁻⁴ M</code> nhân với <code>0.250 L</code> dẫn tới đáp số sai <code>0.25%</code>, hoặc chia <code>4</code> ra <code>0.0625%</code>!</li><li><b>Bẫy 3 (Nhân nhầm phân tử khối của KMnO₄ = 158 hay MnO₄⁻ = 119 thay vì nguyên tử khối Mn = 55.0):</b> Đề hỏi phần trăm khối lượng <b>nguyên tố mangan (<code>%m<sub>Mn</sub></code>)</b> trong hợp kim thép (thép chứa kim loại <code>Mn</code> chứ không chứa <code>KMnO₄</code>!), nếu nhân nhầm với <code>158</code> sẽ ra đáp số sai <code>2.87%</code>!</li></ul>'
+      },
+      exam4: {
+        title: 'Giải Chập Quang Phổ Hấp Thụ Hai Cấu Tử Độc Lập Bằng Phép Đo Kép Hai Bước Sóng',
+        exam: 'EOES — European Olympiad of Experimental Science & IJSO — Phân Tích Quang Phổ Đa Cấu Tử',
+        twistSummary: 'Khai thác định luật cộng tính độ hấp thụ quang Vierordt tại hai bước sóng 420 nm và 560 nm để lập hệ phương trình tuyến tính 2×2 giải tách nồng độ từng phẩm màu.',
+        answerUnit: 'mM',
+        answerTolerance: { value: 0.20, relTol: 0.01, absTol: 0.003 },
+        answerPlaceholder: 'Nhập nồng độ mol của chất X trong hỗn hợp (mM)...',
+        acceptedAnswers: ['0.2', '0.20'],
+        statementHtml: `
+          <p>Một dung dịch nước chứa đồng thời hai phẩm màu hữu cơ độc lập <code>X</code> (màu vàng, hấp thụ mạnh ở vùng tím xanh <code>420 nm</code>) và <code>Y</code> (màu tím đỏ, hấp thụ mạnh ở vùng lục vàng <code>560 nm</code>) không xảy ra phản ứng hóa học với nhau. Khi đo trong cuvette chuẩn có bề dày <code>l = 1.00 cm</code>, hệ số hấp thụ mol <code>ε</code> (đơn vị <code>L·mmol⁻¹·cm⁻¹</code>, tương thích trực tiếp với nồng độ tính theo <code>mM = mmol/L</code>) của từng chất nguyên chất và độ hấp thụ quang tổng cộng <code>A</code> của dung dịch hỗn hợp tại hai bước sóng được ghi nhận như sau:</p>
+          <ul>
+            <li>Tại bước sóng <code>λ₁ = 420 nm</code>: <code>ε<sub>X</sub>(420) = 4.00</code>, <code>ε<sub>Y</sub>(420) = 1.00</code> và độ hấp thụ tổng của hỗn hợp là <code>A(420) = 0.950</code>.</li>
+            <li>Tại bước sóng <code>λ₂ = 560 nm</code>: <code>ε<sub>X</sub>(560) = 0.50</code>, <code>ε<sub>Y</sub>(560) = 3.00</code> và độ hấp thụ tổng của hỗn hợp là <code>A(560) = 0.550</code>.</li>
+          </ul>
+          <p>Tính nồng độ mol của chất <code>X</code> trong dung dịch hỗn hợp (theo đơn vị <code>mM</code>).</p>
+        `,
+        hints: [
+          'Khi hai cấu tử <code>X</code> và <code>Y</code> không tương tác hóa học với nhau, <b>độ hấp thụ quang có tính cộng tính</b> (phương pháp Vierordt): <code>A<sub>tổng</sub>(λ) = A<sub>X</sub>(λ) + A<sub>Y</sub>(λ) = [ε<sub>X</sub>(λ)·c<sub>X</sub> + ε<sub>Y</sub>(λ)·c<sub>Y</sub>] × l</code>.',
+          'Kiểm tra đơn vị cực thuận lợi: <code>(L·mmol⁻¹·cm⁻¹) × (1.00 cm) × (mmol·L⁻¹)</code> tự triệt tiêu hoàn toàn, nên bạn đặt thẳng <code>c<sub>X</sub>, c<sub>Y</sub></code> theo đơn vị <code>mM</code> để lập hệ hai phương trình bậc nhất tại <code>420 nm</code> và <code>560 nm</code>!',
+          'Từ hệ <code>4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950</code> và <code>0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</code>, nhân phương trình đầu với <code>3</code> rồi trừ vế theo vế để khử sạch <code>c<sub>Y</sub></code> và tìm ngay <code>c<sub>X</sub></code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Làm thế nào để định lượng đồng thời hai phẩm màu trộn lẫn trong cùng một cốc nước (ví dụ chất màu vàng Tartrazine <code>E102</code> và chất màu đỏ Carmoisine <code>E122</code> trong một chai nước giải khát thương mại — đề thực nghiệm trứ danh của <b>EOES châu Âu</b>) mà không cần tốn hàng giờ chạy sắc ký tách riêng từng chất? Bí quyết nằm ở <b>Định luật Cộng tính Độ hấp thụ quang (Vierordt's Principle)</b>: vì mỗi photon đi qua dung dịch bị hấp thụ độc lập bởi phân tử <code>X</code> hoặc phân tử <code>Y</code> nên xác suất sống sót tổng cộng là tích <code>T<sub>tổng</sub> = T<sub>X</sub> × T<sub>Y</sub></code>, khi lấy <code>−log₁₀</code> biến phép nhân thành phép cộng tuyệt đẹp <code>A<sub>tổng</sub>(λ) = A<sub>X</sub>(λ) + A<sub>Y</sub>(λ)</code>! Do đuôi phổ của hai phẩm màu chồng lấn lên nhau (ở <code>420 nm</code> chất <code>Y</code> vẫn hấp thụ nhẹ với <code>ε = 1.00</code>, còn ở <code>560 nm</code> chất <code>X</code> vẫn hấp thụ nhẹ với <code>ε = 0.50</code>), ta đo tại <b>2 bước sóng khác nhau</b> để khóa đủ hệ 2 phương trình tuyến tính 2 ẩn!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Kiểm tra tương thích thứ nguyên mM ↔ L·mmol⁻¹·cm⁻¹):</b> Vì <code>1 mM = 1 mmol·L⁻¹</code> nên tích <code>ε (L·mmol⁻¹·cm⁻¹) × l (cm) × c (mM)</code> đã đồng bộ 100% đơn vị không thứ nguyên, không cần đổi qua <code>mol/L</code>!</li>
+            <li><b>Mở khóa 2 (Thiết lập hệ phương trình Vierordt tại 420 nm và 560 nm):</b> Thay <code>l = 1.00 cm</code> thu được hệ <code>4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950</code> (1) và <code>0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</code> (2).</li>
+            <li><b>Mở khóa 3 (Khử ẩn c<sub>Y</sub> tìm trực tiếp c<sub>X</sub> &amp; Giải nốt c<sub>Y</sub> để thử lại):</b> Lấy <code>3 × (1) − (2)</code> thu được <code>11.50 c<sub>X</sub> = 2.300 ⟹ c<sub>X</sub> = 0.20 mM</code> (và <code>c<sub>Y</sub> = 0.15 mM</code> khớp cả hai bước sóng!).</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt ma trận hệ số hấp thụ mol, Kiểm tra thứ nguyên mM &amp; Đặt ẩn):</b></p>
+          <ul>
+            <li>Gọi <code>c<sub>X</sub></code> và <code>c<sub>Y</sub></code> (cùng tính theo đơn vị <code>mM = mmol·L⁻¹</code>, với <code>c<sub>X</sub>, c<sub>Y</sub> &gt; 0</code>) lần lượt là nồng độ mol của hai phẩm màu độc lập <code>X</code> và <code>Y</code> trong hỗn hợp.</li>
+            <li>Bề dày cuvette dùng chung cho cả hai phép đo: <code>l = 1.00 cm</code>. Kiểm tra tích thứ nguyên: <code>[ε] × [l] × [c] = (L·mmol⁻¹·cm⁻¹) × (cm) × (mmol·L⁻¹) = 1</code> (hoàn toàn tương thích không thứ nguyên!).</li>
+            <li>Dữ liệu tại bước sóng thứ nhất <code>λ₁ = 420 nm</code>: <code>ε<sub>X</sub>(420) = 4.00 L·mmol⁻¹·cm⁻¹</code>, <code>ε<sub>Y</sub>(420) = 1.00 L·mmol⁻¹·cm⁻¹</code>, <code>A(420) = 0.950</code>.</li>
+            <li>Dữ liệu tại bước sóng thứ hai <code>λ₂ = 560 nm</code>: <code>ε<sub>X</sub>(560) = 0.50 L·mmol⁻¹·cm⁻¹</code>, <code>ε<sub>Y</sub>(560) = 3.00 L·mmol⁻¹·cm⁻¹</code>, <code>A(560) = 0.550</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Toàn bộ hệ số <code>ε</code>, bề dày <code>l = 1.00 cm</code> và ẩn nồng độ <code>c<sub>X</sub>, c<sub>Y</sub></code> (<code>mM</code>) đã đồng bộ thứ nguyên chuẩn xác.</p>
+
+          <p><b>Bước 2 (Áp dụng Định luật Cộng tính Độ hấp thụ quang Vierordt &amp; Lập hệ phương trình):</b></p>
+          <p>Vì hai chất <code>X</code> và <code>Y</code> tồn tại độc lập không phản ứng tạo phức mới và dung dịch đủ loãng (<code>A &lt; 1.0</code>), độ hấp thụ quang tổng cộng tại mỗi bước sóng bằng tổng độ hấp thụ quang riêng phần của từng cấu tử:</p>
+          <div class="math-block">A(λ₁) = ε<sub>X</sub>(λ₁)·l·c<sub>X</sub> + ε<sub>Y</sub>(λ₁)·l·c<sub>Y</sub> &nbsp;&nbsp;;&nbsp;&nbsp; A(λ₂) = ε<sub>X</sub>(λ₂)·l·c<sub>X</sub> + ε<sub>Y</sub>(λ₂)·l·c<sub>Y</sub></div>
+          <p>Thay <code>l = 1.00 cm</code> cùng các hệ số hấp thụ mol ở <code>420 nm</code> và <code>560 nm</code> vào hai hệ thức trên, ta được hệ hai phương trình bậc nhất hai ẩn:</p>
+          <div class="math-block">(1) &nbsp; 4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950 &nbsp;&nbsp;&nbsp;&nbsp;và&nbsp;&nbsp;&nbsp;&nbsp; (2) &nbsp; 0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</div>
+          <ul>
+            <li>Ở <code>420 nm</code>, tín hiệu do <code>X</code> đóng góp chiếm ưu thế (hệ số <code>4.00</code> so với <code>1.00</code>); ngược lại ở <code>560 nm</code>, tín hiệu do <code>Y</code> đóng góp chiếm ưu thế (hệ số <code>3.00</code> so với <code>0.50</code>), giúp hệ phương trình có nghiệm duy nhất cực kỳ ổn định.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Bài toán quy về giải hệ tuyến tính <code>4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950</code> và <code>0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</code>.</p>
+
+          <p><b>Bước 3 (Khử ẩn tuần tự không nhảy bước tìm c<sub>X</sub> &amp; Tính kèm c<sub>Y</sub>):</b></p>
+          <p>Để khử trực tiếp ẩn <code>c<sub>Y</sub></code>, ta nhân cả hai vế của phương trình <code>(1)</code> với <code>3</code>:</p>
+          <div class="math-block">(1') &nbsp; 3 × (4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub>) = 3 × 0.950 &nbsp;⟺&nbsp; 12.00 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 2.850</div>
+          <p>Lấy phương trình <code>(1')</code> trừ vế theo vế cho phương trình <code>(2)</code> (<code>0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</code>) rồi giải tìm <code>c<sub>X</sub></code>:</p>
+          <div class="math-block">(12.00 − 0.50) c<sub>X</sub> = 2.850 − 0.550 &nbsp;⟺&nbsp; 11.50 c<sub>X</sub> = 2.300 &nbsp;⟹&nbsp; c<sub>X</sub> = <span class="m-frac"><span class="num">2.300</span><span class="den">11.50</span></span> = 0.20 mM</div>
+          <p>(Giải nốt nồng độ của chất <code>Y</code> từ phương trình <code>(1)</code> để phục vụ bước kiểm chứng: <code>c<sub>Y</sub> = 0.950 − 4.00 × 0.20 = 0.950 − 0.800 = 0.15 mM</code>).</p>
+          <p>✅ <b>Chốt Bước 3:</b> Nồng độ mol của phẩm màu <code>X</code> trong dung dịch hỗn hợp là <code>c<sub>X</sub> = 0.20 mM</code> (còn <code>c<sub>Y</sub> = 0.15 mM</code>).</p>
+
+          <p><b>Bước 4 (Thử lại vào cả hai phương trình phổ gốc &amp; Kết luận):</b></p>
+          <p>Thay cặp nghiệm <code>(c<sub>X</sub> = 0.20 mM ; c<sub>Y</sub> = 0.15 mM)</code> ngược trở lại cả hai phép đo quang ở hai bước sóng để kiểm chứng độ khớp <code>100%</code>:</p>
+          <ul>
+            <li><b>Tại <code>λ₁ = 420 nm</code>:</b> <code>A<sub>X</sub>(420) = 4.00 × 1.00 × 0.20 = 0.800</code> và <code>A<sub>Y</sub>(420) = 1.00 × 1.00 × 0.15 = 0.150</code> ⇒ <code>A<sub>tổng</sub>(420) = 0.800 + 0.150 = 0.950</code> (khớp tuyệt đối dữ kiện <code>0.950</code>!).</li>
+            <li><b>Tại <code>λ₂ = 560 nm</code>:</b> <code>A<sub>X</sub>(560) = 0.50 × 1.00 × 0.20 = 0.100</code> và <code>A<sub>Y</sub>(560) = 3.00 × 1.00 × 0.15 = 0.450</code> ⇒ <code>A<sub>tổng</sub>(560) = 0.100 + 0.450 = 0.550</code> (khớp tuyệt đối dữ kiện <code>0.550</code>!).</li>
+          </ul>
+          <p>Vậy nồng độ mol của chất <code>X</code> trong hỗn hợp là <code>0.20 mM</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Thiết lập công thức định thức Cramer 2×2 — Thuật toán giải chập ma trận máy UV–Vis):</b></p>
+          <p>Trong phần mềm xử lý phổ đa cấu tử hiện đại, hệ phương trình Vierordt với <code>l = 1.00 cm</code> được viết dưới dạng ma trận <code><b>E</b> · <b>c</b> = <b>A</b></code>. Định thức đặc trưng của ma trận hệ số hấp thụ mol <code>D</code> đo mức độ độc lập tuyến tính giữa hai phổ của <code>X</code> và <code>Y</code>:</p>
+          <div class="math-block">D = ε<sub>X</sub>(420)·ε<sub>Y</sub>(560) − ε<sub>Y</sub>(420)·ε<sub>X</sub>(560) = 4.00 × 3.00 − 1.00 × 0.50 = 12.00 − 0.50 = 11.50</div>
+
+          <p><b>Bước 2 (Tính định thức riêng D<sub>X</sub> để xuất thẳng c<sub>X</sub> trên một dòng duy nhất):</b></p>
+          <p>Thay cột hệ số thứ nhất của <code>X</code> bằng cột véc-tơ độ hấp thụ đo được <code>[A(420), A(560)]<sup>T</sup></code> để tính <code>D<sub>X</sub></code> rồi chia cho <code>D</code>:</p>
+          <div class="math-block">c<sub>X</sub> = <span class="m-frac"><span class="num">D<sub>X</sub></span><span class="den">D</span></span> = <span class="m-frac"><span class="num">A(420)·ε<sub>Y</sub>(560) − ε<sub>Y</sub>(420)·A(560)</span><span class="den">11.50</span></span> = <span class="m-frac"><span class="num">0.950 × 3.00 − 1.00 × 0.550</span><span class="den">11.50</span></span> = <span class="m-frac"><span class="num">2.300</span><span class="den">11.50</span></span> = 0.20 mM</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Công thức định thức Cramer ở Cách 2 cho ta một bài học thiết kế thí nghiệm vô giá tại kỳ thi thực nghiệm <b>EOES</b>: muốn sai số nồng độ <code>Δc<sub>X</sub></code> nhỏ nhất thì mẫu số định thức <code>|D|</code> phải <b>lớn nhất có thể</b>! Đó là lý do nhà hóa học luôn chọn <code>λ₁</code> tại đỉnh cực đại của <code>X</code> (nơi <code>Y</code> hấp thụ yếu) và <code>λ₂</code> tại đỉnh cực đại của <code>Y</code> (nơi <code>X</code> hấp thụ yếu) để tích đường chéo chính <code>4.00 × 3.00 = 12.00</code> áp đảo hoàn toàn tích đường chéo phụ <code>1.00 × 0.50 = 0.50</code>!</p>
+        `,
+        finalAnswerHtml: 'Nồng độ mol của phẩm màu <code>X</code> trong dung dịch hỗn hợp là <code>c<sub>X</sub> = 0.20 mM</code> (và nồng độ chất <code>Y</code> là <code>0.15 mM</code>).',
+        answerCalcHtml: '<code>Hệ Vierordt (l = 1.00 cm): 4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950 (1) và 0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550 (2) ⟹ 3×(1) − (2): 11.50 c<sub>X</sub> = 2.300 ⟹ c<sub>X</sub> = 0.20 mM</code>.',
+        answerVerifyHtml: 'Kiểm chứng hai bước sóng với <code>c<sub>X</sub> = 0.20 mM, c<sub>Y</sub> = 0.15 mM</code>: <code>A(420) = 4.00(0.20) + 1.00(0.15) = 0.800 + 0.150 = 0.950</code> và <code>A(560) = 0.50(0.20) + 3.00(0.15) = 0.100 + 0.450 = 0.550</code> (trùng khớp 100%).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của Quang phổ Hai Cấu Tử trong đề thi EOES</div><ul><li><b>Bẫy 1 (Bỏ qua sự chồng lấn phổ của cấu tử Y tại bước sóng 420 nm):</b> Thấy <code>420 nm</code> là đỉnh hấp thụ của <code>X</code> liền ngộ nhận một mình <code>X</code> gây ra toàn bộ <code>A(420) = 0.950</code> và chia thẳng <code>0.950 ÷ 4.00</code> dẫn tới đáp số sai <code>0.2375 mM</code> (sai số dương tới <code>+18.8%</code> vì quên trừ phần <code>0.150</code> do đuôi phổ của <code>Y</code> đóng góp!).</li><li><b>Bẫy 2 (Áp dụng nhầm tính cộng tính cho Độ truyền qua T thay vì Độ hấp thụ A):</b> Nếu đề cho dữ kiện dưới dạng <code>T₁(%), T₂(%)</code>, tuyệt đối <b>KHÔNG</b> được viết <code>T<sub>tổng</sub> = T<sub>X</sub> + T<sub>Y</sub></code>! Phải đổi từng giá trị sang <code>A = −log₁₀(T)</code> trước rồi mới được cộng <code>A<sub>tổng</sub> = A<sub>X</sub> + A<sub>Y</sub></code> (vì trong thang truyền qua: <code>T<sub>tổng</sub> = T<sub>X</sub> × T<sub>Y</sub></code>!).</li><li><b>Bẫy 3 (Trả lời nhầm nghiệm c<sub>Y</sub> hoặc tổng c<sub>X</sub> + c<sub>Y</sub>):</b> Giải hệ đúng cả hai nghiệm nhưng nhìn nhầm dòng kết luận điền <code>0.15</code> (của <code>Y</code>) hoặc <code>0.35</code> (tổng hai chất) thay vì <code>c<sub>X</sub> = 0.20 mM</code>!</li></ul>'
+      }
+    },
+
+    /* ======================================================================
+       CHUYÊN ĐỀ 208: PHÂN TÍCH NHIỆT TRỌNG LƯỢNG ĐA NẤC (TGA) & Ô CHỮ MUỐI VÔ CƠ
+       ====================================================================== */
+    {
+      id: 208,
+      grade: 2,
+      domain: 'inorg',
+      curriculumRank: 8,
+      traditions: ['eu_cont', 'ru_eu', 'uk_eu', 'vn'],
+      topic: 'Dạng 8: Phân Tích Nhiệt Trọng Lượng Đa Nấc (TGA) & Ô Chữ Muối Vô Cơ',
+      shortTitle: 'Phân Tích Nhiệt Trọng Lượng Đa Nấc (TGA) & Ô Chữ Muối Vô Cơ',
+      title: 'Giản Đồ TGA Ba Nấc Kinh Điển Của Tinh Thể Canxi Oxalat Ngậm Nước CaC₂O₄·xH₂O',
+      exam: 'Chemická olympiáda (CH Séc) & Olimpiada Chemiczna Jr (Ba Lan)',
+      stars: 4,
+      vizId: 'chem_208_tga',
+      vizTitle: 'Lò Nung Cân Phân Tích Nhiệt Trọng Lượng (TGA) Đa Nấc & Giải Mã Ô Chữ Muối Vô Cơ',
+      vizGuideHtml: 'Tăng dần nhiệt độ lò nung TGA từ 25 °C lên 900 °C trong dòng khí trơ Ar/N₂ để quan sát từng thềm khối lượng rắn ổn định ứng với tách nước H₂O, thoát khí CO và khử cacbonat thoát khí CO₂.',
+      answerUnit: 'g/mol',
+      answerTolerance: { value: 146, relTol: 0.005, absTol: 0.2 },
+      answerPlaceholder: 'Nhập khối lượng mol phân tử của CaC₂O₄·xH₂O (g/mol)...',
+      acceptedAnswers: ['146', '146.0'],
+      statementHtml: `
+        <p>Đun nóng từ từ <code>14.60 g</code> tinh thể canxi oxalat ngậm nước tinh khiết <code>CaC₂O₄·xH₂O</code> trên cân phân tích nhiệt trọng lượng (<code>TGA — Thermogravimetric Analysis</code>) trong khí quyển trơ thấy xuất hiện <code>3</code> nấc giảm khối lượng rõ rệt kèm các thềm nằm ngang bền vững:</p>
+        <ul>
+          <li><b>Nấc 1 (<code>100–220 °C</code>):</b> Tách hoàn toàn nước kết tinh (<code>H₂O↑</code>), khối lượng chất rắn trên đĩa cân còn lại <code>12.80 g</code>.</li>
+          <li><b>Nấc 2 (<code>420–500 °C</code>):</b> Muối khan phân hủy thoát khí cacbon monoxit (<code>CO↑</code>), khối lượng chất rắn còn lại <code>10.00 g</code>.</li>
+          <li><b>Nấc 3 (<code>700–850 °C</code>):</b> Chất rắn tiếp tục phân hủy thoát khí cacbon đioxit (<code>CO₂↑</code>), để lại đúng <code>5.60 g</code> canxi oxit <code>CaO</code> nguyên chất.</li>
+        </ul>
+        <p>Cho nguyên tử khối: <code>Ca = 40.0, C = 12.0, O = 16.0, H = 1.0</code>.</p>
+        <p>Tính khối lượng mol phân tử (theo đơn vị <code>g/mol</code>) của tinh thể <code>CaC₂O₄·xH₂O</code> ban đầu.</p>
+      `,
+      hints: [
+        'Mỗi bậc giảm khối lượng <code>Δm = m<sub>trước</sub> − m<sub>sau</sub></code> trên đường cong <code>TGA</code> chính là khối lượng của chất khí/hơi đã bay ra khỏi chén cân ở nấc nhiệt độ đó!',
+        'Từ chất rắn cuối cùng là <code>5.60 g CaO</code> (<code>M = 56.0 g/mol</code>), bạn tìm được ngay số mol <code>n(CaO) = 0.100 mol</code>; kiểm tra <code>Δm₁ = 14.60 − 12.80 = 1.80 g H₂O</code> để xác định số phân tử nước kết tinh <code>x</code>!',
+        'Hoặc áp dụng Bảo toàn Nguyên tố Canxi xuyên suốt cả 3 nấc: <code>n(CaC₂O₄·xH₂O) = n(CaO)</code>, lấy thẳng <code>14.60 g</code> chia cho số mol tinh thể!'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Tinh thể canxi oxalat ngậm nước <code>CaC₂O₄·H₂O</code> (khoáng vật <i>whewellite</i> — cũng chính là thành phần chủ yếu của sỏi thận canxi và là <b>chất chuẩn hiệu chuẩn quốc tế số 1 cho mọi máy TGA trên thế giới</b>!) sở hữu một đường cong nhiệt phân 3 bậc thang hoàn mỹ như sách giáo khoa. Ở mỗi vùng nhiệt độ, một liên kết yếu nhất bị bẻ gãy tuần tự: đầu tiên ở <code>~200 °C</code> là liên kết phối trí ion – lưỡng cực nhả hơi <code>H₂O↑</code> tạo <code>CaC₂O₄</code> khan; tiếp theo ở <code>~460 °C</code> liên kết đơn <code>C–C</code> trong ion oxalat <code>⁻OOC–COO⁻</code> tự phân cắt bất đối xứng nhả khí <code>CO↑</code> để co lại thành muối cacbonat bền <code>CaCO₃</code>; cuối cùng ở <code>~800 °C</code> muối <code>CaCO₃</code> mới nung vôi nhả khí <code>CO₂↑</code> để lại <code>CaO</code>! Nắm vững sơ đồ 3 thềm này là chìa khóa mở toang hàng loạt đề thi <i>Chemická olympiáda (CH Séc)</i> và <i>Olimpiada Chemiczna (Ba Lan)</i>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Định lượng từng bậc hụt khối lượng Δm₁, Δm₂, Δm₃):</b> Tính độ hụt 3 nấc: <code>Δm₁ = 14.60 − 12.80 = 1.80 g H₂O</code> (<code>0.100 mol</code>), <code>Δm₂ = 12.80 − 10.00 = 2.80 g CO</code> (<code>0.100 mol</code>), <code>Δm₃ = 10.00 − 5.60 = 4.40 g CO₂</code> (<code>0.100 mol</code>) và cặn cuối <code>5.60 g CaO</code> (<code>0.100 mol</code>).</li>
+          <li><b>Mở khóa 2 (Khóa chỉ số hidrat hóa x từ tỉ lệ mol nấc 1):</b> Vì <code>n(H₂O) = 0.100 mol</code> bằng đúng <code>n(CaC₂O₄) = 0.100 mol</code> nên <code>x = 0.100 ÷ 0.100 = 1</code>, xác lập công thức <code>CaC₂O₄·H₂O</code>.</li>
+          <li><b>Mở khóa 3 (Cộng khối lượng mol phân tử &amp; Đối chiếu bảo toàn Canxi):</b> Cộng <code>M(CaC₂O₄·H₂O) = 40.0 + 2×12.0 + 4×16.0 + 18.0 = 128.0 + 18.0 = 146.0 g/mol</code> (khớp <code>14.60 ÷ 0.100 = 146.0 g/mol</code>!).</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Giải mã tuần tự 3 nấc phương trình TGA ★',
+          title: 'Xác lập toàn bộ chuỗi 3 phản ứng nhiệt phân nối tiếp, tìm chỉ số x và khối lượng mol phân tử',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện 4 thềm khối lượng TGA &amp; Tính khối lượng mol các cấu tử chuẩn):</b></p>
+            <ul>
+              <li>Khối lượng mẫu tinh thể ban đầu tại <code>25 °C</code>: <code>m₀ = m(CaC₂O₄·xH₂O) = 14.60 g</code> (nung trong khí quyển trơ để ngăn khí <code>CO</code> ở Nấc 2 bị oxi không khí đốt cháy trên mặt mẫu).</li>
+              <li>Ba thềm khối lượng rắn đo được sau từng nấc: sau Nấc 1 (<code>100–220 °C</code>) còn <code>m₁ = 12.80 g</code>; sau Nấc 2 (<code>420–500 °C</code>) còn <code>m₂ = 10.00 g</code>; sau Nấc 3 (<code>700–850 °C</code>) còn <code>m₃ = m(CaO) = 5.60 g</code>.</li>
+              <li>Khối lượng mol các phân tử liên quan (từ <code>Ca = 40.0, C = 12.0, O = 16.0, H = 1.0</code>): <code>M(H₂O) = 18.0 g/mol</code>, <code>M(CO) = 28.0 g/mol</code>, <code>M(CO₂) = 44.0 g/mol</code>, <code>M(CaO) = 56.0 g/mol</code>, <code>M(CaCO₃) = 100.0 g/mol</code> và <code>M(CaC₂O₄) = 40.0 + 24.0 + 64.0 = 128.0 g/mol</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Đường cong <code>TGA</code> đi qua 4 mốc khối lượng rắn định lượng: <code>14.60 g ⟶ 12.80 g ⟶ 10.00 g ⟶ 5.60 g (CaO)</code>.</p>
+
+            <p><b>Bước 2 (Viết hệ 3 phương trình nhiệt phân nối tiếp &amp; Lập biểu thức độ hụt khối lượng):</b></p>
+            <p>Trong khí quyển trơ, quá trình phân hủy nhiệt của <code>CaC₂O₄·xH₂O</code> diễn ra hoàn toàn theo đúng 3 phản ứng tỉ lượng nối tiếp:</p>
+            <div class="math-block">(1) CaC₂O₄·xH₂O(r) <span class="chem-arrow"><span class="cond">100–220 °C</span><span class="arr">⟶</span></span> CaC₂O₄(r) + x H₂O↑ &nbsp;;&nbsp; (2) CaC₂O₄(r) <span class="chem-arrow"><span class="cond">420–500 °C</span><span class="arr">⟶</span></span> CaCO₃(r) + CO↑ &nbsp;;&nbsp; (3) CaCO₃(r) <span class="chem-arrow"><span class="cond">700–850 °C</span><span class="arr">⟶</span></span> CaO(r) + CO₂↑</div>
+            <p>Theo Định luật Bảo toàn Khối lượng trên từng nấc, độ sụt khối lượng của mẫu rắn bằng đúng khối lượng khí/hơi thoát ra khỏi chén cân:</p>
+            <div class="math-block">Δm₁ = m₀ − m₁ = m(H₂O) &nbsp;;&nbsp; Δm₂ = m₁ − m₂ = m(CO) &nbsp;;&nbsp; Δm₃ = m₂ − m₃ = m(CO₂) &nbsp;⟹&nbsp; x = <span class="m-frac"><span class="num">n(H₂O)</span><span class="den">n(CaC₂O₄)</span></span></div>
+            <ul>
+              <li>Tỉ lệ mol các chất rắn trung gian luôn bảo toàn <code>1 : 1</code> theo nguyên tố Canxi: <code>n(CaC₂O₄·xH₂O) = n(CaC₂O₄) = n(CaCO₃) = n(CaO)</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Ba chất rắn ứng với ba thềm lần lượt là <code>CaC₂O₄ (12.80 g)</code>, <code>CaCO₃ (10.00 g)</code> và <code>CaO (5.60 g)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi số học tuần tự từng nấc không nhảy bước &amp; Tính M phân tử):</b></p>
+            <p>Tính số mol <code>CaO</code> ở thềm cuối và kiểm tra số mol khí thoát ra ở Nấc 2, Nấc 3:</p>
+            <div class="math-block">n(CaO) = <span class="m-frac"><span class="num">5.60 g</span><span class="den">56.0 g/mol</span></span> = 0.100 mol &nbsp;;&nbsp; n(CO) = <span class="m-frac"><span class="num">12.80 − 10.00</span><span class="den">28.0</span></span> = 0.100 mol &nbsp;;&nbsp; n(CO₂) = <span class="m-frac"><span class="num">10.00 − 5.60</span><span class="den">44.0</span></span> = 0.100 mol</div>
+            <p>Tính khối lượng và số mol hơi nước kết tinh tách ra ở Nấc 1 để xác định chỉ số <code>x</code> và khối lượng mol phân tử <code>M(CaC₂O₄·xH₂O)</code>:</p>
+            <div class="math-block">n(H₂O) = <span class="m-frac"><span class="num">14.60 − 12.80</span><span class="den">18.0</span></span> = <span class="m-frac"><span class="num">1.80 g</span><span class="den">18.0 g/mol</span></span> = 0.100 mol &nbsp;⟹&nbsp; x = <span class="m-frac"><span class="num">0.100</span><span class="den">0.100</span></span> = 1 &nbsp;⟹&nbsp; M(CaC₂O₄·H₂O) = 128.0 + 1 × 18.0 = 146.0 g/mol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Tinh thể ban đầu là canxi oxalat monohidrat <code>CaC₂O₄·H₂O</code> có khối lượng mol phân tử bằng <code>146.0 g/mol</code>.</p>
+
+            <p><b>Bước 4 (Thử lại phần trăm giảm khối lượng chuẩn quốc tế IUPAC &amp; Kết luận):</b></p>
+            <p>Đối chiếu phần trăm khối lượng rắn còn lại tại từng thềm so với mẫu gốc <code>14.60 g</code>:</p>
+            <ul>
+              <li>Thềm 1 (<code>CaC₂O₄</code>): <code>(12.80 ÷ 14.60) × 100% = (128.0 ÷ 146.0) × 100% ≈ 87.67%</code> (mất <code>12.33% H₂O</code>).</li>
+              <li>Thềm 2 (<code>CaCO₃</code>): <code>(10.00 ÷ 14.60) × 100% = (100.0 ÷ 146.0) × 100% ≈ 68.49%</code> (mất thêm <code>19.18% CO</code>).</li>
+              <li>Thềm 3 (<code>CaO</code>): <code>(5.60 ÷ 14.60) × 100% = (56.0 ÷ 146.0) × 100% ≈ 38.36%</code> (mất thêm <code>30.14% CO₂</code>; tổng cộng <code>5.60 + 1.80 + 2.80 + 4.40 = 14.60 g</code> khớp <code>100%</code>!).</li>
+            </ul>
+            <p>Vậy khối lượng mol phân tử của tinh thể <code>CaC₂O₄·xH₂O</code> ban đầu là <code>146.0 g/mol</code>.</p>
+          `
+        },
+        {
+          tab: 'Cách 2: Bảo toàn nguyên tố Canxi xuyên thấu 3 nấc',
+          title: 'Bắc cầu trực tiếp từ tinh thể đầu (14.60 g) tới cặn cuối CaO (5.60 g) trên một dòng',
+          bodyHtml: `
+            <p><b>Bước 1 (Thiết lập bất biến Bảo toàn Nguyên tố Canxi từ đầu đến cuối giản đồ TGA):</b></p>
+            <p>Quan sát công thức tổng quát <code>CaC₂O₄·xH₂O</code> và sản phẩm rắn cuối cùng <code>CaO</code>: xuyên suốt cả 3 nấc nhiệt phân từ <code>25 °C</code> lên <code>850 °C</code>, chỉ có các nguyên tố nhẹ <code>H, C, O</code> bay hơi dưới dạng <code>H₂O, CO, CO₂</code>, còn toàn bộ nguyên tố kim loại kiềm thổ <code>Ca</code> nằm lại <code>100%</code> ở pha rắn! Vì cả <code>CaC₂O₄·xH₂O</code> lẫn <code>CaO</code> đều chứa đúng <code>1</code> nguyên tử <code>Ca</code> trong một đơn vị công thức nên số mol hai chất bằng nhau tuyệt đối.</p>
+
+            <p><b>Bước 2 (Tính thẳng khối lượng mol phân tử M không cần đi qua hai thềm trung gian):</b></p>
+            <p>Chia khối lượng <code>CaO</code> cuối cùng cho <code>M(CaO) = 56.0 g/mol</code> để lấy số mol tinh thể, rồi lấy khối lượng mẫu đầu <code>14.60 g</code> chia thẳng cho số mol đó:</p>
+            <div class="math-block">n(CaC₂O₄·xH₂O) = n(CaO) = <span class="m-frac"><span class="num">5.60 g</span><span class="den">56.0 g/mol</span></span> = 0.100 mol &nbsp;⟹&nbsp; M(CaC₂O₄·xH₂O) = <span class="m-frac"><span class="num">14.60 g</span><span class="den">0.100 mol</span></span> = 146.0 g/mol</div>
+            <p>(Kiểm tra tính nguyên dương của chỉ số nước: <code>x = (146.0 − 128.0) ÷ 18.0 = 18.0 ÷ 18.0 = 1 ∈ ℕ*</code>, hoàn toàn hợp lệ!).</p>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+            <p>Cách 2 rút ngắn thời gian tính toán xuống chỉ còn 10 giây khi đề bài đã cho biết danh tính cặn cuối <code>CaO</code>! Tuy nhiên, việc nắm vững cấu trúc 3 nấc ở Cách 1 vẫn cực kỳ quan trọng cho các đề <i>Chemická olympiáda</i> nâng cao khi đề <b>giấu toàn bộ tên muối ban đầu</b> (chỉ gọi là <i>"muối canxi của một axit hữu cơ X có 3 nấc giảm khối lượng <code>12.33%</code>, <code>19.18%</code>, <code>30.14%</code>"</i> — khi đó tỷ lệ hụt <code>18 : 28 : 44</code> ở Cách 1 giúp nhận diện ngay lập tức gốc oxalat <code>C₂O₄²⁻</code>!).</p>
+          `
+        }
+      ],
+      finalAnswerHtml: 'Tinh thể ban đầu là <code>CaC₂O₄·H₂O</code> (<code>x = 1</code>) có khối lượng mol phân tử bằng <code>146.0 g/mol</code>.',
+      answerCalcHtml: '<code>n(CaO) = 5.60 ÷ 56.0 = 0.100 mol = n(CaC₂O₄·xH₂O) ⟹ M(CaC₂O₄·xH₂O) = 14.60 ÷ 0.100 = 146.0 g/mol (với x = (14.60 − 12.80) ÷ (18.0 × 0.100) = 1)</code>.',
+      answerVerifyHtml: 'Kiểm chứng toàn bộ 3 bậc hụt TGA với <code>0.100 mol CaC₂O₄·H₂O (14.60 g)</code>: tách <code>0.100 mol H₂O (−1.80 g)</code> còn <code>12.80 g CaC₂O₄</code>; tách <code>0.100 mol CO (−2.80 g)</code> còn <code>10.00 g CaCO₃</code>; tách <code>0.100 mol CO₂ (−4.40 g)</code> còn <code>5.60 g CaO</code>.',
+      trapHtml: '<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm Phân tích Nhiệt trọng lượng (TGA) thường gặp</div><ul><li><b>Bẫy 1 (Trả lời nhầm khối lượng mol của muối khan CaC₂O₄ = 128.0 g/mol hoặc chỉ số x = 1):</b> Đọc lướt câu hỏi nên điền <code>1</code> (chỉ số nước <code>x</code>) hoặc điền <code>128</code> (phân tử khối của <code>CaC₂O₄</code> đã mất nước ở Nấc 1) thay vì khối lượng mol của cả tinh thể hidrat ban đầu <code>CaC₂O₄·H₂O</code> (<code>146.0 g/mol</code>)!</li><li><b>Bẫy 2 (Viết sai công thức hóa trị của ion Oxalat thành CO₃²⁻ hoặc C₂O₃²⁻):</b> Quên mất axit oxalic là <code>HOOC–COOH (H₂C₂O₄)</code> nên anion oxalat phải là <code>C₂O₄²⁻</code> (<code>M = 88.0 g/mol</code>).</li><li><b>Bẫy 3 (Nhầm lẫn Nấc 2 thoát CO₂ trước rồi Nấc 3 mới thoát CO):</b> Về mặt nhiệt động học tinh thể, muối <code>CaCO₃</code> cực bền tới <code>~750 °C</code>, nên ở <code>420–500 °C</code> <code>CaC₂O₄</code> bắt buộc nhả <code>CO↑</code> (<code>M = 28</code>) để tạo mạng tinh thể <code>CaCO₃</code> bền trước, rồi ở <code>700–850 °C</code> mới nhả <code>CO₂↑</code> (<code>M = 44</code>)!</li></ul>',
+      mindsetHtml: '<p><b>Mở rộng &amp; Tổng quát hóa:</b> Nếu thực hiện phép đo <code>TGA</code> của <code>CaC₂O₄·H₂O</code> trong dòng <b>không khí giàu <code>O₂</code></b> thay vì khí trơ <code>Ar / N₂</code>, khối lượng ở cả 3 thềm rắn vẫn giữ nguyên không đổi (<code>12.80 g → 10.00 g → 5.60 g</code>), nhưng đường vi sai nhiệt lượng <code>DSC / DTA</code> ở Nấc 2 sẽ đảo chiều từ <b>thu nhiệt</b> sang <b>tỏa nhiệt mạnh</b> vì khí <code>CO</code> vừa thoát ra bị <code>O₂</code> đốt cháy ngay trên bề mặt chén nung (<code>2CO + O₂ ⟶ 2CO₂</code>)!</p>',
+      exam2: {
+        title: 'Nấc Tách Nước Đẳng Nhiệt 115 °C Của Phèn Xanh CuSO₄·5H₂O & Cầu Liên Kết Hiđro',
+        exam: 'Đề Tuyển Sinh Chuyên Hóa KHTN & Olympic Mendeleev Junior (Trường Phái Vô Cơ Nga)',
+        twistSummary: 'Giải mã công thức muối hidrat trung gian CuSO₄·yH₂O tại thềm đẳng nhiệt 115 °C — minh chứng thực nghiệm cho cấu trúc phối trí bất đối xứng [Cu(H₂O)₄]SO₄·H₂O.',
+        answerUnit: '',
+        answerTolerance: { value: 1, relTol: 0.001, absTol: 0.01 },
+        answerPlaceholder: 'Nhập giá trị nguyên của y trong CuSO₄·yH₂O...',
+        acceptedAnswers: ['1'],
+        statementHtml: `
+          <p>Trên giản đồ phân tích nhiệt trọng lượng (<code>TGA</code>) của <code>25.00 g</code> tinh thể phèn xanh tinh khiết <code>CuSO₄·5H₂O</code> (<code>M = 250.0 g/mol</code>), khi nâng nhiệt độ và giữ đẳng nhiệt ở <code>115 °C</code>, các phân tử nước phối trí kém bền hơn bay hơi trước làm khối lượng chất rắn giảm dần rồi dừng ổn định tại một thềm nằm ngang nặng đúng <code>17.80 g</code>, ứng với muối hidrat trung gian có công thức <code>CuSO₄·yH₂O</code> (phần nước bền còn lại gắn chặt bằng liên kết cầu hiđro kép với anion <code>SO₄²⁻</code> chỉ tách ra khi nung trên <code>220 °C</code>). Biết <code>M(H₂O) = 18.0 g/mol</code>.</p>
+          <p>Xác định giá trị nguyên của <code>y</code> trong công thức muối hidrat trung gian <code>CuSO₄·yH₂O</code>.</p>
+        `,
+        hints: [
+          'Từ <code>25.00 g CuSO₄·5H₂O</code> (<code>M = 250.0 g/mol</code>), tính ngay số mol tinh thể ban đầu là <code>n₀ = 25.00 ÷ 250.0 = 0.100 mol</code>.',
+          'Độ giảm khối lượng khi sấy đến thềm <code>115 °C</code> là khối lượng hơi nước <b>đã bay đi</b>: <code>Δm = 25.00 − 17.80 = 7.20 g</code> ⇒ Đổi ra số mol nước đã tách!',
+          'Cẩn thận cực độ ở bước kết luận: số phân tử nước đã tách trên mỗi phân tử muối là <code>(5 − y)</code>, còn đề hỏi số phân tử nước <b>còn giữ lại</b> là <code>y</code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao <code>5</code> phân tử nước trong công thức phèn xanh <code>CuSO₄·5H₂O</code> không bay hơi cùng một lúc ở <code>100 °C</code> như nước tự do, mà lại tách thành nhiều bậc rõ rệt (<code>5H₂O <span class="chem-arrow"><span class="cond">~90 °C</span><span class="arr">⟶</span></span> 3H₂O <span class="chem-arrow"><span class="cond">115 °C</span><span class="arr">⟶</span></span> 1H₂O <span class="chem-arrow"><span class="cond">&gt;220 °C</span><span class="arr">⟶</span></span> khan</code>)? Nhiễu xạ tia X tinh thể tiết lộ một bí mật tuyệt đẹp của Hóa học phối trí: công thức cấu trúc thực sự của phèn xanh là <b><code>[Cu(H₂O)₄]SO₄·H₂O</code></b>! Trong đó <code>4</code> phân tử <code>H₂O</code> chỉ liên kết phối trí phẳng vuông quanh cation <code>Cu²⁺</code> nên tách hết khi giữ ở <code>115 °C</code>, còn <b>phân tử <code>H₂O</code> thứ năm</b> bị "khóa chặt hai đầu" — nguyên tử O của nó hướng về trục của <code>Cu²⁺</code> trong khi cả hai nguyên tử H của nó tạo <b>hai liên kết cầu hiđro bền vững</b> với hai nhóm <code>SO₄²⁻</code> lân cận, đòi hỏi nhiệt độ trên <code>220–250 °C</code> mới bứt ra được!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Tính số mol tinh thể đầu và độ hụt khối lượng hơi nước bay đi):</b> Chia <code>25.00 ÷ 250.0 = 0.100 mol CuSO₄·5H₂O</code>; độ hụt khối lượng ở <code>115 °C</code> là <code>Δm = 25.00 − 17.80 = 7.20 g H₂O</code>, tương ứng <code>7.20 ÷ 18.0 = 0.400 mol H₂O</code> đã thoát ra.</li>
+            <li><b>Mở khóa 2 (Phân biệt số nước bị mất 5 − y với số nước còn lại y):</b> Mỗi <code>0.100 mol</code> tinh thể mất đi <code>0.400 mol H₂O</code>, tức mất <code>4</code> phân tử nước: <code>5 − y = 4 ⟹ y = 1</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm chứng chéo qua phân tử khối muối trung gian):</b> Kiểm tra <code>M(CuSO₄·1H₂O) = (250.0 − 5×18.0) + 1×18.0 = 160.0 + 18.0 = 178.0 g/mol</code>, nhân với <code>0.100 mol</code> ra đúng <code>17.80 g</code>!</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện thềm đẳng nhiệt 115 °C &amp; Quy đổi số mol tinh thể ban đầu):</b></p>
+          <ul>
+            <li>Khối lượng mẫu tinh thể đồng(II) sunfat pentahidrat ban đầu: <code>m₀ = 25.00 g</code>; khối lượng mol <code>M(CuSO₄·5H₂O) = 250.0 g/mol</code> và <code>M(H₂O) = 18.0 g/mol</code> (suy ra khối lượng mol muối khan <code>M(CuSO₄) = 250.0 − 5 × 18.0 = 160.0 g/mol</code>).</li>
+            <li>Tính số mol tinh thể <code>CuSO₄·5H₂O</code> ban đầu: <code>n₀ = 25.00 g ÷ 250.0 g/mol = 0.100 mol</code>.</li>
+            <li>Tại thềm đẳng nhiệt <code>115 °C</code>, muối chưa hề bị phân hủy gốc sunfat (<code>CuSO₄</code> chỉ phân hủy thành <code>CuO + SO₃</code> ở trên <code>650 °C</code>), chỉ tách một phần nước kết tinh để dừng ở chất rắn trung gian <code>CuSO₄·yH₂O</code> nặng <code>m₁ = 17.80 g</code> (với <code>0 ≤ y &lt; 5</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Mẫu gồm <code>n₀ = 0.100 mol CuSO₄·5H₂O</code> (<code>25.00 g</code>) chuyển hoàn toàn thành <code>0.100 mol CuSO₄·yH₂O</code> (<code>17.80 g</code>) ở <code>115 °C</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình tách nước từng phần &amp; Hệ thức tỉ lượng (5 − y)):</b></p>
+          <p>Phương trình hóa học của giai đoạn tách nước một phần tại thềm đẳng nhiệt <code>115 °C</code>:</p>
+          <div class="math-block">CuSO₄·5H₂O (r, xanh lam) <span class="chem-arrow"><span class="cond">115 °C</span><span class="arr">⟶</span></span> CuSO₄·yH₂O (r, xanh nhạt) + (5 − y) H₂O↑ (hơi)</div>
+          <p>Áp dụng Định luật Bảo toàn Khối lượng, độ giảm khối lượng rắn <code>Δm = m₀ − m₁</code> chính bằng khối lượng của <code>(5 − y) n₀</code> mol hơi nước đã bay đi:</p>
+          <div class="math-block">m(H₂O<sub>bay hơi</sub>) = m₀ − m₁ &nbsp;⟹&nbsp; 5 − y = <span class="m-frac"><span class="num">n(H₂O<sub>bay hơi</sub>)</span><span class="den">n₀</span></span> = <span class="m-frac"><span class="num">(m₀ − m₁) ÷ 18.0</span><span class="den">n₀</span></span></div>
+          <ul>
+            <li><code>5 − y</code>: số phân tử nước phối trí đã tách khỏi <code>1</code> đơn vị công thức tinh thể ở <code>115 °C</code>.</li>
+            <li><code>y = 5 − (5 − y)</code>: số phân tử nước bền nhiệt còn lưu giữ lại trong muối rắn trung gian <code>CuSO₄·yH₂O</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Chỉ số nước còn lại được xác định tường minh qua <code>y = 5 − [n(H₂O<sub>bay hơi</sub>) ÷ n₀]</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Giải tìm giá trị nguyên y):</b></p>
+          <p>Tính khối lượng và số mol hơi nước đã tách ra khỏi tinh thể ở <code>115 °C</code>:</p>
+          <div class="math-block">m(H₂O<sub>bay hơi</sub>) = 25.00 g − 17.80 g = 7.20 g &nbsp;⟹&nbsp; n(H₂O<sub>bay hơi</sub>) = <span class="m-frac"><span class="num">7.20 g</span><span class="den">18.0 g/mol</span></span> = 0.400 mol</div>
+          <p>Thay <code>n(H₂O<sub>bay hơi</sub>) = 0.400 mol</code> và <code>n₀ = 0.100 mol</code> vào hệ thức để tìm <code>5 − y</code> rồi suy ra <code>y</code>:</p>
+          <div class="math-block">5 − y = <span class="m-frac"><span class="num">0.400 mol</span><span class="den">0.100 mol</span></span> = 4 &nbsp;⟺&nbsp; y = 5 − 4 = 1</div>
+          <p>✅ <b>Chốt Bước 3:</b> Muối hidrat trung gian bền ở <code>115 °C</code> là đồng(II) sunfat monohidrat <code>CuSO₄·H₂O</code> ứng với <code>y = 1</code>.</p>
+
+          <p><b>Bước 4 (Thử lại tổng khối lượng tách nước đến khan hoàn toàn ở 250 °C &amp; Kết luận):</b></p>
+          <p>Kiểm chứng bức tranh toàn cảnh cả hai nấc tách nước của <code>0.100 mol CuSO₄·5H₂O</code>:</p>
+          <ul>
+            <li>Ở <code>115 °C</code>: mất <code>4</code> phân tử nước (<code>0.400 × 18.0 = 7.20 g</code>) còn <code>0.100 mol CuSO₄·H₂O</code> nặng <code>0.100 × (160.0 + 18.0) = 17.80 g</code> (khớp tuyệt đối dữ kiện đề bài!).</li>
+            <li>Khi tiếp tục nung trên <code>220–250 °C</code>: mất nốt <code>y = 1</code> phân tử nước cầu hiđro cuối cùng (<code>0.100 × 18.0 = 1.80 g</code>) để thu được <code>0.100 × 160.0 = 16.00 g</code> bột <code>CuSO₄</code> khan màu trắng!</li>
+          </ul>
+          <p>Vậy giá trị nguyên của <code>y</code> là <code>1</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Bảo toàn số mol gốc CuSO₄ tìm thẳng phân tử khối muối rắn trung gian):</b></p>
+          <p>Theo Định luật Bảo toàn Nguyên tố Đồng (<code>Cu</code>), toàn bộ <code>n₀ = 25.00 ÷ 250.0 = 0.100 mol</code> gốc <code>CuSO₄</code> ban đầu nằm nguyên vẹn trong <code>17.80 g</code> chất rắn trung gian <code>CuSO₄·yH₂O</code> tại thềm <code>115 °C</code> (vì không có hợp chất nào của đồng hay lưu huỳnh bay hơi ở <code>115 °C</code>). Do đó số mol của <code>CuSO₄·yH₂O</code> bằng đúng <code>0.100 mol</code>.</p>
+
+          <p><b>Bước 2 (Trừ khối lượng mol muối khan CuSO₄ = 160.0 g/mol để ra thẳng y không sợ nhầm 5 − y):</b></p>
+          <p>Tính trực tiếp khối lượng mol của chất rắn tại thềm <code>17.80 g</code> rồi giải phương trình bậc nhất theo <code>y</code>:</p>
+          <div class="math-block">M(CuSO₄·yH₂O) = <span class="m-frac"><span class="num">17.80 g</span><span class="den">0.100 mol</span></span> = 178.0 g/mol &nbsp;⟹&nbsp; 160.0 + 18.0 y = 178.0 &nbsp;⟺&nbsp; y = <span class="m-frac"><span class="num">178.0 − 160.0</span><span class="den">18.0</span></span> = 1</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Tại sao Cách 2 lại được các giáo sư luyện đội tuyển Chuyên KHTN khuyên dùng nhất? Bởi vì ở Cách 1, dưới áp lực phòng thi có tới <code>30–40%</code> học sinh tính ra <code>n(H₂O bay hơi) ÷ n₀ = 4</code> rồi... vui tay điền luôn số <code>4</code> vào ô đáp số mà quên lấy <code>5 − 4 = 1</code>! Trong khi đó phương trình <code>160.0 + 18.0 y = 178.0</code> của Cách 2 đặt ẩn trực tiếp là <code>y</code> (số nước còn lại trong rắn), triệt tiêu <code>100%</code> nguy cơ nhầm giữa lượng nước bay đi và lượng nước còn lại!</p>
+        `,
+        finalAnswerHtml: 'Giá trị nguyên cần tìm là <code>y = 1</code> (ứng với muối hidrat trung gian <code>CuSO₄·H₂O</code>).',
+        answerCalcHtml: '<code>n₀ = 25.00 ÷ 250.0 = 0.100 mol; M(CuSO₄·yH₂O) = 17.80 ÷ 0.100 = 178.0 g/mol ⟹ 160.0 + 18.0 y = 178.0 ⟹ y = 18.0 ÷ 18.0 = 1</code>.',
+        answerVerifyHtml: 'Kiểm chứng cấu trúc phối trí <code>[Cu(H₂O)₄]SO₄·H₂O</code>: ở <code>115 °C</code> tách <code>4</code> phân tử nước nội cầu (<code>0.400 × 18.0 = 7.20 g</code>), khối lượng rắn còn lại là <code>25.00 − 7.20 = 17.80 g</code> ứng với <code>0.100 mol CuSO₄·H₂O</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy chết người trong bài toán Tách Nước Từng Bậc Phèn Xanh</div><ul><li><b>Bẫy 1 (Điền nhầm số phân tử nước ĐÃ MẤT là 4 thay vì số phân tử nước CÒN LẠI y = 1):</b> Tính rất đúng <code>7.20 ÷ 18.0 = 0.400 mol = 4 × 0.100 mol</code>, nhưng quên rằng <code>4</code> là số nước bay hơi <code>(5 − y)</code> nên điền đáp số sai <code>4</code>! Hãy luôn kiểm tra ngược: nếu <code>y = 4</code> thì <code>0.100 mol CuSO₄·4H₂O</code> phải nặng tới <code>23.20 g</code> chứ không phải <code>17.80 g</code>!</li><li><b>Bẫy 2 (Tính sai phân tử khối muối khan CuSO₄):</b> Quên nguyên tử khối của Đồng là <code>Cu = 64.0</code> (nhẩm nhầm thành <code>60</code> hoặc <code>65</code>), dẫn tới <code>M(CuSO₄)</code> lệch khỏi <code>160.0 g/mol</code>. Mẹo kiểm tra: đề đã cho sẵn <code>M(CuSO₄·5H₂O) = 250.0 g/mol</code>, chỉ cần lấy <code>250.0 − 5 × 18.0 = 160.0 g/mol</code> là chính xác tuyệt đối không cần tra bảng tuần hoàn!</li></ul>'
+      },
+      exam3: {
+        title: 'Ô Chữ Hai Muối Amoni Tự Oxi Hóa – Khử Nội Phân Tử & Thí Nghiệm Núi Lửa (NH₄)₂Cr₂O₇',
+        exam: 'Cambridge Chemistry Race (Pardubice – Cambridge) & Chemická olympiáda (CH Séc)',
+        twistSummary: 'Giải mã cặp muối amoni nhiệt phân tự oxi hóa – khử ở 260 °C: NH₄NO₃ hóa khí 100% còn muối da cam (NH₄)₂Cr₂O₇ phun trào thành tro lục thẫm Cr₂O₃.',
+        answerUnit: 'g',
+        answerTolerance: { value: 7.60, relTol: 0.005, absTol: 0.04 },
+        answerPlaceholder: 'Nhập khối lượng chất rắn Cr₂O₃ thu được (g)...',
+        acceptedAnswers: ['7.6', '7.60'],
+        statementHtml: `
+          <p>Trong một câu đố tốc độ của giải đấu <i>Cambridge Chemistry Race</i>, hai muối vô cơ tinh khiết <code>A</code> (tinh thể màu trắng) và <code>B</code> (tinh thể màu da cam rực rỡ) đều chứa các nguyên tố nitơ, hiđro, oxi (và có thêm nguyên tố crom trong muối <code>B</code>). Khi nung nóng ở <code>260 °C</code>:</p>
+          <ul>
+            <li>Muối <code>A</code> (<code>NH₄NO₃</code>) phân hủy bay hơi hoàn toàn thành khí đinitơ monoxit <code>N₂O</code> và hơi nước <code>H₂O</code>, không để lại bất kỳ cặn rắn nào trên đĩa cân.</li>
+            <li>Muối da cam <code>B</code> là amoni đicromat <code>(NH₄)₂Cr₂O₇</code> (<code>M = 252.0 g/mol</code>) tự phân hủy tỏa nhiệt mạnh ("núi lửa hóa học") tạo thành khí nitơ <code>N₂</code>, hơi nước <code>H₂O</code> và chất rắn xốp màu lục thẫm là crom(III) oxit <code>Cr₂O₃</code> (<code>M = 152.0 g/mol</code>).</li>
+          </ul>
+          <p>Tính khối lượng chất rắn <code>Cr₂O₃</code> thu được khi nhiệt phân hoàn toàn <code>12.60 g</code> muối <code>B</code> (theo đơn vị <code>g</code>).</p>
+        `,
+        hints: [
+          'Viết và cân bằng phương trình oxi hóa – khử nội phân tử của muối <code>B</code>: hai ion <code>NH₄⁺</code> (<code>N⁻³</code>) nhường <code>6e</code> thành <code>1 N₂⁰</code>, vừa khít để hai nguyên tử <code>Cr⁺⁶</code> trong <code>Cr₂O₇²⁻</code> nhận <code>6e</code> về <code>1 Cr₂O₃</code>!',
+          'Tính số mol muối <code>B</code> đem nhiệt phân: <code>n((NH₄)₂Cr₂O₇) = 12.60 ÷ 252.0 = 0.0500 mol</code>.',
+          'Từ tỉ lệ phương trình (hoặc Bảo toàn Nguyên tố Crom: <code>2 Cr</code> trong <code>1</code> phân tử <code>B</code> chuyển trọn vào <code>1</code> phân tử <code>Cr₂O₃</code>), suy ra <code>n(Cr₂O₃) = n(B)</code> rồi nhân với <code>152.0 g/mol</code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Cặp muối <code>A = NH₄NO₃</code> và <code>B = (NH₄)₂Cr₂O₇</code> là bộ đôi kinh điển nhất trong các bài "Ô chữ muối vô cơ Đông Âu" (<i>Pardubice – Cambridge – Mendeleev</i>) bởi vì trong cùng một mạng tinh thể của chúng chứa sẵn <b>cả nhiên liệu khử (cation <code>NH₄⁺</code> với <code>N⁻³</code>) lẫn chất oxi hóa mạnh (anion <code>NO₃⁻</code> với <code>N⁺⁵</code> hoặc <code>Cr₂O₇²⁻</code> với <code>Cr⁺⁶</code>)</b>! Khi châm nhiệt khơi mào ở <code>260 °C</code>, phản ứng oxi hóa – khử nội phân tử tự duy trì dữ dội mà không cần một phân tử oxi nào từ không khí: với <code>NH₄NO₃</code>, hai nguyên tử nitơ ở hai cực <code>−3</code> và <code>+5</code> hợp nhất về mức trung gian <code>+1</code> trong khí cười <code>N₂O↑</code> kèm <code>2H₂O↑</code> nên đĩa cân TGA tụt thẳng về <code>0.00 g</code>; còn với <code>(NH₄)₂Cr₂O₇</code>, <code>2N⁻³</code> bị đẩy lên đơn chất <code>N₂⁰↑</code> trong khi <code>2Cr⁺⁶</code> (da cam) hạ xuống <code>Cr₂O₃</code> (lục thẫm bền nhiệt), phun trào thành ngọn đồi tro xanh xốp nổi tiếng!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Cân bằng phương trình núi lửa amoni đicromat bằng bảo toàn electron):</b> Xác lập <code>2N⁻³ ⟶ N₂⁰ + 6e</code> và <code>2Cr⁺⁶ + 6e ⟶ 2Cr⁺³</code> ⇒ Tỉ lệ tự cân bằng tuyệt đẹp <code>1 : 1 : 1 : 4</code>: <code>(NH₄)₂Cr₂O₇ ⟶ Cr₂O₃ + N₂↑ + 4H₂O↑</code>.</li>
+            <li><b>Mở khóa 2 (Quy đổi khối lượng muối da cam B sang số mol):</b> Chia <code>12.60 g</code> cho <code>M((NH₄)₂Cr₂O₇) = 252.0 g/mol</code> thu được đúng <code>n(B) = 0.0500 mol</code>.</li>
+            <li><b>Mở khóa 3 (Tính khối lượng cặn rắn lục thẫm Cr₂O₃ &amp; Kiểm tra khối lượng khí thoát ra):</b> Nhân <code>n(Cr₂O₃) = 0.0500 mol</code> với <code>152.0 g/mol</code> chốt <code>7.60 g</code> (phần khí + hơi bay đi đúng bằng <code>0.0500 × (28.0 + 72.0) = 5.00 g</code>!).</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện hai muối amoni &amp; Quy đổi số mol muối da cam B):</b></p>
+          <ul>
+            <li>Muối trắng <code>A</code> là amoni nitrat <code>NH₄NO₃</code> (nhiệt phân ở <code>260 °C</code>: <code>NH₄NO₃(r) ⟶ N₂O↑ + 2H₂O↑</code>, toàn bộ sản phẩm ở trạng thái khí và hơi nước quá nhiệt nên không để lại cặn rắn).</li>
+            <li>Muối da cam <code>B</code> là amoni đicromat <code>(NH₄)₂Cr₂O₇</code> có khối lượng đem nhiệt phân hoàn toàn là <code>m(B) = 12.60 g</code> và khối lượng mol <code>M(B) = 252.0 g/mol</code>.</li>
+            <li>Sản phẩm rắn duy nhất thu được ở <code>260 °C</code> là oxit crom(III) màu lục thẫm <code>Cr₂O₃</code> có khối lượng mol <code>M(Cr₂O₃) = 152.0 g/mol</code> (ở <code>260 °C</code> &gt; <code>100 °C</code>, toàn bộ <code>H₂O</code> sinh ra đều thoát đi dưới dạng hơi nước cùng khí <code>N₂</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Nhiệt phân hoàn toàn <code>12.60 g (NH₄)₂Cr₂O₇</code> ở <code>260 °C</code> chỉ để lại một pha rắn duy nhất là <code>Cr₂O₃</code>.</p>
+
+          <p><b>Bước 2 (Cân bằng phương trình oxi hóa – khử nội phân tử &amp; Lập hệ thức tỉ lượng):</b></p>
+          <p>Xét sự trao đổi electron nội phân tử trong một đơn vị công thức <code>(NH₄)₂Cr₂O₇</code>: hai nguyên tử <code>N⁻³</code> nhường tổng cộng <code>2 × 3 = 6</code> electron tạo <code>1</code> phân tử <code>N₂⁰</code>; hai nguyên tử <code>Cr⁺⁶</code> nhận đúng <code>2 × 3 = 6</code> electron hạ xuống <code>2</code> ion <code>Cr⁺³</code> trong <code>1</code> phân tử <code>Cr₂O₃</code>; còn lại <code>8</code> nguyên tử <code>H</code> và <code>7 − 3 = 4</code> nguyên tử <code>O</code> kết hợp vừa khít thành <code>4</code> phân tử hơi nước:</p>
+          <div class="math-block">(NH₄)₂Cr₂O₇ (r, da cam) <span class="chem-arrow"><span class="cond">260 °C</span><span class="arr">⟶</span></span> Cr₂O₃ (r, lục thẫm) + N₂↑ + 4 H₂O↑ (hơi)</div>
+          <p>Theo phương trình hóa học đã cân bằng (hoặc theo Định luật Bảo toàn Nguyên tố Crom: cả <code>(NH₄)₂Cr₂O₇</code> và <code>Cr₂O₃</code> đều chứa đúng <code>2</code> nguyên tử <code>Cr</code>), ta có hệ thức số mol và khối lượng:</p>
+          <div class="math-block">n(Cr₂O₃) = n((NH₄)₂Cr₂O₇) = <span class="m-frac"><span class="num">m(B)</span><span class="den">M(B)</span></span> &nbsp;⟹&nbsp; m(Cr₂O₃) = <span class="m-frac"><span class="num">m(B)</span><span class="den">252.0</span></span> × 152.0</div>
+          <ul>
+            <li>Tỉ lệ khối lượng bất biến giữa cặn oxit rắn và muối đicromat ban đầu là <code>152.0 ÷ 252.0 ≈ 60.317%</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Số mol chất rắn <code>Cr₂O₃</code> bằng đúng số mol muối <code>(NH₄)₂Cr₂O₇</code> đem nhiệt phân.</p>
+
+          <p><b>Bước 3 (Biến đổi số học tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Tính số mol muối amoni đicromat <code>B</code> có trong <code>12.60 g</code> mẫu ban đầu:</p>
+          <div class="math-block">n((NH₄)₂Cr₂O₇) = <span class="m-frac"><span class="num">12.60 g</span><span class="den">252.0 g/mol</span></span> = 0.0500 mol</div>
+          <p>Suy ra số mol và khối lượng chất rắn lục thẫm <code>Cr₂O₃</code> thu được sau phản ứng:</p>
+          <div class="math-block">n(Cr₂O₃) = 0.0500 mol &nbsp;⟹&nbsp; m(Cr₂O₃) = 0.0500 mol × 152.0 g/mol = 7.60 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Khối lượng chất rắn <code>Cr₂O₃</code> thu được sau khi nhiệt phân hoàn toàn là <code>7.60 g</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng Định luật Bảo toàn Khối lượng toàn hệ rắn – khí &amp; Kết luận):</b></p>
+          <p>Kiểm chứng tổng khối lượng các sản phẩm khí và hơi thoát ra từ <code>0.0500 mol (NH₄)₂Cr₂O₇</code>:</p>
+          <ul>
+            <li>Khối lượng khí nitơ <code>N₂</code> (<code>M = 28.0 g/mol</code>): <code>m(N₂) = 0.0500 × 28.0 = 1.40 g</code>.</li>
+            <li>Khối lượng hơi nước <code>H₂O</code> (<code>n = 4 × 0.0500 = 0.200 mol</code>, <code>M = 18.0 g/mol</code>): <code>m(H₂O) = 0.200 × 18.0 = 3.60 g</code>.</li>
+            <li>Tổng khối lượng toàn bộ sản phẩm: <code>m(Cr₂O₃) + m(N₂) + m(H₂O) = 7.60 + 1.40 + 3.60 = 12.60 g = m(B)</code> (bảo toàn khối lượng chính xác tuyệt đối <code>100%</code>!).</li>
+          </ul>
+          <p>Vậy khối lượng chất rắn <code>Cr₂O₃</code> thu được là <code>7.60 g</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Nhận diện hằng số hụt khối lượng mol tròn trăm ΔM<sub>khí</sub> = 100.0 g/mol):</b></p>
+          <p>Một vẻ đẹp số học cực kỳ thú vị của phản ứng "núi lửa amoni đicromat" rất hay được khai thác trong giải đấu tốc độ <i>Cambridge Chemistry Race</i> là hiệu khối lượng mol giữa muối đầu <code>(NH₄)₂Cr₂O₇</code> (<code>M = 252.0 g/mol</code>) và oxit rắn <code>Cr₂O₃</code> (<code>M = 152.0 g/mol</code>) bằng tròn trĩnh <b><code>100.0 g/mol</code></b> (chính bằng <code>1 mol N₂ (28.0 g) + 4 mol H₂O (72.0 g) = 100.0 g</code> pha hơi bay đi trên mỗi mol muối!).</p>
+
+          <p><b>Bước 2 (Tính nhẩm độ hụt pha hơi Δm và trừ thẳng từ khối lượng ban đầu):</b></p>
+          <p>Với số mol muối <code>n(B) = 12.60 ÷ 252.0 = 0.0500 mol</code> (tức <code>1/20 mol</code>), tổng khối lượng hỗn hợp khí <code>(N₂ + 4H₂O)</code> bay khỏi chén nung và khối lượng cặn rắn còn lại được nhẩm ngay không cần máy tính:</p>
+          <div class="math-block">Δm<sub>bay hơi</sub> = 0.0500 mol × 100.0 g/mol = 5.00 g &nbsp;⟹&nbsp; m(Cr₂O₃) = 12.60 g − 5.00 g = 7.60 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Con số bất biến <code>ΔM = 100.0 g/mol</code> ở Cách 2 không chỉ giúp nhẩm <code>12.60 − 5.00 = 7.60 g</code> trong tích tắc, mà còn giải ngược siêu tốc bài toán hỗn hợp <code>A + B</code> trên cân TGA: nếu nung hỗn hợp <code>(NH₄NO₃ + (NH₄)₂Cr₂O₇)</code> thấy thu được <code>7.60 g</code> rắn <code>Cr₂O₃</code> thì phần khối lượng mà riêng muối <code>B</code> đóng góp vào độ hụt là <code>(7.60 ÷ 152.0) × 100.0 = 5.00 g</code>, phần độ hụt còn dư bao nhiêu chính là toàn bộ khối lượng của muối trắng <code>NH₄NO₃</code>!</p>
+        `,
+        finalAnswerHtml: 'Khối lượng chất rắn màu lục thẫm <code>Cr₂O₃</code> thu được là <code>7.60 g</code>.',
+        answerCalcHtml: '<code>(NH₄)₂Cr₂O₇ ⟶ Cr₂O₃ + N₂↑ + 4H₂O↑; n(B) = 12.60 ÷ 252.0 = 0.0500 mol = n(Cr₂O₃) ⟹ m(Cr₂O₃) = 0.0500 × 152.0 = 7.60 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng Bảo toàn Khối lượng: <code>0.0500 mol (NH₄)₂Cr₂O₇ (12.60 g)</code> tạo <code>0.0500 mol Cr₂O₃ (7.60 g)</code> + <code>0.0500 mol N₂ (1.40 g)</code> + <code>0.200 mol H₂O hơi (3.60 g)</code>; tổng <code>7.60 + 1.40 + 3.60 = 12.60 g</code>.',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Các bẫy kinh điển của phản ứng Nhiệt phân Muối Amoni Oxi hóa</div><ul><li><b>Bẫy 1 (Cộng nhầm cả khối lượng nước 3.60 g vào chất rắn sau nhiệt phân ở 260 °C):</b> Một số học sinh quen bài toán phản ứng trong dung dịch ở <code>25 °C</code> nên tưởng <code>H₂O</code> là chất lỏng nằm lại dưới đáy chén, cộng nhầm <code>7.60 + 3.60</code> ra đáp số sai <code>11.20 g</code>! Ở nhiệt độ lò nung <code>260 °C</code>, nước ở trạng thái hơi quá nhiệt và bay thoát <code>100%</code> khỏi chén hở!</li><li><b>Bẫy 2 (Viết sai công thức hóa trị của muối đicromat hoặc sản phẩm oxit crom):</b> Trong bài toán không cho sẵn phân tử khối, rất nhiều thí sinh quên điện tích <code>2−</code> của <code>Cr₂O₇²⁻</code> nên viết sai thành <code>NH₄Cr₂O₇</code>, hoặc viết sai sản phẩm nhiệt phân của <code>NH₄NO₃</code> thành <code>N₂</code> thay vì <code>N₂O</code> (chú ý: <code>NH₄NO₂ ⟶ N₂ + 2H₂O</code>, còn <code>NH₄NO₃ ⟶ N₂O + 2H₂O</code> ở <code>~250 °C</code>!).</li></ul>'
+      },
+      exam4: {
+        title: 'Phân Tích Nhiệt Trọng Lượng Hai Thềm 550 °C – 900 °C Của Khoáng Vật Dolomit MgCO₃ – CaCO₃',
+        exam: 'Chemická olympiáda Praha (CH Séc) & OBQJr — Olimpíada Brasileira de Química Júnior (Brazil)',
+        twistSummary: 'Dùng độ hụt khối lượng CO₂ ở thềm 550 °C để định lượng riêng MgCO₃, từ đó suy ra lượng CaCO₃ phân hủy tiếp ở 900 °C và tổng khối lượng oxit MgO + CaO.',
+        answerUnit: 'g',
+        answerTolerance: { value: 9.60, relTol: 0.005, absTol: 0.04 },
+        answerPlaceholder: 'Nhập khối lượng hỗn hợp oxit rắn cuối cùng MgO + CaO (g)...',
+        acceptedAnswers: ['9.6', '9.60'],
+        statementHtml: `
+          <p>Nung <code>18.40 g</code> mẫu khoáng vật cacbonat tự nhiên gồm <code>MgCO₃</code> (<code>M = 84.0 g/mol</code>) và <code>CaCO₃</code> (<code>M = 100.0 g/mol</code>) không chứa tạp chất trơ trên máy phân tích nhiệt trọng lượng (<code>TGA</code>):</p>
+          <ul>
+            <li>Tại thềm nhiệt độ thứ nhất <code>550 °C</code> (nơi toàn bộ <code>MgCO₃</code> đã nhiệt phân hoàn toàn thành <code>MgO(r) + CO₂↑</code>, nhưng <code>CaCO₃</code> bền nhiệt hơn nên hoàn toàn chưa bị phân hủy), khối lượng mẫu rắn đo được trên đĩa cân là <code>14.00 g</code>.</li>
+            <li>Tiếp tục nâng nhiệt độ lò lên thềm thứ hai <code>900 °C</code> cho tới khi toàn bộ <code>CaCO₃</code> cũng phân hủy hoàn toàn thành <code>CaO(r) + CO₂↑</code> và khối lượng chất rắn đạt giá trị không đổi.</li>
+          </ul>
+          <p>Biết <code>M(CO₂) = 44.0 g/mol</code>, <code>M(MgO) = 40.0 g/mol</code>, <code>M(CaO) = 56.0 g/mol</code>.</p>
+          <p>Tính khối lượng hỗn hợp oxit rắn cuối cùng (<code>MgO + CaO</code>) thu được ở <code>900 °C</code> (theo đơn vị <code>g</code>).</p>
+        `,
+        hints: [
+          'Từ <code>25 °C</code> lên <code>550 °C</code>, độ giảm khối lượng rắn <code>Δm₁ = 18.40 − 14.00 = 4.40 g</code> chính là khối lượng khí <code>CO₂</code> thoát ra <b>chỉ từ riêng <code>MgCO₃</code></b>!',
+          'Chia <code>4.40 g</code> cho <code>44.0 g/mol</code> tìm được <code>n(CO₂, nấc 1) = 0.100 mol = n(MgCO₃) = n(MgO)</code> ⇒ Tính <code>m(MgCO₃) = 8.40 g</code>, rồi lấy <code>18.40 − 8.40</code> để tìm khối lượng và số mol <code>CaCO₃</code>!',
+          'Cảnh giác bẫy lớn nhất: chất rắn <code>14.00 g</code> ở <code>550 °C</code> là hỗn hợp <code>(MgO + CaCO₃)</code> chứ KHÔNG phải chỉ có <code>CaCO₃</code>! Cuối cùng ở <code>900 °C</code> chất rắn gồm cả <code>MgO</code> lẫn <code>CaO</code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Tại sao khi nung khoáng vật <b>Dolomit</b> (<code>CaCO₃·MgCO₃</code>) trên máy <code>TGA</code>, hai muối cacbonat cùng nhóm <code>IIA</code> lại không phân hủy cùng lúc mà tách thành hai bậc nhiệt độ cách xa nhau tới hơn <code>300 °C</code> (<code>MgCO₃</code> phân hủy ở <code>~400–550 °C</code>, còn <code>CaCO₃</code> đợi tới <code>~750–900 °C</code>)? Nguyên nhân nằm ở <b>tác dụng phân cực ion (Quy tắc Fajans)</b>: cation <code>Mg²⁺</code> có bán kính nhỏ hơn hẳn <code>Ca²⁺</code> (<code>0.72 Å</code> so với <code>1.00 Å</code>) nên mật độ điện tích dương của <code>Mg²⁺</code> cực mạnh, hút kéo đám mây electron của một nguyên tử oxi trong gốc <code>CO₃²⁻</code> làm đứt gãy liên kết <code>C–O</code> dễ dàng hơn rất nhiều để tạo mạng tinh thể <code>MgO</code> siêu bền! Nhờ sự chênh lệch nhiệt động học quý giá này, một phép chạy <code>TGA</code> duy nhất định lượng sạch sẽ từng phần trăm <code>Mg</code> và <code>Ca</code> trong quặng mà không cần một giọt hóa chất ướt nào!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Giải mã độ hụt khối lượng nấc 1 tìm số mol MgCO₃):</b> Độ giảm khối lượng ở <code>550 °C</code> chỉ do <code>MgCO₃</code> nhả <code>CO₂</code>: <code>Δm₁ = 18.40 − 14.00 = 4.40 g CO₂ ⟹ n(MgCO₃) = n(MgO) = 4.40 ÷ 44.0 = 0.100 mol</code>.</li>
+            <li><b>Mở khóa 2 (Tách khối lượng CaCO₃ trong mẫu khoáng ban đầu):</b> Vì <code>m(MgCO₃) = 0.100 × 84.0 = 8.40 g</code> nên phần còn lại trong <code>18.40 g</code> khoáng là <code>m(CaCO₃) = 18.40 − 8.40 = 10.00 g ⟹ n(CaCO₃) = n(CaO) = 10.00 ÷ 100.0 = 0.100 mol</code> (tỉ lệ <code>1 : 1</code> chuẩn của Dolomit tinh khiết!).</li>
+            <li><b>Mở khóa 3 (Cộng khối lượng hai oxit rắn cuối cùng ở 900 °C):</b> Cộng <code>m(MgO) + m(CaO) = 0.100 × 40.0 + 0.100 × 56.0 = 4.00 + 5.60 = 9.60 g</code> (hoặc trừ thêm <code>4.40 g CO₂</code> của nấc 2 khỏi thềm <code>14.00 g</code>!).</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện hai thềm nhiệt độ TGA 550 °C – 900 °C &amp; Thành phần từng thềm):</b></p>
+          <ul>
+            <li>Tại <code>25 °C</code> (mẫu khoáng đầu): <code>m₀ = m(MgCO₃) + m(CaCO₃) = 18.40 g</code> (với <code>M(MgCO₃) = 84.0 g/mol</code>, <code>M(CaCO₃) = 100.0 g/mol</code>).</li>
+            <li>Tại thềm <code>550 °C</code> (sau khi riêng <code>MgCO₃</code> phân hủy hết): chất rắn nằm trong chén cân gồm <b>oxit rắn <code>MgO</code> vừa tạo thành và toàn bộ <code>CaCO₃</code> chưa phân hủy</b>, có tổng khối lượng <code>m₁ = m(MgO) + m(CaCO₃) = 14.00 g</code>.</li>
+            <li>Tại thềm <code>900 °C</code> (sau khi <code>CaCO₃</code> cũng phân hủy hết): chất rắn cuối cùng là hỗn hợp hai oxit bền nhiệt <code>m₂ = m(MgO) + m(CaO)</code> cần xác định (biết <code>M(CO₂) = 44.0 g/mol, M(MgO) = 40.0 g/mol, M(CaO) = 56.0 g/mol</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Ba thềm rắn trên giản đồ là <code>(MgCO₃ + CaCO₃) = 18.40 g ⟶ (MgO + CaCO₃) = 14.00 g ⟶ (MgO + CaO) = m₂</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình nhiệt phân hai giai đoạn &amp; Biểu thức độ hụt CO₂):</b></p>
+          <p>Hai phản ứng nhiệt phân tách biệt hoàn toàn theo ngưỡng nhiệt độ trên cân <code>TGA</code>:</p>
+          <div class="math-block">Giai đoạn 1 (≤ 550 °C): &nbsp; MgCO₃(r) <span class="chem-arrow"><span class="cond">550 °C</span><span class="arr">⟶</span></span> MgO(r) + CO₂↑ &nbsp;&nbsp;;&nbsp;&nbsp; Giai đoạn 2 (550 → 900 °C): &nbsp; CaCO₃(r) <span class="chem-arrow"><span class="cond">900 °C</span><span class="arr">⟶</span></span> CaO(r) + CO₂↑</div>
+          <p>Áp dụng Bảo toàn Khối lượng cho Giai đoạn 1 để tìm số mol <code>MgCO₃</code>, từ đó suy ra số mol <code>CaCO₃</code> và tổng khối lượng oxit cuối cùng <code>m₂</code>:</p>
+          <div class="math-block">n(MgCO₃) = n(MgO) = n₁(CO₂) = <span class="m-frac"><span class="num">m₀ − m₁</span><span class="den">44.0</span></span> &nbsp;⟹&nbsp; n(CaCO₃) = n(CaO) = <span class="m-frac"><span class="num">m₀ − 84.0 × n(MgCO₃)</span><span class="den">100.0</span></span></div>
+          <ul>
+            <li>Khối lượng hỗn hợp oxit rắn ở <code>900 °C</code> được tính theo cả hai hướng tương đương: <code>m₂ = 40.0 · n(MgO) + 56.0 · n(CaO)</code> hoặc <code>m₂ = m₁ − 44.0 · n(CaCO₃)</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Độ hụt nấc 1 khóa chặt <code>n(MgCO₃) = (18.40 − 14.00) ÷ 44.0</code>, từ đó mở khóa toàn bộ thành phần của mẫu khoáng.</p>
+
+          <p><b>Bước 3 (Biến đổi số học tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Tính khối lượng khí <code>CO₂</code> thoát ra ở thềm <code>550 °C</code> và suy ra số mol, khối lượng <code>MgCO₃</code> ban đầu:</p>
+          <div class="math-block">Δm₁ = 18.40 g − 14.00 g = 4.40 g &nbsp;⟹&nbsp; n(MgCO₃) = n(MgO) = <span class="m-frac"><span class="num">4.40 g</span><span class="den">44.0 g/mol</span></span> = 0.100 mol &nbsp;⟹&nbsp; m(MgCO₃) = 0.100 × 84.0 = 8.40 g</div>
+          <p>Tính khối lượng và số mol của <code>CaCO₃</code> có trong <code>18.40 g</code> mẫu khoáng:</p>
+          <div class="math-block">m(CaCO₃) = 18.40 g − 8.40 g = 10.00 g &nbsp;⟹&nbsp; n(CaCO₃) = n(CaO) = <span class="m-frac"><span class="num">10.00 g</span><span class="den">100.0 g/mol</span></span> = 0.100 mol</div>
+          <p>Tính tổng khối lượng hỗn hợp oxit rắn cuối cùng (<code>MgO + CaO</code>) còn lại trên đĩa cân ở <code>900 °C</code>:</p>
+          <div class="math-block">m₂ = m(MgO) + m(CaO) = (0.100 mol × 40.0 g/mol) + (0.100 mol × 56.0 g/mol) = 4.00 g + 5.60 g = 9.60 g</div>
+          <p>✅ <b>Chốt Bước 3:</b> Mẫu khoáng là Dolomit chuẩn tỉ lệ mol <code>1 : 1</code> (<code>0.100 mol MgCO₃ + 0.100 mol CaCO₃</code>), sau khi nung ở <code>900 °C</code> để lại đúng <code>9.60 g</code> hỗn hợp oxit rắn.</p>
+
+          <p><b>Bước 4 (Thử lại Bảo toàn Khối lượng trên từng thềm TGA &amp; Kết luận):</b></p>
+          <p>Kiểm tra chéo thành phần khối lượng tại mọi thời điểm trên giản đồ <code>TGA</code> để xác nhận độ chính xác <code>100%</code>:</p>
+          <ul>
+            <li><b>Tại thềm <code>550 °C</code>:</b> chất rắn gồm <code>0.100 mol MgO (4.00 g) + 0.100 mol CaCO₃ (10.00 g) = 14.00 g</code> (trùng khớp tuyệt đối con số <code>14.00 g</code> của đề bài!).</li>
+            <li><b>Tổng bảo toàn khối lượng toàn quá trình:</b> <code>m₀ − m₁(CO₂) − m₂(CO₂) = 18.40 − 4.40 − (0.100 × 44.0) = 18.40 − 8.80 = 9.60 g</code> (khớp tuyệt đối với <code>4.00 + 5.60 = 9.60 g</code>!).</li>
+          </ul>
+          <p>Vậy khối lượng hỗn hợp oxit rắn cuối cùng (<code>MgO + CaO</code>) ở <code>900 °C</code> là <code>9.60 g</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tách thành phần ngay trực tiếp tại thềm giữa 550 °C = 14.00 g):</b></p>
+          <p>Thay vì quay ngược lại khối lượng đầu <code>18.40 g</code> để tính <code>m(MgCO₃)</code>, ta đứng ngay tại thềm <code>550 °C</code> (<code>m₁ = 14.00 g</code>): vì độ hụt nấc 1 cho biết đã sinh ra <code>n(CO₂, nấc 1) = (18.40 − 14.00) ÷ 44.0 = 0.100 mol</code>, lượng <code>MgO</code> đang nằm sẵn trong <code>14.00 g</code> rắn ở thềm này đúng bằng <code>0.100 mol × 40.0 g/mol = 4.00 g</code>!</p>
+
+          <p><b>Bước 2 (Trừ khối lượng MgO khỏi 14.00 g để tính thẳng độ hụt CO₂ nấc 2):</b></p>
+          <p>Lấy <code>14.00 g</code> trừ <code>4.00 g MgO</code> biết ngay thềm <code>550 °C</code> đang chứa <code>10.00 g CaCO₃</code> (<code>0.100 mol</code>). Khi nâng lên <code>900 °C</code>, <code>0.100 mol CaCO₃</code> này chỉ việc nhả thêm đúng <code>0.100 × 44.0 = 4.40 g CO₂↑</code> khỏi đĩa cân:</p>
+          <div class="math-block">m(CaCO₃<sub>tại 550 °C</sub>) = 14.00 − 4.00 = 10.00 g (0.100 mol) &nbsp;⟹&nbsp; m<sub>cuối</sub> = 14.00 g − (0.100 × 44.0 g) = 14.00 − 4.40 = 9.60 g</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b></p>
+          <p>Cách trình bày neo trực tiếp vào thềm giữa <code>14.00 g = 4.00 g MgO + 10.00 g CaCO₃</code> ở Cách 2 giúp học sinh nhìn thấy tận mắt "cái gì đang nằm trong chén cân ở <code>550 °C</code>", từ đó miễn nhiễm hoàn toàn với cái bẫy tưởng lầm <code>14.00 g</code> là <code>CaCO₃</code> nguyên chất! Hơn nữa, trong thực tế địa hóa học, bất kỳ khoáng Dolomit tinh khiết <code>CaMg(CO₃)₂</code> nào cũng luôn có <b>hai bậc hụt khối lượng trên giản đồ TGA bằng nhau hệt <code>1 : 1</code></b> (ở đây <code>Δm₁ = 4.40 g</code> và <code>Δm₂ = 4.40 g</code> vì mỗi mol Dolomit nhả đúng <code>1 mol CO₂</code> ở <code>550 °C</code> và <code>1 mol CO₂</code> ở <code>900 °C</code>!).</p>
+        `,
+        finalAnswerHtml: 'Khối lượng hỗn hợp oxit rắn cuối cùng (<code>MgO + CaO</code>) ở <code>900 °C</code> là <code>9.60 g</code>.',
+        answerCalcHtml: '<code>Δm₁ = 18.40 − 14.00 = 4.40 g CO₂ ⟹ n(MgCO₃) = n(MgO) = 0.100 mol (8.40 g MgCO₃) ⟹ m(CaCO₃) = 18.40 − 8.40 = 10.00 g (0.100 mol CaO) ⟹ m(MgO + CaO) = 0.100×40.0 + 0.100×56.0 = 9.60 g</code>.',
+        answerVerifyHtml: 'Kiểm chứng thềm giữa <code>550 °C</code>: <code>0.100 mol MgO (4.00 g) + 0.100 mol CaCO₃ (10.00 g) = 14.00 g</code>; nâng lên <code>900 °C</code> thoát thêm <code>0.100 mol CO₂ (4.40 g)</code> còn <code>14.00 − 4.40 = 9.60 g</code> (tỉ lệ <code>1 : 1</code> chuẩn khoáng Dolomit <code>CaMg(CO₃)₂</code>).',
+        altMethodAndTrapHtml: '<div class="trap-title">⚠️ Ba bẫy TGA khoáng Dolomit đánh gục nhiều thí sinh nhất tại Chemická olympiáda</div><ul><li><b>Bẫy 1 (Ngộ nhận 14.00 g chất rắn ở 550 °C toàn bộ là CaCO₃ — Bẫy số 1!):</b> Thí sinh quên mất rằng khi <code>MgCO₃</code> phân hủy, chỉ có <code>CO₂↑</code> bay đi còn <b>oxit rắn <code>MgO (4.00 g)</code> vẫn nằm nguyên trên đĩa cân</b>! Ai tưởng <code>m(CaCO₃) = 14.00 g</code> sẽ tính nhầm <code>0.140 × 56.0</code> dẫn tới đáp số sai <code>7.84 g</code>!</li><li><b>Bẫy 2 (Lấy 18.40 − 14.00 = 4.40 g tưởng là khối lượng của cả phân tử MgCO₃ đã biến mất):</b> Độ hụt khối lượng rắn chỉ bằng khối lượng phần <b>khí <code>CO₂</code></b> (<code>M = 44.0</code>) thoát ra chứ không phải khối lượng của cả <code>MgCO₃</code> (<code>M = 84.0</code>)!</li><li><b>Bẫy 3 (Quên cộng MgO vào chất rắn cuối cùng ở 900 °C):</b> Tính đúng <code>m(CaO) = 5.60 g</code> nhưng quên cộng <code>m(MgO) = 4.00 g</code> nằm sẵn từ nấc 1, dẫn tới đáp số sai <code>5.60 g</code>!</li></ul>'
+      }
     }
   ];
 
@@ -2191,6 +2873,50 @@
         2: '<b>Bài 2:</b> Khi nung tách nước muối hidrat bền nhiệt: số mol muối khan bằng đúng số mol tinh thể hidrat ban đầu, còn độ hụt khối lượng là khối lượng nước.',
         3: '<b>Bài 3:</b> Để phân biệt cặp đối xứng <code>H₂SO₄</code> và <code>Na₂CO₃</code> sau khi đã biết <code>Ba(OH)₂</code>, thử tính tan kèm sủi khí của kết tủa <code>BaCO₃</code> vs <code>BaSO₄</code>.',
         4: '<b>Bài 4:</b> Với muối kép như phèn chua <code>KAl(SO₄)₂·xH₂O</code>, xác định số mol tinh thể qua phản ứng đặc trưng của <code>Al³⁺</code> (hoặc <code>SO₄²⁻</code>) rồi trừ phân tử khối muối khan.'
+      }
+    },
+
+    207: {
+      name: 'Định Luật Quang Phổ Hấp Thụ Phân Tử Beer–Lambert & Giải Chập Phổ Đa Cấu Tử Vierordt',
+      formulaHtml: `
+        <div class="math-block">A = log₁₀${H.frac('I₀', 'I')} = −log₁₀(T) = ε · l · c &nbsp;&nbsp;;&nbsp;&nbsp; T₂ = (T₁)<sup>l₂ / l₁</sup> &nbsp;&nbsp;;&nbsp;&nbsp; A<sub>tổng</sub>(λ) = ∑ ε<sub>i</sub>(λ) · l · c<sub>i</sub></div>
+      `,
+      symbolsHtml: `
+        <code>A</code>: độ hấp thụ quang (không thứ nguyên, tuyến tính tốt nhất khi <code>0.1 ≤ A ≤ 1.0</code>); <code>T = I ÷ I₀</code>: độ truyền qua thập phân (<code>%T = 100 × T</code>); <code>ε</code> (<code>L·mol⁻¹·cm⁻¹</code>): hệ số hấp thụ mol phân tử tại bước sóng đơn sắc <code>λ</code>; <code>l</code> (<code>cm</code>): bề dày quang học cuvette; <code>c</code> (<code>mol/L</code>): nồng độ mol cấu tử màu.
+      `,
+      operationHtml: `
+        Khi chùm photon đơn sắc truyền qua các lớp dung dịch vi phân <code>dx</code>, tốc độ suy giảm cường độ tỉ lệ thuận với cường độ tức thời và nồng độ chất hấp thụ (<code>dI = −κ·c·I·dx</code>), tích phân tạo hàm mũ <code>I = I₀ · 10<sup>−ε·l·c</sup></code>. Việc chuyển sang thang logarit âm <code>A = −log₁₀(I ÷ I₀)</code> biến quy luật suy giảm mũ thành đường chuẩn bậc nhất đi qua gốc tọa độ và cho phép cộng đại số trực tiếp đóng góp của nhiều cấu tử không tương tác hóa học (phương pháp Vierordt).
+      `,
+      applicationsHtml: `
+        Định lượng vết kim loại chuyển tiếp trong luyện kim thép và quan trắc nước sạch (<code>MnO₄⁻</code>, phức <code>[Fe(phen)₃]²⁺</code>), máy đo bão hòa oxy máu kẹp ngón tay (<i>Pulse Oximeter</i> đo tỉ số hai bước sóng đỏ <code>660 nm</code> và hồng ngoại <code>940 nm</code> để phân biệt <code>Hb</code> với <code>HbO₂</code>) và kiểm nghiệm phẩm màu thực phẩm.
+      `,
+      examFormulas: {
+        1: '<b>Bài 1:</b> Khi đo mẫu chuẩn và mẫu thử cùng chất, cùng bước sóng <code>λ</code> và cùng cuvette <code>l</code>: lập ngay tỉ số <code>cₓ = c₀ × (Aₓ ÷ A₀)</code>.',
+        2: '<b>Bài 2:</b> Chỉ có <code>A</code> mới tỉ lệ bậc nhất với <code>l</code>; khi bề dày tăng gấp <code>k = l₂ ÷ l₁</code> lần thì độ truyền qua thập phân suy giảm lũy thừa <code>T₂ = (T₁)<sup>k</sup></code>.',
+        3: '<b>Bài 3:</b> Qua chuỗi pha loãng từ bình gốc <code>V₁</code> (hút <code>V<sub>hút</sub></code> pha thành <code>V₂</code>): tổng mol toàn mẫu là <code>n = c₂ × (V₂ ÷ V<sub>hút</sub>) × V₁</code>.',
+        4: '<b>Bài 4:</b> Với hỗn hợp hai cấu tử độc lập <code>X, Y</code>: đo <code>A(λ₁), A(λ₂)</code> tại hai đỉnh cực đại riêng để lập hệ phương trình tuyến tính <code>2 × 2</code> giải tách <code>c<sub>X</sub>, c<sub>Y</sub></code>.'
+      }
+    },
+
+    208: {
+      name: 'Phân Tích Nhiệt Trọng Lượng Đa Nấc (TGA), Liên Kết Cầu Hiđro Hidrat & Nhiệt Phân Tự Oxi Hóa – Khử',
+      formulaHtml: `
+        <div class="math-block">Δm<sub>k</sub> = m<sub>k−1</sub> − m<sub>k</sub> = m<sub>khí,k</sub> &nbsp;;&nbsp; CaC₂O₄·xH₂O ${H.rxn('−xH₂O')} CaC₂O₄ ${H.rxn('−CO')} CaCO₃ ${H.rxn('−CO₂')} CaO</div>
+      `,
+      symbolsHtml: `
+        <code>m₀, m₁, m₂...</code> (<code>g</code>): khối lượng chất rắn nằm tại các thềm nhiệt độ ổn định trên đường cong <code>TGA</code>; <code>Δm<sub>k</sub></code> (<code>g</code>): khối lượng pha khí/hơi thoát khỏi chén cân ở nấc thứ <code>k</code>; quy tắc Fajans về độ bền nhiệt muối cacbonat nhóm <code>IIA</code>: <code>T<sub>phân hủy</sub>(MgCO₃) &lt; T<sub>phân hủy</sub>(CaCO₃) &lt; T<sub>phân hủy</sub>(BaCO₃)</code>.
+      `,
+      operationHtml: `
+        Cân phân tích nhiệt trọng lượng (<code>TGA</code>) ghi nhận liên tục khối lượng pha rắn theo chương trình nâng nhiệt độ. Mỗi thềm nằm ngang biểu thị một hợp chất rắn trung gian bền nhiệt động trong khoảng nhiệt độ đó: các phân tử nước nội cầu phối trí tách trước phân tử nước khóa cầu hiđro với anion (như trong <code>[Cu(H₂O)₄]SO₄·H₂O</code>); muối cacbonat của cation bán kính nhỏ <code>Mg²⁺</code> bị phân cực mạnh nên phân hủy sớm hơn <code>CaCO₃</code> trên <code>300 °C</code>; còn các muối amoni chứa anion oxi hóa mạnh (<code>NO₃⁻, Cr₂O₇²⁻</code>) tự phân hủy oxi hóa – khử nội phân tử tỏa nhiệt mạnh.
+      `,
+      applicationsHtml: `
+        Hiệu chuẩn chuẩn quốc tế cho thiết bị phân tích nhiệt bằng tinh thể <i>whewellite</i> <code>CaC₂O₄·H₂O</code>, định lượng nhanh tỉ lệ khoáng Dolomit/Canxit trong công nghiệp xi măng – vật liệu chịu lửa, kiểm soát dạng đa hình hidrat dược chất và chế tạo xúc tác xốp diện tích bề mặt lớn <code>Cr₂O₃</code>.
+      `,
+      examFormulas: {
+        1: '<b>Bài 1:</b> Ba bậc hụt <code>TGA</code> của <code>CaC₂O₄·xH₂O</code> luôn theo trật tự <code>−xH₂O (18x) → −CO (28) → −CO₂ (44)</code> để lại <code>CaO (56)</code> với tỉ lệ mol Ca bảo toàn <code>1 : 1</code>.',
+        2: '<b>Bài 2:</b> Ở <code>115 °C</code> phèn xanh <code>[Cu(H₂O)₄]SO₄·H₂O</code> mất <code>4 H₂O</code> phối trí còn <code>CuSO₄·H₂O</code>; đặt thẳng <code>M<sub>thềm</sub> = 160 + 18y</code> tránh nhầm <code>y</code> với <code>5 − y</code>.',
+        3: '<b>Bài 3:</b> Nhiệt phân <code>(NH₄)₂Cr₂O₇ (M = 252)</code> tạo <code>Cr₂O₃ (M = 152) + N₂↑ + 4H₂O↑</code>: độ hụt pha hơi luôn tròn <code>100.0 g</code> trên mỗi mol muối.',
+        4: '<b>Bài 4:</b> Trên giản đồ <code>TGA</code> khoáng <code>MgCO₃ + CaCO₃</code>: thềm <code>550 °C</code> là hỗn hợp rắn <code>(MgO + CaCO₃)</code> chứ không phải riêng <code>CaCO₃</code>!'
       }
     }
   };
@@ -2357,6 +3083,60 @@
           howToThinkHtml: 'Kết nối liên chuyên đề: coi tinh thể phèn <code>KAl(SO₄)₂·xH₂O</code> đơn giản là nguồn cung cấp <code>1 mol Al³⁺</code> trên mỗi mol tinh thể cho bài toán đồ thị kiềm – nhôm.',
           theoryApplyHtml: 'Giải <code>n(Al³⁺) = (0.16 + 0.04) ÷ 4 = 0.05 mol</code>, tìm <code>M = 474</code> rồi trừ <code>258</code> chia <code>18</code> được <code>x = 12</code>.',
           extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu thay dung dịch <code>NaOH</code> ở Bài 4 bằng việc nhỏ từ từ dung dịch <code>Ba(OH)₂</code> dư vào dung dịch chứa <code>23.70 g</code> phèn chua <code>KAl(SO₄)₂·12H₂O</code> cho tới khi kết tủa ngừng thay đổi, lọc rửa sấy khô thu được bao nhiêu gam kết tủa? (Coi chừng hệ số <code>2</code> của <code>SO₄²⁻</code> trong phèn chua!).'
+        }
+      }
+    },
+
+    207: {
+      theoryConditionsHtml: 'Định luật Beer–Lambert <code>A = ε · l · c</code> chỉ nghiệm đúng tuyến tính nghiêm ngặt khi: (1) chùm tia chiếu vào là <b>bức xạ đơn sắc</b> (tốt nhất tại đỉnh phẳng <code>λ<sub>max</sub></code> để tránh sai lệch khe quang học), (2) dung dịch đồng nhất, trong suốt không tán xạ đục Tyndall và <b>đủ loãng</b> (<code>c ≤ 10⁻² M</code>, <code>0.1 ≤ A ≤ 1.0</code>), và (3) chất hấp thụ không tham gia cân bằng hóa học phụ thuộc nồng độ (ví dụ cân bằng <code>2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O</code> làm lệch đường chuẩn nếu không giữ đệm pH cố định!).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Chiếc kẹp đo nồng độ oxy máu đầu ngón tay (<i>Pulse Oximeter</i>) cứu sống hàng triệu bệnh nhân hô hấp chính là một máy quang phổ hai bước sóng thu nhỏ vận hành theo đúng nguyên lý Bài 4: nó phát xen kẽ ánh sáng đỏ <code>660 nm</code> (nơi <code>Hb</code> khử hấp thụ mạnh hơn <code>HbO₂</code>) và hồng ngoại <code>940 nm</code> (nơi <code>HbO₂</code> hấp thụ mạnh hơn <code>Hb</code>) xuyên qua mao mạch ngón tay để giải hệ phương trình Vierordt tính <code>SpO₂%</code> theo thời gian thực!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Thấy cùng một chất màu đo trong cùng một cuvette ở cùng bước sóng: khóa ngay đường chuẩn đi qua gốc tọa độ <code>A ∝ c</code> để lập tỉ số khử <code>ε · l</code>.',
+          theoryApplyHtml: 'Tính <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> từ mẫu chuẩn <code>200 μM (A₀ = 0.480)</code> hoặc nhân thẳng <code>200 × (0.360 ÷ 0.480) = 150 μM</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Với dung dịch mẫu <code>KMnO₄ 150 μM</code> vừa tìm được ở Bài 1 (<code>Aₓ = 0.360</code>), hãy tính phần trăm cường độ chùm sáng đơn sắc <code>525 nm</code> đã bị dung dịch <b>hấp thụ giữ lại</b> khi đi qua cuvette <code>1.00 cm</code>!'
+        },
+        2: {
+          howToThinkHtml: 'Phản xạ đầu tiên khi đề cho độ truyền qua <code>T%</code>: tuyệt đối cấm dùng quy tắc tam suất trên <code>T</code>! Phải bắc cầu qua <code>A = −log₁₀(T)</code> hoặc dùng mô hình ghép nối tiếp các lớp hấp thụ.',
+          theoryApplyHtml: 'Tăng bề dày gấp <code>3</code> lần làm <code>A</code> tăng gấp <code>3</code> lần, tức <code>T₂ = (T₁)³ = (0.500)³ = 0.125 = 12.5%</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Phải pha loãng dung dịch phức <code>Cu²⁺</code> ở Bài 2 đi bao nhiêu lần để khi đo trong cuvette dài <code>l₂ = 3.00 cm</code>, độ truyền qua ánh sáng tăng trở lại mức <code>T = 70.71%</code> (tức <code>1 ÷ √2</code>)?'
+        },
+        3: {
+          howToThinkHtml: 'Vẽ sơ đồ dòng chảy số mol ngược từ cuvette về mẫu rắn: <code>c₂ (Bình 2) ⟶ nhân hệ số pha loãng (V₂ ÷ V<sub>hút</sub>) ra c₁ ⟶ nhân thể tích toàn Bình 1 (V₁) ra tổng mol</code>!',
+          theoryApplyHtml: '<code>c₂ = 1.00 × 10⁻⁴ M ⟹ c₁ = 4.00 × 10⁻⁴ M ⟹ n(Mn) = 1.00 × 10⁻⁴ mol (5.50 mg)</code> trên <code>550 mg</code> thép cho đúng <code>1.00%</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Trong quy trình oxi hóa <code>Mn²⁺</code> trong mẫu thép thành <code>MnO₄⁻</code> bằng <code>KIO₄</code>, vì sao người ta luôn phải thêm axit photphoric <code>H₃PO₄</code> vào dung dịch trước khi đem đo quang? (Gợi ý: ion <code>Fe³⁺</code> chiếm 99% mẫu thép có màu vàng nâu sẽ tạo phức không màu <code>[Fe(HPO₄)₂]⁻</code> với <code>H₃PO₄</code> để không gây nhiễu nền phổ!).'
+        },
+        4: {
+          howToThinkHtml: 'Hai chất màu không phản ứng với nhau cho phép cộng thẳng độ hấp thụ quang ở từng bước sóng: <code>2</code> ẩn nồng độ cần đúng <code>2</code> phép đo tại <code>2</code> bước sóng độc lập tuyến tính.',
+          theoryApplyHtml: 'Lập hệ <code>4.00 c<sub>X</sub> + 1.00 c<sub>Y</sub> = 0.950</code> và <code>0.50 c<sub>X</sub> + 3.00 c<sub>Y</sub> = 0.550</code>, khử <code>c<sub>Y</sub></code> thu được <code>c<sub>X</sub> = 0.20 mM</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu hai chất <code>X</code> và <code>Y</code> chuyển hóa lẫn nhau theo cân bằng axit – bazơ <code>HX ⇌ H⁺ + X⁻</code> và tại một bước sóng đặc biệt <code>λ<sub>iso</sub></code> ta có <code>ε<sub>HX</sub>(λ<sub>iso</sub>) = ε<sub>X⁻</sub>(λ<sub>iso</sub>) = 2.50 L·mmol⁻¹·cm⁻¹</code> (<i>điểm đẳng sắc — isosbestic point</i>), hãy chứng minh độ hấp thụ tại <code>λ<sub>iso</sub></code> không phụ thuộc vào <code>pH</code> và chỉ phụ thuộc vào tổng nồng độ gốc <code>C₀ = [HX] + [X⁻]</code>!'
+        }
+      }
+    },
+
+    208: {
+      theoryConditionsHtml: 'Khi giải toán phân tích nhiệt trọng lượng (<code>TGA</code>), luôn phải kiểm tra hai điều kiện thực nghiệm tối quan trọng: (1) <b>môi trường khí quyển trong lò</b> (khí trơ <code>N₂/Ar</code> ngăn oxi hóa, trong khi không khí giàu <code>O₂</code> có thể oxi hóa muối sắt(II) lên <code>Fe₂O₃</code> làm khối lượng tăng hoặc đốt cháy khí <code>CO</code>), và (2) <b>trạng thái pha ở nhiệt độ thềm</b> (ở mọi thềm <code>T &gt; 100 °C</code> trong hệ dòng khí quét hở, nước sinh ra đều bay thoát hoàn toàn dưới dạng hơi!).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Kỹ thuật ghép nối trực tuyến cân nhiệt trọng lượng với phổ kế khối lượng hoặc hồng ngoại biến đổi Fourier (<b>TGA–MS / TGA–FTIR</b>) hiện là công cụ tiêu chuẩn trong nghiên cứu vật liệu khung cơ kim (<code>MOFs</code>) và kiểm nghiệm dược phẩm châu Âu: ngay khi đĩa cân sụt <code>1.80 mg</code>, đầu dò phổ hồng ngoại gắn ở ống thoát khí lập tức chụp phổ phân tử khí vừa bay ra để định danh chính xác đó là <code>H₂O</code>, <code>NH₃</code>, <code>CO</code> hay dung môi kết tinh!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Nhớ nằm lòng bậc thang 3 nấc chuẩn quốc tế của muối oxalat kim loại kiềm thổ: tách <code>H₂O (18)</code> trước, gãy liên kết C–C tách <code>CO (28)</code> tạo cacbonat, cuối cùng nung vôi tách <code>CO₂ (44)</code>.',
+          theoryApplyHtml: 'Bảo toàn Ca từ <code>5.60 g CaO (0.100 mol)</code> suy thẳng ra <code>0.100 mol</code> tinh thể nặng <code>14.60 g ⟹ M = 146.0 g/mol (CaC₂O₄·H₂O)</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu thay canxi oxalat bằng tinh thể <b>magie oxalat đihidrat <code>MgC₂O₄·2H₂O</code></b> đun trên máy <code>TGA</code>, vì sao giản đồ của nó chỉ có <b>2 nấc</b> giảm khối lượng thay vì 3 nấc như muối canxi? (Gợi ý: ở <code>~450 °C</code> muối <code>MgCO₃</code> vừa tạo thành đã vượt ngưỡng phân hủy nên phân hủy thẳng luôn thành <code>MgO + CO↑ + CO₂↑</code> trong cùng một nấc!).'
+        },
+        2: {
+          howToThinkHtml: 'Khi tinh thể hidrat chỉ tách <b>một phần</b> nước ở nhiệt độ trung gian, đặt ẩn trực tiếp qua phân tử khối chất rắn tại thềm <code>M<sub>thềm</sub> = M<sub>khan</sub> + 18y</code> là cách an toàn nhất để không bao giờ nhầm <code>y</code> với số nước bay đi!',
+          theoryApplyHtml: '<code>0.100 mol</code> rắn ở <code>115 °C</code> nặng <code>17.80 g ⟹ M = 178.0 = 160.0 + 18.0 y ⟹ y = 1</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nếu tiếp tục nung <code>17.80 g CuSO₄·H₂O</code> ở Bài 2 lên tới <code>850 °C</code> cho đến khi muối đồng(II) sunfat phân hủy hoàn toàn thành oxit đen <code>CuO</code> (kèm thoát khí <code>SO₃</code> / <code>SO₂ + 1/2 O₂</code>), khối lượng chất rắn cuối cùng còn lại trên đĩa cân là bao nhiêu gam?'
+        },
+        3: {
+          howToThinkHtml: 'Nhận diện phản ứng tự oxi hóa – khử nội phân tử của muối amoni: đếm số electron mà <code>NH₄⁺ (N⁻³)</code> nhường để ghép cân bằng với anion oxi hóa ngay trong một phân tử.',
+          theoryApplyHtml: '<code>0.0500 mol (NH₄)₂Cr₂O₇ (12.60 g)</code> để lại <code>0.0500 mol Cr₂O₃</code> nặng <code>7.60 g</code> (thoát đúng <code>5.00 g</code> hỗn hợp <code>N₂ + 4H₂O</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Một hỗn hợp rắn khô gồm <code>NH₄NO₃</code> (muối <code>A</code>) và <code>(NH₄)₂Cr₂O₇</code> (muối <code>B</code>) có tổng khối lượng <code>20.60 g</code>. Sau khi nhiệt phân hoàn toàn ở <code>260 °C</code>, thu được đúng <code>7.60 g</code> chất rắn <code>Cr₂O₃</code>. Hãy tính tổng số mol khí và hơi nước đã sinh ra từ cả hai muối!'
+        },
+        4: {
+          howToThinkHtml: 'Trước mọi giản đồ TGA của hỗn hợp hai muối phân hủy lệch nhiệt độ, hãy ghi rõ danh sách <b>tất cả các pha rắn còn nằm lại trong chén</b> tại thềm giữa!',
+          theoryApplyHtml: 'Từ <code>Δm₁ = 4.40 g CO₂</code> suy ra <code>0.100 mol MgCO₃</code> (tạo <code>4.00 g MgO</code> nằm trong <code>14.00 g</code> thềm giữa), còn <code>10.00 g CaCO₃ (0.100 mol)</code> tạo <code>5.60 g CaO</code> ⇒ tổng oxit <code>9.60 g</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Một mẫu đá Dolomit tự nhiên bị lẫn tạp chất cát thạch anh trơ <code>SiO₂</code> (không bị phân hủy ở <code>900 °C</code>) có khối lượng ban đầu <code>20.00 g</code>; trên máy <code>TGA</code> khối lượng giảm còn <code>15.60 g</code> ở <code>550 °C</code> và còn <code>11.20 g</code> ở <code>900 °C</code>. Hãy tính phần trăm khối lượng tạp chất <code>SiO₂</code> trong mẫu đá!'
         }
       }
     }

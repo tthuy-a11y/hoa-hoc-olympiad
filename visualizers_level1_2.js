@@ -3071,4 +3071,1359 @@
     banners: ['Bước 0: Kéo thử chỉ số x để khớp 23.70 g trên 0.050 mol phèn', 'Bước 1: Truy ngược n(Al³⁺) = 0.050 mol từ 0.16 mol NaOH & 3.12 g tủa', 'Bước 2: Tính phân tử khối phèn M = 474 g/mol', 'Bước 3: Trừ khối lượng muối khan KAl(SO₄)₂ = 258 g/mol', 'Bước 4: Chốt chỉ số nước kết tinh x = 12']
   });
 
+  /* ========================================================================
+     GLOBAL EXPANSION v3.0 — TOPICS 107, 108, 207, 208 (16 NEW VIRTUAL LABS)
+     ======================================================================== */
+  function svgStageBannerDirect(st, texts) {
+    const colors = ['#0284c7', '#0d9488', '#d97706', '#7c3aed', '#059669'];
+    const bgOp = st === 4 ? '0.16' : '0.10';
+    const col = colors[st] || '#0284c7';
+    const msg = texts[st] || texts[0];
+    return `
+      <rect x="16" y="240" width="488" height="24" rx="6" fill="${col}" fill-opacity="${bgOp}" stroke="${col}" stroke-width="1.2" />
+      <text x="26" y="255.5" font-size="9.5" font-weight="750" fill="var(--fg)">${msg}</text>
+    `;
+  }
+
+  function anthocyaninColor(ph) {
+    if (ph < 2.3) return '#dc2626';
+    if (ph < 4.1) return '#e11d48';
+    if (ph < 6.0) return '#a855f7';
+    if (ph < 7.4) return '#7c3aed';
+    if (ph < 8.9) return '#0284c7';
+    return '#059669';
+  }
+
+  /* ========================================================================
+     ENGINE 107: ANTHOCYANIN pH SPECTRUM, ANTACID, ACID RAIN, DILUTION & LIMING
+     ======================================================================== */
+  function mount107(mountEl, cfg) {
+    const ui = createLabShell(mountEl, cfg.slider);
+    let stage = 0;
+    let curVal = cfg.slider.init;
+
+    function render() {
+      let extra = '';
+      if (stage >= 1) {
+        extra += `<text x="373" y="162" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">${cfg.st1Text}</text>`;
+      }
+      if (stage >= 2) {
+        extra += `<text x="373" y="179" text-anchor="middle" font-size="9.2" font-weight="750" fill="#d97706">${cfg.st2Text}</text>`;
+      }
+      if (stage >= 3) {
+        extra += `<text x="373" y="196" text-anchor="middle" font-size="9.2" font-weight="750" fill="#7c3aed">${cfg.st3Text}</text>`;
+      }
+      if (stage === 4) {
+        extra += `
+          <rect x="250" y="210" width="246" height="19" rx="5" fill="#059669" />
+          <text x="373" y="223" text-anchor="middle" font-size="9.3" font-weight="850" fill="#ffffff">★ ${cfg.winBadge}</text>
+        `;
+      }
+
+      if (cfg.mode === 'antacid') {
+        const nHCl = curVal;
+        const nBicReact = Math.min(5.0, nHCl);
+        const nMgHCl = clamp(nHCl - 5.0, 0, 10.0);
+        const remFrac = clamp((15.0 - nHCl) / 15.0, 0, 1);
+        let ph = 7.0;
+        if (nHCl < 15) {
+          ph = 7.05 + 1.35 * ((15 - nHCl) / 12);
+        } else if (nHCl > 15) {
+          ph = -Math.log10((nHCl - 15) / 100);
+        }
+        const liqCol = anthocyaninColor(ph);
+        const xPh = 36 + clamp((ph - 1) / 11, 0, 1) * 178;
+        const pillW = (44 * remFrac).toFixed(1);
+        const statusMsg = nHCl < 15 ? 'Trạng thái: Viên thuốc còn dư bazơ' : (nHCl === 15 ? 'Điểm tương đương: Trung hòa vừa khít!' : 'Trạng thái: Dư axit HCl dịch vị!');
+        ui.valEl.textContent = `Nhỏ ${nHCl} mmol HCl · pH ≈ ${ph.toFixed(2)}`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Cốc Dịch Vị &amp; Thang pH</text>
+          <rect x="66" y="48" width="118" height="94" rx="8" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="68" y="72" width="114" height="68" rx="6" fill="${liqCol}" fill-opacity="0.28" />
+          <text x="125" y="64" text-anchor="middle" font-size="9.3" font-weight="850" fill="${liqCol}">pH dịch = ${ph.toFixed(2)}</text>
+          <text x="125" y="106" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">Chỉ thị Anthocyanin</text>
+          ${remFrac > 0.02 ? `<rect x="${(125 - 22 * remFrac).toFixed(1)}" y="128" width="${pillW}" height="9" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="1.1" />` : ''}
+          <circle cx="96" cy="90" r="3" fill="${liqCol}" fill-opacity="0.55" />
+          <circle cx="154" cy="86" r="3.5" fill="${liqCol}" fill-opacity="0.55" />
+          <text x="125" y="160" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">290 mg Mg(OH)₂ + 420 mg NaHCO₃</text>
+
+          <rect x="36" y="172" width="30" height="11" rx="2" fill="#dc2626" />
+          <rect x="66" y="172" width="30" height="11" fill="#e11d48" />
+          <rect x="96" y="172" width="30" height="11" fill="#a855f7" />
+          <rect x="126" y="172" width="30" height="11" fill="#7c3aed" />
+          <rect x="156" y="172" width="30" height="11" fill="#0284c7" />
+          <rect x="186" y="172" width="28" height="11" rx="2" fill="#059669" />
+          <polygon points="${xPh.toFixed(1)},184 ${(xPh - 5).toFixed(1)},194 ${(xPh + 5).toFixed(1)},194" fill="var(--fg)" />
+          <text x="42" y="212" text-anchor="middle" font-size="9.0" font-weight="750" fill="#dc2626">pH 2</text>
+          <text x="98" y="212" text-anchor="middle" font-size="9.0" font-weight="750" fill="#a855f7">pH 5</text>
+          <text x="150" y="212" text-anchor="middle" font-size="9.0" font-weight="750" fill="#0284c7">pH 8</text>
+          <text x="202" y="212" text-anchor="middle" font-size="9.0" font-weight="750" fill="#059669">pH 12</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Cân Bằng Trung Hòa Antacid</text>
+          <text x="256" y="58" font-size="9.1" font-weight="800" fill="#0284c7">NaHCO₃ đã nhận: ${nBicReact.toFixed(1)} mmol H⁺</text>
+          <rect x="256" y="65" width="230" height="14" rx="4" fill="var(--card)" stroke="var(--border)" />
+          <rect x="256" y="65" width="${((nBicReact / 5.0) * 115).toFixed(1)}" height="14" rx="4" fill="#0284c7" />
+
+          <text x="256" y="99" font-size="9.1" font-weight="800" fill="#7c3aed">Mg(OH)₂ đã nhận: ${nMgHCl.toFixed(1)} mmol H⁺</text>
+          <rect x="256" y="106" width="230" height="14" rx="4" fill="var(--card)" stroke="var(--border)" />
+          <rect x="256" y="106" width="${((nMgHCl / 10.0) * 230).toFixed(1)}" height="14" rx="4" fill="#7c3aed" />
+          <text x="373" y="139" text-anchor="middle" font-size="9.2" font-weight="800" fill="${liqCol}">${statusMsg}</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🧪 <b>Thử nhỏ ${nHCl} mmol HCl:</b> <code>NaHCO₃</code> tiêu thụ <code>${nBicReact.toFixed(1)} mmol</code>, <code>Mg(OH)₂</code> tiêu thụ <code>${nMgHCl.toFixed(1)} mmol</code> → dịch vị có <b>pH ≈ ${ph.toFixed(2)}</b>.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'acid_rain') {
+        const ph2 = curVal;
+        const dPh = +(5.6 - ph2).toFixed(1);
+        const ratio = Math.pow(10, dPh);
+        const col2 = anthocyaninColor(ph2);
+        const ratioStr = Math.abs(ratio - 100) < 0.2 ? '100' : ratio.toFixed(2);
+        const barW = clamp(dPh / 2.4, 0.04, 1) * 224;
+        ui.valEl.textContent = `Mẫu mưa đo pH₂ = ${ph2.toFixed(1)} · ΔpH = ${dPh.toFixed(1)}`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">So Màu Mưa Sạch &amp; Mưa Axit</text>
+          <rect x="48" y="54" width="54" height="106" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          <rect x="50" y="84" width="50" height="74" rx="8" fill="#a855f7" fill-opacity="0.34" />
+          <text x="75" y="178" text-anchor="middle" font-size="9.1" font-weight="800" fill="#a855f7">Mưa sạch</text>
+          <text x="75" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">pH₁ = 5.6</text>
+
+          <rect x="148" y="54" width="54" height="106" rx="10" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          <rect x="150" y="84" width="50" height="74" rx="8" fill="${col2}" fill-opacity="0.38" />
+          <text x="175" y="178" text-anchor="middle" font-size="9.1" font-weight="800" fill="${col2}">Mưa đo</text>
+          <text x="175" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">pH₂ = ${ph2.toFixed(1)}</text>
+          <text x="125" y="219" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Chỉ thị bắp cải tím Anthocyanin</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Thang Logarit Tỉ Số [H⁺]</text>
+          <text x="373" y="58" text-anchor="middle" font-size="9.3" font-weight="800" fill="var(--fg)">Độ giảm bậc: ΔpH = 5.6 − ${ph2.toFixed(1)} = ${dPh.toFixed(1)}</text>
+          <rect x="261" y="74" width="224" height="18" rx="5" fill="var(--card)" stroke="var(--border)" />
+          <rect x="261" y="74" width="${barW.toFixed(1)}" height="18" rx="5" fill="${col2}" />
+          <text x="264" y="112" font-size="9.0" font-weight="750" fill="var(--muted)">×1</text>
+          <text x="354" y="112" text-anchor="middle" font-size="9.0" font-weight="750" fill="#d97706">×10</text>
+          <text x="482" y="112" text-anchor="end" font-size="9.0" font-weight="750" fill="#dc2626">×251</text>
+          <text x="373" y="138" text-anchor="middle" font-size="9.5" font-weight="850" fill="${col2}">Tỉ số [H⁺]₂ ÷ [H⁺]₁ = ${ratioStr} lần</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🌧️ <b>Mẫu thử pH₂ = ${ph2.toFixed(1)}:</b> Giảm <code>${dPh.toFixed(1)}</code> đơn vị so với mưa sạch (<code>pH₁ = 5.6</code>) → nồng độ <code>[H⁺]</code> gấp <b>${ratioStr} lần</b>.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'dilution') {
+        const vMl = curVal;
+        const kDil = vMl / 10.0;
+        const cH = 0.10 / kDil;
+        const ph = -Math.log10(cH);
+        const phStr = Math.abs(ph - 3.0) < 0.005 ? '3.0' : ph.toFixed(2);
+        const col = anthocyaninColor(ph);
+        const fillR = 16 + 24 * Math.sqrt(vMl / 1000);
+        ui.valEl.textContent = `Định mức V = ${vMl} mL (×${kDil.toFixed(0)})`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Bình Định Mức Pha Loãng</text>
+          <rect x="114" y="50" width="22" height="48" rx="3" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          <circle cx="125" cy="138" r="42" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5" />
+          <circle cx="125" cy="144" r="${fillR.toFixed(1)}" fill="${col}" fill-opacity="0.34" />
+          <line x1="108" y1="68" x2="142" y2="68" stroke="#0284c7" stroke-width="1.6" />
+          <text x="148" y="72" font-size="9.0" font-weight="800" fill="#0284c7">1000 mL</text>
+          <text x="125" y="199" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Gốc: 10.0 mL HCl (pH₀ = 1.0)</text>
+          <text x="125" y="218" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Thể tích hiện tại: V = ${vMl} mL</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Bảo Toàn Mol H⁺ &amp; Độ pH</text>
+          <rect x="256" y="50" width="234" height="90" rx="8" fill="var(--card)" stroke="var(--border)" />
+          <text x="373" y="72" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">Hệ số pha loãng k = ${kDil.toFixed(0)} lần</text>
+          <text x="373" y="96" text-anchor="middle" font-size="9.2" font-weight="750" fill="var(--fg)">Nồng độ [H⁺] = ${cH.toFixed(4)} mol/L</text>
+          <text x="373" y="122" text-anchor="middle" font-size="9.8" font-weight="900" fill="${col}">Độ pH đo được = ${phStr}</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `💧 <b>Pha 10.0 mL HCl (0.10 M) tới ${vMl} mL:</b> Pha loãng <code>${kDil.toFixed(0)} lần</code> → <code>[H⁺] = ${cH.toFixed(4)} M</code> → <b>pH = ${phStr}</b>.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else {
+        // lake_liming (107-4, ans 100 kg)
+        const mKg = curVal;
+        const nCaCO3 = mKg * 10;
+        const nHUsed = Math.min(2000, 2 * nCaCO3);
+        const nHRem = Math.max(0, 2000 - 2 * nCaCO3);
+        let ph = 7.0;
+        if (nHRem > 0) {
+          ph = -Math.log10(nHRem / 2.0e7);
+        } else if (mKg > 100) {
+          ph = 7.45;
+        }
+        const col = anthocyaninColor(ph);
+        const wUsed = (nHUsed / 2000) * 230;
+        const wRem = (nHRem / 2000) * 230;
+        const lakeNote = nHRem > 0 ? 'Hồ còn dư axit (pH dưới trung tính)' : (mKg === 100 ? 'Vừa đủ trung hòa hết toàn bộ H⁺!' : 'Đã khử hết H⁺ &amp; dư bột đá vôi');
+        ui.valEl.textContent = `Rải ${mKg} kg CaCO₃ · pH hồ ≈ ${ph.toFixed(2)}`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Hồ Bắc Âu &amp; Đá Vôi CaCO₃</text>
+          <polygon points="44,54 78,54 70,74 52,74" fill="#94a3b8" stroke="var(--fg)" stroke-width="1.2" />
+          <text x="148" y="68" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">Rải: ${mKg} kg CaCO₃</text>
+          <path d="M32,96 L218,96 L196,172 L54,172 Z" fill="${col}" fill-opacity="0.30" stroke="${col}" stroke-width="1.6" />
+          <circle cx="61" cy="84" r="2.2" fill="#f8fafc" stroke="#64748b" />
+          <circle cx="66" cy="91" r="2.2" fill="#f8fafc" stroke="#64748b" />
+          <text x="125" y="132" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">V = 2.0×10⁷ L · pH = ${ph.toFixed(2)}</text>
+          <text x="125" y="154" text-anchor="middle" font-size="9.0" font-weight="750" fill="${col}">H⁺ còn lại: ${nHRem} mol</text>
+          <text x="125" y="198" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</text>
+          <text x="125" y="218" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Mốc nhiễm axit đầu: pH₀ = 4.0</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Kiểm Toán Mol H⁺ Toàn Hồ</text>
+          <text x="373" y="60" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--fg)">Đã khử ${nHUsed} mol ÷ Tổng 2000 mol H⁺</text>
+          <rect x="258" y="72" width="${wUsed.toFixed(1)}" height="20" rx="4" fill="#059669" />
+          <rect x="${(258 + wUsed).toFixed(1)}" y="72" width="${wRem.toFixed(1)}" height="20" rx="4" fill="#e11d48" />
+          <text x="373" y="114" text-anchor="middle" font-size="9.2" font-weight="750" fill="#0284c7">Lượng đá vôi đã nạp: ${nCaCO3} mol</text>
+          <text x="373" y="136" text-anchor="middle" font-size="9.2" font-weight="800" fill="${col}">${lakeNote}</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🏞️ <b>Rải thử ${mKg} kg CaCO₃ (${nCaCO3} mol):</b> Trung hòa <code>${nHUsed} mol H⁺</code>, trong hồ còn dư <b>${nHRem} mol H⁺</b> (<code>pH ≈ ${ph.toFixed(2)}</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      }
+    }
+
+    ui.slider.addEventListener('input', () => {
+      curVal = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      if (stage === 4) {
+        curVal = cfg.slider.win;
+        ui.slider.value = String(curVal);
+      } else if (stage === 0 && curVal === cfg.slider.win) {
+        curVal = cfg.slider.init;
+        ui.slider.value = String(curVal);
+      }
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 108: EUDIOMETER OVER WATER, NaN3 AIRBAG, BALLOON & TWO-BULB MIXING
+     ======================================================================== */
+  function mount108(mountEl, cfg) {
+    const ui = createLabShell(mountEl, cfg.slider);
+    let stage = 0;
+    let curVal = cfg.slider.init;
+
+    function render() {
+      let extra = '';
+      if (stage >= 1) {
+        extra += `<text x="373" y="162" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">${cfg.st1Text}</text>`;
+      }
+      if (stage >= 2) {
+        extra += `<text x="373" y="179" text-anchor="middle" font-size="9.2" font-weight="750" fill="#d97706">${cfg.st2Text}</text>`;
+      }
+      if (stage >= 3) {
+        extra += `<text x="373" y="196" text-anchor="middle" font-size="9.2" font-weight="750" fill="#7c3aed">${cfg.st3Text}</text>`;
+      }
+      if (stage === 4) {
+        extra += `
+          <rect x="250" y="210" width="246" height="19" rx="5" fill="#059669" />
+          <text x="373" y="223" text-anchor="middle" font-size="9.3" font-weight="850" fill="#ffffff">★ ${cfg.winBadge}</text>
+        `;
+      }
+
+      if (cfg.mode === 'eudiometer') {
+        const vMl = curVal;
+        const nDry = ((1.000 * (vMl / 1000)) / (0.0820 * 300)) * 1000;
+        const nWetFake = (((786.7 / 760.0) * (vMl / 1000)) / (0.0820 * 300)) * 1000;
+        const nDryStr = Math.abs(nDry - 25) < 0.03 ? '25.0' : nDry.toFixed(2);
+        const gasH = 32 + (vMl / 820) * 66;
+        ui.valEl.textContent = `V(khí ẩm) = ${vMl} mL ở 27 °C (300 K)`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Ống Đo Khí Eudiometer</text>
+          <rect x="46" y="146" width="158" height="36" rx="5" fill="#0284c7" fill-opacity="0.22" stroke="#0284c7" stroke-width="1.3" />
+          <rect x="104" y="50" width="42" height="124" rx="12" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="106" y="${(52 + gasH).toFixed(1)}" width="38" height="${(120 - gasH).toFixed(1)}" fill="#0284c7" fill-opacity="0.34" />
+          <circle cx="118" cy="72" r="3" fill="#0284c7" />
+          <circle cx="132" cy="84" r="3" fill="#0284c7" />
+          <circle cx="124" cy="96" r="2.6" fill="#f59e0b" />
+          <text x="98" y="88" text-anchor="end" font-size="9.0" font-weight="800" fill="var(--fg)">27 °C</text>
+          <text x="98" y="106" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">300 K</text>
+          <text x="152" y="96" font-size="9.0" font-weight="800" fill="#0284c7">${vMl} mL</text>
+          <text x="125" y="200" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">P(ẩm) = 786.7 · P(H₂O) = 26.7 mmHg</text>
+          <text x="125" y="219" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Mực nước trong = ngoài chậu</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Áp Suất Riêng Phần Dalton</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">P(tổng) = P(O₂ khô) + P(hơi nước)</text>
+          <rect x="258" y="70" width="218" height="20" rx="4" fill="#0284c7" />
+          <rect x="476" y="70" width="12" height="20" rx="2" fill="#f59e0b" />
+          <text x="373" y="112" text-anchor="middle" font-size="9.4" font-weight="850" fill="#059669">Lượng O₂ khô = ${nDryStr} mmol</text>
+          <text x="373" y="135" text-anchor="middle" font-size="9.0" font-weight="750" fill="#d97706">(Quên trừ hơi nước: ${nWetFake.toFixed(2)} mmol — bẫy!)</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🫧 <b>Thu ${vMl} mL khí ẩm ở 27 °C:</b> Sau khi trừ <code>P(H₂O) = 26.7 mmHg</code>, lượng <code>O₂</code> khô thực tế là <b>${nDryStr} mmol</b> (nếu quên trừ bị vọt lên <code>${nWetFake.toFixed(2)} mmol</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'airbag') {
+        const mNaN3 = curVal;
+        const nNaN3 = mNaN3 / 65.0;
+        const n1 = 1.5 * nNaN3;
+        const n2 = 0.1 * nNaN3;
+        const nTot = n1 + n2;
+        const vL = nTot * 24.5;
+        const rxBag = 26 + 24 * (mNaN3 / 162.5);
+        const ryBag = 20 + 18 * (mNaN3 / 162.5);
+        ui.valEl.textContent = `Nạp ${mNaN3.toFixed(1)} g NaN₃ (${nNaN3.toFixed(2)} mol)`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Buồng Túi Khí Ô Tô NaN₃</text>
+          <rect x="28" y="96" width="36" height="44" rx="5" fill="#475569" stroke="var(--fg)" stroke-width="1.3" />
+          <text x="46" y="121" text-anchor="middle" font-size="9.0" font-weight="800" fill="#ffffff">Kíp</text>
+          <ellipse cx="144" cy="118" rx="${rxBag.toFixed(1)}" ry="${ryBag.toFixed(1)}" fill="#0284c7" fill-opacity="0.22" stroke="#0284c7" stroke-width="1.8" />
+          <text x="144" y="114" text-anchor="middle" font-size="9.5" font-weight="850" fill="#0284c7">${vL.toFixed(1)} L N₂</text>
+          <text x="144" y="132" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">(${nTot.toFixed(2)} mol)</text>
+          <text x="125" y="196" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">(1) 2NaN₃ ⟶ 2Na + 3N₂↑</text>
+          <text x="125" y="216" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">(2) 10Na + 2KNO₃ ⟶ Oxit + N₂↑</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Ngân Sách Khí N₂ Hai Nấc</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Nấc 1: ${n1.toFixed(2)} mol + Nấc 2: ${n2.toFixed(2)} mol N₂</text>
+          <rect x="258" y="70" width="${((n1 / 4.2) * 224).toFixed(1)}" height="20" rx="4" fill="#0284c7" />
+          <rect x="${(258 + (n1 / 4.2) * 224).toFixed(1)}" y="70" width="${Math.max(4, (n2 / 4.2) * 224).toFixed(1)}" height="20" rx="2" fill="#d97706" />
+          <text x="373" y="113" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--fg)">Tổng mol khí: ${nTot.toFixed(2)} mol (24.5 L/mol)</text>
+          <text x="373" y="136" text-anchor="middle" font-size="9.6" font-weight="850" fill="#059669">Thể tích túi bung: V = ${vL.toFixed(1)} L</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🚗 <b>Nạp ${mNaN3.toFixed(1)} g NaN₃:</b> Phản ứng (1) sinh <code>${n1.toFixed(2)} mol N₂</code>, phản ứng khử <code>Na</code> bởi <code>KNO₃</code> cộng thêm <code>${n2.toFixed(2)} mol N₂</code> → <b>V = ${vL.toFixed(1)} L</b>.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'balloon') {
+        const pCur = curVal;
+        const tCur = 225 + ((pCur - 20) / 80) * 75;
+        const vCur = 4.00 * (100 / pCur) * (tCur / 300);
+        const vStr = Math.abs(vCur - 15) < 0.02 ? '15.0' : vCur.toFixed(2);
+        const cyBal = 78 + ((pCur - 20) / 80) * 74;
+        const rBal = 15 * Math.cbrt(vCur / 4.00);
+        ui.valEl.textContent = `Áp suất ngoài P = ${pCur.toFixed(0)} kPa · T = ${tCur.toFixed(1)} K`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Bóng Thám Không Heli</text>
+          <rect x="34" y="48" width="182" height="134" rx="8" fill="#0284c7" fill-opacity="0.09" stroke="var(--border)" />
+          <text x="42" y="63" font-size="9.0" font-weight="750" fill="#7c3aed">20 kPa · 225 K</text>
+          <text x="42" y="174" font-size="9.0" font-weight="750" fill="#059669">100 kPa · 300 K</text>
+          <circle cx="158" cy="${cyBal.toFixed(1)}" r="${rBal.toFixed(1)}" fill="#0284c7" fill-opacity="0.28" stroke="#0284c7" stroke-width="1.8" />
+          <line x1="158" y1="${(cyBal + rBal).toFixed(1)}" x2="158" y2="${(cyBal + rBal + 10).toFixed(1)}" stroke="var(--fg)" stroke-width="1.2" />
+          <text x="125" y="200" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">P = ${pCur.toFixed(0)} kPa · T = ${tCur.toFixed(1)} K</text>
+          <text x="125" y="219" text-anchor="middle" font-size="9.2" font-weight="850" fill="#0284c7">Thể tích bóng: V = ${vStr} m³</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Phương Trình Trạng Thái</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Khí kín không rò: P·V ÷ T = hằng số</text>
+          <rect x="258" y="72" width="48" height="14" rx="3" fill="#059669" />
+          <text x="314" y="83" font-size="9.0" font-weight="750" fill="var(--fg)">Mặt đất: V₁ = 4.00 m³</text>
+          <rect x="258" y="98" width="${(vCur * 12).toFixed(1)}" height="14" rx="3" fill="#0284c7" />
+          <text x="373" y="135" text-anchor="middle" font-size="9.4" font-weight="850" fill="#0284c7">Độ giãn thể tích V ÷ V₁ = ${(vCur / 4.0).toFixed(2)} lần</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🎈 <b>Ở độ cao có P = ${pCur.toFixed(0)} kPa, T = ${tCur.toFixed(1)} K:</b> Vỏ bóng giãn tới thể tích <b>V = ${vStr} m³</b> (gấp <code>${(vCur / 4.0).toFixed(2)} lần</code> mặt đất).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else {
+        // two_bulbs (108-4, ans 2.50 atm)
+        const prog = curVal / 100;
+        const pA = 4.00 - prog * (4.00 - 2.50);
+        const pB = 1.60 + prog * (2.50 - 1.60);
+        const hA = pA * 17;
+        const hB = pB * 17;
+        ui.valEl.textContent = `Tiến độ trộn đẳng nhiệt qua khóa K: ${curVal}%`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Hệ Hai Bình Cầu &amp; Khóa K</text>
+          <text x="123" y="76" text-anchor="middle" font-size="9.0" font-weight="800" fill="#d97706">Khóa K (${curVal}%)</text>
+          <rect x="96" y="116" width="46" height="8" fill="var(--card)" stroke="var(--fg)" stroke-width="1.3" />
+          <polygon points="115,110 129,110 122,120" fill="#d97706" />
+          <circle cx="68" cy="120" r="30" fill="#0284c7" fill-opacity="0.22" stroke="#0284c7" stroke-width="1.7" />
+          <text x="68" y="115" text-anchor="middle" font-size="9.4" font-weight="850" fill="#0284c7">N₂</text>
+          <text x="68" y="133" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">3.0 L</text>
+
+          <circle cx="178" cy="120" r="38" fill="#7c3aed" fill-opacity="0.20" stroke="#7c3aed" stroke-width="1.7" />
+          <text x="178" y="115" text-anchor="middle" font-size="9.4" font-weight="850" fill="#7c3aed">Ar</text>
+          <text x="178" y="133" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">5.0 L</text>
+
+          <text x="68" y="182" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">${pA.toFixed(2)} atm</text>
+          <text x="178" y="182" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">${pB.toFixed(2)} atm</text>
+          <text x="125" y="216" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Trước mở: 4.0 atm &amp; 1.6 atm (cùng T)</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Bảo Toàn Tích Số Đẳng Nhiệt</text>
+          <line x1="274" y1="126" x2="472" y2="126" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="304" y="${(126 - hA).toFixed(1)}" width="36" height="${hA.toFixed(1)}" rx="4" fill="#0284c7" />
+          <text x="322" y="${(120 - hA).toFixed(1)}" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">${pA.toFixed(2)}</text>
+          <text x="322" y="141" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">Bình A</text>
+
+          <rect x="404" y="${(126 - hB).toFixed(1)}" width="36" height="${hB.toFixed(1)}" rx="4" fill="#7c3aed" />
+          <text x="422" y="${(120 - hB).toFixed(1)}" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">${pB.toFixed(2)}</text>
+          <text x="422" y="141" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">Bình B</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🔀 <b>Trộn đẳng nhiệt (${curVal}%):</b> Áp suất nhánh trái <code>P<sub>A</sub> = ${pA.toFixed(2)} atm</code> và nhánh phải <code>P<sub>B</sub> = ${pB.toFixed(2)} atm</code> đang san bằng về cùng mức.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      }
+    }
+
+    ui.slider.addEventListener('input', () => {
+      curVal = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      if (stage === 4) {
+        curVal = cfg.slider.win;
+        ui.slider.value = String(curVal);
+      } else if (stage === 0 && curVal === cfg.slider.win) {
+        curVal = cfg.slider.init;
+        ui.slider.value = String(curVal);
+      }
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 207: UV-VIS BEER-LAMBERT, TRANSMITTANCE DECAY, STEEL Mn & DUAL-WAVE
+     ======================================================================== */
+  function mount207(mountEl, cfg) {
+    const ui = createLabShell(mountEl, cfg.slider);
+    let stage = 0;
+    let curVal = cfg.slider.init;
+
+    function render() {
+      let extra = '';
+      if (stage >= 1) {
+        extra += `<text x="373" y="162" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">${cfg.st1Text}</text>`;
+      }
+      if (stage >= 2) {
+        extra += `<text x="373" y="179" text-anchor="middle" font-size="9.2" font-weight="750" fill="#d97706">${cfg.st2Text}</text>`;
+      }
+      if (stage >= 3) {
+        extra += `<text x="373" y="196" text-anchor="middle" font-size="9.2" font-weight="750" fill="#7c3aed">${cfg.st3Text}</text>`;
+      }
+      if (stage === 4) {
+        extra += `
+          <rect x="250" y="210" width="246" height="19" rx="5" fill="#059669" />
+          <text x="373" y="223" text-anchor="middle" font-size="9.3" font-weight="850" fill="#ffffff">★ ${cfg.winBadge}</text>
+        `;
+      }
+
+      if (cfg.mode === 'beer_cal') {
+        const cUm = curVal;
+        const abs = 0.0024 * cUm;
+        const trans = Math.pow(10, -abs) * 100;
+        const px = (c) => 272 + (c / 240) * 204;
+        const py = (a) => 124 - (a / 0.60) * 66;
+        const opCuv = clamp(0.16 + cUm / 280, 0.18, 0.90);
+        ui.valEl.textContent = `c(KMnO₄) = ${cUm} μM · A = ${abs.toFixed(3)}`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Buồng Đo UV–Vis 525 nm</text>
+          <rect x="26" y="88" width="34" height="34" rx="5" fill="#16a34a" fill-opacity="0.22" stroke="#16a34a" stroke-width="1.4" />
+          <text x="43" y="108" text-anchor="middle" font-size="9.0" font-weight="850" fill="#16a34a">525</text>
+          <rect x="60" y="101" width="38" height="8" fill="#22c55e" />
+          <rect x="98" y="66" width="48" height="76" rx="4" fill="#9333ea" fill-opacity="${opCuv.toFixed(2)}" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="146" y="102" width="38" height="6" fill="#22c55e" fill-opacity="${(trans / 100).toFixed(2)}" />
+          <rect x="184" y="88" width="36" height="34" rx="5" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          <text x="202" y="108" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">Det</text>
+          <text x="125" y="166" text-anchor="middle" font-size="9.1" font-weight="800" fill="#9333ea">KMnO₄ ${cUm} μM (l = 1.00 cm)</text>
+          <text x="125" y="188" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">Độ hấp thụ: A = ${abs.toFixed(3)}</text>
+          <text x="125" y="209" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Độ truyền qua: T = ${trans.toFixed(1)}%</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Đường Chuẩn Beer–Lambert</text>
+          <text x="373" y="55" text-anchor="middle" font-size="9.0" font-weight="750" fill="#d97706">Mức mẫu chưa biết: Aₓ = 0.360</text>
+          <line x1="272" y1="124" x2="480" y2="124" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="272" y1="124" x2="272" y2="56" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="272" y1="${py(0.360).toFixed(1)}" x2="480" y2="${py(0.360).toFixed(1)}" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4,3" />
+          <line x1="272" y1="124" x2="${px(240).toFixed(1)}" y2="${py(0.576).toFixed(1)}" stroke="#9333ea" stroke-width="2" />
+          <circle cx="${px(200).toFixed(1)}" cy="${py(0.480).toFixed(1)}" r="4" fill="#0284c7" />
+          <circle cx="${px(cUm).toFixed(1)}" cy="${py(abs).toFixed(1)}" r="4.8" fill="#059669" stroke="#ffffff" stroke-width="1.2" />
+          <text x="272" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">0</text>
+          <text x="340" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">80</text>
+          <text x="408" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">160</text>
+          <text x="472" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">240</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🌈 <b>Thử nồng độ c = ${cUm} μM ở 525 nm:</b> Máy UV–Vis đo được <b>A = ${abs.toFixed(3)}</b> (cần khớp mức hấp thụ của mẫu là <code>Aₓ = 0.360</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'transmittance') {
+        const lCm = curVal;
+        const tPct = 100 * Math.pow(0.5, lCm);
+        const abs = lCm * Math.log10(2);
+        const cellW = lCm * 28;
+        const outH = Math.max(1.5, 12 * (tPct / 100));
+        const px = (l) => 272 + (l / 4.0) * 204;
+        const py = (t) => 124 - (t / 100) * 64;
+        const pts = [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4].map((l) => `${px(l).toFixed(1)},${py(100 * Math.pow(0.5, l)).toFixed(1)}`).join(' ');
+        ui.valEl.textContent = `Bề dày cuvette l = ${lCm.toFixed(1)} cm · T = ${tPct.toFixed(1)}%`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Chuỗi Cuvette Truyền Sáng</text>
+          <text x="125" y="60" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">Bề dày quang trình: l = ${lCm.toFixed(2)} cm</text>
+          <rect x="28" y="99" width="28" height="12" fill="#f59e0b" />
+          <rect x="56" y="74" width="${cellW.toFixed(1)}" height="62" rx="4" fill="#0284c7" fill-opacity="0.32" stroke="#0284c7" stroke-width="1.6" />
+          <rect x="${(56 + cellW).toFixed(1)}" y="${(105 - outH / 2).toFixed(1)}" width="${(192 - cellW).toFixed(1)}" height="${outH.toFixed(1)}" fill="#f59e0b" />
+          <rect x="192" y="88" width="28" height="34" rx="4" fill="var(--card)" stroke="var(--fg)" stroke-width="1.3" />
+          <text x="125" y="164" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">Mốc l₁ = 1.00 cm: T₁ = 50.0%</text>
+          <text x="125" y="186" text-anchor="middle" font-size="9.2" font-weight="800" fill="#7c3aed">Độ hấp thụ cộng tính: A = ${abs.toFixed(3)}</text>
+          <text x="125" y="208" text-anchor="middle" font-size="9.4" font-weight="850" fill="#059669">Ánh sáng truyền qua: T = ${tPct.toFixed(1)}%</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Suy Giảm Mũ Độ Truyền Qua</text>
+          <text x="373" y="55" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Mỗi lớp 1.00 cm hấp thụ tiếp 50% tia tới</text>
+          <line x1="272" y1="124" x2="480" y2="124" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="272" y1="124" x2="272" y2="58" stroke="var(--fg)" stroke-width="1.4" />
+          <polyline fill="none" stroke="#0284c7" stroke-width="2.1" points="${pts}" />
+          <circle cx="${px(lCm).toFixed(1)}" cy="${py(tPct).toFixed(1)}" r="4.8" fill="#d97706" stroke="#ffffff" stroke-width="1.2" />
+          <text x="272" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">0</text>
+          <text x="323" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">1 cm</text>
+          <text x="374" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">2 cm</text>
+          <text x="425" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">3 cm</text>
+          <text x="476" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">4 cm</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🔦 <b>Cuvette dày l = ${lCm.toFixed(2)} cm:</b> Độ hấp thụ <code>A = ${abs.toFixed(3)}</code> tăng tuyến tính, còn độ truyền qua giảm hàm mũ xuống <b>T = ${tPct.toFixed(1)}%</b>.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'steel_mn') {
+        // 207-3: ans 1 / 1.0 / 1.00 (%). Strict Stage-0: NO standalone 1, 1.0, or 1.00!
+        const pctMn = curVal;
+        const mMnMg = 550 * (pctMn / 100);
+        const nMnMmol = mMnMg / 55.0;
+        const cA = nMnMmol / 0.250;
+        const cB = cA * 0.25;
+        const absCalc = 2400 * (cB / 1000);
+        const barW = clamp(absCalc / 0.40, 0.05, 1) * 224;
+        const xTarget = 258 + (0.240 / 0.40) * 224;
+        ui.valEl.textContent = `Thử hàm lượng Mn = ${pctMn.toFixed(2)}%`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Sơ Đồ Pha Loãng Mẫu Thép</text>
+          <text x="148" y="58" text-anchor="middle" font-size="9.0" font-weight="750" fill="#0284c7">Hút 25 mL định mức (×4)</text>
+          <rect x="28" y="80" width="40" height="38" rx="5" fill="#64748b" stroke="var(--fg)" stroke-width="1.3" />
+          <text x="48" y="136" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">0.550 g</text>
+
+          <circle cx="112" cy="99" r="22" fill="#9333ea" fill-opacity="0.38" stroke="#9333ea" stroke-width="1.5" />
+          <text x="112" y="136" text-anchor="middle" font-size="9.0" font-weight="800" fill="#9333ea">250 mL</text>
+
+          <circle cx="182" cy="99" r="19" fill="#9333ea" fill-opacity="0.18" stroke="#9333ea" stroke-width="1.5" />
+          <text x="182" y="136" text-anchor="middle" font-size="9.0" font-weight="800" fill="#9333ea">100 mL</text>
+
+          <text x="125" y="172" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Thử ${pctMn.toFixed(2)}% ⇒ ${mMnMg.toFixed(2)} mg Mn</text>
+          <text x="125" y="194" text-anchor="middle" font-size="9.0" font-weight="750" fill="#7c3aed">Bình đo (525 nm, 10 mm): ${cB.toFixed(3)} mM</text>
+          <text x="125" y="216" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Hệ số hấp thụ ε = 2400 L/(mol·cm)</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Truy Ngược Nồng Độ MnO₄⁻</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">A(thử) = ${absCalc.toFixed(3)} · Mốc đo A = 0.240</text>
+          <rect x="258" y="70" width="224" height="18" rx="4" fill="var(--card)" stroke="var(--border)" />
+          <rect x="258" y="70" width="${barW.toFixed(1)}" height="18" rx="4" fill="#9333ea" />
+          <line x1="${xTarget.toFixed(1)}" y1="66" x2="${xTarget.toFixed(1)}" y2="92" stroke="#059669" stroke-width="2" />
+          <text x="373" y="113" text-anchor="middle" font-size="9.1" font-weight="750" fill="#0284c7">Bình gốc 250 mL: c = ${cA.toFixed(3)} mM</text>
+          <text x="373" y="136" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--fg)">Tổng mol Mn trong mẫu = ${nMnMmol.toFixed(3)} mmol</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `⚙️ <b>Giả sử mẫu thép 0.550 g chứa ${pctMn.toFixed(2)}% Mn:</b> Sau oxi hóa thành <code>MnO₄⁻</code> (<code>250 mL</code>) và pha loãng <code>25 → 100 mL</code>, độ hấp thụ ở <code>525 nm</code> là <b>A = ${absCalc.toFixed(3)}</b> (đề đo <code>0.240</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else {
+        // dual_wave (207-4, ans 0.20 mM)
+        const cX = curVal;
+        const cY = (0.550 - 0.50 * cX) / 3.00;
+        const a420X = 4.00 * cX;
+        const a420Y = 1.00 * cY;
+        const a420Tot = a420X + a420Y;
+        const wX = clamp(a420X / 1.40, 0.02, 1) * 224;
+        const wY = clamp(a420Y / 1.40, 0.02, 1) * 224;
+        const xGoal = 258 + (0.950 / 1.40) * 224;
+        const hPeakX = 18 + cX * 190;
+        const hPeakY = 18 + cY * 190;
+        ui.valEl.textContent = `Thử c(X) = ${cX.toFixed(2)} mM · c(Y) = ${cY.toFixed(3)} mM`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Phổ Hấp Thụ Kép 420/560 nm</text>
+          <line x1="36" y1="146" x2="214" y2="146" stroke="var(--fg)" stroke-width="1.4" />
+          <path d="M40,146 Q82,${(146 - hPeakX).toFixed(1)} 144,146" fill="#0284c7" fill-opacity="0.22" stroke="#0284c7" stroke-width="1.8" />
+          <path d="M104,146 Q168,${(146 - hPeakY).toFixed(1)} 210,146" fill="#e11d48" fill-opacity="0.22" stroke="#e11d48" stroke-width="1.8" />
+          <line x1="82" y1="54" x2="82" y2="146" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,2" />
+          <line x1="168" y1="54" x2="168" y2="146" stroke="#e11d48" stroke-width="1.2" stroke-dasharray="3,2" />
+          <text x="82" y="164" text-anchor="middle" font-size="9.0" font-weight="800" fill="#0284c7">420 nm</text>
+          <text x="168" y="164" text-anchor="middle" font-size="9.0" font-weight="800" fill="#e11d48">560 nm</text>
+          <text x="125" y="192" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">c(X) = ${cX.toFixed(2)} · c(Y) = ${cY.toFixed(3)} mM</text>
+          <text x="125" y="214" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Khóa sẵn A(560) = 0.550 (l = 1.00 cm)</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Hệ Cộng Tính Hai Cấu Tử</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Ở 420 nm: A(thử) = ${a420Tot.toFixed(3)} (đo: 0.950)</text>
+          <rect x="258" y="70" width="${wX.toFixed(1)}" height="18" rx="3" fill="#0284c7" />
+          <rect x="${(258 + wX).toFixed(1)}" y="70" width="${wY.toFixed(1)}" height="18" rx="3" fill="#e11d48" />
+          <line x1="${xGoal.toFixed(1)}" y1="65" x2="${xGoal.toFixed(1)}" y2="93" stroke="#059669" stroke-width="2" />
+          <text x="373" y="113" text-anchor="middle" font-size="9.1" font-weight="750" fill="var(--fg)">Aₓ(420) = ${a420X.toFixed(3)} + Aᵧ(420) = ${a420Y.toFixed(3)}</text>
+          <text x="373" y="136" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">ε(420): 4.00 &amp; 1.00 · ε(560): 0.50 &amp; 3.00</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🔬 <b>Thử c(X) = ${cX.toFixed(2)} mM (ứng với c(Y) = ${cY.toFixed(3)} mM khớp 560 nm):</b> Tổng hấp thụ tại <code>420 nm</code> đạt <b>${a420Tot.toFixed(3)}</b> (cần khớp <code>0.950</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      }
+    }
+
+    ui.slider.addEventListener('input', () => {
+      curVal = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      if (stage === 4) {
+        curVal = cfg.slider.win;
+        ui.slider.value = String(curVal);
+      } else if (stage === 0 && curVal === cfg.slider.win) {
+        curVal = cfg.slider.init;
+        ui.slider.value = String(curVal);
+      }
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     ENGINE 208: MULTI-STEP TGA (CaC2O4, CuSO4.5H2O, VOLCANO & DOLOMITE)
+     ======================================================================== */
+  function oxalateMassAt(t) {
+    if (t < 100) return 14.60;
+    if (t < 220) return 14.60 - 1.80 * ((t - 100) / 120);
+    if (t < 420) return 12.80;
+    if (t < 500) return 12.80 - 2.80 * ((t - 420) / 80);
+    if (t < 700) return 10.00;
+    if (t < 830) return 10.00 - 4.40 * ((t - 700) / 130);
+    return 5.60;
+  }
+
+  function dolomiteMassAt(t) {
+    if (t < 350) return 18.40;
+    if (t < 520) return 18.40 - 4.40 * ((t - 350) / 170);
+    if (t < 680) return 14.00;
+    if (t < 860) return 14.00 - 4.40 * ((t - 680) / 180);
+    return 9.60;
+  }
+
+  function mount208(mountEl, cfg) {
+    const ui = createLabShell(mountEl, cfg.slider);
+    let stage = 0;
+    let curVal = cfg.slider.init;
+
+    function render() {
+      let extra = '';
+      if (stage >= 1) {
+        extra += `<text x="373" y="162" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0284c7">${cfg.st1Text}</text>`;
+      }
+      if (stage >= 2) {
+        extra += `<text x="373" y="179" text-anchor="middle" font-size="9.2" font-weight="750" fill="#d97706">${cfg.st2Text}</text>`;
+      }
+      if (stage >= 3) {
+        extra += `<text x="373" y="196" text-anchor="middle" font-size="9.2" font-weight="750" fill="#7c3aed">${cfg.st3Text}</text>`;
+      }
+      if (stage === 4) {
+        extra += `
+          <rect x="250" y="210" width="246" height="19" rx="5" fill="#059669" />
+          <text x="373" y="223" text-anchor="middle" font-size="9.3" font-weight="850" fill="#ffffff">★ ${cfg.winBadge}</text>
+        `;
+      }
+
+      if (cfg.mode === 'tga_oxalate') {
+        const temp = curVal;
+        const mCur = oxalateMassAt(temp);
+        const dm = 14.60 - mCur;
+        const gasMsg = temp < 105 ? 'Chưa tách khí' : (temp < 420 ? 'Đã tách hơi H₂O↑' : (temp < 700 ? 'Đã thoát khí CO↑' : 'Đã thoát khí CO₂↑'));
+        const px = (t) => 276 + ((t - 50) / 850) * 204;
+        const py = (m) => 124 - ((m - 4.5) / 11.0) * 68;
+        const gridTs = [50, 100, 220, 420, 500, 700, 830, 900];
+        const pts = gridTs.map((t) => `${px(t).toFixed(1)},${py(oxalateMassAt(t)).toFixed(1)}`).join(' ');
+        ui.valEl.textContent = `Lò TGA T = ${temp} °C · Còn ${mCur.toFixed(2)} g`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Lò Vi Cân Nhiệt TGA</text>
+          <rect x="46" y="50" width="158" height="106" rx="8" fill="#dc2626" fill-opacity="0.10" stroke="#dc2626" stroke-width="1.4" />
+          <text x="125" y="69" text-anchor="middle" font-size="9.2" font-weight="850" fill="#dc2626">T = ${temp} °C · Δm = −${dm.toFixed(2)} g</text>
+          <text x="125" y="90" text-anchor="middle" font-size="9.0" font-weight="750" fill="#0284c7">${gasMsg}</text>
+          <path d="M90,116 L160,116 L152,140 L98,140 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="74" y="166" width="102" height="24" rx="5" fill="#0f172a" />
+          <text x="125" y="182" text-anchor="middle" font-size="9.8" font-weight="900" fill="#38bdf8">${mCur.toFixed(2)} g</text>
+          <text x="125" y="214" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Mẫu đầu: 14.60 g CaC₂O₄·xH₂O</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Giản Đồ TGA Ba Nấc Giảm</text>
+          <line x1="276" y1="124" x2="482" y2="124" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="276" y1="124" x2="276" y2="54" stroke="var(--fg)" stroke-width="1.4" />
+          <polyline fill="none" stroke="#0284c7" stroke-width="2.1" points="${pts}" />
+          <circle cx="${px(temp).toFixed(1)}" cy="${py(mCur).toFixed(1)}" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="1.2" />
+          <text x="271" y="63" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">14.6</text>
+          <text x="271" y="90" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">10.0</text>
+          <text x="271" y="120" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">5.6</text>
+          <text x="292" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">100 °C</text>
+          <text x="385" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">500 °C</text>
+          <text x="468" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">850 °C</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🔥 <b>Tại T = ${temp} °C:</b> Vi cân TGA ghi nhận khối lượng mẫu rắn là <b>${mCur.toFixed(2)} g</b> (đã hụt <code>${dm.toFixed(2)} g</code> so với <code>14.60 g</code> ban đầu).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'tga_cuso4') {
+        // 208-2: ans 1 (integer y = 1). Strict Stage-0: NO standalone "1" anywhere!
+        const yVal = Math.round(curVal);
+        const wLost = 5 - yVal;
+        const mPred = 16.00 + 1.80 * yVal;
+        const dmPred = 25.00 - mPred;
+        const py = (m) => 124 - ((m - 15.0) / 11.0) * 62;
+        let watersSvg = '';
+        for (let k = 0; k < 5; k++) {
+          const ang = (2 * Math.PI * k) / 5 - Math.PI / 2;
+          const wx = 112 + 38 * Math.cos(ang);
+          const wy = 118 + 32 * Math.sin(ang);
+          const kept = k < yVal;
+          watersSvg += `<circle cx="${wx.toFixed(1)}" cy="${wy.toFixed(1)}" r="6" fill="${kept ? '#0284c7' : 'none'}" stroke="#0284c7" stroke-width="1.4" ${kept ? '' : 'stroke-dasharray="2,2"'} />`;
+        }
+        ui.valEl.textContent = `Thử hidrat CuSO₄·${yVal}H₂O (y = ${yVal})`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Cầu Phối Trí CuSO₄·5H₂O</text>
+          <text x="125" y="56" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Mẫu đầu: 25.00 g (M = 250.0 g/mol)</text>
+          <circle cx="112" cy="118" r="16" fill="#0284c7" fill-opacity="0.24" stroke="#0284c7" stroke-width="1.6" />
+          <text x="112" y="122" text-anchor="middle" font-size="9.0" font-weight="850" fill="var(--fg)">Cu²⁺</text>
+          ${watersSvg}
+          <rect x="168" y="104" width="44" height="26" rx="6" fill="#7c3aed" fill-opacity="0.16" stroke="#7c3aed" stroke-width="1.3" />
+          <text x="190" y="120" text-anchor="middle" font-size="9.0" font-weight="800" fill="#7c3aed">SO₄²⁻</text>
+          <text x="125" y="188" text-anchor="middle" font-size="9.1" font-weight="800" fill="#0284c7">Thử y = ${yVal} ⇒ Tách ${wLost} phân tử H₂O</text>
+          <text x="125" y="210" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Cầu hiđro với SO₄²⁻ bền trên 220 °C</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Thềm Đẳng Nhiệt 115 °C</text>
+          <text x="373" y="56" text-anchor="middle" font-size="9.0" font-weight="800" fill="#059669">Thềm thực nghiệm ở 115 °C: 17.80 g</text>
+          <line x1="274" y1="124" x2="480" y2="124" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="274" y1="${py(17.80).toFixed(1)}" x2="480" y2="${py(17.80).toFixed(1)}" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3" />
+          <polyline fill="none" stroke="#d97706" stroke-width="2.2" points="278,${py(25.00).toFixed(1)} 338,${py(25.00).toFixed(1)} 382,${py(mPred).toFixed(1)} 476,${py(mPred).toFixed(1)}" />
+          <text x="373" y="140" text-anchor="middle" font-size="9.2" font-weight="850" fill="#d97706">Thềm thử (y = ${yVal}): ${mPred.toFixed(2)} g (−${dmPred.toFixed(2)} g)</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `💎 <b>Thử cấu hình CuSO₄·${yVal}H₂O (tách ${wLost} H₂O):</b> Khối lượng chất rắn ứng với thềm thử là <b>${mPred.toFixed(2)} g</b> (mục tiêu đo ở <code>115 °C</code> là <code>17.80 g</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else if (cfg.mode === 'volcano') {
+        const prog = curVal / 100;
+        const mA = 8.00 * (1 - prog);
+        const mB = 12.60 - 5.00 * prog;
+        const mGasB = 5.00 * prog;
+        const coneCol = prog > 0.5 ? '#15803d' : '#ea580c';
+        const wSolid = (mB / 12.60) * 224;
+        const wGas = (mGasB / 12.60) * 224;
+        ui.valEl.textContent = `Tiến độ nhiệt phân ở 260 °C: ${curVal}%`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Nhiệt Phân 260 °C: A &amp; B</text>
+          <text x="72" y="74" text-anchor="middle" font-size="9.0" font-weight="750" fill="#64748b">N₂O↑ + H₂O↑</text>
+          <path d="M40,124 L104,124 L96,154 L48,154 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          ${mA > 0.2 ? `<rect x="54" y="140" width="${(36 * (1 - prog)).toFixed(1)}" height="10" rx="3" fill="#cbd5e1" />` : ''}
+          <text x="72" y="176" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">Muối A trắng</text>
+          <text x="72" y="195" text-anchor="middle" font-size="9.0" font-weight="750" fill="#64748b">Cặn: ${mA.toFixed(2)} g</text>
+
+          <text x="176" y="74" text-anchor="middle" font-size="9.0" font-weight="750" fill="#0284c7">N₂↑ + 4H₂O↑</text>
+          <path d="M144,124 L208,124 L200,154 L152,154 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4" />
+          <polygon points="154,152 198,152 176,${(136 - 16 * prog).toFixed(1)}" fill="${coneCol}" fill-opacity="0.85" />
+          <text x="176" y="176" text-anchor="middle" font-size="9.0" font-weight="800" fill="${coneCol}">Muối B cam</text>
+          <text x="176" y="195" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--fg)">Rắn: ${mB.toFixed(2)} g</text>
+          <text x="125" y="219" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">Đầu: 12.60 g (NH₄)₂Cr₂O₇ (M = 252.0)</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Bảo Toàn Crom &amp; Cặn Rắn</text>
+          <text x="373" y="59" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">Rắn B = ${mB.toFixed(2)} g · Khí thoát = ${mGasB.toFixed(2)} g</text>
+          <rect x="258" y="70" width="${wSolid.toFixed(1)}" height="20" rx="4" fill="${coneCol}" />
+          <rect x="${(258 + wSolid).toFixed(1)}" y="70" width="${wGas.toFixed(1)}" height="20" rx="3" fill="#94a3b8" />
+          <text x="373" y="113" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--fg)">A: NH₄NO₃ ⟶ N₂O↑ + 2H₂O↑ (không cặn)</text>
+          <text x="373" y="135" text-anchor="middle" font-size="9.1" font-weight="800" fill="#15803d">B: (NH₄)₂Cr₂O₇ ⟶ Cr₂O₃(r) + N₂↑ + 4H₂O↑</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🌋 <b>Nhiệt phân ở 260 °C (${curVal}%):</b> Chén A (<code>NH₄NO₃</code>) còn <code>${mA.toFixed(2)} g</code>, chén B (<code>12.60 g (NH₄)₂Cr₂O₇</code>) còn <b>${mB.toFixed(2)} g</b> chất rắn.`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      } else {
+        // tga_dolomite (208-4, ans 9.60 g). Live TGA pen traces up to current temp so Stage 0 (550 C) shows 14.00 g without spoiling 9.60!
+        const temp = curVal;
+        const mCur = dolomiteMassAt(temp);
+        const dm = 18.40 - mCur;
+        const phaseNote = temp < 360 ? 'Hai muối cacbonat bền' : (temp < 685 ? 'MgCO₃ đã thành MgO · CaCO₃ bền' : 'CaCO₃ phân hủy tiếp thành CaO');
+        const px = (t) => 276 + ((t - 200) / 700) * 204;
+        const py = (m) => 124 - ((m - 7.5) / 12.0) * 68;
+        const maxDrawT = stage === 4 ? 900 : temp;
+        const knots = [200, 350, 520, 550, 680, 860, 900].filter((t) => t < maxDrawT);
+        knots.push(maxDrawT);
+        const pts = knots.map((t) => `${px(t).toFixed(1)},${py(dolomiteMassAt(t)).toFixed(1)}`).join(' ');
+        ui.valEl.textContent = `Nhiệt độ nung T = ${temp} °C · Rắn = ${mCur.toFixed(2)} g`;
+
+        ui.svg.innerHTML = `
+          <rect x="16" y="18" width="218" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="125" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Lò Nung Khoáng Dolomit</text>
+          <rect x="46" y="50" width="158" height="106" rx="8" fill="#d97706" fill-opacity="0.11" stroke="#d97706" stroke-width="1.4" />
+          <text x="125" y="69" text-anchor="middle" font-size="9.2" font-weight="850" fill="#d97706">T = ${temp} °C · CO₂↑ = ${dm.toFixed(2)} g</text>
+          <text x="125" y="90" text-anchor="middle" font-size="9.0" font-weight="750" fill="#0284c7">${phaseNote}</text>
+          <path d="M90,116 L160,116 L152,140 L98,140 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5" />
+          <rect x="74" y="166" width="102" height="24" rx="5" fill="#0f172a" />
+          <text x="125" y="182" text-anchor="middle" font-size="9.8" font-weight="900" fill="#34d399">${mCur.toFixed(2)} g</text>
+          <text x="125" y="214" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Mẫu đầu: 18.40 g (MgCO₃, CaCO₃)</text>
+
+          <rect x="242" y="18" width="262" height="216" rx="10" fill="var(--card-alt)" stroke="var(--border)" />
+          <text x="373" y="35" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">Giản Đồ TGA Hai Thềm CO₂</text>
+          <line x1="276" y1="124" x2="482" y2="124" stroke="var(--fg)" stroke-width="1.4" />
+          <line x1="276" y1="124" x2="276" y2="54" stroke="var(--fg)" stroke-width="1.4" />
+          <polyline fill="none" stroke="#059669" stroke-width="2.2" points="${pts}" />
+          <circle cx="${px(temp).toFixed(1)}" cy="${py(mCur).toFixed(1)}" r="4.8" fill="#d97706" stroke="#ffffff" stroke-width="1.2" />
+          <text x="271" y="64" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">18.4</text>
+          <text x="271" y="90" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">14.0</text>
+          <text x="271" y="120" text-anchor="end" font-size="9.0" font-weight="700" fill="var(--muted)">8.0</text>
+          <text x="284" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">200 °C</text>
+          <text x="379" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">550 °C</text>
+          <text x="472" y="140" text-anchor="middle" font-size="9.0" font-weight="700" fill="var(--muted)">900 °C</text>
+          ${extra}
+          ${svgStageBannerDirect(stage, cfg.banners)}
+        `;
+
+        if (stage < 4) {
+          ui.readout.innerHTML = `🪨 <b>Đo TGA tại T = ${temp} °C:</b> Mẫu khoáng còn nặng <b>${mCur.toFixed(2)} g</b> (đã giải phóng <code>${dm.toFixed(2)} g</code> khí <code>CO₂</code>).`;
+        } else {
+          ui.readout.innerHTML = `✅ <b>Hoàn tất kiểm chứng:</b> ${cfg.finalReadout}`;
+        }
+      }
+    }
+
+    ui.slider.addEventListener('input', () => {
+      curVal = parseFloat(ui.slider.value);
+      render();
+    });
+    window.VIZ_ACTIVE_SET_STAGE = function (st) {
+      stage = clamp(st, 0, 4);
+      if (stage === 4) {
+        curVal = cfg.slider.win;
+        ui.slider.value = String(curVal);
+      } else if (stage === 0 && curVal === cfg.slider.win) {
+        curVal = cfg.slider.init;
+        ui.slider.value = String(curVal);
+      }
+      render();
+    };
+    window.VIZ_ACTIVE_SET_STAGE(0);
+  }
+
+  /* ========================================================================
+     REGISTRATIONS FOR TOPICS 107, 108, 207, 208 (4 PRIMARY + 12 VARIANTS)
+     ======================================================================== */
+
+  // --- TOPIC 107 ---
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_107_phind = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ từng lượng <code>HCl</code> dịch vị vào cốc chứa viên kháng axit (<code>290 mg Mg(OH)₂ + 420 mg NaHCO₃</code>) có chỉ thị bắp cải tím anthocyanin.',
+    '👣 <b>Bước 1/4:</b> Đổi khối lượng sang milimol: <code>n(Mg(OH)₂) = 290 ÷ 58.0 = 5.0 mmol</code>.',
+    '🔎 <b>Bước 2/4:</b> Tương tự, lượng natri hiđrocacbonat là <code>n(NaHCO₃) = 420 ÷ 84.0 = 5.0 mmol</code>.',
+    '⚗️ <b>Bước 3/4:</b> Phân biệt hóa trị trung hòa: mỗi <code>Mg(OH)₂</code> nhận <code>2H⁺</code>, còn mỗi <code>NaHCO₃</code> nhận <code>1H⁺</code> sinh <code>CO₂↑</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng lượng <code>HCl</code> tối đa được trung hòa là <b>2 × 5.0 + 1 × 5.0 = 15 mmol</b>!'
+  ];
+  window.VIZ_REGISTRY.chem_107_phind = (el) => mount107(el, {
+    mode: 'antacid',
+    slider: { label: 'Kéo lượng HCl dịch vị thử phản ứng (mmol):', min: 3, max: 19, step: 1, init: 8, win: 15 },
+    st1Text: 'n(Mg(OH)₂) = 290 ÷ 58.0 = 5.0 mmol',
+    st2Text: 'n(NaHCO₃) = 420 ÷ 84.0 = 5.0 mmol',
+    st3Text: 'Tỉ lượng: Mg(OH)₂ + 2H⁺ · NaHCO₃ + 1H⁺',
+    winBadge: 'Tổng HCl tối đa: 2×5.0 + 1×5.0 = 15 mmol',
+    finalReadout: '<code>5.0 mmol Mg(OH)₂</code> khử <code>10.0 mmol HCl</code> và <code>5.0 mmol NaHCO₃</code> khử <code>5.0 mmol HCl</code> → Tổng cộng <code>15 mmol HCl</code>.',
+    banners: [
+      'Bước 0: Kéo lượng HCl quan sát đổi màu anthocyanin tại điểm tương đương',
+      'Bước 1: Đổi 290 mg Mg(OH)₂ (M = 58.0) thành 5.0 mmol',
+      'Bước 2: Đổi 420 mg NaHCO₃ (M = 84.0) thành 5.0 mmol',
+      'Bước 3: Nhân hệ số tỉ lượng 2 cho Mg(OH)₂ và 1 cho NaHCO₃',
+      'Bước 4: Chốt tổng lượng axit trung hòa = 15 mmol HCl'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['107-2'] = {
+    title: 'Thang Logarit pH & So Màu Anthocyanin Giữa Mưa Sạch (5.6) Và Mưa Axit (3.6)',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đối chiếu màu chỉ thị anthocyanin giữa nước mưa tự nhiên sạch (<code>pH₁ = 5.6</code>, tím hồng) và mẫu mưa khu công nghiệp.',
+      '👣 <b>Bước 1/4:</b> Theo định nghĩa logarit Sorensen: nồng độ proton tỉ lệ hàm mũ <code>[H⁺] = 10⁻ᵖᴴ mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Độ tụt bậc axit từ <code>pH₁ = 5.6</code> xuống <code>pH₂ = 3.6</code> là <code>ΔpH = 5.6 − 3.6 = 2.0</code> đơn vị.',
+      '📊 <b>Bước 3/4:</b> Cứ giảm <code>1.0</code> đơn vị <code>pH</code> thì <code>[H⁺]</code> gấp <code>10</code> lần (không phải gấp đôi!).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Giảm <code>2.0</code> đơn vị <code>pH</code> làm nồng độ <code>[H⁺]</code> cao gấp <b>10 × 10 = 100 lần</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['107-2'] = (el) => mount107(el, {
+    mode: 'acid_rain',
+    slider: { label: 'Kéo độ pH mẫu mưa khu công nghiệp (pH₂):', min: 3.2, max: 5.6, step: 0.4, init: 4.8, win: 3.6 },
+    st1Text: 'Định nghĩa thang pH: [H⁺] = 10⁻ᵖᴴ mol/L',
+    st2Text: 'Hiệu bậc axit: ΔpH = 5.6 − 3.6 = 2.0 đơn vị',
+    st3Text: 'Mỗi bậc giảm 1.0 pH ⇒ [H⁺] tăng gấp 10 lần',
+    winBadge: 'Tỉ số [H⁺]₂ ÷ [H⁺]₁ = 10² = 100 lần',
+    finalReadout: 'Tại <code>pH₂ = 3.6</code>, <code>[H⁺]₂ ÷ [H⁺]₁ = 10⁻³·⁶ ÷ 10⁻⁵·⁶ = 10² = 100 lần</code>.',
+    banners: [
+      'Bước 0: Kéo hạ pH₂ từ 5.6 về 3.6 quan sát màu anthocyanin đỏ dần',
+      'Bước 1: Viết biểu thức nồng độ mol [H⁺] theo cơ số 10',
+      'Bước 2: Tính hiệu độ giảm ΔpH = 5.6 − 3.6 = 2.0 bậc',
+      'Bước 3: Nhân lũy thừa cơ số 10 cho 2 bậc giảm liên tiếp',
+      'Bước 4: Chốt nồng độ [H⁺] mưa axit cao gấp 100 lần'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['107-3'] = {
+    title: 'Pha Loãng Axit Mạnh HCl (10.0 mL, pH = 1.0) Thành 1000 mL Trong Bình Định Mức',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Cho <code>10.0 mL</code> dung dịch <code>HCl</code> (<code>pH = 1.0</code>) vào bình định mức và thêm dần nước cất tinh khiết tới vạch <code>1000 mL</code>.',
+      '👣 <b>Bước 1/4:</b> Từ <code>pH₀ = 1.0</code> suy ra nồng độ proton ban đầu là <code>[H⁺]₀ = 10⁻¹·⁰ = 0.10 mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Bảo toàn số mol chất tan khi thêm nước: <code>n(H⁺) = 0.0100 L × 0.10 M = 1.0 × 10⁻³ mol</code>.',
+      '💧 <b>Bước 3/4:</b> Chia cho thể tích cuối <code>V = 1.00 L</code> thu được nồng độ mới <code>[H⁺] = 1.0 × 10⁻³ mol/L</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Pha loãng axit mạnh <code>100</code> lần làm <code>pH</code> tăng thêm <code>2.0</code> đơn vị tới <b>pH = 3.0</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['107-3'] = (el) => mount107(el, {
+    mode: 'dilution',
+    slider: { label: 'Kéo thể tích bình định mức V (mL):', min: 50, max: 1000, step: 50, init: 250, win: 1000 },
+    st1Text: 'Mẫu gốc pH = 1.0 ⇒ [H⁺]₀ = 0.10 mol/L',
+    st2Text: 'Bảo toàn mol: n(H⁺) = 0.010 × 0.10 = 0.0010 mol',
+    st3Text: 'Ở V = 1.00 L ⇒ [H⁺] mới = 1.0 × 10⁻³ mol/L',
+    winBadge: 'Pha loãng 100 lần: pH = −lg(10⁻³) = 3.0',
+    finalReadout: 'Khi định mức tới <code>1000 mL (1.00 L)</code>, <code>[H⁺]</code> giảm <code>100</code> lần còn <code>1.0 × 10⁻³ M</code> → <code>pH = 3.0</code>.',
+    banners: [
+      'Bước 0: Thêm nước cất vào bình định mức quan sát [H⁺] giảm và pH tăng',
+      'Bước 1: Quy đổi pH₀ = 1.0 ra nồng độ [H⁺]₀ = 0.10 M',
+      'Bước 2: Bảo toàn lượng mol n(H⁺) = 0.0010 mol không đổi',
+      'Bước 3: Tính nồng độ sau định mức 1.00 L',
+      'Bước 4: Chốt giá trị pH sau pha loãng = 3.0'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['107-4'] = {
+    title: 'Xử Lý Hồ Nước Ngọt Bắc Âu Nhiễm Axit (2.0 × 10⁷ L, pH = 4.0) Bằng Bột Đá Vôi CaCO₃',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Rải bột đá vôi tinh khiết <code>CaCO₃</code> xuống hồ nước ngọt Bắc Âu (<code>V = 2.0 × 10⁷ L</code>, <code>pH = 4.0</code>) để khử lượng ion <code>H⁺</code> dư.',
+      '👣 <b>Bước 1/4:</b> Tại <code>pH = 4.0</code>, mỗi lít nước hồ chứa <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Nhân với thể tích toàn hồ: <code>n(H⁺) = 2.0 × 10⁷ × 1.0 × 10⁻⁴ = 2000 mol</code>.',
+      '⚖️ <b>Bước 3/4:</b> Phương trình <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code> cho thấy <code>1 mol CaCO₃</code> khử đúng <code>2 mol H⁺</code> ⇒ cần <code>1000 mol CaCO₃</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng đá vôi tối thiểu cần rải là <b>1000 × 0.100 kg/mol = 100 kg</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['107-4'] = (el) => mount107(el, {
+    mode: 'lake_liming',
+    slider: { label: 'Kéo lượng bột đá vôi CaCO₃ rải hồ (kg):', min: 20, max: 140, step: 20, init: 60, win: 100 },
+    st1Text: 'pH = 4.0 ⇒ [H⁺] = 1.0 × 10⁻⁴ mol/L',
+    st2Text: 'Tổng mol axit hồ: 2.0×10⁷ × 10⁻⁴ = 2000 mol H⁺',
+    st3Text: 'Tỉ lệ 1 CaCO₃ : 2 H⁺ ⇒ n(CaCO₃) = 1000 mol',
+    winBadge: 'Khối lượng CaCO₃: 1000 × 0.100 = 100 kg',
+    finalReadout: 'Toàn hồ chứa <code>2000 mol H⁺</code> cần đúng <code>1000 mol CaCO₃</code> = <code>100 000 g = 100 kg</code>.',
+    banners: [
+      'Bước 0: Rải thử bột đá vôi CaCO₃ cho tới khi khử hết H⁺ dư trong hồ',
+      'Bước 1: Suy ra nồng độ [H⁺] = 1.0 × 10⁻⁴ M từ pH = 4.0',
+      'Bước 2: Nhân thể tích 2.0 × 10⁷ L được tổng 2000 mol H⁺',
+      'Bước 3: Chia đôi theo tỉ lượng CaCO₃ + 2H⁺ được 1000 mol CaCO₃',
+      'Bước 4: Đổi 1000 mol × 100 g/mol sang đơn vị chuẩn = 100 kg'
+    ]
+  });
+
+  // --- TOPIC 108 ---
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_108_gaslaw = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thu khí <code>O₂</code> đẩy nước trong ống đo Eudiometer ở <code>27 °C</code> (<code>300 K</code>) khi mực nước trong ống ngang bằng ngoài chậu (<code>P<sub>tổng</sub> = 786.7 mmHg</code>).',
+    '👣 <b>Bước 1/4:</b> Cân bằng thủy tĩnh hai mặt thoáng cho <code>P(khí ẩm) = P(khí quyển) = 786.7 mmHg</code>.',
+    '🔎 <b>Bước 2/4:</b> Áp dụng định luật Dalton trừ áp suất hơi nước bão hòa: <code>P(O₂ khô) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm</code>.',
+    '📐 <b>Bước 3/4:</b> Đổi đơn vị chuẩn cho phương trình <code>PV = nRT</code>: <code>V = 0.615 L</code>, <code>T = 300 K</code>, <code>R = 0.0820 L·atm/(mol·K)</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng khí oxi khô thu được là <b>n(O₂) = 0.615 ÷ 24.6 = 0.0250 mol = 25 mmol</b>!'
+  ];
+  window.VIZ_REGISTRY.chem_108_gaslaw = (el) => mount108(el, {
+    mode: 'eudiometer',
+    slider: { label: 'Kéo thể tích khí ẩm thu trong ống V (mL):', min: 205, max: 820, step: 205, init: 410, win: 615 },
+    st1Text: 'Mực nước ngang nhau ⇒ P(ẩm) = 786.7 mmHg',
+    st2Text: 'Trừ hơi nước: P(O₂) = 786.7 − 26.7 = 760.0 mmHg',
+    st3Text: 'Chuẩn khí: 1.000 atm · 0.615 L · T = 300 K',
+    winBadge: 'n(O₂ khô) = 0.615 ÷ (0.0820 × 300) = 25 mmol',
+    finalReadout: 'Với <code>P(O₂) = 1.000 atm</code> và <code>V = 0.615 L</code> ở <code>300 K</code>, <code>n(O₂) = 0.0250 mol = 25 mmol</code>.',
+    banners: [
+      'Bước 0: Kéo thể tích khí thu được và đối chiếu bẫy quên trừ hơi nước',
+      'Bước 1: Xác định tổng áp suất khí ẩm bằng 786.7 mmHg',
+      'Bước 2: Trừ P(H₂O) = 26.7 mmHg còn đúng 760.0 mmHg = 1.000 atm',
+      'Bước 3: Thay V = 0.615 L và T = 300 K vào PV = nRT',
+      'Bước 4: Chốt số milimol khí oxi khô = 25 mmol'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['108-2'] = {
+    title: 'Cơ Chế Bung Túi Khí Ô Tô Hai Giai Đoạn Từ 130 g NaN₃ Và KNO₃ Dư',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Kíp nổ kích hoạt thuốc phóng <code>NaN₃</code> kèm <code>KNO₃</code> khử kim loại <code>Na</code> nóng chảy để bơm căng túi khí bằng <code>N₂</code>.',
+      '👣 <b>Bước 1/4:</b> Quy đổi lượng natri azit nạp vào: <code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Phản ứng sơ cấp <code>2NaN₃ ⟶ 2Na + 3N₂↑</code> giải phóng <code>3.00 mol N₂</code> và để lại <code>2.00 mol Na</code>.',
+      '⚗️ <b>Bước 3/4:</b> Phản ứng thứ cấp <code>10Na + 2KNO₃ ⟶ K₂O + 5Na₂O + N₂↑</code> tiêu hủy hết <code>2.00 mol Na</code> và sinh thêm <code>0.20 mol N₂</code> nữa!',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng thể tích <code>N₂</code> ở <code>25 °C, 1 atm</code> là <b>(3.00 + 0.20) × 24.5 = 78.4 L</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['108-2'] = (el) => mount108(el, {
+    mode: 'airbag',
+    slider: { label: 'Kéo lượng thuốc phóng NaN₃ nạp túi (g):', min: 32.5, max: 162.5, step: 32.5, init: 65.0, win: 130.0 },
+    st1Text: 'n(NaN₃) = 130 ÷ 65.0 = 2.00 mol',
+    st2Text: 'Nấc (1): 2.00 mol NaN₃ → 2.00 Na + 3.00 mol N₂',
+    st3Text: 'Nấc (2): 2.00 mol Na + KNO₃ → thêm 0.20 mol N₂!',
+    winBadge: 'Tổng 3.20 mol N₂ × 24.5 L/mol = 78.4 L',
+    finalReadout: 'Cộng cả hai nấc phản ứng thu được <code>3.00 + 0.20 = 3.20 mol N₂</code> → <code>V = 3.20 × 24.5 = 78.4 L</code>.',
+    banners: [
+      'Bước 0: Kéo khối lượng NaN₃ quan sát hai nguồn sinh khí N₂ bơm túi',
+      'Bước 1: Tính số mol NaN₃ ban đầu = 2.00 mol',
+      'Bước 2: Tính 3.00 mol N₂ từ sự nhiệt phân NaN₃ ở nấc 1',
+      'Bước 3: Cộng 0.20 mol N₂ sinh thêm khi KNO₃ oxy hóa 2.00 mol Na',
+      'Bước 4: Nhân thể tích mol 24.5 L/mol chốt V = 78.4 L'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['108-3'] = {
+    title: 'Giãn Nở Khí Quyển Bóng Thám Không Heli Từ Mặt Đất Lên Tầng Bình Lưu',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bóng khí tượng bơm <code>V₁ = 4.00 m³</code> khí heli ở mặt đất (<code>100 kPa, 300 K</code>) bay cao dần vào vùng áp suất thấp.',
+      '👣 <b>Bước 1/4:</b> Vỏ bóng kín không rò rỉ khí nên tỉ số <code>P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂</code> được bảo toàn.',
+      '🔎 <b>Bước 2/4:</b> Áp suất giảm <code>5</code> lần (<code>100 → 20.0 kPa</code>) kéo thể tích bóng phình gấp <code>5.00</code> lần.',
+      '❄️ <b>Bước 3/4:</b> Đồng thời nhiệt độ tuyệt đối hạ từ <code>300 K</code> xuống <code>225 K</code> co nhẹ thể tích theo hệ số <code>225 ÷ 300 = 0.75</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thể tích bóng trên tầng bình lưu đạt <b>V₂ = 4.00 × 5.00 × 0.75 = 15.0 m³</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['108-3'] = (el) => mount108(el, {
+    mode: 'balloon',
+    slider: { label: 'Kéo áp suất khí quyển theo độ cao P (kPa):', min: 20, max: 100, step: 20, init: 60, win: 20 },
+    st1Text: 'Lượng He không đổi ⇒ P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂',
+    st2Text: 'Thừa số giảm áp: P₁ ÷ P₂ = 100 ÷ 20.0 = 5.00',
+    st3Text: 'Thừa số hạ nhiệt: T₂ ÷ T₁ = 225 ÷ 300 = 0.75',
+    winBadge: 'Thể tích V₂ = 4.00 × 5.00 × 0.75 = 15.0 m³',
+    finalReadout: 'Tại <code>P₂ = 20.0 kPa</code> và <code>T₂ = 225 K</code>, <code>V₂ = 4.00 × (100 ÷ 20.0) × (225 ÷ 300) = 15.0 m³</code>.',
+    banners: [
+      'Bước 0: Kéo giảm áp suất ngoài theo độ cao quan sát bóng heli phình to',
+      'Bước 1: Áp dụng phương trình trạng thái khí lý tưởng P₁V₁/T₁ = P₂V₂/T₂',
+      'Bước 2: Lập tỉ số áp suất P₁ ÷ P₂ = 5.00',
+      'Bước 3: Nhân tỉ số nhiệt độ tuyệt đối Kelvin T₂ ÷ T₁ = 0.75',
+      'Bước 4: Chốt thể tích bóng trên tầng bình lưu V₂ = 15.0 m³'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['108-4'] = {
+    title: 'Trộn Đẳng Nhiệt Hai Bình Cầu Cứng Qua Khóa K (3.0 L N₂ & 5.0 L Ar)',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mở khóa <code>K</code> nối bình <code>A (3.0 L N₂, 4.0 atm)</code> với bình <code>B (5.0 L Ar, 1.6 atm)</code> trong bể điều nhiệt giữ <code>T</code> không đổi.',
+      '👣 <b>Bước 1/4:</b> Vì hai khí trơ không phản ứng và <code>T = const</code>, tổng tích số <code>P·V = n·R·T</code> trước và sau khi mở khóa bằng nhau.',
+      '🔎 <b>Bước 2/4:</b> Tính tổng lượng <code>P·V</code>: <code>4.0 × 3.0 + 1.6 × 5.0 = 12.0 + 8.0 = 20.0 L·atm</code>.',
+      '📐 <b>Bước 3/4:</b> Sau khi mở khóa, mỗi khí đều chiếm toàn bộ thể tích chung <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Áp suất cân bằng của hệ bằng <b>20.0 ÷ 8.0 = 2.50 atm</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['108-4'] = (el) => mount108(el, {
+    mode: 'two_bulbs',
+    slider: { label: 'Kéo tiến độ khuếch tán qua khóa K (%):', min: 0, max: 100, step: 20, init: 40, win: 100 },
+    st1Text: 'Đẳng nhiệt T = const ⇒ Bảo toàn tổng P·V',
+    st2Text: 'P(A)·V(A) + P(B)·V(B) = 12.0 + 8.0 = 20.0 L·atm',
+    st3Text: 'Thể tích chung hệ: V = 3.0 + 5.0 = 8.0 L',
+    winBadge: 'Áp suất tổng P(sau) = 20.0 ÷ 8.0 = 2.50 atm',
+    finalReadout: 'Áp suất riêng phần <code>P(N₂) = 1.50 atm</code> + <code>P(Ar) = 1.00 atm</code> → <code>P<sub>sau</sub> = 2.50 atm</code>.',
+    banners: [
+      'Bước 0: Kéo tiến độ khuếch tán quan sát hai cột áp suất hội tụ',
+      'Bước 1: Bảo toàn tổng số mol khí n = n(N₂) + n(Ar) ở cùng nhiệt độ T',
+      'Bước 2: Cộng tích số P·V hai bình = 12.0 + 8.0 = 20.0 L·atm',
+      'Bước 3: Chia cho tổng thể tích bình thông nhau V = 8.0 L',
+      'Bước 4: Chốt áp suất cân bằng P(sau) = 2.50 atm'
+    ]
+  });
+
+  // --- TOPIC 207 ---
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_207_beer = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chùm sáng đơn sắc lục <code>λ = 525 nm</code> chiếu qua cuvette thạch anh <code>l = 1.00 cm</code> chứa dung dịch tím <code>KMnO₄</code> và đường chuẩn <code>A(c)</code>.',
+    '👣 <b>Bước 1/4:</b> Điểm chuẩn <code>c₀ = 200 μM</code> cho độ hấp thụ <code>A₀ = 0.480</code> xác định đường thẳng đi qua gốc tọa độ.',
+    '🔎 <b>Bước 2/4:</b> Theo định luật Beer–Lambert <code>A = ε·l·c</code> (cùng <code>λ</code> và <code>l = 1.00 cm</code>), độ hấp thụ <code>A</code> tỉ lệ thuận bậc nhất với nồng độ <code>c</code>.',
+    '📊 <b>Bước 3/4:</b> Mẫu chưa biết đo được <code>Aₓ = 0.360</code> ⇒ lập tỉ số <code>cₓ ÷ 200 = 0.360 ÷ 0.480 = 0.75</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ mẫu <code>KMnO₄</code> bằng <b>cₓ = 200 × 0.75 = 150 μM</b>!'
+  ];
+  window.VIZ_REGISTRY.chem_207_beer = (el) => mount207(el, {
+    mode: 'beer_cal',
+    slider: { label: 'Kéo nồng độ KMnO₄ thử trong cuvette c (μM):', min: 40, max: 240, step: 10, init: 100, win: 150 },
+    st1Text: 'Mẫu chuẩn: c₀ = 200 μM cho A₀ = 0.480',
+    st2Text: 'Cùng cuvette 1.00 cm ⇒ A tỉ lệ thuận với c',
+    st3Text: 'cₓ ÷ 200 = Aₓ ÷ A₀ = 0.360 ÷ 0.480 = 3 ÷ 4',
+    winBadge: 'Nồng độ mẫu đo: cₓ = 150 μM (ε = 2400)',
+    finalReadout: 'Tại <code>cₓ = 150 μM</code>, độ hấp thụ khớp chính xác <code>Aₓ = 0.360</code> trên đường chuẩn Beer–Lambert.',
+    banners: [
+      'Bước 0: Kéo nồng độ KMnO₄ đưa điểm đo xanh khớp vạch Aₓ = 0.360',
+      'Bước 1: Đánh dấu điểm chuẩn (200 μM, A₀ = 0.480) trên đồ thị',
+      'Bước 2: Áp dụng tính tuyến tính A = ε·l·c trong cùng cuvette 1.00 cm',
+      'Bước 3: Lập tỉ số Aₓ ÷ A₀ = 0.360 ÷ 0.480 = 0.75',
+      'Bước 4: Chốt nồng độ mẫu KMnO₄ cₓ = 150 μM'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['207-2'] = {
+    title: 'Bẫy Phi Tuyến Độ Truyền Qua T% Khi Tăng Bề Dày Cuvette Từ 1.00 cm Lên 3.00 cm',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát cường độ chùm sáng truyền qua dung dịch phức <code>Cu²⁺</code> khi thay đổi bề dày cuvette <code>l</code> (biết ở <code>1.00 cm</code> thì <code>T₁ = 50.0%</code>).',
+      '👣 <b>Bước 1/4:</b> Tránh bẫy cộng tuyến tính vào <code>T%</code>: đại lượng tỉ lệ thuận với <code>l</code> là độ hấp thụ <code>A = −log₁₀(T) = ε·l·c</code>!',
+      '🔎 <b>Bước 2/4:</b> Khi tăng bề dày từ <code>1.00 cm</code> lên <code>3.00 cm</code> (gấp <code>3</code> lần), độ hấp thụ tăng gấp ba: <code>A₂ = 3 × A₁</code>.',
+      '📐 <b>Bước 3/4:</b> Quy đổi ngược logarit: <code>−log₁₀(T₂) = 3 × [−log₁₀(T₁)] ⇔ T₂ = (T₁)³</code> (mỗi lớp <code>1 cm</code> chặn một nửa tia sáng còn lại!).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Độ truyền qua ở cuvette <code>3.00 cm</code> là <b>(0.500)³ = 0.125 = 12.5%</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['207-2'] = (el) => mount207(el, {
+    mode: 'transmittance',
+    slider: { label: 'Kéo bề dày quang học cuvette l (cm):', min: 0.5, max: 4.0, step: 0.5, init: 2.0, win: 3.0 },
+    st1Text: 'Chỉ độ hấp thụ A = −lg(T) mới tỉ lệ thuận với l',
+    st2Text: 'Bề dày l₂ = 3·l₁ ⇒ Độ hấp thụ A₂ = 3·A₁',
+    st3Text: 'Hàm mũ truyền qua: T₂ = (T₁)³ = (0.500)³',
+    winBadge: 'Ở l₂ = 3.00 cm: T₂ = 0.500³ = 12.5%',
+    finalReadout: 'Qua <code>3</code> lớp dày <code>1.00 cm</code> nối tiếp: <code>100% → 50.0% → 25.0% → 12.5%</code>.',
+    banners: [
+      'Bước 0: Thay đổi bề dày cuvette l quan sát đường cong suy giảm mũ T(l)',
+      'Bước 1: Xác lập quan hệ logarit A = −log₁₀(T) = ε·l·c',
+      'Bước 2: Nhân ba độ hấp thụ A₂ = 3·A₁ khi l tăng từ 1.00 lên 3.00 cm',
+      'Bước 3: Suy ra quy luật nhân lũy thừa T₂ = (T₁)³',
+      'Bước 4: Chốt độ truyền qua T₂ = 12.5%'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['207-3'] = {
+    title: 'Định Lượng Phần Trăm Mangan Trong Mẫu Thép Qua Pha Loãng Nối Tiếp & UV–Vis',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan <code>0.550 g</code> thép, oxi hóa mangan thành <code>MnO₄⁻</code> định mức <code>250.0 mL</code>, rồi hút <code>25.0 mL</code> pha thành <code>100.0 mL</code> đem đo quang ở <code>525 nm</code>.',
+      '👣 <b>Bước 1/4:</b> Từ <code>A = 0.240</code> với <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> và <code>l = 1.00 cm</code>, nồng độ bình đo là <code>c₂ = 0.240 ÷ 2400 = 1.00 × 10⁻⁴ M</code>.',
+      '🔎 <b>Bước 2/4:</b> Khôi phục hệ số pha loãng <code>100.0 ÷ 25.0 = 4</code> lần ⇒ nồng độ bình gốc <code>250.0 mL</code> là <code>c₁ = 4.00 × 10⁻⁴ M</code>.',
+      '⚗️ <b>Bước 3/4:</b> Tổng số mol mangan trong mẫu thép: <code>n(Mn) = 0.250 L × 4.00 × 10⁻⁴ M = 1.00 × 10⁻⁴ mol ⇒ m(Mn) = 0.00550 g</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phần trăm khối lượng mangan trong thép bằng <b>0.00550 ÷ 0.550 × 100% = 1.00%</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['207-3'] = (el) => mount207(el, {
+    mode: 'steel_mn',
+    slider: { label: 'Kéo thử phần trăm Mn trong 0.550 g thép (%):', min: 0.40, max: 1.60, step: 0.20, init: 0.60, win: 1.00 },
+    st1Text: 'Bình 2: c₂ = 0.240 ÷ 2400 = 0.100 mmol/L',
+    st2Text: 'Pha loãng 4 lần (25→100 mL) ⇒ c₁ = 0.400 mM',
+    st3Text: 'Trong 250 mL: 0.100 mmol Mn ⇒ m = 5.50 mg',
+    winBadge: 'Hàm lượng Mn: 5.50 mg ÷ 550 mg = 1.00%',
+    finalReadout: 'Với <code>n(Mn) = 1.00 × 10⁻⁴ mol (5.50 mg)</code> trong <code>550 mg</code> thép, hàm lượng là <code>1.00%</code>.',
+    banners: [
+      'Bước 0: Kéo thử %Mn trong mẫu thép để khớp vạch đo A = 0.240',
+      'Bước 1: Tính nồng độ Bình đo c₂ = A ÷ (ε·l) = 1.00 × 10⁻⁴ M',
+      'Bước 2: Nhân hệ số pha loãng 4 lần tìm nồng độ Bình gốc c₁',
+      'Bước 3: Nhân thể tích 0.250 L và M(Mn) = 55.0 tìm m(Mn) = 0.00550 g',
+      'Bước 4: Chốt phần trăm khối lượng %Mn = 1.00%'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['207-4'] = {
+    title: 'Giải Hệ Phương Trình Quang Phổ Hấp Thụ Hai Cấu Tử (X, Y) Tại 420 nm & 560 nm',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đo hỗn hợp hai phẩm màu độc lập <code>X</code> và <code>Y</code> ở hai bước sóng cực đại <code>420 nm</code> (<code>A = 0.950</code>) và <code>560 nm</code> (<code>A = 0.550</code>).',
+      '👣 <b>Bước 1/4:</b> Tính cộng tính độ hấp thụ tại <code>420 nm</code> (<code>l = 1.00 cm</code>): <code>4.00·c(X) + 1.00·c(Y) = 0.950</code> (1).',
+      '🔎 <b>Bước 2/4:</b> Tính cộng tính độ hấp thụ tại <code>560 nm</code>: <code>0.50·c(X) + 3.00·c(Y) = 0.550</code> (2).',
+      '📐 <b>Bước 3/4:</b> Khử <code>c(Y)</code> bằng cách lấy <code>3 × (1) − (2)</code>: <code>(12.00 − 0.50)·c(X) = 2.850 − 0.550 ⇒ 11.50·c(X) = 2.300</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ mol của chất <code>X</code> bằng <b>2.300 ÷ 11.50 = 0.20 mM</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['207-4'] = (el) => mount207(el, {
+    mode: 'dual_wave',
+    slider: { label: 'Kéo thử nồng độ chất X trong hỗn hợp (mM):', min: 0.08, max: 0.32, step: 0.04, init: 0.12, win: 0.20 },
+    st1Text: 'Tại 420 nm: 4.00·c(X) + 1.00·c(Y) = 0.950',
+    st2Text: 'Tại 560 nm: 0.50·c(X) + 3.00·c(Y) = 0.550',
+    st3Text: 'Khử c(Y): 11.50·c(X) = 3×0.950 − 0.550 = 2.300',
+    winBadge: 'Nồng độ chất X: c(X) = 0.20 mM (Y: 0.15 mM)',
+    finalReadout: 'Hỗn hợp gồm <code>c(X) = 0.20 mM</code> và <code>c(Y) = 0.15 mM</code> khớp đồng thời <code>A(420) = 0.950</code> và <code>A(560) = 0.550</code>.',
+    banners: [
+      'Bước 0: Kéo c(X) sao cho tổng hấp thụ tại 420 nm chạm đúng mốc 0.950',
+      'Bước 1: Lập phương trình cộng tính Beer–Lambert thứ nhất ở 420 nm',
+      'Bước 2: Lập phương trình cộng tính Beer–Lambert thứ hai ở 560 nm',
+      'Bước 3: Nhân 3 phương trình đầu rồi trừ phương trình sau để khử c(Y)',
+      'Bước 4: Chốt nồng độ chất X = 0.20 mM'
+    ]
+  });
+
+  // --- TOPIC 208 ---
+  window.VIZ_STAGE_CAPTIONS_EXT.chem_208_tga = [
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nung <code>14.60 g</code> tinh thể <code>CaC₂O₄·xH₂O</code> trên vi cân nhiệt <code>TGA</code> qua 3 thềm khối lượng <code>12.80 g → 10.00 g → 5.60 g</code>.',
+    '👣 <b>Bước 1/4:</b> Từ bã rắn cuối <code>5.60 g CaO (M = 56.0)</code> suy ra số mol toàn chuỗi là <code>n = 5.60 ÷ 56.0 = 0.100 mol</code>!',
+    '🔎 <b>Bước 2/4:</b> Nấc 1 tách nước mất <code>14.60 − 12.80 = 1.80 g H₂O (0.100 mol) ⇒ x = 0.100 ÷ 0.100 = 1</code>.',
+    '🔥 <b>Bước 3/4:</b> Đối chiếu chéo Nấc 2 mất <code>2.80 g CO (0.100 mol)</code> và Nấc 3 mất <code>4.40 g CO₂ (0.100 mol)</code> khớp hoàn toàn!',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng mol tinh thể <code>CaC₂O₄·H₂O</code> bằng <b>14.60 ÷ 0.100 = 146 g/mol</b>!'
+  ];
+  window.VIZ_REGISTRY.chem_208_tga = (el) => mount208(el, {
+    mode: 'tga_oxalate',
+    slider: { label: 'Kéo nhiệt độ lò phân tích TGA T (°C):', min: 50, max: 900, step: 50, init: 300, win: 850 },
+    st1Text: 'Bã cuối 5.60 g CaO (M = 56) ⇒ n = 0.100 mol',
+    st2Text: 'Nấc 1 mất 1.80 g H₂O (0.100 mol) ⇒ x = 1',
+    st3Text: 'Nấc 2: −2.80 g CO · Nấc 3: −4.40 g CO₂',
+    winBadge: 'M(CaC₂O₄·H₂O) = 14.60 ÷ 0.100 = 146 g/mol',
+    finalReadout: 'Tinh thể là <code>CaC₂O₄·H₂O</code> (<code>0.100 mol</code> nặng <code>14.60 g</code>) có khối lượng mol <code>M = 146 g/mol</code>.',
+    banners: [
+      'Bước 0: Quét nhiệt độ lò TGA từ 50 °C tới 900 °C qua 3 nấc tách khí',
+      'Bước 1: Tính số mol gốc n = 0.100 mol từ 5.60 g CaO ở thềm cuối',
+      'Bước 2: Xác định x = 1 từ 1.80 g H₂O thoát ra ở nấc đầu tiên',
+      'Bước 3: Kiểm chứng bảo toàn khối lượng qua nấc thoát CO và CO₂',
+      'Bước 4: Chốt khối lượng mol phân tử M = 146 g/mol'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['208-2'] = {
+    title: 'Tách Nước Phân Bậc Tinh Thể Phèn Xanh CuSO₄·5H₂O Trên Thềm TGA 115 °C',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giữ đẳng nhiệt <code>25.00 g</code> tinh thể <code>CuSO₄·5H₂O</code> (<code>M = 250.0 g/mol</code>) ở <code>115 °C</code> thấy khối lượng dừng ổn định tại thềm <code>17.80 g</code>.',
+      '👣 <b>Bước 1/4:</b> Quy đổi lượng mẫu ban đầu: <code>n(CuSO₄·5H₂O) = 25.00 ÷ 250.0 = 0.100 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Khối lượng hơi nước đã thoát ra ở <code>115 °C</code> là <code>Δm = 25.00 − 17.80 = 7.20 g</code>.',
+      '💧 <b>Bước 3/4:</b> Số mol nước đã tách là <code>7.20 ÷ 18.0 = 0.400 mol</code>, tức mỗi phân tử muối đã mất đúng <code>4</code> phân tử nước phối trí vòng ngoài.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Số phân tử nước bền gắn cầu hiđro với <code>SO₄²⁻</code> còn lại trong <code>CuSO₄·yH₂O</code> là <b>y = 5 − 4 = 1</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['208-2'] = (el) => mount208(el, {
+    mode: 'tga_cuso4',
+    slider: { label: 'Thử chỉ số nước còn giữ lại y ở 115 °C:', min: 0, max: 4, step: 1, init: 3, win: 1 },
+    st1Text: 'n(CuSO₄·5H₂O) = 25.00 ÷ 250.0 = 0.100 mol',
+    st2Text: 'Hơi nước bay ra ở 115 °C: 25.00 − 17.80 = 7.20 g',
+    st3Text: 'n(H₂O tách) = 0.400 mol (tách 4 phân tử)',
+    winBadge: 'Còn lại CuSO₄·H₂O bền liên kết cầu H ⇒ y = 1',
+    finalReadout: 'Ở <code>115 °C</code> tách <code>4 H₂O</code> phối trí, còn lại <code>0.100 mol CuSO₄·1H₂O (17.80 g)</code> → <code>y = 1</code>.',
+    banners: [
+      'Bước 0: Kéo thử chỉ số y để thềm khối lượng khớp mốc 17.80 g ở 115 °C',
+      'Bước 1: Đổi 25.00 g phèn xanh (M = 250.0) thành 0.100 mol',
+      'Bước 2: Tính độ hụt khối lượng Δm = 25.00 − 17.80 = 7.20 g H₂O',
+      'Bước 3: Suy ra 4 phân tử H₂O phối trí vòng ngoài đã bay hơi',
+      'Bước 4: Chốt giá trị nguyên y = 1'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['208-3'] = {
+    title: 'Thí Nghiệm Núi Lửa Hóa Học (NH₄)₂Cr₂O₇ Đối Chiếu Với Muối Bay Hơi Hết NH₄NO₃',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhiệt phân song song ở <code>260 °C</code> muối trắng <code>A (NH₄NO₃)</code> và <code>12.60 g</code> muối da cam <code>B ((NH₄)₂Cr₂O₇, M = 252.0)</code>.',
+      '👣 <b>Bước 1/4:</b> Muối <code>A</code> phân hủy thành <code>N₂O↑ + 2H₂O↑</code> không để lại cặn; muối <code>B</code> tự oxi hóa – khử nội phân tử tạo <code>N₂↑ + 4H₂O↑ + Cr₂O₃(r)</code>.',
+      '🔎 <b>Bước 2/4:</b> Số mol amoni đicromat đem nhiệt phân là <code>n(B) = 12.60 ÷ 252.0 = 0.0500 mol</code>.',
+      '🌋 <b>Bước 3/4:</b> Bảo toàn nguyên tố Crom (<code>2 Cr</code> trong mỗi phân tử): <code>n(Cr₂O₃) = n((NH₄)₂Cr₂O₇) = 0.0500 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng oxit lục thẫm <code>Cr₂O₃ (M = 152.0)</code> thu được bằng <b>0.0500 × 152.0 = 7.60 g</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['208-3'] = (el) => mount208(el, {
+    mode: 'volcano',
+    slider: { label: 'Kéo tiến độ nhiệt phân ở 260 °C (%):', min: 0, max: 100, step: 20, init: 40, win: 100 },
+    st1Text: 'A bay hơi sạch · B tự oxi hóa khử sinh Cr₂O₃ lục',
+    st2Text: 'n((NH₄)₂Cr₂O₇) = 12.60 ÷ 252.0 = 0.0500 mol',
+    st3Text: 'Bảo toàn nguyên tố Cr ⇒ n(Cr₂O₃) = 0.0500 mol',
+    winBadge: 'Khối lượng Cr₂O₃ = 0.0500 × 152.0 = 7.60 g',
+    finalReadout: 'Nhiệt phân hoàn toàn <code>0.0500 mol (NH₄)₂Cr₂O₇</code> để lại đúng <code>0.0500 × 152.0 = 7.60 g Cr₂O₃</code>.',
+    banners: [
+      'Bước 0: Kéo tiến độ nhiệt phân quan sát muối cam B biến thành oxit lục',
+      'Bước 1: Viết phương trình tự oxi hóa – khử (NH₄)₂Cr₂O₇ → Cr₂O₃ + N₂ + 4H₂O',
+      'Bước 2: Đổi 12.60 g muối B (M = 252.0) thành 0.0500 mol',
+      'Bước 3: Bảo toàn Cr suy ra n(Cr₂O₃) = 0.0500 mol',
+      'Bước 4: Nhân M(Cr₂O₃) = 152.0 chốt khối lượng rắn = 7.60 g'
+    ]
+  });
+
+  window.VARIANT_STAGE_CAPTIONS['208-4'] = {
+    title: 'Giản Đồ TGA Hai Thềm Tách Khí CO₂ Của Mẫu Khoáng Dolomit (MgCO₃ + CaCO₃)',
+    caps: [
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nung <code>18.40 g</code> mẫu khoáng <code>(MgCO₃, CaCO₃)</code> tới thềm thứ nhất <code>550 °C</code> (chỉ <code>MgCO₃</code> phân hủy) thấy còn <code>14.00 g</code> rắn.',
+      '👣 <b>Bước 1/4:</b> Độ giảm ở <code>550 °C</code> là <code>18.40 − 14.00 = 4.40 g CO₂ (0.100 mol) ⇒ n(MgCO₃) = 0.100 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Khối lượng <code>MgCO₃</code> là <code>0.100 × 84.0 = 8.40 g</code> ⇒ phần <code>CaCO₃</code> trong mẫu đầu là <code>18.40 − 8.40 = 10.00 g (0.100 mol)</code>!',
+      '🔥 <b>Bước 3/4:</b> Nâng tiếp lên <code>900 °C</code>, <code>0.100 mol CaCO₃</code> phân hủy hoàn toàn thoát thêm <code>0.100 × 44.0 = 4.40 g CO₂</code> nữa.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng hỗn hợp oxit <code>(MgO + CaO)</code> cuối cùng bằng <b>14.00 − 4.40 = 9.60 g</b>!'
+    ]
+  };
+  window.VARIANT_VIZ_REGISTRY['208-4'] = (el) => mount208(el, {
+    mode: 'tga_dolomite',
+    slider: { label: 'Kéo nhiệt độ nung mẫu khoáng T (°C):', min: 200, max: 900, step: 50, init: 550, win: 900 },
+    st1Text: 'Ở 550 °C mất 4.40 g CO₂ ⇒ 0.100 mol MgCO₃',
+    st2Text: '8.40 g MgCO₃ ⇒ Còn 10.00 g CaCO₃ (0.100 mol)',
+    st3Text: 'Ở 900 °C: 0.100 mol CaCO₃ mất thêm 4.40 g CO₂',
+    winBadge: 'Bã rắn (MgO + CaO): 14.00 − 4.40 = 9.60 g',
+    finalReadout: 'Hỗn hợp oxit cuối cùng gồm <code>4.00 g MgO + 5.60 g CaO = 9.60 g</code>.',
+    banners: [
+      'Bước 0: Kéo nhiệt độ lò qua mốc 550 °C lên 900 °C để ghi thềm TGA thứ hai',
+      'Bước 1: Từ độ hụt 4.40 g CO₂ ở 550 °C suy ra 0.100 mol MgCO₃ (8.40 g)',
+      'Bước 2: Trừ khối lượng đầu được 10.00 g CaCO₃ = 0.100 mol',
+      'Bước 3: Tính lượng CO₂ thoát thêm ở 900 °C bằng 4.40 g',
+      'Bước 4: Chốt khối lượng (MgO + CaO) cuối cùng = 9.60 g'
+    ]
+  });
+
 })();

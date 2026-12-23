@@ -2151,6 +2151,714 @@
           </ul>
         `
       }
+    },
+
+    /* ======================================================================
+       307: TÍNH CHẤT TẬP HỢP DUNG DỊCH (ΔTf, Π), HỆ SỐ VAN 'T HOFF & ĐIME HÓA
+       ====================================================================== */
+    {
+      id: 307,
+      grade: 3,
+      domain: 'phys',
+      curriculumRank: 7,
+      traditions: ['us', 'asia', 'eu_cont'],
+      topic: 'Dạng 7: Tính Chất Tập Hợp Dung Dịch (ΔTf, Π), Hệ Số Van \'t Hoff & Đime Hóa',
+      shortTitle: 'Tính Chất Tập Hợp Dung Dịch (ΔTf, Π), Hệ Số Van \'t Hoff & Đime Hóa',
+      title: 'Phối Chế Chất Chống Đông Etylen Glicol Cho Két Nước Ô Tô Qua Độ Hạ Điểm Đông Đặc',
+      exam: 'Waterloo Chem 13 News (Canada) & USNCO National (ACS Mỹ)',
+      stars: 4,
+      vizId: 'chem_307_collig',
+      vizTitle: 'Mô Phỏng Nghiệm Lạnh ΔTf, Áp Suất Thẩm Thấu Π & Cân Bằng Điện Ly – Đime Hóa Van \'t Hoff',
+      vizGuideHtml: 'Kéo thanh trượt nồng độ molan <code>b</code> hoặc chọn chế độ <b>Không điện ly (i = 1) / Điện ly axit yếu (i &gt; 1) / Đime hóa trong benzen (i &lt; 1)</b> để quan sát sự dịch chuyển điểm đóng băng <code>T<sub>f</sub></code> và cột áp suất thẩm thấu <code>Π</code>.',
+      answerUnit: 'g',
+      answerTolerance: { value: 155, relTol: 0.005, absTol: 0.5 },
+      answerPlaceholder: 'Nhập khối lượng etylen glicol theo g (VD: 155)...',
+      acceptedAnswers: ['155', '155.0'],
+      statementHtml: `
+        <p>Tại các vùng mùa đông lạnh ở Bắc Mỹ, nước làm mát động cơ ô tô được pha thêm chất chống đông etylen glicol <code>HO–CH₂–CH₂–OH</code> (<code>C₂H₆O₂</code>, khối lượng mol <code>M = 62.0 g/mol</code>, là chất không điện ly <code>i = 1</code> và hầu như không bay hơi). Người ta hòa tan một lượng etylen glicol tinh khiết vào <code>500 g</code> (<code>0.500 kg</code>) nước nguyên chất (điểm đông đặc chuẩn <code>T°<sub>f</sub> = 0.00 °C</code>, hằng số nghiệm lạnh <code>K<sub>f</sub> = 1.86 °C·kg/mol</code>) để dung dịch thu được chỉ bắt đầu đóng băng ở nhiệt độ <code>T<sub>f</sub> = −9.30 °C</code>.</p>
+        <p>Tính khối lượng etylen glicol <code>C₂H₆O₂</code> cần hòa tan (theo đơn vị <code>g</code>).</p>
+      `,
+      hints: [
+        'Tính độ hạ điểm đông đặc (luôn mang dấu dương): <code>ΔT<sub>f</sub> = T°<sub>f</sub>(H₂O) − T<sub>f</sub>(dung dịch) = 0.00 − (−9.30) = 9.30 °C</code>.',
+        'Áp dụng định luật nghiệm lạnh Raoult – Van \'t Hoff cho chất không điện ly (<code>i = 1</code>): <code>ΔT<sub>f</sub> = i · K<sub>f</sub> · b</code> để suy ra nồng độ molan <code>b</code> (số mol chất tan trên <code>1 kg</code> dung môi nước).',
+        'Lưu ý <code>m<sub>dung môi</sub> = 500 g = 0.500 kg</code>: tính số mol <code>n = b × m<sub>dung môi</sub></code> rồi nhân với <code>M = 62.0 g/mol</code>.'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao hòa tan etylen glicol vào nước lại ngăn két nước ô tô đóng băng vỡ lốc máy dưới trời tuyết âm độ? Ở mức nhiệt động lực học, khi dung dịch bắt đầu đông đặc, chỉ có các phân tử nước kết tinh tách ra thành mạng tinh thể băng tinh khiết (<code>H₂O(r)</code>), còn etylen glicol ở lại pha lỏng. Sự có mặt của các phân tử chất tan làm tăng entropy trộn lẫn và <b>hạ thấp thế hóa học</b> của nước lỏng (<code>μ<sub>lỏng</sub> = μ°<sub>lỏng</sub> + RT ln x<sub>H₂O</sub> &lt; μ°<sub>lỏng</sub></code>), buộc hệ phải hạ nhiệt độ xuống thấp hơn <code>0.00 °C</code> một khoảng <code>ΔT<sub>f</sub></code> thì đường thế hóa học của nước lỏng mới cắt lại đường thế hóa học của tinh thể băng! Sai lầm chí mạng khi lắp công thức máy móc là nhầm mẫu số của <b>nồng độ molan <code>b</code> (mol chất tan / kg dung môi nguyên chất)</b> sang thể tích dung dịch (lít) hoặc tổng khối lượng dung dịch, hoặc quên đổi <code>500 g</code> nước ra <code>0.500 kg</code>.</p>
+        <ol>
+          <li><b>Mở khóa 1 (Định nghĩa độ hạ điểm đông đặc ΔT<sub>f</sub> dương &amp; đồng bộ kg dung môi):</b> Nước nguyên chất đông đặc ở <code>T°<sub>f</sub> = 0.00 °C</code>, dung dịch đông đặc ở <code>T<sub>f</sub> = −9.30 °C</code> ⇒ độ hạ điểm đông đặc là <code>ΔT<sub>f</sub> = 0.00 − (−9.30) = 9.30 °C</code>; khối lượng dung môi nước là <code>m<sub>dm</sub> = 500 g = 0.500 kg</code>.</li>
+          <li><b>Mở khóa 2 (Giải nồng độ molan b từ định luật nghiệm lạnh Raoult):</b> Vì etylen glicol là điol cộng hóa trị không phân ly thành ion trong nước (<code>i = 1</code>) và không bay hơi, ta có <code>ΔT<sub>f</sub> = K<sub>f</sub> · b ⇒ b = 9.30 ÷ 1.86 = 5.00 mol/kg</code>.</li>
+          <li><b>Mở khóa 3 (Quy từ nồng độ molan sang số mol và khối lượng chất tan):</b> Trong <code>0.500 kg</code> nước cần đúng <code>n = 5.00 × 0.500 = 2.50 mol C₂H₆O₂</code>, nhân phân tử khối <code>62.0 g/mol</code> thu được <code>155 g</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Qua nồng độ molan b ★',
+          title: 'Phương pháp chuẩn từ định luật nghiệm lạnh Raoult – Van \'t Hoff và nồng độ molan',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị chuẩn SI kg dung môi &amp; Thiết lập mô hình nghiệm lạnh):</b></p>
+            <ul>
+              <li>Chất tan: Etylen glicol <code>C₂H₆O₂</code> (<code>HO–CH₂–CH₂–OH</code>), có khối lượng mol <code>M = 2(12.0) + 6(1.0) + 2(16.0) = 62.0 g/mol</code>; là chất hữu cơ cộng hóa trị không điện ly nên hệ số Van 't Hoff <code>i = 1</code>.</li>
+              <li>Dung môi: Nước nguyên chất có điểm đông đặc chuẩn <code>T°<sub>f</sub> = 0.00 °C</code>, hằng số nghiệm lạnh <code>K<sub>f</sub> = 1.86 °C·kg/mol</code>, và khối lượng đổi sang đơn vị chuẩn kilôgam (<code>1 kg = 1000 g</code>): <code>m<sub>dm</sub> = 500 g = 500 ÷ 1000 = 0.500 kg</code>.</li>
+              <li>Độ hạ điểm đông đặc yêu cầu của hệ làm mát: <code>ΔT<sub>f</sub> = T°<sub>f</sub> − T<sub>f</sub> = 0.00 °C − (−9.30 °C) = +9.30 °C</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Đã chuẩn hóa khối lượng dung môi <code>m<sub>dm</sub> = 0.500 kg</code>, hệ số <code>i = 1</code> và độ hạ điểm đông đặc <code>ΔT<sub>f</sub> = 9.30 °C</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng định luật nghiệm lạnh Raoult – Van \'t Hoff &amp; Lập hệ thức chữ tường minh):</b></p>
+            <p>Với chất tan không bay hơi, không tạo dung dịch rắn với băng khi kết tinh, độ hạ điểm đông đặc <code>ΔT<sub>f</sub></code> tỉ lệ thuận với tổng nồng độ molan của các tiểu phân chất tan trong dung môi:</p>
+            <div class="math-block"><code>ΔT<sub>f</sub> = i · K<sub>f</sub> · b</code>; &nbsp;&nbsp;&nbsp;&nbsp; trong đó &nbsp; <code>b</code> = ${frac('n<sub>ct</sub>', 'm<sub>dm</sub>')} = ${frac('m<sub>ct</sub>', 'M · m<sub>dm</sub>')}</div>
+            <p>Kết hợp hai phương trình trên với <code>i = 1</code>, ta rút ra biểu thức chữ xác định nồng độ molan <code>b</code> và khối lượng etylen glicol cần hòa tan <code>m<sub>ct</sub></code>:</p>
+            <div class="math-block"><code>b</code> = ${frac('ΔT<sub>f</sub>', 'i · K<sub>f</sub>')}; &nbsp;&nbsp;&nbsp;&nbsp; <code>m<sub>ct</sub> = n<sub>ct</sub> · M = (b · m<sub>dm</sub>) · M</code></div>
+            <ul>
+              <li><code>b</code> là nồng độ molan (đơn vị <code>mol/kg</code> dung môi, hoàn toàn độc lập với sự giãn nở nhiệt thể tích khi nhiệt độ hạ xuống <code>−9.30 °C</code>!).</li>
+              <li><code>m<sub>dm</sub> = 0.500 kg</code> là khối lượng riêng phần dung môi nước nguyên chất (không cộng khối lượng etylen glicol vào mẫu số!).</li>
+              <li><code>m<sub>ct</sub></code> là khối lượng etylen glicol tính ra đơn vị <code>g</code> khi <code>M</code> mang đơn vị <code>g/mol</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Hệ thức định lượng hai chặng là <code>b = ΔT<sub>f</sub> ÷ K<sub>f</sub></code> và <code>m<sub>ct</sub> = b · m<sub>dm</sub> · M</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+            <p>Trước hết, tính nồng độ molan <code>b</code> của etylen glicol trong dung dịch làm mát và suy ra số mol chất tan <code>n<sub>ct</sub></code> ứng với <code>0.500 kg</code> nước:</p>
+            <div class="math-block"><code>b</code> = ${frac('9.30 °C', '1 × 1.86 °C·kg/mol')} = 5.00 mol/kg<br/><code>n<sub>ct</sub> = b · m<sub>dm</sub></code> = (5.00 mol/kg) × (0.500 kg) = 2.50 mol</div>
+            <p>Nhân số mol <code>n<sub>ct</sub> = 2.50 mol</code> với khối lượng mol phân tử <code>M = 62.0 g/mol</code> để thu được khối lượng etylen glicol cần dùng:</p>
+            <div class="math-block"><code>m(C₂H₆O₂) = n<sub>ct</sub> · M</code> = (2.50 mol) × (62.0 g/mol) = <b>155.0 g</b> = <b>155 g</b></div>
+            <p>✅ <b>Chốt Bước 3:</b> Khối lượng etylen glicol cần hòa tan vào <code>500 g</code> nước là <code>155 g</code>.</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra thứ nguyên / Tỉ lệ thực tế kỹ thuật ô tô &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Kiểm tra thứ nguyên:</b> <code>[°C] ÷ [°C · kg · mol⁻¹] × [kg] × [g · mol⁻¹] = [mol · kg⁻¹] × [kg] × [g · mol⁻¹] = g</code> (khớp tuyệt đối đơn vị khối lượng gam).</li>
+              <li><b>Thử ngược lại vào phương trình gốc &amp; đối chiếu thực tiễn:</b> Hòa tan <code>155 g C₂H₆O₂</code> (<code>155 ÷ 62.0 = 2.50 mol</code>) vào <code>0.500 kg</code> nước tạo nồng độ molan <code>b = 2.50 ÷ 0.500 = 5.00 mol/kg</code>, hạ điểm đông đặc xuống <code>T<sub>f</sub> = 0.00 − 1.86 × 5.00 = −9.30 °C</code> (khớp 100% đề gốc). Về mặt kỹ thuật ô tô, dung dịch thu được có nồng độ phần trăm khối lượng <code>C% = 155 ÷ (155 + 500) × 100% = 23.7%</code> (tương ứng ~<code>22%</code> thể tích nước làm mát thương mại, hoàn toàn nằm trong miền dung dịch chống đông chuẩn của sổ tay SAE!).</li>
+            </ul>
+            <p><b>Kết luận:</b> Cần hòa tan <code>155 g</code> etylen glicol vào <code>500 g</code> nước.</p>
+          `
+        },
+        {
+          tab: 'Cách 2: Biểu thức giải tích đóng & Tỉ lệ chuẩn hóa 1 kg',
+          title: 'Khử biến trung gian bằng công thức giải tích một bước và phương pháp chuẩn hóa 1000 g dung môi',
+          bodyHtml: `
+            <p><b>Bước 1 (Thiết lập hệ số tải chất tan trên 1 kg dung môi chuẩn):</b> Thay vì tách riêng bước tìm nồng độ molan và số mol, ta rút trực tiếp khối lượng chất tan <code>m<sub>ct</sub> (g)</code> theo khối lượng dung môi <code>m<sub>dm(g)</sub></code> tính bằng gam (<code>m<sub>dm(kg)</sub> = m<sub>dm(g)</sub> ÷ 1000</code>):</p>
+            <div class="math-block"><code>ΔT<sub>f</sub></code> = <code>K<sub>f</sub></code> × ${frac('1000 · m<sub>ct</sub>', 'M · m<sub>dm(g)</sub>')} &nbsp; ⇒ &nbsp; <code>m<sub>ct</sub></code> = ${frac('M · m<sub>dm(g)</sub> · ΔT<sub>f</sub>', '1000 · K<sub>f</sub>')}</div>
+
+            <p><b>Bước 2 (Thay số trực tiếp trên một phân thức duy nhất):</b> Nhận thấy tỉ số <code>ΔT<sub>f</sub> ÷ K<sub>f</sub> = 9.30 ÷ 1.86 = 5.00</code> và tỉ số <code>m<sub>dm(g)</sub> ÷ 1000 = 500 ÷ 1000 = 0.500</code> đều là các bội số thập phân tròn trịa:</p>
+            <div class="math-block"><code>m<sub>ct</sub></code> = ${frac('(62.0 g/mol) × (500 g) × (9.30 °C)', '1000 (g/kg) × (1.86 °C·kg/mol)')} = 62.0 × 0.500 × 5.00 = <b>155 g</b></div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Công thức giải tích đóng <code>M = (1000 · K<sub>f</sub> · m<sub>ct</sub>) ÷ (ΔT<sub>f</sub> · m<sub>dm(g)</sub>)</code> ở <b>Cách 2</b> chính là phương trình kinh điển của <b>phép đo khối lượng mol bằng nghiệm lạnh (<i>Cryoscopy</i> — phương pháp Beckmann)</b> trong các kỳ thi Waterloo Chem 13 News và USNCO: chỉ cần một dòng biến đổi duy nhất, bạn vừa tìm được <code>m<sub>ct</sub></code> khi biết <code>M</code>, vừa đảo vế tìm ngay được phân tử khối <code>M</code> của hợp chất hữu cơ chưa biết mà không phát sinh bất kỳ sai số làm tròn trung gian nào!</p>
+          `
+        }
+      ],
+      finalAnswerHtml: 'Khối lượng etylen glicol cần hòa tan là <code>m = 155 g</code>.',
+      answerCalcHtml: '<code>ΔT<sub>f</sub> = 0.00 − (−9.30) = 9.30 °C</code>; <code>b = 9.30 ÷ 1.86 = 5.00 mol/kg</code> ⇒ <code>n(C₂H₆O₂) = 5.00 × 0.500 kg = 2.50 mol</code> ⇒ <code>m = 2.50 × 62.0 = 155 g</code>.',
+      answerVerifyHtml: 'Kiểm chứng ngược từ <code>155 g C₂H₆O₂</code>: <code>n = 155 ÷ 62.0 = 2.50 mol</code> hòa tan trong <code>0.500 kg H₂O</code> cho <code>b = 5.00 mol/kg</code> ⇒ <code>T<sub>f</sub> = 0.00 − 1.86 × 5.00 = −9.30 °C</code> (khớp 100% dữ kiện gốc).',
+      trapHtml: `
+        <div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp trong đề Waterloo Chem 13 News &amp; USNCO</div>
+        <ul>
+          <li><b>Bẫy 1 (Quên đổi <code>500 g</code> nước sang <code>0.500 kg</code> khi nhân nồng độ molan <code>b</code>):</b> Hằng số <code>K<sub>f</sub> = 1.86 °C·kg/mol</code> mang thứ nguyên <b>kilôgam dung môi</b>. Nếu lấy <code>n = 5.00 × 500 = 2500 mol</code> sẽ dẫn tới đáp số sai gấp <code>1000</code> lần là <code>155,000 g</code>!</li>
+          <li><b>Bẫy 2 (Tưởng <code>HO–CH₂–CH₂–OH</code> có 2 nhóm <code>–OH</code> nên điện ly ra ion <code>OH⁻</code> với <code>i = 3</code>):</b> Etylen glicol là ancol hai chức cộng hóa trị trung tính (<code>pK<sub>a</sub> ≈ 15.1</code>), hoàn toàn không phân ly thành bazơ <code>OH⁻</code> như <code>Ca(OH)₂</code>! Nếu gán nhầm <code>i = 3</code> sẽ chia ba kết quả dẫn tới đáp số sai <code>51.7 g</code>!</li>
+          <li><b>Bẫy 3 (Nhầm mẫu số nồng độ molan là tổng khối lượng dung dịch <code>m<sub>ct</sub> + 500</code> thay vì riêng khối lượng dung môi <code>500 g</code>):</b> Nếu giải nhầm phương trình <code>(m ÷ 62) ÷ [(500 + m) ÷ 1000] = 5.00</code> sẽ dẫn tới đáp số sai <code>224.6 g</code>! Mẫu số của <code>b</code> luôn chỉ tính riêng khối lượng dung môi nguyên chất.</li>
+        </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong bài toán thực tế kỹ thuật ô tô Bắc Mỹ, người ta không pha etylen glicol nguyên chất <code>100%</code> (vốn tự đông đặc ở <code>−12.9 °C</code>!), mà pha hỗn hợp eutectic <code>60% C₂H₆O₂ + 40% H₂O</code> đạt điểm chống đông cực tiểu xuống tận <code>−49 °C</code> nhờ sự phá vỡ mạng liên kết hiđro đối xứng của cả hai cấu tử.</p>
+      `,
+
+      exam2: {
+        title: 'Xác Định Phân Tử Khối Enzyme Tinh Khiết Bằng Phép Đo Áp Suất Thẩm Thấu (Osmometry)',
+        exam: 'USNCO National (ACS Mỹ) & Kagaku Grand Prix (CSJ Nhật Bản)',
+        twistSummary: 'Chuyển sang tính chất tập hợp nhạy nhất cho đại phân tử sinh học (protein, enzyme, polime): đo áp suất thẩm thấu Π = C·R·T để tìm khối lượng mol theo kilodalton (kDa).',
+        answerUnit: 'kDa',
+        answerTolerance: { value: 36, relTol: 0.008, absTol: 0.2 },
+        answerPlaceholder: 'Nhập khối lượng mol enzyme theo kDa (VD: 36)...',
+        acceptedAnswers: ['36', '36.0'],
+        statementHtml: `
+          <p>Để xác định khối lượng mol phân tử của một enzyme sinh học mới phân lập mà không làm biến tính cấu trúc bậc ba của nó, nhà hóa sinh hòa tan hoàn toàn <code>1.80 g</code> enzyme tinh khiết (xem là chất không điện ly, <code>i = 1</code>) vào dung dịch đệm loãng định mức thành đúng <code>100.0 mL</code> (<code>0.100 L</code>) dung dịch. Ở nhiệt độ phòng thí nghiệm <code>27 °C</code> (<code>T = 300 K</code>), áp suất thẩm thấu cân bằng của dung dịch đo qua màng bán thấm chỉ cho dung môi đi qua là <code>Π = 0.0123 atm</code>. Cho hằng số khí lý tưởng <code>R = 0.0820 L·atm·mol⁻¹·K⁻¹</code> và đơn vị khối lượng nguyên tử thống nhất <code>1 kDa = 1000 g/mol</code>.</p>
+          <p>Tính khối lượng mol phân tử <code>M</code> của enzyme trên theo đơn vị <code>kDa</code>.</p>
+        `,
+        hints: [
+          'Áp dụng phương trình áp suất thẩm thấu Van \'t Hoff cho dung dịch loãng không điện ly (<code>i = 1</code>): <code>Π = C · R · T</code> để tính nồng độ mol/L <code>C</code> của enzyme.',
+          'Từ nồng độ <code>C</code> và thể tích dung dịch <code>V = 100.0 mL = 0.100 L</code>, tính số mol enzyme <code>n = C × V</code> rồi suy ra <code>M = m ÷ n</code> (đơn vị <code>g/mol</code>).',
+          'Chia giá trị <code>M (g/mol)</code> cho <code>1000</code> để quy đổi sang đơn vị hóa sinh quốc tế <code>kDa</code> (<code>1 Da = 1 g/mol</code>).'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao các phòng thí nghiệm Hóa sinh &amp; Polime trên thế giới luôn dùng <b>áp suất thẩm thấu <code>Π</code></b> chứ tuyệt đối không dùng độ hạ điểm đông đặc <code>ΔT<sub>f</sub></code> hay độ tăng điểm sôi <code>ΔT<sub>b</sub></code> để đo phân tử khối protein hàng chục nghìn <code>g/mol</code>? Thứ nhất, đun sôi sẽ làm biến tính đông tụ enzyme ngay lập tức. Thứ hai và quan trọng hơn về mặt vật lý đo lường: với dung dịch protein rất loãng cỡ <code>5 × 10⁻⁴ M</code>, độ hạ điểm đông đặc chỉ vỏn vẹn <code>ΔT<sub>f</sub> ≈ 1.86 × 5 × 10⁻⁴ ≈ 0.00093 °C</code> (nhỏ hơn nhiễu nhiệt kế!), trong khi áp suất thẩm thấu <code>Π = 0.0123 atm</code> nâng cột nước trong ống mao quản thẩm thấu kế lên độ cao <code>h ≈ 0.0123 × 1033 cm ≈ 12.7 cm</code> — đọc chính xác tới từng milimet bằng mắt thường! Thí sinh dễ trượt bài này nếu quên đổi <code>27 °C → 300 K</code>, dùng sai hằng số <code>R = 8.314</code> khi áp suất đang ở <code>atm</code>, hoặc quên quy đổi từ <code>g/mol</code> sang <code>kDa</code>.</p>
+          <ol>
+            <li><b>Mở khóa 1 (Đồng bộ tam giác đơn vị L – atm – K quanh hằng số R = 0.0820):</b> Thể tích <code>V = 100.0 mL = 0.100 L</code>, nhiệt độ tuyệt đối <code>T = 27 + 273 = 300 K</code>, áp suất thẩm thấu <code>Π = 0.0123 atm</code> khớp hoàn toàn với <code>R = 0.0820 L·atm·mol⁻¹·K⁻¹</code>.</li>
+            <li><b>Mở khóa 2 (Giải nồng độ mol C từ định luật thẩm thấu Van \'t Hoff):</b> Với <code>RT = 0.0820 × 300 = 24.60 L·atm/mol</code>, nồng độ mol của enzyme là <code>C = Π ÷ (RT) = 0.0123 ÷ 24.60 = 5.00 × 10⁻⁴ mol/L</code>.</li>
+            <li><b>Mở khóa 3 (Tính M theo g/mol rồi chuẩn hóa sang kilodalton kDa):</b> Trong <code>0.100 L</code> có <code>n = 5.00 × 10⁻⁵ mol</code> ứng với <code>1.80 g ⇒ M = 36,000 g/mol = 36.0 kDa</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Đồng bộ hệ đơn vị L – atm – K &amp; Thiết lập mô hình thẩm thấu màng):</b></p>
+          <ul>
+            <li>Khối lượng mẫu enzyme tinh khiết hòa tan: <code>m = 1.80 g</code> (chất không điện ly trong điều kiện khảo sát nên hệ số Van 't Hoff <code>i = 1</code>).</li>
+            <li>Đổi thể tích dung dịch sang lít: <code>V = 100.0 mL = 100.0 × 10⁻³ L = 0.100 L</code>; đổi nhiệt độ sang thang tuyệt đối Kelvin: <code>T = 27 + 273 = 300 K</code>.</li>
+            <li>Áp suất thẩm thấu đo được tại cân bằng thủy tĩnh qua màng bán thấm: <code>Π = 0.0123 atm</code>; hằng số khí tương thích thứ nguyên là <code>R = 0.0820 L·atm·mol⁻¹·K⁻¹</code>; hệ số đổi đơn vị phân tử khối hóa sinh: <code>1 kDa = 1000 Da = 1000 g/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Toàn bộ thông số đã đồng bộ chuẩn với <code>R = 0.0820 L·atm·mol⁻¹·K⁻¹</code>: <code>V = 0.100 L</code>, <code>T = 300 K</code>, <code>Π = 0.0123 atm</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng định luật áp suất thẩm thấu Van \'t Hoff &amp; Lập hệ thức chữ tường minh):</b></p>
+          <p>Đối với dung dịch loãng lý tưởng của chất tan đại phân tử không lọt qua lỗ màng bán thấm (với <code>i = 1</code>), áp suất dư tối thiểu cần tác dụng lên mặt dung dịch để ngăn dòng dung môi thẩm thấu ròng đi vào tuân theo phương trình Van 't Hoff:</p>
+          <div class="math-block"><code>Π = i · C · R · T = C · R · T</code>; &nbsp;&nbsp;&nbsp;&nbsp; trong đó &nbsp; <code>C</code> = ${frac('n', 'V')} = ${frac('m', 'M · V')}</div>
+          <p>Từ đó ta rút được chuỗi công thức xác định nồng độ mol <code>C</code>, số mol enzyme <code>n</code> và khối lượng mol phân tử <code>M</code>:</p>
+          <div class="math-block"><code>C</code> = ${frac('Π', 'R · T')}; &nbsp;&nbsp;&nbsp;&nbsp; <code>n = C · V</code>; &nbsp;&nbsp;&nbsp;&nbsp; <code>M</code> = ${frac('m', 'n')} &nbsp; (g/mol)</div>
+          <ul>
+            <li>Khác với định luật nghiệm lạnh dùng nồng độ molan <code>b (mol/kg)</code>, phương trình áp suất thẩm thấu dùng <b>nồng độ mol thể tích <code>C (mol/L)</code></b> đo trực tiếp tại đúng nhiệt độ thí nghiệm <code>T = 300 K</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Lộ trình giải tuần tự là tính tích <code>R · T</code> → tìm nồng độ <code>C = Π ÷ (RT)</code> → tìm <code>M = m ÷ (C · V)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Tính tích nhiệt năng khí <code>R · T</code> ở <code>300 K</code>, suy ra nồng độ mol/L <code>C</code> và số mol <code>n</code> của enzyme trong <code>0.100 L</code> dung dịch:</p>
+          <div class="math-block"><code>R · T</code> = (0.0820 L·atm·mol⁻¹·K⁻¹) × (300 K) = 24.60 L·atm/mol<br/><code>C</code> = ${frac('0.0123 atm', '24.60 L·atm/mol')} = 0.000500 mol/L = 5.00 × 10⁻⁴ mol/L<br/><code>n = C · V</code> = (5.00 × 10⁻⁴ mol/L) × (0.100 L) = 5.00 × 10⁻⁵ mol</div>
+          <p>Chia khối lượng mẫu <code>m = 1.80 g</code> cho số mol <code>n</code> rồi quy đổi từ <code>g/mol</code> sang đơn vị kilodalton (<code>kDa</code>):</p>
+          <div class="math-block"><code>M</code> = ${frac('1.80 g', '5.00 × 10⁻⁵ mol')} = 36,000 g/mol = ${frac('36,000', '1000')} kDa = <b>36.0 kDa</b> = <b>36 kDa</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Khối lượng mol phân tử của enzyme tinh khiết là <code>M = 36,000 g/mol = 36.0 kDa</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra thứ nguyên / Quy mô sinh học phân tử &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra thứ nguyên:</b> <code>[g] × [L · atm · mol⁻¹ · K⁻¹] × [K] ÷ ([atm] × [L]) = g · mol⁻¹</code>, chia <code>1000 (g·mol⁻¹ / kDa)</code> ra đúng <code>kDa</code>.</li>
+            <li><b>Thử ngược lại &amp; kiểm tra tính hợp lý hóa sinh:</b> Một chuỗi polipeptit điển hình có khối lượng trung bình ~<code>110 Da</code> mỗi gốc axit amin, nên phân tử khối <code>36.0 kDa</code> ứng với một enzyme đơn chuỗi gồm khoảng <code>325 – 330</code> axit amin (cỡ enzyme <i>pepsin</i> <code>34.6 kDa</code> hoặc tiểu đơn vị <i>lactate dehydrogenase</i> <code>36.0 kDa</code>!). Thay ngược <code>M = 36,000 g/mol</code> cho <code>Π = [1.80 ÷ (36,000 × 0.100)] × 0.0820 × 300 = 0.0123 atm</code> (trùng khít 100%).</li>
+          </ul>
+          <p><b>Kết luận:</b> Khối lượng mol phân tử của enzyme là <code>M = 36 kDa</code> (<code>36.0 kDa</code>).</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Thiết lập phương trình thẩm thấu rút gọn theo nồng độ khối lượng ρ<sub>m</sub> = m / V):</b> Trong thực hành hóa lý cao phân tử (phương trình thẩm thấu virial Zimm – Van 't Hoff), người ta không tính số mol trung gian mà định nghĩa trực tiếp <b>nồng độ khối lượng</b> <code>ρ<sub>m</sub> = m ÷ V</code> (đơn vị <code>g/L</code>). Thế <code>C = ρ<sub>m</sub> ÷ M</code> vào <code>Π = C · R · T</code> cho ngay biểu thức giải tích đóng:</p>
+          <div class="math-block"><code>Π</code> = ${frac('ρ<sub>m</sub> · R · T', 'M')} &nbsp; ⇔ &nbsp; <code>M</code> = ${frac('ρ<sub>m</sub> · R · T', 'Π')}</div>
+
+          <p><b>Bước 2 (Tính nhanh nồng độ khối lượng ρ<sub>m</sub> và thế số một dòng):</b> Hòa tan <code>1.80 g</code> trong <code>0.100 L</code> cho nồng độ khối lượng cực tròn <code>ρ<sub>m</sub> = 1.80 ÷ 0.100 = 18.0 g/L</code>:</p>
+          <div class="math-block"><code>M</code> = ${frac('(18.0 g/L) × (0.0820 L·atm·mol⁻¹·K⁻¹) × (300 K)', '0.0123 atm')} = ${frac('442.8', '0.0123')} = 36,000 g/mol = <b>36.0 kDa</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Khi đề thi USNCO Part II hoặc Kagaku Grand Prix cho một bảng gồm 3–4 cặp số liệu <code>(ρ<sub>m</sub>, Π)</code> ở các độ pha loãng khác nhau của polime/protein không lý tưởng, công thức <code>Π ÷ ρ<sub>m</sub> = (RT ÷ M) + B₂ · ρ<sub>m</sub></code> của <b>Cách 2</b> cho phép học sinh ngoại suy tung độ gốc tại <code>ρ<sub>m</sub> → 0</code> để tìm chính xác khối lượng mol trung bình số <code>M<sub>n</sub></code> ngay cả khi dung dịch có tương tác lực cản thể tích virial <code>B₂ ≠ 0</code>!</p>
+        `,
+        finalAnswerHtml: 'Khối lượng mol phân tử của enzyme là <code>M = 36 kDa</code> (<code>36,000 g/mol</code>).',
+        answerCalcHtml: '<code>C = Π ÷ (RT) = 0.0123 ÷ (0.0820 × 300) = 5.00 × 10⁻⁴ M</code>; <code>n = 5.00 × 10⁻⁴ × 0.100 = 5.00 × 10⁻⁵ mol</code> ⇒ <code>M = 1.80 ÷ (5.00 × 10⁻⁵) = 36,000 g/mol = 36.0 kDa</code>.',
+        answerVerifyHtml: 'Kiểm chứng qua phương trình trạng thái thẩm thấu <code>Π·V = (m/M)·R·T</code>: vế trái <code>0.0123 × 0.100 = 1.23 × 10⁻³ L·atm</code>; vế phải <code>(1.80 ÷ 36,000) × 0.0820 × 300 = 5.00 × 10⁻⁵ × 24.60 = 1.23 × 10⁻³ L·atm</code> (bằng nhau tuyệt đối).',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy đo áp suất thẩm thấu đại phân tử trong đề USNCO &amp; Kagaku Grand Prix</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên đổi đơn vị cuối từ <code>g/mol</code> sang <code>kDa</code>):</b> Rất nhiều thí sinh tính đúng <code>M = 36,000 g/mol</code> nhưng điền thẳng <code>36000</code> vào ô đáp số có đơn vị <code>kDa</code>! Nhớ kỹ <code>1 Da = 1 u = 1 g/mol</code> nên <code>1 kDa = 1000 g/mol</code> (<code>36,000 g/mol = 36 kDa</code>).</li>
+            <li><b>Bẫy 2 (Thay trực tiếp nhiệt độ Celsius <code>t = 27 °C</code> thay vì <code>T = 300 K</code> vào <code>Π = CRT</code>):</b> Nếu thay <code>27</code> thay cho <code>300</code> sẽ làm tích <code>RT</code> nhỏ đi <code>300 ÷ 27 = 11.11</code> lần, dẫn tới đáp số sai <code>3.24 kDa</code>!</li>
+            <li><b>Bẫy 3 (Dùng nhầm hằng số <code>R = 8.314 J·mol⁻¹·K⁻¹</code> khi <code>Π</code> đang tính bằng <code>atm</code> và <code>V</code> tính bằng <code>L</code>):</b> Nếu thay <code>R = 8.314</code> mà không đổi <code>0.0123 atm</code> ra Pascal (<code>1246.3 Pa</code>) và <code>0.100 L</code> ra <code>10⁻⁴ m³</code> sẽ dẫn tới đáp số sai gấp ~<code>101.3</code> lần là <code>3650 kDa</code>!</li>
+          </ul>
+        `
+      },
+
+      exam3: {
+        title: 'Xác Định Độ Điện Ly α Của Axit Yếu Đơn Chức Từ Độ Hạ Điểm Đông Đặc Nghiệm Lạnh',
+        exam: 'Waterloo Chem 13 News (Canada) & Korean Chemistry Olympiad (KChO)',
+        twistSummary: 'Đưa cân bằng phân ly ion HA ⇌ H⁺ + A⁻ vào định luật nghiệm lạnh: hệ số Van \'t Hoff i = 1 + α > 1 trở thành "chiếc cầu nhiệt động" đo trực tiếp độ điện ly α.',
+        answerUnit: '%',
+        answerTolerance: { value: 5.0, relTol: 0.01, absTol: 0.05 },
+        answerPlaceholder: 'Nhập độ điện ly α theo % (VD: 5.0)...',
+        acceptedAnswers: ['5', '5.0'],
+        statementHtml: `
+          <p>Một dung dịch nước của axit yếu đơn chức <code>HA</code> có nồng độ molan danh nghĩa <code>b = 0.200 mol/kg</code> được đưa vào buồng nghiệm lạnh Beckmann dưới áp suất chuẩn <code>1 atm</code> (nơi nước nguyên chất đông đặc tại đúng <code>T°<sub>f</sub> = 0.0000 °C</code> với hằng số nghiệm lạnh <code>K<sub>f</sub>(H₂O) = 1.86 °C·kg/mol</code>). Do một phần phân tử <code>HA</code> điện ly thuận nghịch thành các ion hiđrat hóa theo cân bằng <code>HA</code> ${eqRxn('')} <code>H⁺ + A⁻</code>, tổng số tiểu phân chất tan thực tế tăng lên và dung dịch bắt đầu đông đặc ở nhiệt độ <code>T<sub>f</sub> = −0.3906 °C</code>.</p>
+          <p>Tính độ điện ly <code>α</code> của axit yếu <code>HA</code> trong dung dịch này (theo đơn vị <code>%</code>).</p>
+        `,
+        hints: [
+          'Tính độ hạ điểm đông đặc thực nghiệm <code>ΔT<sub>f</sub> = 0.0000 − (−0.3906) = 0.3906 °C</code> và độ hạ điểm đông đặc giả định nếu không điện ly <code>ΔT<sub>f,0</sub> = K<sub>f</sub> · b = 1.86 × 0.200 = 0.3720 °C</code>.',
+          'Tính hệ số Van \'t Hoff thực nghiệm: <code>i = ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b)</code>.',
+          'Với chất điện ly 1–1 phân ly ra <code>ν = 2</code> ion (<code>HA ⇌ H⁺ + A⁻</code>), tổng số mol hạt ứng với <code>1 mol HA</code> ban đầu là <code>(1 − α) + α + α = 1 + α</code>, suy ra <code>i = 1 + α</code>.'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Mọi tính chất tập hợp của dung dịch loãng (<i>colligative properties</i> — từ gốc Latin <i>colligatus</i> nghĩa là "gắn kết cùng nhau bởi số lượng") đều hoàn toàn "mù" trước bản chất hóa học hay kích thước của hạt tan: <code>1</code> ion <code>H⁺</code>, <code>1</code> anion <code>A⁻</code> hay <code>1</code> phân tử trung hòa <code>HA</code> chưa phân ly đều đóng góp một quyền biểu quyết ngang nhau vào sự hạ điểm đông đặc! Vì vậy, nếu axit <code>HA</code> không hề điện ly, nồng độ hạt chỉ là <code>0.200 mol/kg</code> làm hạ điểm đông <code>1.86 × 0.200 = 0.3720 °C</code>; việc thực nghiệm đo được độ hạ lớn hơn (<code>0.3906 °C</code>) chính là bằng chứng định lượng trực tiếp đo phần hạt dôi dư sinh ra từ cân bằng <code>HA ⇌ H⁺ + A⁻</code>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Đo hệ số khuếch đại số lượng hạt Van \'t Hoff i từ thực nghiệm):</b> Tỉ số giữa độ hạ điểm đông thực tế và độ hạ điểm đông danh nghĩa (khi chưa điện ly) cho ngay <code>i = ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b) = 0.3906 ÷ 0.3720 = 1.050</code>.</li>
+            <li><b>Mở khóa 2 (Lập bảng ICE theo 1 mol gốc để nối i với độ điện ly α):</b> Khi <code>1 mol HA</code> phân ly đi một lượng <code>α</code>, nó mất đi <code>α mol HA</code> nhưng sinh ra <code>α mol H⁺</code> và <code>α mol A⁻</code> ⇒ tổng số mol tiểu phân lúc cân bằng là <code>(1 − α) + α + α = 1 + α</code>, tức <code>i = 1 + α</code>.</li>
+            <li><b>Mở khóa 3 (Giải α và đổi sang phần trăm):</b> Từ <code>1 + α = 1.050</code> rút ngay ra <code>α = 0.050 = 5.0%</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Xác định độ hạ điểm đông đặc thực nghiệm &amp; Thiết lập cân bằng phân ly):</b></p>
+          <ul>
+            <li>Nồng độ molan danh nghĩa (trước khi điện ly) của axit yếu đơn chức <code>HA</code>: <code>b = 0.200 mol/kg</code>; hằng số nghiệm lạnh của nước: <code>K<sub>f</sub> = 1.86 °C·kg/mol</code>.</li>
+            <li>Điểm đông đặc của nước nguyên chất <code>T°<sub>f</sub> = 0.0000 °C</code> và của dung dịch <code>T<sub>f</sub> = −0.3906 °C</code> ⇒ độ hạ điểm đông đặc đo được là <code>ΔT<sub>f</sub> = T°<sub>f</sub> − T<sub>f</sub> = 0.0000 − (−0.3906) = 0.3906 °C</code>.</li>
+            <li>Quá trình phân ly thuận nghịch trong nước tạo <code>ν = 2</code> ion từ <code>1</code> phân tử: <code>HA(dd)</code> ${eqRxn('')} <code>H⁺(dd) + A⁻(dd)</code>, gọi <code>α</code> (<code>0 ≤ α ≤ 1</code>) là độ điện ly của <code>HA</code> ở nồng độ khảo sát.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Đã xác định <code>ΔT<sub>f</sub> = 0.3906 °C</code> tại <code>b = 0.200 mol/kg</code> cho chất điện ly nhị phân (<code>ν = 2</code>).</p>
+
+          <p><b>Bước 2 (Thiết lập bảng cân bằng molan tiểu phân &amp; Chứng minh hệ thức Van \'t Hoff i = 1 + α):</b></p>
+          <p>Xét cân bằng phân ly của <code>HA</code> tính trên <code>1 kg</code> dung môi nước (ban đầu có <code>b</code> mol <code>HA</code>; lượng phân ly là <code>bα</code> mol):</p>
+          <div class="math-block">Nồng độ molan cân bằng: &nbsp; <code>b(HA) = b(1 − α)</code>; &nbsp;&nbsp; <code>b(H⁺) = bα</code>; &nbsp;&nbsp; <code>b(A⁻) = bα</code><br/>⇒ Tổng nồng độ molan mọi tiểu phân: &nbsp; <code>b<sub>tổng</sub> = b(1 − α) + bα + bα = b(1 + α)</code></div>
+          <p>Theo định nghĩa hệ số Van 't Hoff <code>i = b<sub>tổng</sub> ÷ b</code> và phương trình nghiệm lạnh <code>ΔT<sub>f</sub> = K<sub>f</sub> · b<sub>tổng</sub> = i · K<sub>f</sub> · b</code>:</p>
+          <div class="math-block"><code>i = 1 + (ν − 1)α = 1 + α</code> = ${frac('ΔT<sub>f</sub>', 'K<sub>f</sub> · b')} &nbsp; ⇒ &nbsp; <code>α</code> = ${frac('ΔT<sub>f</sub>', 'K<sub>f</sub> · b')} − 1</div>
+          <ul>
+            <li>Lưu ý công thức tổng quát cho chất điện ly phân ly thành <code>ν</code> ion là <code>i = 1 + (ν − 1)α</code>; vì <code>HA</code> là axit <b>đơn chức</b> nên <code>ν = 2</code>, rút gọn thành <code>i = 1 + α</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Độ điện ly được xác định tường minh bởi <code>α = [ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b)] − 1</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Tính độ hạ điểm đông đặc lý thuyết giả sử axit không điện ly <code>ΔT<sub>f,0</sub> = K<sub>f</sub> · b</code>, từ đó suy ra hệ số Van 't Hoff thực nghiệm <code>i</code>:</p>
+          <div class="math-block"><code>ΔT<sub>f,0</sub> = K<sub>f</sub> · b</code> = (1.86 °C·kg/mol) × (0.200 mol/kg) = 0.3720 °C<br/><code>i</code> = ${frac('ΔT<sub>f</sub>', 'ΔT<sub>f,0</sub>')} = ${frac('0.3906 °C', '0.3720 °C')} = 1.050</div>
+          <p>Trừ đi <code>1</code> để thu được độ điện ly dạng số thập phân và nhân <code>100%</code> chuyển sang phần trăm:</p>
+          <div class="math-block"><code>α = i − 1</code> = 1.050 − 1.000 = 0.050 &nbsp; ⇒ &nbsp; <code>α(%)</code> = 0.050 × 100% = <b>5.0%</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Độ điện ly của axit yếu <code>HA</code> trong dung dịch <code>0.200 mol/kg</code> là <code>α = 5.0%</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng bảng nồng độ cân bằng từng dạng, Ước lượng K<sub>a</sub> &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Thử ngược từng cấu tử trong 1 kg nước:</b> Với <code>α = 5.0% = 0.050</code>, lúc cân bằng có <code>b(HA) = 0.200 × 0.950 = 0.1900 mol/kg</code>, <code>b(H⁺) = 0.200 × 0.050 = 0.0100 mol/kg</code> và <code>b(A⁻) = 0.0100 mol/kg</code>. Cộng cả ba dạng cho <code>b<sub>tổng</sub> = 0.1900 + 0.0100 + 0.0100 = 0.2100 mol/kg</code> ⇒ <code>T<sub>f</sub> = −1.86 × 0.2100 = −0.3906 °C</code> (khớp chính xác đến chữ số thập phân thứ tư!).</li>
+            <li><b>Kiểm tra giới hạn vật lý &amp; nhận diện axit thực tế:</b> Giá trị <code>1 &lt; i = 1.050 &lt; 2</code> hoàn toàn nằm trong miền hợp lệ của chất điện ly yếu 1–1; hằng số phân ly axit tương ứng là <code>K<sub>a</sub> ≈ (0.0100)² ÷ 0.1900 = 5.26 × 10⁻⁴</code> (điển hình của axit nitrơ <code>HNO₂</code> hoặc axit flohiđric <code>HF</code>!).</li>
+          </ul>
+          <p><b>Kết luận:</b> Độ điện ly của axit <code>HA</code> là <code>α = 5.0%</code> (<code>5%</code>).</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Phương pháp bảo toàn hiệu số hạt dôi dư Δb — không cần đi qua hệ số i):</b> Tính trực tiếp tổng nồng độ molan của toàn bộ các hạt chất tan thực sự có mặt trong dung dịch lúc cân bằng từ phép đo nhiệt kế:</p>
+          <div class="math-block"><code>b<sub>tổng</sub></code> = ${frac('ΔT<sub>f</sub>', 'K<sub>f</sub>')} = ${frac('0.3906 °C', '1.86 °C·kg/mol')} = 0.2100 mol/kg</div>
+
+          <p><b>Bước 2 (Đối chiếu độ tăng ròng số mol hạt với lượng axit đã phân ly):</b> Trong phản ứng <code>HA ⇌ H⁺ + A⁻</code>, cứ mỗi <code>1 mol HA</code> bị điện ly (mất 1 hạt phân tử, sinh 2 hạt ion) thì tổng số mol hạt trong dung dịch <b>tăng ròng đúng <code>2 − 1 = 1 mol</code></b>! Nghĩa là nồng độ molan của phần <code>HA</code> đã điện ly (<code>b<sub>điện ly</sub></code>) đúng bằng phần chênh lệch nồng độ hạt <code>Δb = b<sub>tổng</sub> − b</code>:</p>
+          <div class="math-block"><code>b<sub>điện ly</sub> = b<sub>tổng</sub> − b</code> = 0.2100 − 0.2000 = 0.0100 mol/kg &nbsp; ⇒ &nbsp; <code>α</code> = ${frac('b<sub>điện ly</sub>', 'b')} × 100% = ${frac('0.0100', '0.2000')} × 100% = <b>5.0%</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Tư duy <b>"Độ tăng ròng số hạt <code>Δb = (ν − 1) · b<sub>pư</sub></code>"</b> của <b>Cách 2</b> là vũ khí tối thượng trong các đề thi KChO (Hàn Quốc) và Waterloo Chem 13 News khi dung dịch chứa <b>hỗn hợp hai chất tan</b> (ví dụ hòa tan đồng thời <code>0.10 mol</code> glucozơ không điện ly và <code>0.20 mol</code> axit yếu <code>HA</code> vào <code>1 kg</code> nước): nếu dùng hệ số <code>i</code> trung bình ở Cách 1 rất dễ rối, nhưng với Cách 2 chỉ cần lấy <code>b<sub>tổng</sub> − (0.10 + 0.20)</code> là ra thẳng số mol <code>HA</code> đã phân ly trong một phép trừ duy nhất!</p>
+        `,
+        finalAnswerHtml: 'Độ điện ly của axit yếu <code>HA</code> là <code>α = 5.0%</code>.',
+        answerCalcHtml: '<code>i = ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b) = 0.3906 ÷ (1.86 × 0.200) = 0.3906 ÷ 0.3720 = 1.050</code>; với axit đơn chức <code>i = 1 + α ⇒ α = 1.050 − 1 = 0.050 = 5.0%</code>.',
+        answerVerifyHtml: 'Kiểm chứng qua hiệu số nồng độ hạt: <code>b<sub>tổng</sub> = 0.3906 ÷ 1.86 = 0.2100 mol/kg</code> ⇒ lượng axit đã điện ly <code>b<sub>pư</sub> = 0.2100 − 0.2000 = 0.0100 mol/kg = 5.0% × 0.2000 mol/kg</code> (khớp tuyệt đối).',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy tính độ điện ly từ nghiệm lạnh trong đề Waterloo &amp; KChO</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên trừ số phân tử <code>HA</code> đã mất đi nên viết nhầm <code>i = 1 + 2α</code> thay vì <code>i = 1 + α</code>):</b> Thí sinh thấy sinh ra <code>2</code> ion (<code>H⁺</code> và <code>A⁻</code>) nên cộng thẳng <code>2α</code> vào <code>1</code> mà quên rằng để sinh ra <code>2α</code> ion đó thì đã phải tiêu tốn mất <code>α</code> phân tử <code>HA</code> gốc (<code>1 − α + 2α = 1 + α</code>)! Viết nhầm <code>1 + 2α = 1.050</code> sẽ dẫn tới đáp số sai bị chia đôi là <code>2.5%</code>!</li>
+            <li><b>Bẫy 2 (Bỏ quên nhân <code>100%</code> khi đề yêu cầu đơn vị <code>%</code>, hoặc nhầm <code>i = 1.05</code> thành <code>α = 105%</code> / <code>0.05%</code>):</b> Giá trị <code>α = 0.050</code> là tỉ số không thứ nguyên, khi đổi sang đơn vị <code>%</code> bắt buộc phải nhân <code>100</code> thành <code>5.0%</code> (nếu điền <code>0.05</code> là sai thành <code>0.05%</code>, lệch <code>100</code> lần!).</li>
+            <li><b>Bẫy 3 (Chia nhầm <code>α = (i − 1) ÷ i = 0.050 ÷ 1.050</code>):</b> Độ điện ly luôn định nghĩa theo lượng chất tan <b>ban đầu</b> (<code>b</code>), không phải chia cho tổng lượng hạt lúc cân bằng (<code>b<sub>tổng</sub></code>); chia nhầm cho <code>i</code> sẽ dẫn tới đáp số sai <code>4.76%</code>.</li>
+          </ul>
+        `
+      },
+
+      exam4: {
+        title: 'Giải Mã Cân Bằng Đime Hóa Axit Axetic Trong Benzen Qua Bẫy Hệ Số Van \'t Hoff i < 1',
+        exam: 'Kagaku Grand Prix (CSJ Nhật Bản) & Chinese Chemistry Olympiad (CChO)',
+        twistSummary: 'Đảo chiều hoàn toàn hiện tượng: trong dung môi không phân cực benzen, hai phân tử CH₃COOH tự ghép đôi bằng cầu liên kết hiđro kép làm giảm gần một nửa số hạt (i = 1 − β/2 < 1)!',
+        answerUnit: '%',
+        answerTolerance: { value: 90.0, relTol: 0.006, absTol: 0.3 },
+        answerPlaceholder: 'Nhập % phân tử CH₃COOH đã đime hóa β (VD: 90)...',
+        acceptedAnswers: ['90', '90.0'],
+        statementHtml: `
+          <p>Trái ngược với sự phân ly ion trong nước, khi hòa tan <code>6.00 g</code> axit axetic khan <code>CH₃COOH</code> (<code>M = 60.0 g/mol</code>) vào <code>200 g</code> (<code>0.200 kg</code>) dung môi không phân cực benzen tinh khiết (<code>K<sub>f</sub>(benzen) = 5.12 °C·kg/mol</code>), một phần lớn các phân tử axit tự kết hợp từng đôi một qua hai liên kết hiđro đối xứng tạo thành phân tử đime vòng tám cạnh bền vững:</p>
+          <div class="math-block"><code>2CH₃COOH</code> ${eqRxn('trong C₆H₆')} <code>(CH₃COOH)₂</code></div>
+          <p>Phép đo nghiệm lạnh thực nghiệm cho biết độ hạ điểm đông đặc của dung dịch benzen này chỉ bằng <code>ΔT<sub>f</sub> = 1.408 °C</code>.</p>
+          <p>Tính phần trăm số phân tử <code>CH₃COOH</code> ban đầu đã tham gia đime hóa (<code>β</code>, theo đơn vị <code>%</code>).</p>
+        `,
+        hints: [
+          'Tính số mol monome <code>CH₃COOH</code> ban đầu <code>n₀ = 6.00 ÷ 60.0 = 0.100 mol</code> và nồng độ molan danh nghĩa <code>b₀ = 0.100 ÷ 0.200 = 0.500 mol/kg</code>.',
+          'Tính hệ số Van \'t Hoff thực nghiệm <code>i = ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b₀)</code> — chú ý ở đây <code>i &lt; 1</code> vì sự liên hợp phân tử làm <b>giảm</b> tổng số hạt độc lập!',
+          'Cẩn thận hệ số <code>1/2</code>! Khi một tỉ phần <code>β</code> phân tử <code>CH₃COOH</code> tham gia ghép đôi, còn lại <code>(1 − β)</code> monome nhưng chỉ tạo ra <code>β ÷ 2</code> phân tử đime ⇒ tổng hạt là <code>i = (1 − β) + (β ÷ 2) = 1 − (β ÷ 2)</code>!'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Trong nước phân cực mạnh, nước bao bọc và cắt đứt liên kết giữa các phân tử axit để tạo ion (<code>i &gt; 1</code>). Ngược lại, benzen (<code>C₆H₆</code>, hằng số điện môi rất nhỏ <code>ε ≈ 2.28</code>, không có khả năng tạo liên kết hiđro) giống như một "sa mạc kỵ nước" buộc hai phân tử <code>CH₃COOH</code> phải quay hai đầu nhóm cacboxyl <code>–COOH</code> úp vào nhau, khóa chặt bằng <b>hai liên kết hiđro <code>O–H···O=C</code></b> tạo vòng phẳng 8 cạnh <code>(CH₃COOH)₂</code>! Đối với dung môi benzen, mỗi cụm đime <code>(CH₃COOH)₂</code> chuyển động nhiệt như <b>một hạt chất tan độc lập duy nhất</b>. Bẫy kinh điển nhất khiến hàng loạt thí sinh CChO và Kagaku Grand Prix mất điểm trắng là quên hệ số chia đôi <code>1/2</code>: cứ <code>2</code> phân tử monome mất đi chỉ đổi lấy được <code>1</code> phân tử đime mới!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Tính nồng độ molan danh nghĩa b₀ và độ hạ điểm đông giả định nếu 100% là monome):</b> <code>n₀ = 6.00 ÷ 60.0 = 0.100 mol</code> trong <code>0.200 kg</code> benzen ⇒ <code>b₀ = 0.500 mol/kg</code>; nếu không đime hóa thì <code>ΔT<sub>f,0</sub> = 5.12 × 0.500 = 2.560 °C</code>.</li>
+            <li><b>Mở khóa 2 (Thiết lập phương trình bảo toàn hạt cho quá trình m-me hóa với m = 2):</b> Thực tế <code>ΔT<sub>f</sub> = 1.408 °C</code> ⇒ hệ số Van 't Hoff <code>i = 1.408 ÷ 2.560 = 0.550</code>. Với cân bằng <code>2A ⇌ A₂</code> và độ đime hóa <code>β</code>: còn <code>1 − β</code> mol <code>A</code> và sinh ra <code>β/2</code> mol <code>A₂</code> ⇒ <code>i = (1 − β) + β/2 = 1 − β/2</code>.</li>
+            <li><b>Mở khóa 3 (Giải β không trượt hệ số 2):</b> Từ <code>1 − β/2 = 0.550 ⇒ β/2 = 0.450 ⇒ β = 0.900 = 90.0%</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị kg dung môi benzen &amp; Tính nồng độ molan danh nghĩa b₀):</b></p>
+          <ul>
+            <li>Số mol axit axetic khan <code>CH₃COOH</code> (<code>M₀ = 60.0 g/mol</code>) hòa tan ban đầu (tính theo công thức phân tử đơn lẻ monome): <code>n₀ = 6.00 g ÷ 60.0 g/mol = 0.100 mol</code>.</li>
+            <li>Khối lượng dung môi benzen tinh khiết đổi sang kilôgam: <code>m<sub>dm</sub> = 200 g = 0.200 kg</code>; hằng số nghiệm lạnh của benzen: <code>K<sub>f</sub> = 5.12 °C·kg/mol</code>.</li>
+            <li>Nồng độ molan danh nghĩa của <code>CH₃COOH</code> trước khi xảy ra sự tự liên hợp: <code>b₀ = n₀ ÷ m<sub>dm</sub> = 0.100 mol ÷ 0.200 kg = 0.500 mol/kg</code>; độ hạ điểm đông đặc thực nghiệm: <code>ΔT<sub>f</sub> = 1.408 °C</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Nồng độ molan danh nghĩa là <code>b₀ = 0.500 mol/kg</code> (tương ứng <code>n₀ = 0.100 mol</code> monome trong <code>0.200 kg</code> benzen).</p>
+
+          <p><b>Bước 2 (Lập bảng cân bằng đime hóa 2CH₃COOH ⇌ (CH₃COOH)₂ &amp; Chứng minh hệ thức i = 1 − β/2):</b></p>
+          <p>Gọi <code>β</code> (<code>0 ≤ β ≤ 1</code>) là tỉ phần số phân tử <code>CH₃COOH</code> ban đầu đã tham gia liên hợp tạo đime. Xét trên <code>n₀</code> mol <code>CH₃COOH</code> ban đầu theo đúng tỉ lệ hợp thức <code>2 : 1</code> của cân bằng <code>2CH₃COOH</code> ${eqRxn('')} <code>(CH₃COOH)₂</code>:</p>
+          <div class="math-block">• Số mol monome <code>CH₃COOH</code> còn tự do lúc cân bằng: &nbsp; <code>n<sub>mono</sub> = n₀(1 − β)</code><br/>• Số mol đime vòng <code>(CH₃COOH)₂</code> được tạo thành: &nbsp; <code>n<sub>đime</sub></code> = ${frac('1', '2')} · <code>n₀β</code><br/>⇒ Tổng số mol tiểu phân độc lập trong benzen: &nbsp; <code>n<sub>hạt</sub> = n₀(1 − β) +</code> ${frac('1', '2')}<code>n₀β = n₀(1 −</code> ${frac('β', '2')}<code>)</code></div>
+          <p>Chia <code>n<sub>hạt</sub></code> cho <code>n₀</code> để thu được hệ số Van 't Hoff của sự đime hóa <code>i = 1 − (β ÷ 2)</code> và kết hợp với phương trình nghiệm lạnh <code>ΔT<sub>f</sub> = i · K<sub>f</sub> · b₀</code>:</p>
+          <div class="math-block"><code>i</code> = 1 − ${frac('β', '2')} = ${frac('ΔT<sub>f</sub>', 'K<sub>f</sub> · b₀')} &nbsp; ⇒ &nbsp; <code>β</code> = 2 × (1 − ${frac('ΔT<sub>f</sub>', 'K<sub>f</sub> · b₀')})</div>
+          <ul>
+            <li>Kiểm tra hai biên vật lý của biểu thức: khi <code>β = 0</code> (không đime hóa) thì <code>i = 1</code>; khi <code>β = 1</code> (đime hóa hoàn toàn <code>100%</code>) thì cứ 2 hạt chập làm 1 nên <code>i = 1 − 1/2 = 0.500</code>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ thức chính xác liên hệ độ đime hóa <code>β</code> với hệ số Van 't Hoff là <code>i = 1 − (β ÷ 2) ⇔ β = 2(1 − i)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Tính độ hạ điểm đông đặc lý thuyết nếu không đime hóa <code>ΔT<sub>f,0</sub> = K<sub>f</sub> · b₀</code> và suy ra hệ số Van 't Hoff thực nghiệm <code>i</code>:</p>
+          <div class="math-block"><code>ΔT<sub>f,0</sub> = K<sub>f</sub> · b₀</code> = (5.12 °C·kg/mol) × (0.500 mol/kg) = 2.560 °C<br/><code>i</code> = ${frac('ΔT<sub>f</sub>', 'ΔT<sub>f,0</sub>')} = ${frac('1.408 °C', '2.560 °C')} = 0.550</div>
+          <p>Thay <code>i = 0.550</code> vào phương trình <code>β = 2(1 − i)</code> rồi nhân <code>100%</code>:</p>
+          <div class="math-block"><code>β</code> = 2 × (1.000 − 0.550) = 2 × 0.450 = 0.900 &nbsp; ⇒ &nbsp; <code>β(%)</code> = 0.900 × 100% = <b>90.0%</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Đã có chính xác <code>90.0%</code> số phân tử <code>CH₃COOH</code> ban đầu tham gia đime hóa trong dung dịch benzen.</p>
+
+          <p><b>Bước 4 (Thử lại bằng kiểm toán khối lượng và số mol từng cấu tử trong 200 g benzen &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm toán bảo toàn khối lượng &amp; số mol hạt:</b> Từ <code>0.100 mol CH₃COOH</code> (<code>6.00 g</code>) ban đầu, có <code>90.0%</code> tức <code>0.090 mol</code> (<code>5.40 g</code>) ghép đôi tạo thành <code>0.090 ÷ 2 = 0.045 mol</code> đime <code>(CH₃COOH)₂</code> (khối lượng <code>0.045 × 120.0 = 5.40 g</code>), và còn lại <code>0.010 mol</code> (<code>0.60 g</code>) monome tự do. Tổng khối lượng là <code>5.40 + 0.60 = 6.00 g</code> (bảo toàn 100%), còn tổng số mol hạt thực tế là <code>0.045 + 0.010 = 0.055 mol</code>.</li>
+            <li><b>Thử ngược độ hạ điểm đông đặc:</b> Tổng nồng độ molan hạt trong <code>0.200 kg</code> benzen là <code>b<sub>thực</sub> = 0.055 ÷ 0.200 = 0.275 mol/kg</code> ⇒ <code>ΔT<sub>f</sub> = 5.12 × 0.275 = 1.408 °C</code> (khớp 100% số đo đề bài!). Lưu ý hệ số <code>i = 0.550</code> nằm rất sát giới hạn dưới <code>0.500</code>, phản ánh năng lượng hai liên kết hiđro của đime vòng axit cacboxylic rất bền (~<code>60 kJ/mol</code>).</li>
+          </ul>
+          <p><b>Kết luận:</b> Phần trăm số phân tử <code>CH₃COOH</code> ban đầu đã đime hóa là <code>β = 90%</code> (<code>90.0%</code>).</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tính khối lượng mol biểu kiến trung bình số M<sub>bk</sub> và tổng số mol hạt thực tế n<sub>hạt</sub>):</b> Trong thực nghiệm Beckmann cổ điển, nhà hóa học tính trực tiếp khối lượng mol biểu kiến của axit axetic trong benzen: <code>M<sub>bk</sub> = (K<sub>f</sub> · m<sub>ct</sub>) ÷ (ΔT<sub>f</sub> · m<sub>dm</sub>) = (5.12 × 6.00) ÷ (1.408 × 0.200) = 30.72 ÷ 0.2816 = 109.091 g/mol</code> (gần gấp đôi <code>60.0 g/mol</code>!). Suy ra tổng số mol hạt chất tan thực sự đang bơi trong <code>0.200 kg</code> benzen chỉ là:</p>
+          <div class="math-block"><code>n<sub>hạt</sub></code> = ${frac('ΔT<sub>f</sub> · m<sub>dm</sub>', 'K<sub>f</sub>')} = ${frac('1.408 × 0.200', '5.12')} = 0.0550 mol &nbsp;&nbsp; (so với <code>n₀ = 0.1000 mol</code> nạp vào)</div>
+
+          <p><b>Bước 2 (Dùng định lý độ hụt số mol hạt Δn = n<sub>đime</sub> để tìm ngay lượng CH₃COOH phản ứng):</b> Xét phương trình <code>2 CH₃COOH ⇌ (CH₃COOH)₂</code>: cứ mỗi <code>1 mol</code> phân tử đime được hình thành thì tổng số mol hạt của hệ <b>hụt đi đúng <code>2 − 1 = 1 mol</code></b>! Do đó số mol đime lúc cân bằng chính bằng độ hụt số mol hạt <code>n₀ − n<sub>hạt</sub></code>, và số mol <code>CH₃COOH</code> đã tham gia tạo đime gấp đôi số mol đime đó:</p>
+          <div class="math-block"><code>n<sub>đime</sub> = n₀ − n<sub>hạt</sub></code> = 0.1000 − 0.0550 = 0.0450 mol &nbsp; ⇒ &nbsp; <code>n(CH₃COOH)<sub>đã đime hóa</sub> = 2 · n<sub>đime</sub></code> = 0.0900 mol<br/>⇒ <code>β</code> = ${frac('0.0900 mol', '0.1000 mol')} × 100% = <b>90.0%</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> <b>Cách 2 (Bảo toàn độ hụt hạt <code>Δn = (m − 1) · n<sub>m-me</sub></code>)</b> cực kỳ sáng sủa khi đề thi CChO / IChO nâng cấp lên quá trình <b>trime hóa</b> (<code>3A ⇌ A₃</code>, ví dụ <code>SO₃</code> hoặc anđehit thành trioxan với <code>Δn = 2 · n<sub>trime</sub></code>) hoặc <b>tetrame hóa</b> (<code>4A ⇌ A₄</code> với <code>Δn = 3 · n<sub>tetrame</sub></code>), đồng thời cho bạn ngay số mol từng cấu tử (<code>0.010 mol</code> monome và <code>0.045 mol</code> đime) để tính tiếp hằng số cân bằng đime hóa <code>K<sub>b</sub> = b<sub>đime</sub> ÷ b<sub>mono</sub>² = 0.225 ÷ (0.050)² = 90.0 kg/mol</code> mà không tốn thêm một dòng lập phương trình nào!</p>
+        `,
+        finalAnswerHtml: 'Phần trăm số phân tử <code>CH₃COOH</code> ban đầu đã tham gia đime hóa là <code>β = 90.0%</code>.',
+        answerCalcHtml: '<code>b₀ = (6.00 ÷ 60.0) ÷ 0.200 = 0.500 mol/kg</code>; <code>i = 1.408 ÷ (5.12 × 0.500) = 0.550</code>; từ <code>i = 1 − β/2 = 0.550</code> suy ra <code>β = 2 × (1 − 0.550) = 0.900 = 90.0%</code>.',
+        answerVerifyHtml: 'Kiểm chứng qua số mol hạt thực tế: <code>0.100 mol</code> đầu có <code>90%</code> ghép đôi tạo <code>0.045 mol</code> đime + còn <code>0.010 mol</code> monome = <code>0.055 mol</code> hạt trong <code>0.200 kg</code> benzen ⇒ <code>ΔT<sub>f</sub> = 5.12 × (0.055 ÷ 0.200) = 1.408 °C</code> (trùng khít 100%).',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy đime hóa kinh điển trong đề Kagaku Grand Prix &amp; CChO</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên chia <code>2</code> cho lượng đime sinh ra nên viết sai <code>i = 1 − β</code> thay vì <code>i = 1 − β/2</code>):</b> Đây là chiếc bẫy đánh gục hơn một nửa số thí sinh! Nếu giải <code>1 − β = 0.550</code> sẽ kết luận sai <code>β = 45.0%</code> (quên rằng khi <code>90%</code> phân tử mất đi thì vẫn sinh lại <code>45%</code> phân tử đime mới!).</li>
+            <li><b>Bẫy 2 (Nội suy tuyến tính sai trên khối lượng mol biểu kiến <code>M<sub>bk</sub> = 109.09 g/mol</code> giữa <code>60</code> và <code>120</code>):</b> Nhiều học sinh dùng quy tắc đường chéo trên <code>M<sub>bk</sub> = 109.09 g/mol</code> tính ra <code>(109.09 − 60) ÷ (120 − 60) = 81.82%</code>! Con số <code>81.82%</code> (<code>= 0.045 ÷ 0.055</code>) là <b>phần trăm mol của đime trong hỗn hợp hạt lúc cân bằng</b>, chứ KHÔNG phải phần trăm <code>CH₃COOH</code> ban đầu đã đime hóa (<code>β = 2 × 0.045 ÷ 0.100 = 90.0%</code>)!</li>
+            <li><b>Bẫy 3 (Dùng nhầm hằng số nghiệm lạnh của nước <code>K<sub>f</sub> = 1.86</code> thay vì của benzen <code>K<sub>f</sub> = 5.12 °C·kg/mol</code>):</b> Hằng số <code>K<sub>f</sub></code> là đặc trưng riêng của <b>dung môi</b> chứ không phải của chất tan! Thay nhầm <code>1.86</code> sẽ cho <code>i = 1.51 &gt; 1</code> vô nghĩa vật lý.</li>
+          </ul>
+        `
+      }
+    },
+
+    /* ======================================================================
+       308: GIẢN ĐỒ ORBITAL PHÂN TỬ (MO), TỪ TÍNH & CHU TRÌNH NHIỆT BORN–HABER
+       ====================================================================== */
+    {
+      id: 308,
+      grade: 3,
+      domain: 'atom',
+      curriculumRank: 8,
+      traditions: ['asia', 'uk_eu', 'intl'],
+      topic: 'Dạng 8: Giản Đồ Orbital Phân Tử (MO), Từ Tính Spin & Chu Trình Nhiệt Động Born–Haber',
+      shortTitle: 'Giản Đồ Orbital Phân Tử (MO), Từ Tính & Chu Trình Nhiệt Born–Haber',
+      title: 'Xác Định Bậc Liên Kết Ion Superoxit O₂⁻ Trong Bình Dưỡng Khí Tàu Ngầm Bằng Thuyết MO',
+      exam: 'Chinese Chemistry Olympiad (CChO) & Indian National Chemistry Olympiad (INChO — HBCSE)',
+      stars: 5,
+      vizId: 'chem_308_moborn',
+      vizTitle: 'Giản Đồ Mức Năng Lượng MO Chu Kỳ 2 (B₂ → O₂⁻) & Thang Enthalpy Chu Trình Born–Haber',
+      vizGuideHtml: 'Chuyển chế độ giữa <b>MO không trộn s–p (O₂, O₂⁻, O₂²⁻)</b>, <b>MO có trộn 2s–2p (B₂, C₂, N₂)</b> và <b>Chu trình nhiệt Born–Haber (MgO, MgCl)</b> để quan sát sự lấp đầy orbital, số spin độc thân và mũi tên enthalpy mạng lưới.',
+      answerUnit: '',
+      answerTolerance: { value: 1.5, relTol: 0.005, absTol: 0.01 },
+      answerPlaceholder: 'Nhập bậc liên kết BO (VD: 1.5)...',
+      acceptedAnswers: ['1.5', '3/2'],
+      statementHtml: `
+        <p>Trong hệ thống tái tạo không khí khép kín trên tàu ngầm và trạm vũ trụ, kali superoxit rắn <code>KO₂</code> (chứa cation <code>K⁺</code> và anion superoxit <code>O₂⁻</code>) hấp thụ khí <code>CO₂</code> thở ra để giải phóng khí <code>O₂</code>. Theo thuyết <b>Orbital Phân Tử (MO)</b>, cấu hình electron hóa trị của phân tử <code>O₂</code> trung hòa (<code>12</code> electron hóa trị) ở trạng thái cơ bản là:</p>
+        <div class="math-block"><code>(σ<sub>2s</sub>)² (σ*<sub>2s</sub>)² (σ<sub>2p<sub>z</sub></sub>)² (π<sub>2p<sub>x</sub></sub>, π<sub>2p<sub>y</sub></sub>)⁴ (π*<sub>2p<sub>x</sub></sub>, π*<sub>2p<sub>y</sub></sub>)²</code></div>
+        <p>Khi một phân tử <code>O₂</code> nhận thêm <code>1</code> electron để tạo thành ion superoxit <code>O₂⁻</code>, electron mới điền vào mức orbital phân tử còn chỗ trống có năng lượng thấp nhất.</p>
+        <p>Hãy tính bậc liên kết (<i>Bond Order</i>) giữa hai nguyên tử oxy trong ion <code>O₂⁻</code>.</p>
+      `,
+      hints: [
+        'Mỗi nguyên tử <code>O</code> (nhóm VIA) có <code>6</code> electron hóa trị, cộng thêm <code>1</code> electron từ điện tích âm <code>−1</code> nên ion <code>O₂⁻</code> có tổng cộng <code>13</code> electron hóa trị.',
+        'Mức suy biến kép <code>(π*<sub>2p<sub>x</sub></sub>, π*<sub>2p<sub>y</sub></sub>)</code> chứa được tối đa <code>4</code> electron; trong <code>O₂</code> mới có <code>2</code> electron nên electron thứ <code>13</code> điền tiếp vào chính mức phản liên kết <code>π*<sub>2p</sub></code> này!',
+        'Áp dụng công thức bậc liên kết MO: <code>BO = (N<sub>b</sub> − N<sub>a</sub>) ÷ 2</code>, với <code>N<sub>b</sub></code> là tổng electron liên kết và <code>N<sub>a</sub></code> là tổng electron phản liên kết (có dấu sao <code>*</code>).'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Công thức chấm electron Lewis cổ điển bó tay hoàn toàn trước cả sự thuận từ của oxy lỏng <code>O₂</code> lẫn các bậc liên kết bán nguyên của ion superoxit <code>O₂⁻</code>! Thuyết <b>Orbital Phân Tử (MO — Mulliken &amp; Hund)</b> giải quyết triệt để điều này bằng cách tổ hợp tuyến tính các orbital nguyên tử (LCAO) thành hai họ đối lập trên toàn phân tử: các <b>MO liên kết</b> (<code>σ, π</code> — tăng mật độ mây electron ở vùng giữa hai hạt nhân, kéo hai hạt nhân lại gần nhau) và các <b>MO phản liên kết</b> (<code>σ*, π*</code> — có mặt phẳng nút cắt vuông góc giữa hai hạt nhân, đẩy hai hạt nhân ra xa nhau). Khi <code>O₂</code> nhận thêm <code>1</code> electron thành <code>O₂⁻</code>, electron thứ 13 không có chỗ ở các mức liên kết đã bão hòa mà buộc phải nhảy vào mức <b>phản liên kết <code>π*<sub>2p</sub></code></b>, đóng vai trò như một "cái nêm phản liên kết" làm yếu bớt nối đôi <code>O=O</code>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Kiểm đếm tổng quỹ electron hóa trị của anion O₂⁻):</b> Hai nguyên tử Oxy đóng góp <code>2 × 6 = 12</code> electron hóa trị, cộng thêm <code>1</code> electron ứng với điện tích <code>1−</code> của anion ⇒ <code>O₂⁻</code> có đúng <code>13</code> electron hóa trị (hay tổng <code>17</code> electron nếu tính cả vỏ lõi <code>1s</code>).</li>
+          <li><b>Mở khóa 2 (Điền electron thứ 13 theo nguyên lý vững bền Aufbau &amp; Pauli):</b> Cặp orbital suy biến <code>(π*<sub>2p<sub>x</sub></sub>, π*<sub>2p<sub>y</sub></sub>)</code> có sức chứa tối đa <code>2 × 2 = 4</code> electron; từ <code>(π*<sub>2p</sub>)²</code> của <code>O₂</code> nhận thêm <code>1 e</code> sẽ thành <code>(π*<sub>2p</sub>)³</code> (cụ thể <code>(π*<sub>2p<sub>x</sub></sub>)²(π*<sub>2p<sub>y</sub></sub>)¹</code>).</li>
+          <li><b>Mở khóa 3 (Phân loại rạch ròi N<sub>b</sub> với N<sub>a</sub> để tính BO):</b> Tổng electron trong các MO liên kết không sao là <code>N<sub>b</sub> = 2 + 2 + 4 = 8</code>; tổng electron trong các MO phản liên kết có sao <code>*</code> là <code>N<sub>a</sub> = 2 + 3 = 5</code> ⇒ <code>BO = (8 − 5) ÷ 2 = 1.5</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Cấu hình MO đầy đủ ★',
+          title: 'Kiểm đếm trực tiếp electron liên kết N_b và phản liên kết N_a từ cấu hình MO của O₂⁻',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm toán số electron hóa trị &amp; Thiết lập trật tự mức năng lượng MO của họ oxy):</b></p>
+            <ul>
+              <li>Cấu hình electron nguyên tử Oxy (<code>Z = 8</code>): <code>1s² 2s² 2p⁴</code> ⇒ mỗi nguyên tử <code>O</code> đóng góp <code>6</code> electron hóa trị ở lớp <code>n = 2</code> (lớp lõi <code>1s²</code> nằm sát hạt nhân tạo cặp <code>(σ<sub>1s</sub>)²(σ*<sub>1s</sub>)²</code> tự triệt tiêu hoàn toàn).</li>
+              <li>Tổng số electron hóa trị của anion superoxit <code>O₂⁻</code>: <code>N<sub>e,ht</sub> = 6 + 6 + 1 = 13</code> electron.</li>
+              <li>Ở nửa cuối chu kỳ 2 (<code>O₂, F₂</code> có <code>Z ≥ 8</code>), chênh lệch năng lượng <code>E(2p) − E(2s)</code> rất lớn nên không có sự đảo mức <code>s–p</code>; trật tự mức MO hóa trị tăng dần là: <code>σ<sub>2s</sub> &lt; σ*<sub>2s</sub> &lt; σ<sub>2p<sub>z</sub></sub> &lt; (π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>) &lt; (π*<sub>2p<sub>x</sub></sub> = π*<sub>2p<sub>y</sub></sub>) &lt; σ*<sub>2p<sub>z</sub></sub></code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Ion <code>O₂⁻</code> sở hữu <code>13</code> electron hóa trị cần phân bố vào giản đồ MO chuẩn không đảo mức của oxy.</p>
+
+            <p><b>Bước 2 (Xây dựng cấu hình electron MO của O₂⁻ &amp; Lập công thức bậc liên kết tường minh):</b></p>
+            <p>Điền tuần tự <code>13</code> electron hóa trị từ mức thấp lên mức cao (mỗi MO đơn chứa tối đa <code>2 e</code>, cặp MO suy biến <code>π</code> chứa tối đa <code>4 e</code>): 12 electron đầu lấp giống hệt <code>O₂</code>, còn electron thứ <code>13</code> điền vào cặp orbital phản liên kết suy biến <code>(π*<sub>2p<sub>x</sub></sub>, π*<sub>2p<sub>y</sub></sub>)</code> đang còn trống 2 chỗ:</p>
+            <div class="math-block"><code>O₂⁻</code> (13 e hóa trị): &nbsp; <code>(σ<sub>2s</sub>)² (σ*<sub>2s</sub>)² (σ<sub>2p<sub>z</sub></sub>)² (π<sub>2p<sub>x</sub></sub>, π<sub>2p<sub>y</sub></sub>)⁴ (π*<sub>2p<sub>x</sub></sub>)² (π*<sub>2p<sub>y</sub></sub>)¹</code></div>
+            <p>Theo thuyết Orbital Phân Tử, bậc liên kết cộng hóa trị (<i>Bond Order</i> — <code>BO</code>) giữa hai nguyên tử bằng một nửa hiệu số giữa tổng số electron trên các MO liên kết (<code>N<sub>b</sub></code>) và tổng số electron trên các MO phản liên kết có dấu sao <code>*</code> (<code>N<sub>a</sub></code>):</p>
+            <div class="math-block"><code>BO</code> = ${frac('N<sub>b</sub> − N<sub>a</sub>', '2')}</div>
+            <ul>
+              <li>Các MO liên kết hóa trị gồm: <code>σ<sub>2s</sub></code>, <code>σ<sub>2p<sub>z</sub></sub></code>, <code>π<sub>2p<sub>x</sub></sub></code> và <code>π<sub>2p<sub>y</sub></sub></code>.</li>
+              <li>Các MO phản liên kết hóa trị đã có electron gồm: <code>σ*<sub>2s</sub></code>, <code>π*<sub>2p<sub>x</sub></sub></code> và <code>π*<sub>2p<sub>y</sub></sub></code> (mức cao nhất <code>σ*<sub>2p<sub>z</sub></sub></code> hoàn toàn trống <code>0 e</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Cấu hình biên của <code>O₂⁻</code> kết thúc tại <code>(π*<sub>2p</sub>)³</code> (còn <code>1</code> electron độc thân nên <code>O₂⁻</code> vẫn có tính thuận từ!).</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số tính BO):</b></p>
+            <p>Cộng tường minh số electron trong từng nhóm orbital từ cấu hình MO vừa xác lập:</p>
+            <div class="math-block"><code>N<sub>b</sub></code> = 2(từ <code>σ<sub>2s</sub></code>) + 2(từ <code>σ<sub>2p<sub>z</sub></sub></code>) + 4(từ <code>π<sub>2p</sub></code>) = 8 electron<br/><code>N<sub>a</sub></code> = 2(từ <code>σ*<sub>2s</sub></code>) + 3(từ <code>π*<sub>2p</sub></code>) = 5 electron</div>
+            <p>Thay <code>N<sub>b</sub> = 8</code> và <code>N<sub>a</sub> = 5</code> vào biểu thức bậc liên kết <code>BO</code>:</p>
+            <div class="math-block"><code>BO(O₂⁻)</code> = ${frac('8 − 5', '2')} = ${frac('3', '2')} = <b>1.5</b></div>
+            <p>✅ <b>Chốt Bước 3:</b> Bậc liên kết giữa hai nguyên tử oxy trong ion superoxit <code>O₂⁻</code> bằng <code>1.5</code> (hay <code>3/2</code>).</p>
+
+            <p><b>Bước 4 (Thử lại tính cả vỏ lõi 1s, Đối chiếu phổ Raman / Độ dài liên kết thực nghiệm &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Kiểm tra bất biến khi tính đủ cả 17 electron toàn ion:</b> Nếu cộng thêm <code>(σ<sub>1s</sub>)²(σ*<sub>1s</sub>)²</code> thì <code>N<sub>b,toàn phần</sub> = 8 + 2 = 10</code> và <code>N<sub>a,toàn phần</sub> = 5 + 2 = 7</code> ⇒ <code>BO = (10 − 7) ÷ 2 = 1.5</code> (bất biến tuyệt đối!).</li>
+              <li><b>Đối chiếu dãy thực nghiệm tinh thể học tia X &amp; phổ dao động Raman họ Dioxygen:</b> Khi đi dọc chuỗi khử từng electron vào <code>π*<sub>2p</sub></code>: <code>O₂⁺</code> (<code>BO = 2.5</code>, <code>d = 112 pm</code>) → <code>O₂</code> (<code>BO = 2.0</code>, <code>d = 121 pm</code>) → <b><code>O₂⁻</code> (<code>BO = 1.5</code>, <code>d = 134 pm</code>)</b> → <code>O₂²⁻</code> peroxit (<code>BO = 1.0</code>, <code>d = 149 pm</code>) → <code>2O²⁻</code> (<code>BO = 0</code>, đứt liên kết). Giá trị <code>BO = 1.5</code> nằm chính giữa nối đôi <code>O=O</code> và nối đơn <code>O–O</code>, khớp hoàn hảo với độ dài liên kết trung gian <code>134 pm</code> đo được trong mạng tinh thể <code>KO₂</code>!</li>
+            </ul>
+            <p><b>Kết luận:</b> Bậc liên kết trong ion superoxit <code>O₂⁻</code> bằng <code>1.5</code>.</p>
+          `
+        },
+        {
+          tab: 'Cách 2: Nhiễu loạn quỹ đạo biên ΔBO & Cộng hưởng 3e',
+          title: 'Phương pháp đạo hàm bậc liên kết từ phân tử gốc O₂ và mô hình liên kết π ba-electron của Pauling',
+          bodyHtml: `
+            <p><b>Bước 1 (Quy luật biến thiên vi phân bậc liên kết ΔBO theo bản chất orbital biên HOMO/LUMO):</b> Xuất phát từ phân tử chuẩn <code>O₂</code> đã biết rõ có liên kết đôi <code>BO(O₂) = 2.0</code>: theo công thức <code>BO = ½(N<sub>b</sub> − N<sub>a</sub>)</code>, cứ mỗi <code>1</code> electron thêm vào orbital <b>liên kết</b> làm tăng <code>BO</code> thêm <code>+0.5</code>, còn mỗi <code>1</code> electron thêm vào orbital <b>phản liên kết (<code>*</code>)</b> làm giảm <code>BO</code> đi đúng <code>−0.5</code> (và ngược lại, bứt <code>1 e</code> khỏi orbital phản liên kết làm tăng <code>BO</code> thêm <code>+0.5</code>!):</p>
+            <div class="math-block"><code>BO(ion) = BO(O₂) + 0.5 · ΔN<sub>b</sub> − 0.5 · ΔN<sub>a</sub></code></div>
+
+            <p><b>Bước 2 (Áp dụng ngay cho quá trình khử 1 electron O₂ + 1e ⟶ O₂⁻ và đối chiếu cộng hưởng Pauling):</b> Vì mức biên đang lấp dở của <code>O₂</code> là mức phản liên kết <code>π*<sub>2p</sub></code> nên <code>ΔN<sub>b</sub> = 0</code> và <code>ΔN<sub>a</sub> = +1</code>:</p>
+            <div class="math-block"><code>BO(O₂⁻)</code> = 2.0 − 0.5 × 1 = <b>1.5</b> &nbsp;&nbsp; (tương ứng trung bình cộng của 2 cấu trúc cộng hưởng <code>[·O–O:⁻ ↔ ⁻:O–O·]</code> gồm <code>1</code> liên kết <code>σ</code> và <code>1</code> liên kết <code>π</code> ba-electron bậc <code>0.5</code>)</div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Trong các câu hỏi so sánh chuỗi 4–5 tiểu phân liên tiếp của đề thi CChO và INChO (ví dụ sắp xếp độ bền liên kết hoặc tần số dao động hồng ngoại/Raman của <code>O₂²⁺, O₂⁺, O₂, O₂⁻, O₂²⁻</code> hay <code>NO⁺, NO, NO⁻</code>), bạn không cần viết lại 5 lần cấu hình 17 electron như Cách 1! Chỉ cần nhớ mốc chuẩn <code>14 e</code> đẳng điện tử với <code>N₂</code> (<code>N₂, CO, NO⁺, CN⁻, O₂²⁺</code>) luôn đạt đỉnh cực đại <code>BO = 3.0</code>, và mỗi electron lệch khỏi mốc <code>14 e</code> (dù tăng lên 15, 16, 17, 18 hay giảm xuống 13, 12, 11) đều làm giảm bậc liên kết <code>0.5</code> đơn vị: <code>BO = 3.0 − 0.5 × |N<sub>e,tổng</sub> − 14|</code> (với <code>O₂⁻</code> có <code>17 e</code>: <code>BO = 3.0 − 0.5 × |17 − 14| = 1.5</code> trong 3 giây!). </p>
+          `
+        }
+      ],
+      finalAnswerHtml: 'Bậc liên kết giữa hai nguyên tử oxy trong ion superoxit <code>O₂⁻</code> là <code>BO = 1.5</code>.',
+      answerCalcHtml: '<code>O₂⁻</code> có <code>12 + 1 = 13</code> electron hóa trị: <code>(σ<sub>2s</sub>)²(σ*<sub>2s</sub>)²(σ<sub>2p<sub>z</sub></sub>)²(π<sub>2p</sub>)⁴(π*<sub>2p</sub>)³</code> ⇒ <code>N<sub>b</sub> = 2 + 2 + 4 = 8</code>, <code>N<sub>a</sub> = 2 + 3 = 5</code> ⇒ <code>BO = (8 − 5) ÷ 2 = 1.5</code>.',
+      answerVerifyHtml: 'Kiểm chứng qua quy luật mốc đẳng điện tử <code>14 e</code> (<code>BO = 3.0</code>): ion <code>O₂⁻</code> có tổng <code>8 + 8 + 1 = 17 e</code> (dư <code>3 e</code> phản liên kết trong <code>π*<sub>2p</sub></code> so với hệ <code>14 e</code>) ⇒ <code>BO = 3.0 − 3 × 0.5 = 1.5</code>, nằm chính giữa <code>O₂ (2.0)</code> và <code>O₂²⁻ (1.0)</code>.',
+      trapHtml: `
+        <div class="trap-title">⚠️ Sai lầm &amp; Bẫy thuyết MO thường gặp trong đề CChO &amp; INChO</div>
+        <ul>
+          <li><b>Bẫy 1 (Nhầm dấu điện tích âm <code>O₂⁻</code> là mất 1 electron thay vì nhận thêm 1 electron!):</b> Rất nhiều học sinh nhầm <code>O₂⁻</code> có <code>12 − 1 = 11</code> electron hóa trị (đó là cation đioxyl <code>O₂⁺</code> trong hợp chất <code>O₂⁺[PtF₆]⁻</code> của Neil Bartlett!), từ đó tính ra đáp số sai <code>BO = (8 − 3) ÷ 2 = 2.5</code>!</li>
+          <li><b>Bẫy 2 (Quên chia <code>2</code> trong công thức định nghĩa bậc liên kết <code>(N<sub>b</sub> − N<sub>a</sub>) ÷ 2</code>):</b> Một liên kết cộng hóa trị chuẩn tương ứng với <b>một cặp (2) electron</b>. Quên chia <code>2</code> ở bước cuối <code>8 − 5 = 3</code> sẽ dẫn tới đáp số sai gấp đôi là <code>3</code>!</li>
+          <li><b>Bẫy 3 (Cộng nhầm electron trên <code>π*<sub>2p</sub></code> vào nhóm liên kết hoặc bỏ sót <code>(σ*<sub>2s</sub>)²</code>):</b> Nếu quên trừ <code>2</code> electron phản liên kết ở <code>(σ*<sub>2s</sub>)²</code> mà vẫn cộng <code>2</code> electron ở <code>(σ<sub>2s</sub>)²</code> sẽ tính sai <code>(8 − 3) ÷ 2 = 2.5</code>.</li>
+        </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Toàn bộ các phân tử/ion hai nguyên tử chu kỳ 2 có tổng số electron <code>N ∈ [14 .. 20]</code> tuân theo công thức hình tam giác tuyệt đẹp quanh đỉnh <code>N = 14</code> (<code>N₂, CO, CN⁻, NO⁺</code> có <code>BO = 3.0</code>): <code>BO = 3.0 − 0.5 × (N − 14)</code>, kéo dài mượt mà tới khí hiếm giả định <code>Ne₂</code> (<code>N = 20 ⇒ BO = 0</code>, không tồn tại liên kết hóa học!).</p>
+      `,
+
+      exam2: {
+        title: 'Hiệu Ứng Trộn Lẫn Orbital 2s–2p & Mômen Từ Spin Của Phân Tử Đibo B₂',
+        exam: 'Indian National Chemistry Olympiad (INChO — HBCSE) & USNCO National (ACS Mỹ)',
+        twistSummary: 'Khám phá hiện tượng đảo mức lượng tử nổi tiếng nhất của thuyết MO đầu chu kỳ 2: sự trộn lẫn s–p đẩy σ₂p lên cao hơn cặp suy biến π₂p, biến B₂ từ nghịch từ giả định thành phân tử thuận từ có 2 spin độc thân!',
+        answerUnit: 'μB',
+        answerTolerance: { value: 2.83, relTol: 0.008, absTol: 0.02 },
+        answerPlaceholder: 'Nhập mômen từ spin μ_s theo μ_B (VD: 2.83)...',
+        acceptedAnswers: ['2.83'],
+        statementHtml: `
+          <p>Ở các nguyên tố đầu chu kỳ <code>2</code> từ liti đến nitơ (tổng số electron phân tử <code>≤ 14</code>), khoảng cách năng lượng giữa phân lớp <code>2s</code> và <code>2p</code> còn nhỏ nên xảy ra <b>hiệu ứng trộn lẫn đối xứng <code>2s–2p</code></b>, đẩy orbital liên kết <code>σ<sub>2p<sub>z</sub></sub></code> lên cao hơn cặp orbital suy biến <code>π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub></code>. Xét phân tử đibo <code>B₂</code> ở pha khí (mỗi nguyên tử Bo có <code>Z = 5</code>, phân tử có tổng cộng <code>10</code> electron, tức <code>6</code> electron hóa trị) với <code>n</code> electron độc thân ở trạng thái cơ bản.</p>
+          <p>Hãy tính mômen từ chỉ do spin <code>μ<sub>s</sub> = √(n(n + 2))</code> của phân tử <code>B₂</code> theo đơn vị magneton Bohr (<code>μ<sub>B</sub></code>, làm tròn đến <code>2</code> chữ số thập phân).</p>
+        `,
+        hints: [
+          'Viết trật tự mức năng lượng MO hóa trị có trộn lẫn <code>2s–2p</code> của <code>B₂</code>: <code>σ<sub>2s</sub> &lt; σ*<sub>2s</sub> &lt; (π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>) &lt; σ<sub>2p<sub>z</sub></sub></code>.',
+          'Điền <code>6</code> electron hóa trị vào giản đồ trên: <code>4</code> electron đầu lấp đầy <code>(σ<sub>2s</sub>)²(σ*<sub>2s</sub>)²</code>; còn lại <code>2</code> electron đi vào cặp mức suy biến <code>(π<sub>2p<sub>x</sub></sub>, π<sub>2p<sub>y</sub></sub>)</code> — áp dụng <b>quy tắc Hund</b> để xác định số electron độc thân <code>n</code>!',
+          'Thay <code>n</code> vào công thức <code>μ<sub>s</sub> = √[n(n + 2)]</code> (lưu ý <code>√8 = 2√2 ≈ 2.8284</code>).'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Phân tử đibo <code>B₂</code> ở pha khí là một trong những chiến thắng thực nghiệm lẫy lừng nhất của cơ học lượng tử hiện đại! Nếu không có sự lai trộn đối xứng cùng loại (<i>symmetry mixing</i>) giữa hai orbital <code>σ<sub>g</sub>(2s)</code> và <code>σ<sub>g</sub>(2p<sub>z</sub>)</code>, mức <code>σ<sub>2p<sub>z</sub></sub></code> sẽ nằm thấp hơn <code>π<sub>2p</sub></code> giống như ở <code>O₂</code>; khi đó 2 electron cuối cùng của <code>B₂</code> sẽ ghép đôi kín mít trong <code>(σ<sub>2p<sub>z</sub></sub>)²</code> cho <code>n = 0</code> (nghịch từ). Thế nhưng vì hạt nhân Bo (<code>Z = 5</code>) có điện tích hạt nhân hiệu dụng nhỏ, mức <code>2s</code> và <code>2p</code> nằm gần nhau nên đẩy nhau mạnh: <code>σ<sub>2s</sub></code> hạ thấp xuống còn <code>σ<sub>2p<sub>z</sub></sub></code> bị đẩy bật vọt lên trên cặp <code>(π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>)</code>! Nhờ hai orbital <code>π<sub>2p<sub>x</sub></sub></code> và <code>π<sub>2p<sub>y</sub></sub></code> có cùng mức năng lượng, theo <b>quy tắc Hund</b> hai electron cuối cùng chia nhau đứng riêng trên hai mặt phẳng vuông góc với spin song song cùng chiều (<code>↑</code> và <code>↑</code>), tạo nên mômen từ khác không đo được trên phổ cộng hưởng spin electron (ESR)!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Sắp xếp đúng giản đồ MO có trộn 2s–2p cho hệ ≤ 14 e):</b> Trật tự hóa trị bắt buộc là <code>σ<sub>2s</sub> &lt; σ*<sub>2s</sub> &lt; (π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>) &lt; σ<sub>2p<sub>z</sub></sub></code>.</li>
+            <li><b>Mở khóa 2 (Áp dụng quy tắc Hund cực đại độ bội spin trên cặp suy biến π<sub>2p</sub>):</b> Với <code>6</code> electron hóa trị, sau khi điền <code>(σ<sub>2s</sub>)²(σ*<sub>2s</sub>)²</code> còn dư <code>2</code> electron phân bố thành <code>(π<sub>2p<sub>x</sub></sub>)¹(π<sub>2p<sub>y</sub></sub>)¹</code> ⇒ có đúng <code>n = 2</code> electron độc thân (bậc liên kết <code>BO = (4 − 2) ÷ 2 = 1</code>, một liên kết đơn thuần túy kiểu <code>π</code> không có liên kết <code>σ</code> ròng!).</li>
+            <li><b>Mở khóa 3 (Tính chính xác mômen từ spin μ<sub>s</sub>):</b> Thay <code>n = 2</code> vào <code>μ<sub>s</sub> = √[2(2 + 2)] = √8 = 2√2 ≈ 2.8284 μ<sub>B</sub> ≈ 2.83 μ<sub>B</sub></code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm đếm electron hóa trị của B₂ &amp; Xác lập giản đồ MO có trộn 2s–2p):</b></p>
+          <ul>
+            <li>Nguyên tử Bo (<code>B</code>, số hiệu nguyên tử <code>Z = 5</code>) có cấu hình electron nguyên tử <code>1s² 2s² 2p¹</code> ⇒ mỗi nguyên tử Bo có <code>3</code> electron hóa trị.</li>
+            <li>Phân tử <code>B₂</code> có tổng cộng <code>2 × 5 = 10</code> electron, gồm <code>4</code> electron vỏ lõi <code>(σ<sub>1s</sub>)²(σ*<sub>1s</sub>)²</code> và <code>N<sub>e,ht</sub> = 2 × 3 = 6</code> electron hóa trị.</li>
+            <li>Do hiệu ứng trộn lẫn năng lượng <code>2s–2p</code> (áp dụng cho <code>Li₂, Be₂, B₂, C₂, N₂</code> có tổng electron <code>≤ 14</code>), trật tự các orbital phân tử hóa trị xếp theo năng lượng tăng dần là: <code>σ<sub>2s</sub> &lt; σ*<sub>2s</sub> &lt; (π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>) &lt; σ<sub>2p<sub>z</sub></sub> &lt; (π*<sub>2p<sub>x</sub></sub> = π*<sub>2p<sub>y</sub></sub>) &lt; σ*<sub>2p<sub>z</sub></sub></code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Phân tử <code>B₂</code> có <code>6</code> electron hóa trị điền vào giản đồ MO có đảo mức <code>(π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>) &lt; σ<sub>2p<sub>z</sub></sub></code>.</p>
+
+          <p><b>Bước 2 (Điền electron theo nguyên lý Aufbau, Pauli, quy tắc Hund &amp; Lập biểu thức mômen từ spin):</b></p>
+          <p>Phân bố tuần tự <code>6</code> electron hóa trị từ mức thấp nhất lên cao: <code>2</code> electron đầu ghép đôi ở <code>σ<sub>2s</sub></code>; <code>2</code> electron kế tiếp ghép đôi ở <code>σ*<sub>2s</sub></code>; <code>2</code> electron cuối cùng gặp hai orbital suy biến có năng lượng bằng hệt nhau là <code>π<sub>2p<sub>x</sub></sub></code> và <code>π<sub>2p<sub>y</sub></sub></code>. Theo <b>quy tắc Hund</b> (hệ bền nhất khi tổng spin cực đại để giảm lực đẩy tĩnh điện Coulomb giữa hai electron), hai electron này chiếm riêng từng orbital với spin song song cùng chiều:</p>
+          <div class="math-block"><code>B₂</code> (6 e hóa trị): &nbsp; <code>(σ<sub>2s</sub>)² (σ*<sub>2s</sub>)² (π<sub>2p<sub>x</sub></sub>)¹ (π<sub>2p<sub>y</sub></sub>)¹</code> &nbsp; ⇒ &nbsp; số electron độc thân <code>n = 2</code></div>
+          <p>Mômen từ chỉ do chuyển động spin của các electron độc thân gây ra (<i>spin-only magnetic moment</i>) tính theo đơn vị magneton Bohr (<code>μ<sub>B</sub> = eħ ÷ 2m<sub>e</sub> = 9.274 × 10⁻²⁴ J/T</code>) được cho bởi công thức lượng tử:</p>
+          <div class="math-block"><code>μ<sub>s</sub></code> = √[<code>n(n + 2)</code>] · <code>μ<sub>B</sub></code></div>
+          <ul>
+            <li>Lưu ý bậc liên kết của <code>B₂</code> là <code>BO = (4 − 2) ÷ 2 = 1.0</code>, và điều kỳ thú là liên kết đơn giữa hai nguyên tử Bo được tạo thành hoàn toàn bởi <b>hai nửa liên kết <code>π</code> vuông góc nhau</b> chứ không có liên kết <code>σ</code> ròng!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Trạng thái cơ bản của <code>B₂</code> là trạng thái thuận từ bội ba (<i>triplet</i> <code>³Σ<sub>g</sub>⁻</code>) có chính xác <code>n = 2</code> electron độc thân.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Thay giá trị <code>n = 2</code> vào biểu thức dưới dấu căn bậc hai:</p>
+          <div class="math-block"><code>n(n + 2)</code> = 2 × (2 + 2) = 2 × 4 = 8</div>
+          <p>Khai căn bậc hai của <code>8</code> (với <code>√2 ≈ 1.4142136</code>) và làm tròn đến 2 chữ số thập phân:</p>
+          <div class="math-block"><code>μ<sub>s</sub></code> = √8 · <code>μ<sub>B</sub></code> = 2√2 · <code>μ<sub>B</sub></code> = 2 × 1.4142136 · <code>μ<sub>B</sub></code> = 2.828427 <code>μ<sub>B</sub></code> ≈ <b>2.83 μ<sub>B</sub></b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Mômen từ chỉ do spin của phân tử <code>B₂</code> ở trạng thái cơ bản là <code>μ<sub>s</sub> = 2.83 μ<sub>B</sub></code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng bảng tra nhanh mômen từ spin chuẩn, Đối chiếu C₂ lân cận &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Đối chiếu bảng hằng số chuẩn của hóa học lượng tử &amp; phức chất:</b> Các giá trị đặc trưng của <code>√[n(n+2)]</code> là: <code>n = 1 → √3 ≈ 1.73 μ<sub>B</sub></code>; <b><code>n = 2 → √8 ≈ 2.83 μ<sub>B</sub></code></b>; <code>n = 3 → √15 ≈ 3.87 μ<sub>B</sub></code>; <code>n = 4 → √24 ≈ 4.90 μ<sub>B</sub></code>; <code>n = 5 → √35 ≈ 5.92 μ<sub>B</sub></code>. Giá trị <code>2.83 μ<sub>B</sub></code> của <code>B₂</code> bằng đúng mômen từ spin của phân tử <code>O₂</code> (vốn cũng có <code>n = 2</code> electron độc thân nhưng nằm ở <code>π*<sub>2p</sub></code>!).</li>
+            <li><b>Kiểm chứng thực nghiệm lân cận trên phân tử <code>C₂</code> (<code>8</code> e hóa trị):</b> Đi tiếp thêm 2 electron sang <code>C₂</code> cho cấu hình <code>(σ<sub>2s</sub>)²(σ*<sub>2s</sub>)²(π<sub>2p<sub>x</sub></sub>)²(π<sub>2p<sub>y</sub></sub>)²</code> có <code>n = 0</code> (nghịch từ, hai liên kết đều là liên kết <code>π</code>!), một lần nữa xác nhận trật tự trộn <code>2s–2p</code> là hoàn toàn chính xác.</li>
+          </ul>
+          <p><b>Kết luận:</b> Mômen từ chỉ do spin của phân tử <code>B₂</code> là <code>2.83 μ<sub>B</sub></code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Xuất phát từ số lượng tử spin tổng cộng S và hệ số hồi chuyển từ Dirac g<sub>e</sub> = 2):</b> Trong vật lý nguyên tử – phân tử, thay vì nhớ công thức rút gọn theo <code>n</code>, mômen từ spin bắt nguồn trực tiếp từ độ lớn cơ học lượng tử của vectơ mômen động lượng spin tổng <code>|S⃗| = √[S(S + 1)] · ħ</code> nhân với hệ số Landé của electron tự do <code>g<sub>e</sub> ≈ 2.000</code>:</p>
+          <div class="math-block"><code>μ<sub>s</sub> = g<sub>e</sub> · √[S(S + 1)] · μ<sub>B</sub> = 2√[S(S + 1)] · μ<sub>B</sub></code></div>
+
+          <p><b>Bước 2 (Tính số lượng tử spin tổng S cho trạng thái triplet của B₂ và thay số):</b> Hai electron độc thân trên <code>(π<sub>2p<sub>x</sub></sub>)¹(π<sub>2p<sub>y</sub></sub>)¹</code> có hình chiếu spin cùng dấu <code>m<sub>s1</sub> = +½</code> và <code>m<sub>s2</sub> = +½</code> nên tổng số lượng tử spin là <code>S = ½ + ½ = 1</code> (độ bội spin <code>M = 2S + 1 = 3</code>, trạng thái <i>triplet</i>):</p>
+          <div class="math-block"><code>μ<sub>s</sub></code> = 2 × √[1 × (1 + 1)] · <code>μ<sub>B</sub></code> = 2√2 · <code>μ<sub>B</sub></code> ≈ <b>2.83 μ<sub>B</sub></b> &nbsp;&nbsp; (chứng minh tổng quát: thay <code>S = n/2</code> vào <code>2√[(n/2)(n/2 + 1)]</code> đưa thừa số <code>2 = √4</code> vào trong căn được chính xác <code>√[n(n + 2)]</code>!)</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cách viết qua số lượng tử spin tổng <code>S</code> và độ bội spin <code>2S + 1</code> ở <b>Cách 2</b> là ngôn ngữ chuẩn quốc tế của đề thi IChO và INChO khi đề bài cho sẵn <b>ký hiệu số hạng quang phổ phân tử (<i>Molecular Term Symbol</i>)</b> như <code>³Σ<sub>g</sub>⁻</code> (của <code>B₂</code> và <code>O₂</code>) hoặc <code>²Π<sub>g</sub></code> (của <code>O₂⁻</code>): chỉ cần nhìn chỉ số mũ bên trái <code>2S + 1 = 3 ⇒ S = 1</code> là bấm ra ngay <code>μ<sub>s</sub> = 2√2 = 2.83 μ<sub>B</sub></code> mà không cần vẽ lại giản đồ orbital!</p>
+        `,
+        finalAnswerHtml: 'Phân tử <code>B₂</code> có <code>n = 2</code> electron độc thân, mômen từ spin là <code>μ<sub>s</sub> = 2.83 μ<sub>B</sub></code>.',
+        answerCalcHtml: '<code>B₂</code> (6 e hóa trị, trộn <code>2s–2p</code>): <code>(σ<sub>2s</sub>)²(σ*<sub>2s</sub>)²(π<sub>2p<sub>x</sub></sub>)¹(π<sub>2p<sub>y</sub></sub>)¹</code> ⇒ <code>n = 2</code> ⇒ <code>μ<sub>s</sub> = √[2 × (2 + 2)] = √8 = 2.8284 ≈ 2.83 μ<sub>B</sub></code>.',
+        answerVerifyHtml: 'Kiểm chứng qua độ bội spin trạng thái cơ bản triplet <code>³Σ<sub>g</sub>⁻</code>: <code>2S + 1 = 3 ⇒ S = 1</code> ⇒ <code>μ<sub>s</sub> = g<sub>e</sub>√[S(S + 1)] μ<sub>B</sub> = 2√(1 × 2) μ<sub>B</sub> = 2√2 μ<sub>B</sub> = 2.83 μ<sub>B</sub></code>.',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy MO &amp; từ tính của B₂ thường gặp trong đề INChO &amp; USNCO</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên hiệu ứng trộn lẫn <code>2s–2p</code> nên xếp <code>σ<sub>2p<sub>z</sub></sub></code> thấp hơn <code>π<sub>2p</sub></code> giống <code>O₂</code>):</b> Nếu xếp sai <code>σ<sub>2p<sub>z</sub></sub></code> xuống dưới, 2 electron cuối sẽ chui hết vào <code>(σ<sub>2p<sub>z</sub></sub>)²</code> ghép đôi kín, dẫn tới kết luận sai <code>n = 0</code> và <code>μ<sub>s</sub> = 0 μ<sub>B</sub></code> (nghịch từ)!</li>
+            <li><b>Bẫy 2 (Ghép đôi cả 2 electron vào chung một orbital <code>(π<sub>2p<sub>x</sub></sub>)²(π<sub>2p<sub>y</sub></sub>)⁰</code> vi phạm quy tắc Hund):</b> Hai orbital <code>π<sub>2p<sub>x</sub></sub></code> và <code>π<sub>2p<sub>y</sub></sub></code> suy biến năng lượng nên electron bắt buộc đứng độc thân trước khi ghép đôi!</li>
+            <li><b>Bẫy 3 (Nhầm giá trị mômen từ spin <code>μ<sub>s</sub> = √[n(n + 2)]</code> thành tổng spin đơn thuần <code>n × 1 = 2.00 μ<sub>B</sub></code> hoặc <code>n/2 = 1.00 μ<sub>B</sub></code>):</b> Trong không gian lượng tử 3 chiều, do nguyên lý bất định Heisenberg cho các thành phần <code>S<sub>x</sub>, S<sub>y</sub></code>, độ lớn toàn phần của vectơ spin luôn lớn hơn hình chiếu cực đại <code>n = 2S</code> (<code>√8 ≈ 2.83 &gt; 2.00</code>)!</li>
+          </ul>
+        `
+      },
+
+      exam3: {
+        title: 'Chu Trình Born–Haber Tính Năng Lượng Phân Ly Mạng Lưới Tinh Thể MgO & Bẫy Electron Thứ Hai',
+        exam: 'UKChO (RSC Anh Quốc) & Olympic 30/4',
+        twistSummary: 'Khép kín chu trình nhiệt hóa học 7 bước của vật liệu gốm chịu lửa MgO: giải mã nghịch lý vì sao quá trình O⁻ + e⁻ → O²⁻ thu nhiệt dữ dội (+798 kJ/mol) nhưng tinh thể MgO vẫn bền vững phi thường.',
+        answerUnit: 'kJ/mol',
+        answerTolerance: { value: 3845, relTol: 0.003, absTol: 3 },
+        answerPlaceholder: 'Nhập năng lượng phân ly mạng lưới U_L theo kJ/mol (VD: 3845)...',
+        acceptedAnswers: ['3845'],
+        statementHtml: `
+          <p>Magie oxit <code>MgO</code> (nhiệt độ nóng chảy <code>2852 °C</code>) là vật liệu gốm chịu lửa cốt lõi lót thành lò luyện thép nhờ năng lượng mạng lưới tinh thể ion cực lớn. Xét năng lượng phân ly mạng lưới tinh thể <code>U<sub>L</sub></code> được định nghĩa theo chiều tách <code>1 mol</code> tinh thể rắn thành các ion tự do ở pha khí: <code>MgO(r)</code> ${rxn('')} <code>Mg²⁺(k) + O²⁻(k)</code> (<code>ΔH° = +U<sub>L</sub></code>). Cho bộ dữ liệu nhiệt động chuẩn ở <code>298 K</code>:</p>
+          <ul>
+            <li>Nhiệt tạo thành chuẩn của magie oxit: <code>Δ<sub>f</sub>H°(MgO, r) = −602 kJ/mol</code>; nhiệt thăng hoa của magie kim loại: <code>Δ<sub>sub</sub>H°(Mg) = +148 kJ/mol</code>.</li>
+            <li>Năng lượng ion hóa thứ nhất và thứ hai của magie: <code>I₁(Mg) = +738 kJ/mol</code>; <code>I₂(Mg) = +1451 kJ/mol</code>.</li>
+            <li>Năng lượng phân ly liên kết đôi phân tử oxy: <code>D(O=O) = +498 kJ/mol</code>.</li>
+            <li>Enthalpy gắn electron thứ nhất và thứ hai của nguyên tử oxy: <code>Δ<sub>eg</sub>H₁(O ⟶ O⁻) = −141 kJ/mol</code> và <code>Δ<sub>eg</sub>H₂(O⁻ ⟶ O²⁻) = +798 kJ/mol</code>.</li>
+          </ul>
+          <p>Tính năng lượng phân ly mạng lưới tinh thể <code>U<sub>L</sub></code> của magie oxit <code>MgO</code> (theo đơn vị <code>kJ/mol</code>).</p>
+        `,
+        hints: [
+          'Để tạo <code>1 mol MgO(r)</code> từ các đơn chất bền (<code>Mg(r) + ½O₂(k) ⟶ MgO(r)</code>), chỉ cần nguyên tử hóa <b><code>1/2 mol</code> phân tử <code>O₂(k)</code></b>, nên nhiệt nguyên tử hóa oxy là <code>½ × D(O=O) = ½ × 498 = +249 kJ/mol</code>!',
+          'Giữ nguyên đúng dấu của mọi quá trình sơ cấp: chú ý <code>Δ<sub>eg</sub>H₁ = −141 kJ/mol</code> (tỏa nhiệt) nhưng <code>Δ<sub>eg</sub>H₂ = +798 kJ/mol</code> (<b>thu nhiệt mạnh</b> do lực đẩy tĩnh điện giữa <code>O⁻</code> và <code>e⁻</code>).',
+          'Theo định luật Hess: <code>Δ<sub>f</sub>H°(MgO) = Δ<sub>sub</sub>H° + ½D(O=O) + I₁ + I₂ + Δ<sub>eg</sub>H₁ + Δ<sub>eg</sub>H₂ − U<sub>L</sub></code> (vì quá trình kết tụ <code>Mg²⁺(k) + O²⁻(k) ⟶ MgO(r)</code> tỏa nhiệt <code>−U<sub>L</sub></code>).'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Không một thiết bị nào có thể nung bay hơi trực tiếp tinh thể <code>MgO(r)</code> ở <code>298 K</code> thành đám mây ion nguyên chất <code>Mg²⁺(k) + O²⁻(k)</code> để đo trực tiếp <code>U<sub>L</sub></code> (khi nung cực nóng, <code>MgO</code> chủ yếu hóa hơi thành phân tử trung hòa và nguyên tử!). Năm 1919, Max Born và Fritz Haber đã ứng dụng tính chất hàm trạng thái của Enthalpy (Định luật Hess) để thiết kế một "đường vòng khép kín": đi từ đơn chất chuẩn <code>Mg(r) + ½O₂(k)</code> lên đỉnh núi ion khí <code>Mg²⁺(k) + O²⁻(k)</code> qua 6 bước đo được bằng quang phổ và nhiệt lượng kế, rồi thả rơi thẳng đứng xuống đáy giếng tinh thể <code>MgO(r)</code>! Đặc biệt thú vị: ở pha khí tự do, anion <code>O²⁻(k)</code> hoàn toàn không bền (gắn electron thứ hai vào <code>O⁻</code> tốn tới <code>+798 kJ/mol</code> vì hai điện tích âm đẩy nhau kịch liệt); ion <code>O²⁻</code> chỉ tồn tại được nhờ giếng thế hút tĩnh điện khổng lồ <code>−U<sub>L</sub></code> của mạng tinh thể bao quanh!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Kiểm soát hệ số hợp thức 1/2 trước năng lượng liên kết D(O=O)):</b> Phản ứng tạo thành chuẩn <code>1 mol MgO(r)</code> chỉ dùng <code>1/2 mol O₂(k)</code> để sinh <code>1 mol O(k)</code> ⇒ enthalpy nguyên tử hóa oxy là <code>Δ<sub>at</sub>H°(O) = ½ × (+498) = +249 kJ/mol</code>.</li>
+            <li><b>Mở khóa 2 (Kiểm soát dấu ngược chiều giữa U<sub>L</sub> phân ly và Δ<sub>lat</sub>H° kết tụ):</b> Đề định nghĩa <code>U<sub>L</sub> &gt; 0</code> theo chiều <b>phân ly</b> <code>MgO(r) → Mg²⁺(k) + O²⁻(k)</code>, nên chiều <b>kết tụ mạng lưới</b> trong chu trình tạo thành từ ion khí có enthalpy bằng <code>−U<sub>L</sub></code>.</li>
+            <li><b>Mở khóa 3 (Cộng chính xác tổng chi phí tạo ion khí rồi trừ Δ<sub>f</sub>H°):</b> Tổng chi phí tạo <code>Mg²⁺(k) + O²⁻(k)</code> từ đơn chất là <code>148 + 249 + 738 + 1451 − 141 + 798 = +3243 kJ/mol</code> ⇒ <code>U<sub>L</sub> = 3243 − (−602) = 3845 kJ/mol</code>.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm tra hệ số hợp thức nguyên tử hóa oxy &amp; Quy ước dấu chu trình):</b></p>
+          <ul>
+            <li>Phương trình nhiệt tạo thành chuẩn của <code>1 mol MgO(r)</code> từ các đơn chất bền ở <code>298 K, 1 bar</code>: <code>Mg(r) + ½O₂(k)</code> ${rxn('')} <code>MgO(r)</code> có <code>Δ<sub>f</sub>H° = −602 kJ/mol</code>.</li>
+            <li>Chuỗi quá trình tạo cation khí <code>Mg²⁺(k)</code> từ <code>1 mol Mg(r)</code>: thăng hoa <code>Δ<sub>sub</sub>H° = +148 kJ/mol</code>; ion hóa lần 1 và lần 2: <code>I₁ = +738 kJ/mol</code>, <code>I₂ = +1451 kJ/mol</code>.</li>
+            <li>Chuỗi quá trình tạo anion khí <code>O²⁻(k)</code> từ <code>½ mol O₂(k)</code>: nhiệt nguyên tử hóa tạo <code>1 mol O(k)</code> bằng một nửa năng lượng phân ly liên kết <code>O=O</code>: <code>Δ<sub>at</sub>H°(O) = ½ · D(O=O) = ½ × (+498 kJ/mol) = +249 kJ/mol</code>; gắn electron lần 1 và lần 2: <code>Δ<sub>eg</sub>H₁ = −141 kJ/mol</code>, <code>Δ<sub>eg</sub>H₂ = +798 kJ/mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Nhiệt nguyên tử hóa tạo <code>1 mol O(k)</code> là <code>+249 kJ/mol</code> và quá trình kết tụ mạng <code>Mg²⁺(k) + O²⁻(k) ⟶ MgO(r)</code> có biến thiên enthalpy là <code>−U<sub>L</sub></code>.</p>
+
+          <p><b>Bước 2 (Áp dụng định luật Hess khép kín chu trình Born–Haber &amp; Lập phương trình chữ tường minh):</b></p>
+          <p>Đi từ trạng thái đầu <code>Mg(r) + ½O₂(k)</code> tới trạng thái cuối <code>MgO(r)</code> theo hai con đường độc lập (đường trực tiếp <code>Δ<sub>f</sub>H°</code> và đường vòng 7 bước qua trạng thái trung gian <code>Mg²⁺(k) + O²⁻(k)</code>):</p>
+          <div class="math-block"><code>Δ<sub>f</sub>H°(MgO, r) = Δ<sub>sub</sub>H°(Mg) + I₁ + I₂ +</code> ${frac('1', '2')}<code>D(O=O) + Δ<sub>eg</sub>H₁ + Δ<sub>eg</sub>H₂ − U<sub>L</sub></code></div>
+          <p>Chuyển vế <code>−U<sub>L</sub></code> sang trái và <code>Δ<sub>f</sub>H°(MgO, r)</code> sang phải để cô lập đại lượng cần tìm <code>U<sub>L</sub></code>:</p>
+          <div class="math-block"><code>U<sub>L</sub> = [Δ<sub>sub</sub>H°(Mg) + I₁ + I₂ +</code> ${frac('1', '2')}<code>D(O=O) + Δ<sub>eg</sub>H₁ + Δ<sub>eg</sub>H₂] − Δ<sub>f</sub>H°(MgO, r)</code></div>
+          <ul>
+            <li>Cụm ngoặc vuông <code>ΔH<sub>ion khí</sub></code> biểu diễn tổng năng lượng cần cung cấp để biến <code>Mg(r) + ½O₂(k)</code> thành cặp ion khí cô lập <code>Mg²⁺(k) + O²⁻(k)</code> (trong đó 2 electron nhường từ <code>Mg</code> vừa khít với 2 electron nhận bởi <code>O</code>!).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Phương trình giải <code>U<sub>L</sub></code> hoàn toàn tường minh là <code>U<sub>L</sub> = ΔH<sub>ion khí</sub> − Δ<sub>f</sub>H°(MgO, r)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b></p>
+          <p>Trước tiên, tính riêng enthalpy tạo cation khí <code>Mg²⁺(k)</code> và enthalpy tạo anion khí <code>O²⁻(k)</code> từ các đơn chất chuẩn để kiểm soát chặt dấu âm – dương:</p>
+          <div class="math-block"><code>ΔH(Mg(r) → Mg²⁺(k) + 2e⁻)</code> = (+148) + (+738) + (+1451) = +2337 kJ/mol<br/><code>ΔH(½O₂(k) + 2e⁻ → O²⁻(k))</code> = (+249) + (−141) + (+798) = +906 kJ/mol<br/>⇒ <code>ΔH<sub>ion khí</sub></code> = (+2337) + (+906) = +3243 kJ/mol</div>
+          <p>Thay <code>ΔH<sub>ion khí</sub> = +3243 kJ/mol</code> và <code>Δ<sub>f</sub>H°(MgO, r) = −602 kJ/mol</code> vào biểu thức của <code>U<sub>L</sub></code>:</p>
+          <div class="math-block"><code>U<sub>L</sub></code> = (+3243 kJ/mol) − (−602 kJ/mol) = 3243 + 602 = <b>+3845 kJ/mol</b> = <b>3845 kJ/mol</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Năng lượng phân ly mạng lưới tinh thể của magie oxit là <code>U<sub>L</sub> = 3845 kJ/mol</code>.</p>
+
+          <p><b>Bước 4 (Thử lại khép kín vòng tổng bằng 0, Đối chiếu định luật Coulomb Born–Landé &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra tổng vòng kín Hess (<code>∮ ΔH = 0</code>):</b> Đi hết một vòng khép kín <code>Mg(r)+½O₂(k) → Mg²⁺(k)+O²⁻(k) → MgO(r) → Mg(r)+½O₂(k)</code> có tổng biến thiên enthalpy là <code>(+3243) + (−3845) + (+602) = 0 kJ/mol</code> (chính xác tuyệt đối!).</li>
+            <li><b>Kiểm chứng quy mô vật lý theo điện tích ion (Born–Landé):</b> Mạng <code>MgO</code> và mạng <code>NaF</code> có cùng kiểu cấu trúc lập phương kiểu <code>NaCl</code> và tổng bán kính ion gần như bằng nhau (<code>r(Mg²⁺) + r(O²⁻) ≈ 212 pm</code> so với <code>r(Na⁺) + r(F⁻) ≈ 235 pm</code>), nhưng vì tích điện tích <code>|z₊ · z₋|</code> của <code>Mg²⁺O²⁻</code> bằng <code>2 × 2 = 4</code> gấp <code>4</code> lần của <code>Na⁺F⁻</code> (<code>1 × 1 = 1</code>, <code>U<sub>L</sub> ≈ 923 kJ/mol</code>), nên <code>U<sub>L</sub>(MgO) = 3845 kJ/mol ≈ 4.17 × U<sub>L</sub>(NaF)</code> — hoàn toàn tương thích định luật Coulomb tinh thể và giải thích vì sao <code>MgO</code> không tan trong nước và chịu nhiệt tới <code>2852 °C</code>!</li>
+          </ul>
+          <p><b>Kết luận:</b> Năng lượng phân ly mạng lưới tinh thể của <code>MgO</code> là <code>U<sub>L</sub> = 3845 kJ/mol</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Phương pháp Thang Mức Enthalpy Tuyệt Đối lấy mốc H = 0 tại các đơn chất bền):</b> Đây là cách trình bày đồ thị thang năng lượng đặc sản của kỳ thi UKChO (Hội Hóa học Hoàng gia Anh — RSC) giúp triệt tiêu 100% lỗi nhầm dấu giữa <code>U<sub>L</sub></code> và <code>Δ<sub>lat</sub>H°</code>! Gán mức enthalpy gốc <code>H₀ = 0 kJ/mol</code> cho hỗn hợp đơn chất chuẩn <code>[Mg(r) + ½O₂(k)]</code>:</p>
+          <ul>
+            <li><b>Đáy giếng thế tinh thể <code>MgO(r)</code>:</b> nằm thấp hơn mức gốc một đoạn bằng nhiệt tạo thành chuẩn ⇒ <code>H<sub>đáy</sub> = −602 kJ/mol</code>.</li>
+            <li><b>Đỉnh đồi ion khí <code>[Mg²⁺(k) + O²⁻(k)]</code>:</b> nằm cao hơn mức gốc một đoạn bằng tổng các nấc leo lên ⇒ <code>H<sub>đỉnh</sub> = 148 + 738 + 1451 + 249 − 141 + 798 = +3243 kJ/mol</code>.</li>
+          </ul>
+
+          <p><b>Bước 2 (Đo khoảng cách thẳng đứng từ Đáy lên Đỉnh chính là năng lượng phân ly mạng lưới U<sub>L</sub>):</b> Theo đúng định nghĩa đề bài <code>MgO(r) [Đáy] ⟶ Mg²⁺(k) + O²⁻(k) [Đỉnh]</code>, biến thiên enthalpy luôn bằng tọa độ mức cuối trừ tọa độ mức đầu:</p>
+          <div class="math-block"><code>U<sub>L</sub> = H<sub>đỉnh</sub> − H<sub>đáy</sub></code> = (+3243 kJ/mol) − (−602 kJ/mol) = <b>3845 kJ/mol</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Trong phòng thi UKChO và IChO, đề bài lúc thì hỏi <i>Lattice Dissociation Enthalpy</i> (<code>U<sub>L</sub> &gt; 0</code>, từ Đáy lên Đỉnh), lúc thì hỏi <i>Lattice Formation Enthalpy</i> (<code>Δ<sub>lat</sub>H° &lt; 0</code>, từ Đỉnh xuống Đáy). Với phương pháp đặt hệ tọa độ <code>H<sub>đáy</sub></code> và <code>H<sub>đỉnh</sub></code> của <b>Cách 2</b>, bạn nhìn rõ mồn một tinh thể rắn nằm ở <code>−602</code> và ion khí nằm ở <code>+3243</code>: đi lên là <code>+3845 kJ/mol</code>, đi xuống là <code>−3845 kJ/mol</code>, không bao giờ có chuyện trừ nhầm <code>3243 − 602 = 2641</code>!</p>
+        `,
+        finalAnswerHtml: 'Năng lượng phân ly mạng lưới tinh thể của <code>MgO</code> là <code>U<sub>L</sub> = 3845 kJ/mol</code>.',
+        answerCalcHtml: '<code>ΔH<sub>ion khí</sub> = 148 + 738 + 1451 + (498 ÷ 2) − 141 + 798 = 3243 kJ/mol</code> ⇒ <code>U<sub>L</sub> = 3243 − (−602) = 3845 kJ/mol</code>.',
+        answerVerifyHtml: 'Kiểm chứng vòng kín Born–Haber: <code>Δ<sub>f</sub>H°(MgO) = ΔH<sub>ion khí</sub> − U<sub>L</sub> = +3243 − 3845 = −602 kJ/mol</code> (trùng khít nhiệt tạo thành chuẩn của <code>MgO(r)</code> ở 298 K).',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy chu trình Born–Haber của MgO trong đề UKChO &amp; Olympic 30/4</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên chia đôi năng lượng liên kết <code>D(O=O) = +498 kJ/mol</code> cho <code>½ mol O₂</code>):</b> Nếu cộng nguyên <code>+498</code> thay vì <code>+249 kJ/mol</code> sẽ bị dư mất <code>1 mol</code> nguyên tử oxy, dẫn tới đáp số sai <code>4094 kJ/mol</code>!</li>
+            <li><b>Bẫy 2 (Đảo dấu sai enthalpy gắn electron thứ hai <code>Δ<sub>eg</sub>H₂ = +798 kJ/mol</code> thành <code>−798</code>, hoặc nhầm giữa <i>ái lực electron EA</i> và <i>enthalpy gắn electron Δ<sub>eg</sub>H</i>):</b> Học sinh quen tay nghĩ "nhận electron luôn tỏa nhiệt" nên đổi <code>+798</code> thành <code>−798</code>, làm sai lệch mất <code>2 × 798 = 1596 kJ/mol</code> dẫn tới đáp số sai <code>2249 kJ/mol</code>!</li>
+            <li><b>Bẫy 3 (Cộng thay vì trừ <code>Δ<sub>f</sub>H° = −602 kJ/mol</code> khi chuyển vế):</b> Nếu lấy <code>3243 + (−602)</code> thay vì <code>3243 − (−602)</code> sẽ dẫn tới đáp số sai <code>2641 kJ/mol</code>!</li>
+          </ul>
+        `
+      },
+
+      exam4: {
+        title: 'Nghịch Lý Nhiệt Động Muối Giả Định MgCl(r) & Phản Ứng Tự Oxi Hóa – Khử Phân Hủy',
+        exam: 'Cambridge Chemistry Challenge (C3L6) & UKChO (RSC Anh Quốc)',
+        twistSummary: 'Phá vỡ một ngộ nhận kinh điển của hóa học phổ thông: hợp chất hóa trị I giả định MgCl(r) thực chất có nhiệt tạo thành TỎA NHIỆT (−125 kJ/mol), nhưng vẫn không thể tồn tại vì sụp đổ tự oxi hóa – khử xuống hố thế sâu gấp bội của MgCl₂(r)!',
+        answerUnit: 'kJ/mol',
+        answerTolerance: { value: -392, relTol: 0.005, absTol: 2 },
+        answerPlaceholder: 'Nhập Δ_r H° kèm dấu âm (VD: -392)...',
+        acceptedAnswers: ['-392'],
+        statementHtml: `
+          <p>Nhiều học sinh lầm tưởng rằng muối magie(I) clorua <code>MgCl(r)</code> không tồn tại ở điều kiện thường vì phản ứng tạo thành nó từ đơn chất bị thu nhiệt. Thực tế, khi ước tính chu trình Born–Haber cho phản ứng giả định <code>Mg(r) + ½Cl₂(k)</code> ${rxn('')} <code>MgCl(r)</code> (giả sử mạng kiểu <code>NaCl</code>) từ dữ liệu thực nghiệm gồm: nhiệt thăng hoa <code>Δ<sub>sub</sub>H°(Mg) = +148 kJ/mol</code>, năng lượng ion hóa thứ nhất <code>I₁(Mg) = +738 kJ/mol</code>, nhiệt nguyên tử hóa clo <code>½D(Cl–Cl) = +121 kJ/mol</code>, enthalpy gắn electron của clo <code>Δ<sub>eg</sub>H(Cl) = −349 kJ/mol</code> và enthalpy kết tụ mạng lưới <code>Δ<sub>lat</sub>H°(MgCl) = −783 kJ/mol</code>, ta lại thu được <code>Δ<sub>f</sub>H°(MgCl, r) &lt; 0</code>! Tuy nhiên, biết nhiệt tạo thành chuẩn của muối hóa trị II quen thuộc là <code>Δ<sub>f</sub>H°(MgCl₂, r) = −642 kJ/mol</code>.</p>
+          <p>Hãy tính biến thiên enthalpy chuẩn <code>Δ<sub>r</sub>H°</code> (theo đơn vị <code>kJ/mol</code>, ghi rõ dấu âm nếu tỏa nhiệt) của phản ứng tự oxi hóa – khử <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> giải thích vì sao <code>MgCl(r)</code> phân hủy tức thời.</p>
+        `,
+        hints: [
+          'Bước đầu tiên, cộng thẳng 5 đại lượng của chu trình Born–Haber để tìm <code>Δ<sub>f</sub>H°(MgCl, r)</code> — chú ý đề đã cho sẵn <code>½D(Cl–Cl) = +121 kJ/mol</code> (đừng chia 2 lần nữa!) và <code>Δ<sub>lat</sub>H°(MgCl) = −783 kJ/mol</code> (đã mang dấu âm của quá trình kết tụ mạng!).',
+          'Nhiệt tạo thành chuẩn của đơn chất bền <code>Mg(r)</code> ở <code>298 K</code> bằng <code>0 kJ/mol</code>.',
+          'Áp dụng hệ quả định luật Hess cho phản ứng <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code>: <code>Δ<sub>r</sub>H° = [0 + Δ<sub>f</sub>H°(MgCl₂, r)] − 2 · Δ<sub>f</sub>H°(MgCl, r)</code> (cẩn thận nhân hệ số <code>2</code> cho <code>MgCl</code>!).'
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là một trong những bài toán tư duy hóa vô cơ sâu sắc và nổi tiếng nhất của đề thi <b>Cambridge Chemistry Challenge (C3L6)</b>! Vì sao magie tốn thêm tới <code>I₂ = +1451 kJ/mol</code> để bứt electron thứ hai mà tự nhiên vẫn chọn <code>MgCl₂</code> chứ tuyệt đối không dừng lại ở <code>MgCl</code>? Nếu chỉ so sánh <code>MgCl(r)</code> với các đơn chất <code>Mg(r) + ½Cl₂(k)</code>, phép cộng Born–Haber cho thấy <code>Δ<sub>f</sub>H°(MgCl, r) = −125 kJ/mol &lt; 0</code> — nghĩa là <code>MgCl(r)</code> <b>bền hơn đơn chất</b> và hoàn toàn không tự phân hủy ngược về <code>Mg + ½Cl₂</code>! Nhưng trong nhiệt động học, một pha trung gian chỉ thực sự sống sót nếu nó nằm thấp hơn <b>dây cung nối hai pha lân cận</b> (điều kiện lồi nhiệt động / giản đồ Frost): khi hai phân tử <code>Mg⁺Cl⁻</code> đứng cạnh nhau trong mạng rắn, chỉ cần một ion <code>Mg⁺</code> nhường nốt electron cho ion <code>Mg⁺</code> bên cạnh (<code>2Mg⁺ → Mg⁰ + Mg²⁺</code>), năng lượng mạng lưới khổng lồ của <code>Mg²⁺(Cl⁻)₂</code> sẽ giải phóng một lượng nhiệt cực lớn đè bẹp hoàn toàn trạng thái <code>MgCl</code>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Đọc kỹ ký hiệu đề cho để tính đúng Δ<sub>f</sub>H°(MgCl, r) = −125 kJ/mol):</b> Đề đã cho sẵn <code>½D(Cl–Cl) = +121 kJ/mol</code> (không chia 2 nữa!) và <code>Δ<sub>lat</sub>H°(MgCl) = −783 kJ/mol</code> (chiều tạo mạng âm) ⇒ <code>Δ<sub>f</sub>H°(MgCl, r) = 148 + 738 + 121 − 349 − 783 = −125 kJ/mol</code>.</li>
+            <li><b>Mở khóa 2 (Áp dụng định luật Hess cho phản ứng tự oxi hóa – khử 2MgCl → Mg + MgCl₂):</b> Nhớ hệ số hợp thức <code>2</code> đứng trước <code>MgCl(r)</code> và <code>Δ<sub>f</sub>H°(Mg, r) = 0</code> ⇒ <code>Δ<sub>r</sub>H° = Δ<sub>f</sub>H°(MgCl₂, r) − 2 · Δ<sub>f</sub>H°(MgCl, r)</code>.</li>
+            <li><b>Mở khóa 3 (Kiểm soát dấu trừ hai số âm):</b> <code>Δ<sub>r</sub>H° = (−642) − 2 × (−125) = −642 + 250 = −392 kJ/mol</code> (tỏa nhiệt cực mạnh!).</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm tra định nghĩa dấu của từng số hạng Born–Haber &amp; Đơn chất chuẩn):</b></p>
+          <ul>
+            <li>Các số hạng sơ cấp tạo thành <code>1 mol</code> muối giả định <code>MgCl(r)</code> từ <code>Mg(r) + ½Cl₂(k)</code> (tất cả theo <code>kJ/mol</code>): <code>Δ<sub>sub</sub>H°(Mg) = +148</code>; <code>I₁(Mg) = +738</code>; nhiệt nguyên tử hóa tạo <code>1 mol Cl(k)</code> đã cho trực tiếp là <code>½D(Cl–Cl) = +121</code>; enthalpy gắn electron <code>Δ<sub>eg</sub>H(Cl) = −349</code>; enthalpy <b>tạo mạng lưới</b> (chiều kết tụ <code>Mg⁺(k) + Cl⁻(k) ⟶ MgCl(r)</code>) đã mang dấu âm <code>Δ<sub>lat</sub>H°(MgCl) = −783</code>.</li>
+            <li>Nhiệt tạo thành chuẩn đã biết ở <code>298 K</code>: <code>Δ<sub>f</sub>H°(MgCl₂, r) = −642 kJ/mol</code> và đối với đơn chất kim loại ở trạng thái bền <code>Δ<sub>f</sub>H°(Mg, r) = 0 kJ/mol</code>.</li>
+            <li>Phản ứng tự oxi hóa – khử (<i>disproportionation</i>) cần xét: <code>2MgCl(r)</code> ${rxn('')} <code>Mg(r) + MgCl₂(r)</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Mọi đại lượng tạo <code>1 mol MgCl(r)</code> đã ở đúng chiều thuận tạo thành (không chia đôi lại <code>+121</code> và giữ nguyên dấu âm của <code>−783</code>).</p>
+
+          <p><b>Bước 2 (Thiết lập biểu thức chu trình Born–Haber cho MgCl(r) &amp; Hệ thức Hess cho phản ứng tự phân hủy):</b></p>
+          <p>Áp dụng định luật Hess cộng toàn bộ 5 bước sơ cấp của chu trình Born–Haber từ <code>Mg(r) + ½Cl₂(k)</code> đến <code>MgCl(r)</code>:</p>
+          <div class="math-block"><code>Δ<sub>f</sub>H°(MgCl, r) = Δ<sub>sub</sub>H°(Mg) + I₁(Mg) +</code> ${frac('1', '2')}<code>D(Cl–Cl) + Δ<sub>eg</sub>H(Cl) + Δ<sub>lat</sub>H°(MgCl)</code></div>
+          <p>Tiếp theo, áp dụng công thức tính biến thiên enthalpy chuẩn của phản ứng từ nhiệt tạo thành chuẩn của các sản phẩm trừ đi các chất đầu (nhân đúng hệ số hợp thức <code>2</code> của <code>MgCl</code>):</p>
+          <div class="math-block"><code>Δ<sub>r</sub>H° = [Δ<sub>f</sub>H°(Mg, r) + Δ<sub>f</sub>H°(MgCl₂, r)] − 2 · Δ<sub>f</sub>H°(MgCl, r)</code></div>
+          <ul>
+            <li>Lưu ý biến thiên entropy <code>Δ<sub>r</sub>S°</code> của phản ứng pha rắn toàn phần <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> rất nhỏ (<code>TΔ<sub>r</sub>S° ≈ 0</code> ở <code>298 K</code>), nên <code>Δ<sub>r</sub>G° ≈ Δ<sub>r</sub>H°</code> quyết định toàn bộ chiều tự diễn biến!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Hai phương trình nối tiếp xác định trọn vẹn cả tính bền so với đơn chất lẫn tính bất bền tự oxi hóa – khử của <code>MgCl(r)</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm dấu):</b></p>
+          <p>Trước tiên, tính nhiệt tạo thành chuẩn của muối giả định <code>MgCl(r)</code> (gom nhóm các bước thu nhiệt và các bước tỏa nhiệt để tránh nhầm lẫn):</p>
+          <div class="math-block"><code>Δ<sub>f</sub>H°(MgCl, r)</code> = (+148 + 738 + 121) + (−349 − 783) = (+1007) + (−1132) = −125 kJ/mol</div>
+          <p>Kết quả <code>−125 kJ/mol &lt; 0</code> xác nhận sự tạo thành <code>MgCl(r)</code> từ đơn chất là tỏa nhiệt. Bây giờ thay <code>Δ<sub>f</sub>H°(MgCl, r) = −125 kJ/mol</code>, <code>Δ<sub>f</sub>H°(Mg, r) = 0</code> và <code>Δ<sub>f</sub>H°(MgCl₂, r) = −642 kJ/mol</code> vào biểu thức <code>Δ<sub>r</sub>H°</code>:</p>
+          <div class="math-block"><code>Δ<sub>r</sub>H°</code> = [0 + (−642 kJ/mol)] − 2 × (−125 kJ/mol) = −642 + 250 = <b>−392 kJ/mol</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Phản ứng tự oxi hóa – khử <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> tỏa nhiệt cực mạnh với <code>Δ<sub>r</sub>H° = −392 kJ/mol</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng so sánh mức năng lượng 2 mol hệ, Giải thích toàn diện nghịch lý &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm chứng trực quan trên cùng hệ quy chiếu khối lượng <code>(2 mol Mg + 1 mol Cl₂)</code>:</b> Nếu <code>2 mol Mg(r) + 1 mol Cl₂(k)</code> dừng ở trạng thái <code>2 mol MgCl(r)</code>, hệ chỉ hạ năng lượng xuống mức <code>2 × (−125) = −250 kJ</code>. Nhưng nếu hệ chuyển sang trạng thái <code>[1 mol Mg(r) + 1 mol MgCl₂(r)]</code> (cùng chứa đúng <code>2 Mg</code> và <code>2 Cl</code>!), năng lượng của hệ hạ sâu xuống tận mức <code>0 + (−642) = −642 kJ</code>! Khoảng sụt năng lượng thêm là <code>(−642) − (−250) = −392 kJ</code>.</li>
+            <li><b>Ý nghĩa hóa học cốt lõi:</b> Ngay cả khi tổng hợp được <code>MgCl(r)</code> ở trung gian, nó nằm trên một "sườn dốc không rào cản" cao hơn sản phẩm tự phân hủy tới <code>392 kJ/mol</code> (tức <code>196 kJ</code> trên mỗi mol <code>MgCl</code>), nên lập tức tự oxi hóa – khử thành bụi kim loại <code>Mg</code> và tinh thể <code>MgCl₂</code> bền vững!</li>
+          </ul>
+          <p><b>Kết luận:</b> Biến thiên enthalpy chuẩn của phản ứng là <code>Δ<sub>r</sub>H° = −392 kJ/mol</code>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tổ hợp tuyến tính hai phương trình phản ứng để khử trực tiếp khí Cl₂ mà không cần nhớ quy tắc sản phẩm trừ chất đầu):</b> Viết tường minh hai phương trình nhiệt hóa học chứa <code>Cl₂(k)</code>:</p>
+          <div class="math-block">(1) <code>Mg(r) + ½Cl₂(k) ⟶ MgCl(r)</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>ΔH₁ = 148 + 738 + 121 − 349 − 783 = −125 kJ/mol</code><br/>(2) <code>Mg(r) + Cl₂(k) ⟶ MgCl₂(r)</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <code>ΔH₂ = −642 kJ/mol</code></div>
+
+          <p><b>Bước 2 (Thực hiện phép tổ hợp đại số (2) − 2 × (1) để triệt tiêu hoàn toàn Cl₂(k)):</b> Đảo ngược phương trình (1) và nhân hệ số <code>2</code> được <code>2MgCl(r) ⟶ 2Mg(r) + Cl₂(k)</code> có <code>ΔH = −2 · ΔH₁ = −2 × (−125) = +250 kJ/mol</code>; cộng trực tiếp với phương trình (2) (rút gọn <code>Cl₂(k)</code> ở hai vế và rút gọn <code>1 Mg(r)</code> ở vế trái với <code>2 Mg(r)</code> ở vế phải còn <code>1 Mg(r)</code>):</p>
+          <div class="math-block"><code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> &nbsp; ⇒ &nbsp; <code>Δ<sub>r</sub>H° = ΔH₂ − 2 · ΔH₁</code> = (−642) + (+250) = <b>−392 kJ/mol</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Phép khử đại số <code>(2) − 2×(1)</code> của <b>Cách 2</b> là quy chuẩn trình bày an toàn tuyệt đối trong các bài toán nhiệt động hợp chất giả định của Cambridge C3L6 &amp; UKChO (như xét tính bền của <code>CaF(r)</code>, <code>AlCl(r)</code>, <code>CuF(r)</code> hay giải thích vì sao <code>MgCl₃(r)</code> không tồn tại do <code>I₃(Mg) = +7733 kJ/mol</code> phá vỡ vỏ khí hiếm Neon!). Bằng cách viết tường minh phép đảo chiều <code>+250 kJ/mol</code> trước khi cộng <code>−642 kJ/mol</code>, bạn không bao giờ bị vấp lỗi dấu trừ kép <code>− 2 × (−125)</code>!</p>
+        `,
+        finalAnswerHtml: 'Biến thiên enthalpy chuẩn của phản ứng tự oxi hóa – khử là <code>Δ<sub>r</sub>H° = −392 kJ/mol</code>.',
+        answerCalcHtml: '<code>Δ<sub>f</sub>H°(MgCl, r) = 148 + 738 + 121 − 349 − 783 = −125 kJ/mol</code>; <code>Δ<sub>r</sub>H° = Δ<sub>f</sub>H°(MgCl₂) − 2·Δ<sub>f</sub>H°(MgCl) = −642 − 2 × (−125) = −392 kJ/mol</code>.',
+        answerVerifyHtml: 'Kiểm chứng trên cùng <code>2 mol Mg + 1 mol Cl₂</code>: trạng thái <code>2 MgCl(r)</code> ở mức <code>−250 kJ</code>, trạng thái <code>Mg(r) + MgCl₂(r)</code> ở mức <code>−642 kJ</code> ⇒ chuyển từ <code>2 MgCl(r)</code> sang <code>Mg(r) + MgCl₂(r)</code> giải phóng <code>−642 − (−250) = −392 kJ/mol</code>.',
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Phân tích các bẫy nhiệt động muối giả định MgCl trong đề Cambridge C3L6 &amp; UKChO</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên nhân hệ số <code>2</code> cho <code>Δ<sub>f</sub>H°(MgCl, r)</code> trong phản ứng <code>2MgCl ⟶ Mg + MgCl₂</code>):</b> Nếu tính <code>(−642) − (−125)</code> mà quên hệ số <code>2</code> của <code>MgCl</code> sẽ dẫn tới đáp số sai <code>−517 kJ/mol</code>!</li>
+            <li><b>Bẫy 2 (Chia đôi một lần nữa giá trị <code>½D(Cl–Cl) = +121 kJ/mol</code> thành <code>+60.5 kJ/mol</code>):</b> Khác với Bài 3 cho <code>D(O=O) = +498</code>, ở bài này đề đã ghi rõ <code>1/2 D(Cl–Cl) = +121 kJ/mol</code> (vì <code>D(Cl–Cl) = +242 kJ/mol</code>)! Nếu chia đôi thêm lần nữa sẽ làm <code>Δ<sub>f</sub>H°(MgCl) = −185.5</code>, dẫn tới đáp số sai <code>−271 kJ/mol</code>!</li>
+            <li><b>Bẫy 3 (Quên ghi dấu âm <code>−</code> của phản ứng tỏa nhiệt hoặc đảo dấu sai <code>Δ<sub>lat</sub>H° = −783 kJ/mol</code>):</b> Đề yêu cầu rõ "ghi rõ dấu âm nếu tỏa nhiệt" nên điền <code>392</code> dương là sai quy ước nhiệt động (<code>+392 kJ/mol</code> sẽ mang ý nghĩa <code>MgCl</code> bền vững không tự phân hủy!).</li>
+          </ul>
+        `
+      }
     }
   ];
 
@@ -2256,6 +2964,41 @@
         2: '<b>Bài 2 (Muối Mohr + KMnO₄):</b> Áp dụng tỉ lệ <code>n(Fe²⁺) = 5·n(KMnO₄)</code> trên phần trích rồi nhân với hệ số bình định mức <code>100 ÷ 20 = 5</code>.',
         3: '<b>Bài 3 (Chuẩn độ ngược quặng MnO₂):</b> Lấy tổng <code>H₂C₂O₄</code> ban đầu trừ phần <code>H₂C₂O₄</code> dư (bằng <code>2.5 · n<sub>KMnO₄</sub></code>) để ra số mol <code>MnO₂</code>.',
         4: '<b>Bài 4 (Vitamin C với KIO₃ + KI):</b> Mỗi phân tử <code>KIO₃</code> sinh <code>3 I₂</code> tại chỗ (nhận <code>6e</code>) oxi hóa vừa đúng <code>3</code> phân tử Vitamin C (mỗi phân tử nhường <code>2e</code>).'
+      }
+    },
+    307: {
+      name: 'Tính Chất Tập Hợp Dung Dịch Loãng (ΔTf, ΔTb, Π), Hệ Số Van \'t Hoff i & Cân Bằng Đime Hóa',
+      formulaHtml: `
+        <code>ΔT<sub>f</sub> = i · K<sub>f</sub> · b</code>; &nbsp;&nbsp;
+        <code>Π = i · C · R · T</code>; &nbsp;&nbsp;
+        <b>Điện ly ν ion:</b> <code>i = 1 + (ν − 1)α</code>; &nbsp;&nbsp;
+        <b>Liên hợp m-me:</b> <code>i = 1 − (1 −</code> ${frac('1', 'm')}<code>)β</code>
+      `,
+      symbolsHtml: '<code>ΔT<sub>f</sub> = T°<sub>f</sub> − T<sub>f</sub></code>: độ hạ điểm đông đặc (°C hoặc K); <code>K<sub>f</sub></code>: hằng số nghiệm lạnh đặc trưng riêng cho từng dung môi (°C·kg/mol); <code>b</code>: nồng độ molan (mol chất tan / kg dung môi nguyên chất); <code>Π</code>: áp suất thẩm thấu (atm); <code>i</code>: hệ số Van \'t Hoff; <code>α, β</code>: độ điện ly và độ liên hợp phân tử.',
+      operationHtml: 'Trong dung dịch loãng của chất tan không bay hơi, sự tăng entropy trộn lẫn hạ thấp thế hóa học của dung môi lỏng (<code>μ<sub>dm</sub> = μ°<sub>dm</sub> + RT ln x<sub>dm</sub></code>), làm hạ điểm đông đặc, tăng điểm sôi và sinh ra áp suất thẩm thấu qua màng bán thấm. Mọi tính chất tập hợp chỉ phụ thuộc vào <b>tổng số lượng tiểu phân chất tan thực tế</b> trong một đơn vị dung môi/dung dịch chứ không phụ thuộc vào bản chất hóa học của từng hạt.',
+      applicationsHtml: 'Pha dung dịch chống đông két nước ô tô và chất phá băng đường băng máy bay, xác định phân tử khối đại phân tử protein/enzyme (kDa) bằng thẩm thấu kế màng, pha dung dịch truyền tĩnh mạch đẳng trương <code>0.9% NaCl</code> (~<code>308 mOsm/L</code>) và khử mặn nước biển bằng thẩm thấu ngược (RO).',
+      examFormulas: {
+        1: '<b>Bài 1 (Chống đông etylen glicol):</b> Chất không điện ly (<code>i = 1</code>) trong <code>m<sub>dm</sub> (kg)</code> nước: <code>b = ΔT<sub>f</sub> ÷ K<sub>f</sub></code> và <code>m<sub>ct</sub> = b · m<sub>dm</sub> · M</code>.',
+        2: '<b>Bài 2 (Osmometry đo M enzyme):</b> Đồng bộ <code>(L, atm, K)</code> với <code>R = 0.0820</code> để tính <code>M = (m · R · T) ÷ (Π · V)</code> rồi chia <code>1000</code> sang <code>kDa</code>.',
+        3: '<b>Bài 3 (Độ điện ly axit yếu HA):</b> Với <code>ν = 2</code> (<code>HA ⇌ H⁺ + A⁻</code>), hệ số Van \'t Hoff là <code>i = 1 + α = ΔT<sub>f</sub> ÷ (K<sub>f</sub> · b)</code>.',
+        4: '<b>Bài 4 (Đime hóa CH₃COOH trong benzen):</b> Cứ <code>2</code> monome chập thành <code>1</code> đime (<code>m = 2</code>) nên <code>i = 1 − β/2 &lt; 1</code>, suy ra <code>β = 2(1 − i)</code>.'
+      }
+    },
+    308: {
+      name: 'Thuyết Orbital Phân Tử (LCAO–MO), Mômen Từ Spin Lượng Tử & Chu Trình Nhiệt Động Born–Haber',
+      formulaHtml: `
+        <code>BO =</code> ${frac('N<sub>b</sub> − N<sub>a</sub>', '2')}; &nbsp;&nbsp;
+        <code>μ<sub>s</sub> = √[n(n + 2)] · μ<sub>B</sub></code>; &nbsp;&nbsp;
+        <code>Δ<sub>f</sub>H°(MX<sub>ν</sub>) = Δ<sub>sub</sub>H° + ∑I +</code> ${frac('ν', '2')}<code>D(X₂) + ν·Δ<sub>eg</sub>H − U<sub>L</sub></code>
+      `,
+      symbolsHtml: '<code>BO</code>: bậc liên kết cộng hóa trị MO; <code>N<sub>b</sub>, N<sub>a</sub></code>: tổng electron trong MO liên kết và MO phản liên kết (<code>*</code>); <code>n</code>: số electron độc thân; <code>μ<sub>B</sub></code>: magneton Bohr; <code>U<sub>L</sub> &gt; 0</code>: năng lượng phân ly mạng lưới tinh thể ion thành các ion tự do ở pha khí (kJ/mol).',
+      operationHtml: 'Trong các phân tử hai nguyên tử chu kỳ 2 có tổng electron <code>≤ 14</code> (<code>Li₂ → N₂</code>), sự trộn lẫn đối xứng <code>2s–2p</code> đẩy mức <code>σ<sub>2p<sub>z</sub></sub></code> lên trên cặp suy biến <code>(π<sub>2p<sub>x</sub></sub> = π<sub>2p<sub>y</sub></sub>)</code>; từ <code>O₂</code> trở đi (<code>≥ 15 e</code>) trật tự trở về <code>σ<sub>2p<sub>z</sub></sub> &lt; π<sub>2p</sub></code>. Đối với tinh thể ion, chu trình Born–Haber khép kín định luật Hess giữa nhiệt tạo thành thực nghiệm với các bước nguyên tử hóa, ion hóa pha khí và giếng thế tĩnh điện mạng lưới <code>U<sub>L</sub></code>.',
+      applicationsHtml: 'Thiết kế bình tái sinh dưỡng khí superoxit <code>KO₂</code> cho tàu ngầm – trạm vũ trụ, đo phổ cộng hưởng từ spin electron (ESR) xác định gốc tự do, chế tạo gạch gốm chịu lửa <code>MgO</code> lò luyện thép và dự đoán tính bền nhiệt động của các trạng thái oxi hóa lạ.',
+      examFormulas: {
+        1: '<b>Bài 1 (Ion superoxit O₂⁻):</b> Thêm <code>1 e</code> vào mức phản liên kết <code>(π*<sub>2p</sub>)²</code> của <code>O₂</code> thành <code>(π*<sub>2p</sub>)³</code> làm bậc liên kết giảm từ <code>2.0</code> xuống <code>BO = (8 − 5)/2 = 1.5</code>.',
+        2: '<b>Bài 2 (Từ tính của đibo B₂):</b> Nhờ trộn <code>2s–2p</code>, 2 electron hóa trị ngoài cùng chia đều vào <code>(π<sub>2p<sub>x</sub></sub>)¹(π<sub>2p<sub>y</sub></sub>)¹</code> theo quy tắc Hund (<code>n = 2</code>) cho <code>μ<sub>s</sub> = √8 ≈ 2.83 μ<sub>B</sub></code>.',
+        3: '<b>Bài 3 (Chu trình Born–Haber MgO):</b> Nhớ lấy <code>½ D(O=O) = +249 kJ/mol</code> và giữ dấu dương thu nhiệt của <code>Δ<sub>eg</sub>H₂(O⁻ → O²⁻) = +798 kJ/mol</code> để tìm <code>U<sub>L</sub> = 3845 kJ/mol</code>.',
+        4: '<b>Bài 4 (Nghịch lý muối giả định MgCl):</b> Dù <code>Δ<sub>f</sub>H°(MgCl, r) = −125 kJ/mol &lt; 0</code>, phản ứng tự oxi hóa – khử <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> tỏa nhiệt dữ dội <code>−392 kJ/mol</code> khiến <code>MgCl</code> phân hủy tức khắc.'
       }
     }
   };
@@ -2417,6 +3160,58 @@
           howToThinkHtml: 'Phân biệt hai họ chuẩn độ iot trong tiếng Anh học thuật: <b>Iodimetry</b> (chuẩn độ trực tiếp chất khử mạnh như Vitamin C bằng <code>I₂</code> / <code>KIO₃+KI</code>, cho hồ tinh bột từ đầu, không màu → xanh tím) và <b>Iodometry</b> (cho <code>KI</code> dư gặp chất oxi hóa giải phóng <code>I₂</code> rồi chuẩn độ bằng <code>Na₂S₂O₃</code>, cho hồ tinh bột lúc sắp hết màu vàng rơm, xanh tím → không màu)!',
           theoryApplyHtml: 'Trong hệ <code>KIO₃ + 5KI</code> dư, mỗi <code>1 mol KIO₃</code> cung cấp <code>3 mol I₂</code> tương đương <code>6 mol electron</code> oxi hóa được <code>3 mol</code> Vitamin C.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Vì sao khi pha mẫu viên sủi Vitamin C phải dùng <b>nước cất vừa đun sôi để nguội</b> và chuẩn độ ngay lập tức? (Đáp số: Đun sôi để đuổi sạch oxy hòa tan <code>O₂</code>, tránh cho Vitamin C bị oxy không khí oxi hóa chậm trước khi kịp chuẩn độ!).'
+        }
+      }
+    },
+    307: {
+      theoryConditionsHtml: 'Các phương trình nghiệm lạnh <code>ΔT<sub>f</sub> = i·K<sub>f</sub>·b</code> và thẩm thấu <code>Π = i·C·R·T</code> đạt độ chính xác cao trong <b>miền dung dịch loãng</b> và đòi hỏi hai điều kiện biên nghiêm ngặt: (1) chất tan không bay hơi (cho độ tăng điểm sôi <code>ΔT<sub>b</sub></code>) và <b>không tạo dung dịch rắn đồng kết tinh với pha băng của dung môi</b> (cho nghiệm lạnh <code>ΔT<sub>f</sub></code>); (2) ở dung dịch điện ly nồng độ vừa và cao, lực hút tĩnh điện tạo cặp ion (Debye–Hückel) làm hệ số Van \'t Hoff thực tế nhỏ hơn nhẹ so với số ion lý thuyết (ví dụ <code>NaCl 0.10 m</code> có <code>i ≈ 1.87 &lt; 2.00</code>).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Nhà máy khử mặn nước biển công nghệ <b>Thẩm thấu ngược (Reverse Osmosis — RO)</b> vận hành bằng cách nén nước biển (nồng độ muối ~<code>0.6 M</code>, áp suất thẩm thấu <code>Π ≈ 27 – 30 atm</code>) ở áp suất thủy lực <code>60 – 70 atm &gt; Π</code> ép các phân tử <code>H₂O</code> đi ngược chiều tự nhiên qua màng polyamide bán thấm để thu nước ngọt tinh khiết!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Hễ gặp bài toán điểm đông đặc <code>T<sub>f</sub></code> hoặc điểm sôi <code>T<sub>b</sub></code>: gạch chân đỏ ngay cụm từ <b>"kg dung môi"</b>! Đừng bao giờ chia cho thể tích dung dịch hay cộng khối lượng chất tan vào mẫu số của nồng độ molan <code>b</code>.',
+          theoryApplyHtml: 'Hằng số nghiệm lạnh <code>K<sub>f</sub> = R·(T°<sub>f</sub>)² · M<sub>dm</sub> ÷ Δ<sub>fus</sub>H°</code> hoàn toàn chỉ phụ thuộc vào bản chất của dung môi (nước <code>1.86</code>, benzen <code>5.12</code>, long não camphor <code>37.7 °C·kg/mol</code>).',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Biết hằng số nghiệm sôi của nước là <code>K<sub>b</sub> = 0.512 °C·kg/mol</code>, dung dịch làm mát ô tô vừa pha ở Bài 1 (<code>b = 5.00 mol/kg</code>) sẽ sôi ở nhiệt độ bao nhiêu dưới áp suất <code>1 atm</code>? (Đáp số: <code>T<sub>b</sub> = 100.00 + 0.512 × 5.00 = 102.56 °C</code> — vừa chống đông mùa đông vừa chống sôi trào két nước mùa hè!).'
+        },
+        2: {
+          howToThinkHtml: 'Khi đề bài hỏi phân tử khối của <b>protein, enzyme, ADN hoặc polime</b> từ tính chất tập hợp, luôn kiểm tra bộ ba tương thích với <code>R = 0.0820 L·atm·mol⁻¹·K⁻¹</code>: thể tích theo <code>L</code>, áp suất theo <code>atm</code>, nhiệt độ theo <code>K</code>, và chú ý đơn vị đích <code>kDa = 1000 g/mol</code>!',
+          theoryApplyHtml: 'Phương trình <code>M = (m·R·T) ÷ (Π·V)</code> chính là phiên bản dung dịch loãng của phương trình Clapeyron – Mendeleev <code>P·V = (m/M)·R·T</code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu cột dung dịch enzyme ở Bài 2 có khối lượng riêng <code>d = 1.00 g/cm³</code> (biết <code>1.00 atm</code> tương ứng cột nước cao <code>1033 cm</code>), áp suất thẩm thấu <code>Π = 0.0123 atm</code> sẽ đẩy cột dịch trong ống mao quản dâng cao bao nhiêu xentimet? (Đáp số: <code>h = 0.0123 × 1033 = 12.7 cm</code> — đo cực dễ và chính xác!).'
+        },
+        3: {
+          howToThinkHtml: 'Thay vì học thuộc lòng công thức, hãy nhẩm trực tiếp trên <code>1</code> hạt gốc: mất <code>α</code> hạt gốc sinh ra <code>ν·α</code> hạt mới ⇒ tổng hạt là <code>1 − α + ν·α = 1 + (ν − 1)α</code>! Với axit đơn chức <code>ν = 2</code> thì <code>i = 1 + α</code>.',
+          theoryApplyHtml: 'Khi <code>i &gt; 1</code> chắc chắn xảy ra sự <b>phân ly (điện ly)</b>; khi <code>i &lt; 1</code> chắc chắn xảy ra sự <b>liên hợp (đime/trime hóa)</b>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Từ kết quả <code>α = 5.0%</code> ở nồng độ <code>0.200 M</code> (xấp xỉ <code>b ≈ C</code> cho dung dịch nước loãng), hãy tính hằng số phân ly axit <code>K<sub>a</sub></code> và <code>pK<sub>a</sub></code> của axit <code>HA</code> (Đáp số: <code>K<sub>a</sub> = Cα²/(1 − α) = 0.200 × 0.05² / 0.95 = 5.26 × 10⁻⁴ ⇒ pK<sub>a</sub> = 3.28</code>).'
+        },
+        4: {
+          howToThinkHtml: 'Cảnh giác cao độ với dung môi hữu cơ không phân cực (<b>benzen, xiclohexan, CCl₄</b>) hòa tan <b>axit cacboxylic</b>! Hai phân tử <code>R–COOH</code> ghép thành <code>1</code> đime vòng nên hệ số trong <code>i</code> phải là <code>1 − β/2</code> chứ tuyệt đối không phải <code>1 − β</code>!',
+          theoryApplyHtml: 'Dùng bảo toàn độ hụt hạt <code>n<sub>đime</sub> = n₀ − n<sub>hạt</sub></code> giúp xác định đồng thời cả độ đime hóa <code>β = 90.0%</code> lẫn nồng độ cân bằng của từng dạng.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Từ dữ kiện Bài 4, hãy tính hằng số cân bằng đime hóa theo nồng độ molan <code>K<sub>đime</sub> = b[(CH₃COOH)₂] ÷ b[CH₃COOH]²</code> trong benzen tại điểm đông đặc (Đáp số: <code>b<sub>đime</sub> = 0.045/0.200 = 0.225 m</code>, <code>b<sub>mono</sub> = 0.010/0.200 = 0.050 m ⇒ K<sub>đime</sub> = 0.225 / 0.050² = 90.0 kg/mol</code>).'
+        }
+      }
+    },
+    308: {
+      theoryConditionsHtml: 'Ranh giới chuyển đổi giữa giản đồ MO <b>có trộn lẫn <code>2s–2p</code></b> (<code>π<sub>2p</sub> &lt; σ<sub>2p<sub>z</sub></sub></code>) và giản đồ MO <b>không trộn lẫn</b> (<code>σ<sub>2p<sub>z</sub></sub> &lt; π<sub>2p</sub></code>) đối với phân tử đồng hạch chu kỳ 2 nằm chính xác giữa <code>N₂</code> (<code>14 e</code>) và <code>O₂</code> (<code>16 e</code>). Trong chu trình Born–Haber, cần phân biệt tuyệt đối hai quy ước quốc tế: <b>Ái lực electron <code>EA</code></b> (định nghĩa theo chiều bứt electron khỏi <code>X⁻(k) → X(k) + e⁻</code> nên <code>EA₁(Cl) &gt; 0</code>) và <b>Enthalpy gắn electron <code>Δ<sub>eg</sub>H</code></b> (chiều <code>X(k) + e⁻ → X⁻(k)</code>, tại <code>0 K</code> có <code>Δ<sub>eg</sub>H = −EA</code>!).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Năm 1962, nhà hóa học Neil Bartlett nhận thấy năng lượng ion hóa đầu tiên của phân tử <code>O₂</code> tạo <code>O₂⁺</code> (bứt electron phản liên kết <code>π*<sub>2p</sub></code> làm tăng bậc liên kết từ <code>2.0</code> lên <code>2.5</code>, <code>I₁ = +1175 kJ/mol</code>, tạo muối đỏ <code>O₂⁺[PtF₆]⁻</code>) gần như bằng đúng <code>I₁(Xe) = +1170 kJ/mol</code> — từ đó tổng hợp thành công hợp chất khí hiếm đầu tiên <code>Xe⁺[PtF₆]⁻</code>, lật đổ định kiến "khí trơ tuyệt đối" suốt nửa thế kỷ!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Khi xét chuỗi <code>O₂⁺, O₂, O₂⁻, O₂²⁻</code>: giữ cố định lõi <code>8</code> electron liên kết và <code>2</code> electron phản liên kết <code>σ*<sub>2s</sub></code>; chỉ cần theo dõi xem mức phản liên kết biên <code>(π*<sub>2p</sub>)<sup>k</sup></code> đang chứa mấy electron (<code>k = 1, 2, 3, 4</code>) để suy ngay <code>BO = (6 − k) ÷ 2</code>!',
+          theoryApplyHtml: 'Bậc liên kết càng cao thì năng lượng liên kết càng lớn, tần số dao động <code>ν̃</code> càng cao và độ dài liên kết càng ngắn: <code>d(O₂⁺) &lt; d(O₂) &lt; d(O₂⁻) &lt; d(O₂²⁻)</code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Trong 4 tiểu phân <code>O₂⁺, O₂, O₂⁻, O₂²⁻</code>, tiểu phân nào có tính <b>nghịch từ</b> (không bị nam châm hút)? (Đáp số: Chỉ duy nhất ion peroxit <code>O₂²⁻</code> vì mức <code>(π*<sub>2p</sub>)⁴</code> đã ghép đôi kín hoàn toàn <code>n = 0</code>; cả 3 tiểu phân còn lại đều thuận từ!).'
+        },
+        2: {
+          howToThinkHtml: 'Gặp các phân tử đầu chu kỳ 2 (<code>B₂, C₂, N₂</code>): kiểm tra ngay tổng số electron! Với <code>B₂</code> (<code>10 e ≤ 14 e</code>), vẽ cặp hai gạch ngang song song <code>π<sub>2p</sub></code> nằm <b>dưới</b> một gạch <code>σ<sub>2p<sub>z</sub></sub></code> trước khi thả từng electron vào theo quy tắc Hund.',
+          theoryApplyHtml: 'Hai spin độc thân song song (<code>n = 2</code>) cho mômen từ spin <code>μ<sub>s</sub> = √[2(2 + 2)] = √8 ≈ 2.83 μ<sub>B</sub></code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu phân tử <code>C₂</code> (<code>8</code> e hóa trị, nghịch từ, <code>BO = 2</code>) nhận thêm <code>2</code> electron tạo ion đicacbua <code>C₂²⁻</code> (có mặt trong đất đèn canxi cacbua <code>CaC₂</code>), bậc liên kết và từ tính của <code>C₂²⁻</code> là bao nhiêu? (Đáp số: Đẳng điện tử với <code>N₂</code> nên <code>BO = 3.0</code>, liên kết ba bền vững và nghịch từ <code>μ<sub>s</sub> = 0</code>!).'
+        },
+        3: {
+          howToThinkHtml: 'Trước khi bấm máy bất kỳ bài Born–Haber nào, kiểm tra 3 chốt an toàn: (1) Hệ số phân số trước <code>D(X₂)</code> để tạo đúng số nguyên tử <code>X</code> trong công thức muối; (2) Dấu thu nhiệt dương <code>+</code> của mọi <code>Iₖ</code> và <code>Δ<sub>eg</sub>H₂</code>; (3) Đề hỏi <code>U<sub>L</sub> &gt; 0</code> (phân ly) hay <code>Δ<sub>lat</sub>H° &lt; 0</code> (kết tụ)!',
+          theoryApplyHtml: 'Dựng trục tọa độ thẳng đứng với gốc <code>0</code> tại đơn chất chuẩn: <code>U<sub>L</sub> = H(ion khí) − H(tinh thể rắn) = (+3243) − (−602) = 3845 kJ/mol</code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu xét muối canxi clorua <code>CaCl₂(r)</code>, trong chu trình Born–Haber cần nhân hệ số mấy trước <code>D(Cl–Cl)</code> và trước <code>Δ<sub>eg</sub>H(Cl)</code>? (Đáp số: Cần <code>2 mol Cl(k)</code> nên dùng trọn <code>1 × D(Cl–Cl)</code> và nhân <code>2 × Δ<sub>eg</sub>H(Cl)</code>!).'
+        },
+        4: {
+          howToThinkHtml: 'Đừng bao giờ đánh đồng <i>"Δ<sub>f</sub>H° &lt; 0"</i> với <i>"hợp chất tồn tại bền vững"</i>! Một trạng thái oxi hóa trung gian chỉ bền nếu nó không tự phân hủy thành trạng thái oxi hóa thấp hơn và cao hơn kề hai bên nó (<code>2 M⁺ → M⁰ + M²⁺</code>).',
+          theoryApplyHtml: 'Tổ hợp Hess <code>Δ<sub>r</sub>H° = Δ<sub>f</sub>H°(MgCl₂) − 2·Δ<sub>f</sub>H°(MgCl) = −642 − 2(−125) = −392 kJ/mol</code> chứng minh sự tự phân hủy tỏa nhiệt mãnh liệt.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Vì sao hợp chất <code>MgCl₃(r)</code> chứa ion <code>Mg³⁺</code> cũng không thể tồn tại dù năng lượng mạng lưới của <code>Mg³⁺(Cl⁻)₃</code> còn lớn hơn cả <code>MgCl₂</code>? (Đáp số: Vì electron thứ 3 của Magie phải bứt ra từ vỏ lõi khí hiếm kín <code>2p⁶</code> với <code>I₃(Mg) = +7733 kJ/mol</code> quá khổng lồ, không năng lượng mạng lưới nào bù đắp nổi!).'
         }
       }
     }
