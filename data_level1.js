@@ -1,6 +1,6 @@
 /* ==========================================================================
    HÓA HỌC OLYMPIAD STUDIO — CẤP ĐỘ 1 (LỚP 6–7: KHTN NÂNG CAO, ANCQ JR & VANDA)
-   6 Chuyên Đề Cốt Lõi (101..106) × 4 Bài Phân Bậc = 24 Bài Toán Thực Nghiệm
+   8 Chuyên Đề Cốt Lõi (101, 102, 108, 104, 103, 107, 105, 106) × 4 Bài Phân Bậc = 32 Bài Toán Thực Nghiệm
    ========================================================================== */
 
 (function () {
@@ -21,7 +21,7 @@
       domain: 'atom',
       curriculumRank: 1,
       traditions: ['vn', 'asia'],
-      topic: 'Dạng 1: Hạt Cơ Bản (p, n, e), Đồng Vị & Nguyên Tử Khối Trung Bình',
+      topic: 'Chuyên đề 01: Hạt Cơ Bản (p, n, e), Đồng Vị & Nguyên Tử Khối Trung Bình',
       shortTitle: 'Hạt Cơ Bản (p, n, e), Đồng Vị & Nguyên Tử Khối Trung Bình',
       title: 'Giải Mã Tỉ Lệ Đồng Vị Clo Tự Nhiên Từ Phổ Khối Lượng',
       exam: 'ANCQ Hoàng Gia Úc (Junior) & KHTN Lớp 7 Nâng Cao',
@@ -334,7 +334,7 @@
       domain: 'inorg',
       curriculumRank: 2,
       traditions: ['vn', 'asia'],
-      topic: 'Dạng 2: Bảo Toàn Khối Lượng, Mol & Tỉ Khối Hỗn Hợp Khí',
+      topic: 'Chuyên đề 02: Bảo Toàn Khối Lượng, Mol & Tỉ Khối Hỗn Hợp Khí',
       shortTitle: 'Bảo Toàn Khối Lượng, Mol & Tỉ Khối Hỗn Hợp Khí',
       title: 'Nung Đá Vôi Có Lẫn Tạp Chất Trơ & Định Luật Lomonosov – Lavoisier',
       exam: 'KHTN Lớp 7–8 Trọng Tâm & ANCQ Junior',
@@ -450,7 +450,7 @@
           <ul>
             <li>Tổng khối lượng hỗn hợp bột hai kim loại ban đầu: <code>m<sub>KL</sub> = m(Mg) + m(Fe) = 10.4 g</code>.</li>
             <li>Lượng khí hiđro thoát ra sau khi kim loại tan hoàn toàn trong <code>HCl</code> dư: <code>n(H₂) = 0.30 mol</code>.</li>
-            <li>Khối lượng mol các chất/gốc từ nguyên tử khối (<code>H = 1, Mg = 24, Cl = 35.5, Fe = 56</code>): <code>M(H₂) = 2 g/mol</code>; <code>M(Cl) = 35.5 g/mol</code>; <code>M(HCl) = 1 + 35.5 = 36.5 g/mol</code>; <code>M(MgCl₂) = 95 g/mol</code>; <code>M(FeCl₂) = 127 g/mol</code>.</li>
+            <li>Khối lượng mol các chất/gốc từ nguyên tử khối (<code>H = 1, Mg = 24, Cl = 35.5, Fe = 56</code>): <code>M(H₂) = 2 × 1 = 2 g/mol</code>; <code>M(Cl) = 35.5 g/mol</code>; <code>M(HCl) = 1 + 35.5 = 36.5 g/mol</code>; <code>M(MgCl₂) = 24 + 2 × 35.5 = 95 g/mol</code>; <code>M(FeCl₂) = 56 + 2 × 35.5 = 127 g/mol</code>.</li>
             <li>Ý nghĩa điều kiện cô cạn trong khí trơ: axit <code>HCl</code> là chất khí hòa tan nên phần <code>HCl</code> lấy dư bay hơi hết cùng hơi nước khi đun khô; khí trơ ngăn không cho <code>O₂</code> không khí oxi hóa <code>FeCl₂</code>, đảm bảo chất rắn khan cuối cùng chỉ gồm đúng <code>MgCl₂</code> và <code>FeCl₂</code>.</li>
           </ul>
           <p>✅ <b>Chốt Bước 1:</b> Xác định rõ hệ phản ứng sạch tạo muối clorua khan (<code>MgCl₂, FeCl₂</code>) từ <code>10.4 g</code> kim loại và giải phóng <code>0.30 mol H₂</code>.</p>
@@ -591,7 +591,7 @@
           <ul>
             <li>Giai đoạn 1 (Oxi hóa sắt): Đốt <code>m(Fe) = 16.8 g</code> bột sắt (<code>M(Fe) = 56 g/mol ⟹ n(Fe) = 16.8 ÷ 56 = 0.30 mol</code>) thu được <code>m(Y) = 22.4 g</code> hỗn hợp rắn <code>Y</code> chỉ gồm 3 oxit <code>FeO, Fe₃O₄, Fe₂O₃</code> (tức trong <code>Y</code> chỉ chứa hai nguyên tố duy nhất là <code>Fe</code> và <code>O</code>).</li>
             <li>Giai đoạn 2 (Hòa tan bằng axit): Dùng vừa đủ dung dịch <code>HCl</code> có nồng độ mol <code>C<sub>M</sub> = 2.0 M = 2.0 mol/L</code> tạo dung dịch chỉ chứa các muối sắt clorua (<code>FeCl₂, FeCl₃</code>) và nước <code>H₂O</code> (không có khí thoát ra).</li>
-            <li>Nguyên tử khối và hệ số đổi đơn vị thể tích: <code>M(O) = 16 g/mol</code>, <code>M(H) = 1 g/mol</code>, <code>M(Cl) = 35.5 g/mol</code>; <code>1 L = 1000 mL</code>.</li>
+            <li>Nguyên tử khối, khối lượng mol và hệ số đổi đơn vị thể tích: <code>M(O) = 16 g/mol</code>, <code>M(H) = 1 g/mol</code>, <code>M(Cl) = 35.5 g/mol</code>, <code>M(HCl) = 1 + 35.5 = 36.5 g/mol</code>, <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>; <code>1 L = 1000 mL</code>.</li>
           </ul>
           <p>✅ <b>Chốt Bước 1:</b> Quy hỗn hợp 3 oxit <code>Y</code> (<code>22.4 g</code>) về hai thành phần nguyên tố cấu tạo là <code>Fe</code> (<code>16.8 g</code>, tức <code>0.30 mol</code>) và <code>O</code> chưa biết.</p>
 
@@ -632,19 +632,636 @@
     },
 
     /* ======================================================================
+       CHUYÊN ĐỀ 108: ĐỊNH LUẬT KHÍ BOYLE–CHARLES, TÚI KHÍ NaN₃ & THU KHÍ ĐẨY NƯỚC
+       ====================================================================== */
+    {
+      id: 108,
+      grade: 1,
+      domain: 'phys',
+      curriculumRank: 3,
+      traditions: ['eu_cont', 'us', 'asia'],
+      topic: 'Chuyên đề 03: Định Luật Khí Boyle–Charles, Túi Khí NaN₃ & Thu Khí Đẩy Nước',
+      shortTitle: 'Định Luật Khí Boyle–Charles, Túi Khí NaN₃ & Thu Khí Đẩy Nước',
+      title: 'Hiệu Chỉnh Áp Suất Hơi Nước Bão Hòa Khi Thu Khí O₂ Bằng Ống Đo Khí Eudiometer',
+      exam: 'Chemie – die stimmt! (Đức) & Waterloo Avogadro Prep (Canada)',
+      stars: 2,
+      vizId: 'chem_108_gaslaw',
+      vizTitle: 'Ống Đo Khí Eudiometer Đẩy Nước, Định Luật Boyle–Charles & Túi Khí NaN₃',
+      vizGuideHtml: 'Điều chỉnh áp suất, nhiệt độ tuyệt đối Kelvin và độ bão hòa hơi nước để quan sát thể tích thực của chất khí lý tưởng.',
+      answerUnit: 'mmol',
+      answerTolerance: { value: 25, relTol: 0.008, absTol: 0.15 },
+      answerPlaceholder: 'Nhập số mmol khí O₂ khô thu được...',
+      acceptedAnswers: ['25', '25.0'],
+      statementHtml: `
+        <p>Trong thí nghiệm thu khí oxi <code>O₂</code> bằng phương pháp đẩy nước bên trong ống đo khí chia vạch (<i>Eudiometer</i>) ở nhiệt độ phòng <code>27 °C</code> (<code>T = 300 K</code>), học sinh nâng hạ ống sao cho mực nước bên trong ống ngang bằng với mực nước ngoài chậu; khi đó tổng áp suất hỗn hợp khí ẩm trong ống đúng bằng áp suất khí quyển bên ngoài <code>P<sub>tổng</sub> = 786.7 mmHg</code> và thể tích khí đọc được trên ống là <code>V = 615 mL</code> (<code>0.615 L</code>). Biết áp suất hơi nước bão hòa ở <code>27 °C</code> là <code>P(H₂O) = 26.7 mmHg</code>, quy đổi <code>1.000 atm = 760.0 mmHg</code> và hằng số khí lý tưởng <code>R = 0.0820 L·atm/(mol·K)</code>.</p>
+        <p>Tính số milimol (theo đơn vị <code>mmol</code>) khí <code>O₂</code> khô thực tế thu được trong ống đo khí.</p>
+      `,
+      hints: [
+        'Khí thu được phía trên mặt nước luôn là <b>hỗn hợp khí ẩm</b> gồm <code>O₂</code> và hơi nước bão hòa! Theo Định luật Dalton, hãy lấy <code>P<sub>tổng</sub> − P(H₂O)</code> để tìm áp suất riêng phần của riêng khí <code>O₂</code> khô.',
+        'Đổi áp suất riêng phần của <code>O₂</code> khô từ <code>mmHg</code> sang <code>atm</code> (chia cho <code>760.0</code>), dùng thể tích <code>V = 0.615 L</code> và nhiệt độ tuyệt đối <code>T = 300 K</code>.',
+        'Áp dụng phương trình trạng thái khí lý tưởng <code>P × V = n × R × T</code> để tìm số <code>mol</code> khí <code>O₂</code>, sau đó nhân <code>1000</code> để đổi ra <code>mmol</code>.'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Phương pháp thu khí đẩy nước vào ống úp ngược <i>Eudiometer</i> là kỹ thuật cổ điển nhất để đo thể tích các khí ít tan trong nước như <code>O₂, H₂, N₂</code>. Thế nhưng không gian khí phía trên mặt nước trong ống hoàn toàn không phải là <code>O₂</code> tinh khiết 100%! Ngay khi bọt khí sục qua cột nước ở <code>27 °C</code>, các phân tử nước lỏng lập tức bay hơi trộn lẫn vào khoảng không đó cho đến khi đạt trạng thái cân bằng bão hòa hơi nước với áp suất riêng phần <code>P(H₂O) = 26.7 mmHg</code>. Thao tác thực hành "chỉnh mực nước trong ống ngang bằng mực nước ngoài chậu" giúp triệt tiêu áp suất cột nước thủy tĩnh để đảm bảo <code>P<sub>khí trong ống</sub> = P<sub>khí quyển</sub> = 786.7 mmHg</code>; nhưng nếu bạn đem thẳng con số <code>786.7 mmHg</code> lắp vào phương trình <code>PV = nRT</code>, bạn đã đếm gộp cả số mol hơi nước thành số mol <code>O₂</code>! Bắt buộc phải dùng <b>Định luật áp suất riêng phần Dalton</b> trừ bỏ phần áp suất hơi nước trước tiên.</p>
+        <ol>
+          <li><b>Mở khóa 1 (Tách áp suất riêng phần của O₂ khô khỏi hơi nước bão hòa):</b> Theo Định luật Dalton, <code>P(O₂) = P<sub>tổng</sub> − P(H₂O) = 786.7 − 26.7 = 760.0 mmHg</code>, đổi sang đơn vị chuẩn khí quyển vừa đẹp tròn <code>1.000 atm</code>.</li>
+          <li><b>Mở khóa 2 (Đồng bộ hóa tứ giác đơn vị P – V – T – R):</b> Để khớp với hằng số <code>R = 0.0820 L·atm/(mol·K)</code>, các đại lượng phải ở đúng hệ <code>P (atm)</code>, <code>V = 0.615 L</code> và nhiệt độ tuyệt đối <code>T = 27 + 273 = 300 K</code>.</li>
+          <li><b>Mở khóa 3 (Giải phương trình trạng thái và quy đổi sang milimol):</b> Tính <code>n(O₂) = (P × V) ÷ (R × T)</code> ra đơn vị <code>mol</code> rồi nhân <code>1000</code> về đúng đơn vị <code>mmol</code> đề yêu cầu.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Định luật Dalton & PV = nRT ★',
+          title: 'Trừ áp suất hơi nước bão hòa và giải phương trình trạng thái khí lý tưởng',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện ống đo khí Eudiometer &amp; Đồng bộ hóa hệ đơn vị chuẩn với hằng số R):</b></p>
+            <ul>
+              <li>Điều kiện cân bằng thủy tĩnh (hai mặt thoáng trong và ngoài ống ngang nhau): tổng áp suất khí ẩm trong ống bằng áp suất khí quyển <code>P<sub>tổng</sub> = 786.7 mmHg</code>.</li>
+              <li>Áp suất hơi nước bão hòa ở <code>t = 27 °C</code>: <code>P(H₂O) = 26.7 mmHg</code>; hệ số đổi đơn vị: <code>1.000 atm = 760.0 mmHg</code>.</li>
+              <li>Thể tích toàn phần của vùng khí trong ống (cũng là thể tích mà riêng <code>O₂</code> chiếm chỗ): <code>V = 615 mL = 0.615 L</code>.</li>
+              <li>Nhiệt độ tuyệt đối Kelvin: <code>T = 27 + 273 = 300 K</code>; hằng số khí lý tưởng: <code>R = 0.0820 L·atm/(mol·K)</code>.</li>
+              <li>Đại lượng cần tìm: lượng chất <code>n(O₂)</code> của riêng khí oxi khô thu được (đơn vị: <code>mmol</code>, với <code>1 mol = 1000 mmol</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Khớp hoàn toàn bốn đơn vị <code>(atm, L, K, mol)</code> với thứ nguyên của hằng số khí <code>R = 0.0820 L·atm/(mol·K)</code>.</p>
+
+            <p><b>Bước 2 (Áp dụng Định luật Áp suất riêng phần Dalton &amp; Phương trình trạng thái khí lý tưởng):</b> Vì khí oxi và hơi nước không phản ứng hóa học với nhau và ở áp suất gần <code>1 atm</code> cư xử như hỗn hợp khí lý tưởng, theo Định luật Dalton tổng áp suất trong ống bằng tổng áp suất riêng phần của khí <code>O₂</code> khô và áp suất hơi nước bão hòa:</p>
+            <div class="math-block">P<sub>tổng</sub> = P(O₂) + P(H₂O) &nbsp;&nbsp;⟹&nbsp;&nbsp; P(O₂) = P<sub>tổng</sub> − P(H₂O)</div>
+            <p>Áp dụng phương trình trạng thái Clapeyron – Mendeleev riêng cho thành phần khí <code>O₂</code> trong thể tích bình chứa <code>V</code> ở nhiệt độ tuyệt đối <code>T</code>:</p>
+            <div class="math-block">P(O₂) × V = n(O₂) × R × T &nbsp;&nbsp;⟹&nbsp;&nbsp; n(O₂) = ${H.frac('P(O₂) × V', 'R × T')}</div>
+            <p>✅ <b>Chốt Bước 2:</b> Thiết lập chuỗi hai công thức khép kín tách bỏ hoàn toàn sai số do hơi nước gây ra.</p>
+
+            <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Đổi sang milimol):</b> Tính áp suất riêng phần của khí <code>O₂</code> khô theo <code>mmHg</code> rồi quy đổi sang <code>atm</code>:</p>
+            <div class="math-block">P(O₂) = 786.7 mmHg − 26.7 mmHg = 760.0 mmHg = ${H.frac('760.0 mmHg', '760.0 mmHg/atm')} = 1.000 atm</div>
+            <p>Thay <code>P(O₂) = 1.000 atm</code>, <code>V = 0.615 L</code>, <code>R = 0.0820 L·atm/(mol·K)</code> và <code>T = 300 K</code> vào biểu thức số mol:</p>
+            <div class="math-block">n(O₂) = ${H.frac('1.000 atm × 0.615 L', '0.0820 L·atm/(mol·K) × 300 K')} = ${H.frac('0.615', '24.6')} mol = 0.0250 mol</div>
+            <p>Quy đổi từ đơn vị <code>mol</code> sang đơn vị <code>mmol</code> (<code>× 1000</code>):</p>
+            <div class="math-block">n(O₂) = 0.0250 mol × 1000 mmol/mol = 25.0 mmol = 25 mmol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Số milimol khí <code>O₂</code> khô thực tế thu được trong ống Eudiometer bằng chính xác <code>25 mmol</code> (<code>25.0 mmol</code>).</p>
+
+            <p><b>Bước 4 (Thử lại bằng kiểm toán cả số mol hơi nước trong ống &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Kiểm toán số mol hơi nước đi kèm:</b> Trong cùng ống <code>615 mL</code> ở <code>300 K</code>, số mol hơi nước bão hòa là <code>n(H₂O) = [(26.7 ÷ 760.0) × 0.615] ÷ 24.6 = 0.878 mmol</code>, nên tổng số mol hỗn hợp khí ẩm là <code>25.0 + 0.878 = 25.878 mmol</code>.</li>
+              <li><b>Thử lại tổng áp suất:</b> <code>P<sub>tổng</sub> = (0.025878 × 24.6 ÷ 0.615) × 760.0 = 1.03513 × 760.0 = 786.7 mmHg</code> (khớp 100% số đo khí áp kế!).</li>
+              <li><b>Kết luận:</b> Số milimol khí <code>O₂</code> khô thu được bằng <code>25 mmol</code>.</li>
+            </ul>
+      `
+        },
+        {
+          tab: 'Cách 2: Thể tích mol mL/mmol trực tiếp',
+          title: 'Dùng thể tích mol chuẩn Vm(300 K, 1 atm) = 24.6 mL/mmol không cần đổi mL sang L',
+          bodyHtml: `
+            <p><b>Bước 1 (Tính thể tích mol V<sub>m</sub> của khí lý tưởng tại điều kiện chuẩn thực tế 1.000 atm và 300 K):</b> Vì áp suất riêng phần của <code>O₂</code> khô là <code>P(O₂) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm</code>, ta tính ngay thể tích mà <code>1 mol</code> khí chiếm chỗ tại <code>(1.000 atm, 300 K)</code> — lưu ý thứ nguyên <code>L/mol</code> đồng nhất tuyệt đối với <code>mL/mmol</code>:</p>
+            <div class="math-block">V<sub>m</sub>(300 K, 1 atm) = ${H.frac('R × T', 'P')} = ${H.frac('0.0820 × 300', '1.000')} = 24.6 L/mol = 24.6 mL/mmol</div>
+            <p><b>Bước 2 (Chia trực tiếp thể tích đọc trên vạch chia mL cho V<sub>m</sub> để ra thẳng mmol):</b> Không cần đổi <code>615 mL</code> sang lít và cũng không cần đổi <code>mol</code> sang <code>mmol</code>:</p>
+            <div class="math-block">n(O₂) = ${H.frac('V', 'V<sub>m</sub>')} = ${H.frac('615 mL', '24.6 mL/mmol')} = 25.0 mmol</div>
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Con số <code>V<sub>m</sub>(300 K, 1 atm) = 24.6 mL/mmol</code> (cùng với <code>V<sub>m</sub>(298 K, 1 atm) ≈ 24.5 mL/mmol</code> và <code>V<sub>m</sub>(273.15 K, 1 atm) = 22.4 mL/mmol</code>) ở <b>Cách 2</b> là ba mốc "thể tích mol bỏ túi" lợi hại nhất trong các đề thi Waterloo Avogadro / Chemie – die stimmt! Khi thể tích ống buret khí luôn đo bằng <code>mL</code> và lượng chất phản ứng tính bằng <code>mmol</code>, phép chia trực tiếp <code>mL ÷ (mL/mmol)</code> rút ngắn một nửa bước đổi đơn vị và chặn đứng lỗi trượt hệ số <code>1000</code>.</p>
+      `
+        }
+      ],
+      finalAnswerHtml: 'Số milimol khí <code>O₂</code> khô thu được trong ống đo khí là <code>25 mmol</code>.',
+      answerCalcHtml: `<code>P(O₂) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm ⟹ n(O₂) = (1.000 × 0.615) ÷ (0.0820 × 300) = 0.615 ÷ 24.6 = 0.0250 mol = 25 mmol</code>.`,
+      answerVerifyHtml: `Kiểm chứng ngược: <code>25.0 mmol = 0.0250 mol O₂</code> ở <code>300 K</code> và <code>0.615 L</code> gây ra áp suất <code>P(O₂) = 0.0250 × 24.6 ÷ 0.615 = 1.000 atm = 760.0 mmHg</code>; cộng <code>P(H₂O) = 26.7 mmHg</code> ra đúng <code>P<sub>tổng</sub> = 786.7 mmHg</code>.`,
+      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Quên trừ áp suất hơi nước bão hòa 26.7 mmHg khi thu khí qua nước):</b> Đưa thẳng <code>P<sub>tổng</sub> = 786.7 mmHg</code> vào công thức tính số mol <code>O₂</code> (dẫn tới đáp số sai <code>25.88 mmol</code>, thừa khoảng <code>3.5%</code> do đếm nhầm cả hơi nước!).</li><li><b>Bẫy 2 (Thay nhiệt độ bách phân t = 27 °C thay vì nhiệt độ tuyệt đối T = 300 K):</b> Tính <code>0.615 ÷ (0.0820 × 27)</code> làm kết quả phình gấp hơn 11 lần (dẫn tới đáp số sai <code>277.8 mmol</code>).</li><li><b>Bẫy 3 (Quên đổi 0.025 mol sang mmol hoặc quên đổi 615 mL sang 0.615 L):</b> Điền <code>0.025</code> hoặc <code>25000</code> vào ô kết quả.</li></ul>`,
+      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong bài toán nâng cao hơn của IChO, nếu mực nước bên trong ống Eudiometer còn nằm <b>cao hơn</b> mặt nước ngoài chậu một đoạn <code>h (mm)</code> (chưa kịp san bằng mực nước), bạn chỉ cần trừ thêm cột áp thủy tĩnh quy đổi ra thủy ngân <code>h ÷ 13.6 (mmHg)</code>: <code>P(khí khô) = P<sub>khí quyển</sub> − (h ÷ 13.6) − P(H₂O)</code>!</p>`,
+
+      exam2: {
+        title: 'Hóa Học Túi Khí An Toàn Ô Tô: Chuỗi Phân Hủy Kép Natri Azit NaN₃',
+        exam: 'ACS ChemClub / CEF You Be The Chemist Challenge (Mỹ)',
+        twistSummary: 'Không chỉ phản ứng nổ sơ cấp của NaN₃ sinh khí N₂, mà toàn bộ kim loại Na độc hại sinh ra tiếp tục khử KNO₃ giải phóng thêm một lượng khí N₂ thứ cấp!',
+        answerUnit: 'L',
+        answerTolerance: { value: 78.4, relTol: 0.005, absTol: 0.2 },
+        answerPlaceholder: 'Nhập tổng thể tích khí N₂ sinh ra (L)...',
+        acceptedAnswers: ['78.4'],
+        statementHtml: `
+          <p>Khi cảm biến gia tốc phát hiện va chạm mạnh, túi khí an toàn trên ô tô bung căng chỉ trong vòng <code>30 – 40 mili-giây</code> nhờ kích nổ điện hỗn hợp rắn chứa natri azit <code>NaN₃</code> (<code>M = 65.0 g/mol</code>) trộn sẵn với kali nitrat <code>KNO₃</code> dư (nhằm khử ngay lập tức kim loại natri <code>Na</code> nóng chảy dễ gây bỏng nổ thành oxit bền, sau đó các oxit kiềm được <code>SiO₂</code> khóa thành thủy tinh silicat trơ). Quá trình sinh khí diễn ra hoàn toàn qua chuỗi hai phản ứng nối tiếp:</p>
+          <p><code>(1) 2NaN₃(r) ⟶ 2Na(r) + 3N₂(k)</code> &nbsp;&nbsp;và&nbsp;&nbsp; <code>(2) 10Na(r) + 2KNO₃(r) ⟶ K₂O(r) + 5Na₂O(r) + N₂(k)</code>.</p>
+          <p>Nếu bộ tạo khí nạp <code>130 g NaN₃</code> tinh khiết cùng lượng dư <code>KNO₃</code> (lấy thể tích mol của khí lý tưởng ở <code>25 °C, 1 atm</code> bằng <code>24.5 L/mol</code>).</p>
+          <p>Tính tổng thể tích khí <code>N₂</code> sinh ra (theo đơn vị <code>L</code>) ở điều kiện <code>25 °C, 1 atm</code> sau khi chuỗi hai phản ứng kết thúc hoàn toàn.</p>
+        `,
+        hints: [
+          'Tính số mol <code>NaN₃</code> ban đầu từ <code>130 g</code> và <code>M = 65.0 g/mol</code>. Từ phương trình <code>(1)</code>, tìm được bao nhiêu mol khí <code>N₂</code> đợt một và bao nhiêu mol kim loại trung gian <code>Na</code>?',
+          'Đừng dừng lại ở phản ứng <code>(1)</code>! Đem toàn bộ số mol <code>Na</code> vừa sinh ra thế tiếp vào phương trình <code>(2)</code> (vì <code>KNO₃</code> lấy dư nên <code>Na</code> phản ứng hết 100%) để tính lượng khí <code>N₂</code> đợt hai!',
+          'Cộng tổng số mol <code>N₂</code> của cả hai phản ứng rồi nhân với thể tích mol <code>24.5 L/mol</code> đề bài đã cho.'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Thiết kế túi khí ô tô là một kiệt tác của Hóa học Kỹ thuật an toàn: hợp chất ion <code>NaN₃</code> (chứa anion azit mạch thẳng <code>N₃⁻</code> giàu năng lượng) bền ở nhiệt độ thường nhưng khi nhận xung nhiệt <code>300 °C</code> từ kíp nổ điện sẽ sập gãy giải phóng khí <code>N₂</code> trơ cực nhanh làm phồng túi đỡ đầu tài xế. Tuy nhiên, sản phẩm phụ của bước <code>(1)</code> lại là <b>kim loại kiềm <code>Na</code> nguyên chất</b> cực kỳ nguy hiểm (bốc cháy dữ dội nếu gặp hơi ẩm hoặc mồ hôi!). Vì vậy các kỹ sư Mỹ bắt buộc trộn thêm chất oxi hóa <code>KNO₃</code> ở bước <code>(2)</code> để "dọn sạch" 100% <code>Na</code> thành oxit rắn, đồng thời tận thu thêm <code>1</code> phân tử <code>N₂</code> quý giá trên mỗi <code>10</code> nguyên tử <code>Na</code>! Thí sinh vội vàng chỉ tính khí <code>N₂</code> ở phương trình <code>(1)</code> mà quên cộng phần <code>N₂</code> phụ trội từ <code>KNO₃</code> ở phương trình <code>(2)</code> sẽ làm hụt mất hơn <code>6%</code> thể tích túi khí!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Theo dõi đồng thời hai sản phẩm của phản ứng sơ cấp 1):</b> Từ <code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol</code>, xác định đồng thời cả lượng khí chính <code>n₁(N₂)</code> lẫn lượng chất trung gian chuyển tiếp <code>n(Na)</code>.</li>
+          <li><b>Mở khóa 2 (Nối cầu chất trung gian Na sang phản ứng thứ cấp 2):</b> Vì <code>KNO₃</code> dùng dư nên toàn bộ <code>n(Na)</code> là chất hết quyết định số mol khí bổ sung <code>n₂(N₂) = n(Na) ÷ 10</code>.</li>
+          <li><b>Mở khóa 3 (Gom tổng số mol N₂ và nhân đúng thể tích mol 24.5 L/mol ở 25 °C):</b> Cộng <code>n₁(N₂) + n₂(N₂)</code> rồi nhân <code>24.5 L/mol</code> (tuyệt đối không bấm theo quán tính <code>22.4 L/mol</code>!).</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện bộ tạo khí túi khí ô tô &amp; Tính số mol nguyên liệu đầu NaN₃):</b></p>
+          <ul>
+            <li>Khối lượng natri azit nạp vào bộ tạo khí: <code>m(NaN₃) = 130 g</code>; phân tử khối <code>M(NaN₃) = 23.0 + 3 × 14.0 = 65.0 g/mol</code>.</li>
+            <li>Số mol <code>NaN₃</code> ban đầu: <code>n(NaN₃) = 130 g ÷ 65.0 g/mol = 2.00 mol</code>.</li>
+            <li>Chất oxi hóa phụ trợ <code>KNO₃</code>: lấy dư, đảm bảo tiêu thụ hoàn toàn 100% kim loại <code>Na</code> sinh ra từ phản ứng <code>(1)</code>.</li>
+            <li>Thể tích mol khí ở điều kiện đo (<code>25 °C, 1 atm</code>): <code>V<sub>m</sub> = 24.5 L/mol</code>.</li>
+            <li>Đại lượng cần tìm: tổng thể tích khí nitơ <code>V<sub>tổng</sub>(N₂)</code> (đơn vị: <code>L</code>) thu được từ cả hai phản ứng.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Khóa số mol chất nguồn duy nhất quyết định toàn chuỗi là <code>n(NaN₃) = 2.00 mol</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập tỉ lượng nối tiếp qua chất trung gian Na trên hai phương trình phản ứng):</b> Vì cả hai phản ứng xảy ra hoàn toàn và <code>KNO₃</code> dư, lượng kim loại <code>Na</code> sinh ra ở phản ứng <code>(1)</code> bằng đúng lượng <code>Na</code> tham gia phản ứng <code>(2)</code>:</p>
+          <div class="math-block">(1) &nbsp; 2NaN₃(r) ${H.rxn('t°')} 2Na(r) + 3N₂(k)↑ &nbsp;&nbsp;⟹&nbsp;&nbsp; n₁(N₂) = ${H.frac('3', '2')} n(NaN₃) &nbsp;;&nbsp; n(Na) = n(NaN₃)</div>
+          <div class="math-block">(2) &nbsp; 10Na(r) + 2KNO₃(r) ${H.rxn('t°')} K₂O(r) + 5Na₂O(r) + N₂(k)↑ &nbsp;&nbsp;⟹&nbsp;&nbsp; n₂(N₂) = ${H.frac('1', '10')} n(Na)</div>
+          <p>Cộng hai nguồn khí nitơ và nhân với thể tích mol <code>V<sub>m</sub></code>:</p>
+          <div class="math-block">n<sub>tổng</sub>(N₂) = n₁(N₂) + n₂(N₂) &nbsp;&nbsp;⟹&nbsp;&nbsp; V<sub>tổng</sub>(N₂) = n<sub>tổng</sub>(N₂) × V<sub>m</sub></div>
+          <p>✅ <b>Chốt Bước 2:</b> Lập xong sơ đồ dòng chảy số mol không bỏ sót lượng khí <code>N₂</code> thứ cấp từ phản ứng khử <code>KNO₃</code>.</p>
+
+          <p><b>Bước 3 (Thay số tính toán tuần tự từng chặng không nhảy bước):</b> Thay <code>n(NaN₃) = 2.00 mol</code> vào các hệ thức tỉ lượng của phản ứng <code>(1)</code>:</p>
+          <div class="math-block">n₁(N₂) = ${H.frac('3', '2')} × 2.00 mol = 3.00 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(Na) = 1 × 2.00 mol = 2.00 mol</div>
+          <p>Thay toàn bộ <code>n(Na) = 2.00 mol</code> sang phản ứng <code>(2)</code> để tính số mol khí <code>N₂</code> sinh thêm:</p>
+          <div class="math-block">n₂(N₂) = ${H.frac('1', '10')} × 2.00 mol = 0.20 mol</div>
+          <p>Cộng tổng số mol khí <code>N₂</code> của hai giai đoạn và quy ra thể tích ở <code>25 °C, 1 atm</code>:</p>
+          <div class="math-block">n<sub>tổng</sub>(N₂) = 3.00 mol + 0.20 mol = 3.20 mol &nbsp;&nbsp;⟹&nbsp;&nbsp; V<sub>tổng</sub>(N₂) = 3.20 mol × 24.5 L/mol = 78.4 L</div>
+          <p>✅ <b>Chốt Bước 3:</b> Tổng lượng khí <code>N₂</code> thu được là <code>3.20 mol</code>, làm phồng túi khí tới thể tích chính xác <code>78.4 L</code>.</p>
+
+          <p><b>Bước 4 (Thử lại bằng Định luật Bảo toàn Nguyên tố Nitơ trên toàn hệ &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm toán Bảo toàn Nguyên tố N:</b> <code>2.00 mol NaN₃</code> mang vào <code>2.00 × 3 = 6.00 mol</code> nguyên tử <code>N</code>; mặt khác <code>2.00 mol Na</code> tác dụng vừa đủ với <code>(2 ÷ 10) × 2.00 = 0.40 mol KNO₃</code>, kéo thêm <code>0.40 × 1 = 0.40 mol</code> nguyên tử <code>N</code> từ muối nitrat. Tổng số mol nguyên tử <code>N</code> đi vào pha khí là <code>6.00 + 0.40 = 6.40 mol N</code>, ghép đôi tạo thành <code>6.40 ÷ 2 = 3.20 mol</code> phân tử <code>N₂</code> (<code>3.20 × 24.5 = 78.4 L</code> — khớp tuyệt đối 100%!).</li>
+            <li><b>Ý nghĩa kỹ thuật thực tế:</b> Chỉ với <code>130 g</code> bột rắn nằm gọn trong vô-lăng (nhỏ bằng một hộp sữa chua), phản ứng bung ra gần <code>80 lít</code> khí nitơ mát và trơ trong nháy mắt để cứu mạng người lái!</li>
+            <li><b>Kết luận:</b> Tổng thể tích khí <code>N₂</code> sinh ra là <code>78.4 L</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tổ hợp đại số hai phương trình thành một phương trình tổng quát khử sạch kim loại Na):</b> Để triệt tiêu chất trung gian <code>Na(r)</code> giữa hai phương trình, ta nhân cả hai vế của phương trình <code>(1)</code> với hệ số <code>5</code> (thu được <code>10NaN₃ ⟶ 10Na + 15N₂</code>) rồi cộng vế theo vế với phương trình <code>(2)</code>:</p>
+          <div class="math-block">10NaN₃(r) + 2KNO₃(r) ${H.rxn('t°')} K₂O(r) + 5Na₂O(r) + 16N₂(k)↑</div>
+          <p><b>Bước 2 (Áp dụng tỉ số vàng 16 : 10 = 1.6 tính thẳng thể tích N₂ trong một phép nhân):</b> Phương trình gộp cho thấy cứ <code>10 mol NaN₃</code> luôn sinh ra tổng cộng <code>16 mol N₂</code> (gồm <code>15</code> phần từ azit và <code>1</code> phần từ nitrat), tức hệ số khuếch đại số mol là <code>1.6</code>:</p>
+          <div class="math-block">V<sub>tổng</sub>(N₂) = ${H.frac('16', '10')} × n(NaN₃) × V<sub>m</sub> = 1.6 × ${H.frac('130', '65.0')} × 24.5 = 1.6 × 2.00 × 24.5 = 78.4 L</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> <b>Cách 2</b> là kỹ thuật chuẩn của Olympiad Hóa học khi xử lý các dây chuyền sản xuất công nghiệp nhiều giai đoạn (như sản xuất axit sunfuric tiếp xúc hay axit nitric Ostwald): việc cộng gộp phương trình khử chất trung gian giúp ta nhìn thấu ngay tỉ lệ đầu – cuối <code>10 NaN₃ ⟶ 16 N₂</code>, rất thuận tiện cho bài toán ngược "cần nạp bao nhiêu gam <code>NaN₃</code> để bơm đầy túi khí ghế phụ dung tích <code>120 L</code>?" (chỉ cần bấm <code>120 ÷ (24.5 × 1.6) × 65.0</code> trong 5 giây!).</p>
+      `,
+        finalAnswerHtml: 'Tổng thể tích khí <code>N₂</code> sinh ra ở <code>25 °C, 1 atm</code> là <code>78.4 L</code>.',
+        answerCalcHtml: `<code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol ⟹ n(N₂) = (3 ÷ 2) × 2.00 + (1 ÷ 10) × 2.00 = 3.00 + 0.20 = 3.20 mol ⟹ V(N₂) = 3.20 × 24.5 = 78.4 L</code>.`,
+        answerVerifyHtml: `Phương trình tổng gộp khử <code>Na</code>: <code>10NaN₃ + 2KNO₃ ⟶ K₂O + 5Na₂O + 16N₂</code> cho tỉ lệ <code>n(N₂) = 1.6 × n(NaN₃) = 1.6 × 2.00 = 3.20 mol</code>; nhân <code>24.5 L/mol</code> bằng đúng <code>78.4 L</code> (khớp 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy dây chuyền phản ứng &amp; điều kiện thể tích mol ở Bài 2</div><ul><li><b>Bẫy 1 (Bỏ sót 0.20 mol N₂ sinh ra ở phản ứng thứ hai giữa Na và KNO₃):</b> Chỉ tính <code>n₁(N₂) = 3.00 mol</code> từ <code>NaN₃</code> rồi lấy <code>3.00 × 24.5</code> (dẫn tới đáp số sai <code>73.5 L</code>).</li><li><b>Bẫy 2 (Dùng máy móc hằng số 22.4 L/mol hoặc 24.79 L/mol thay vì 24.5 L/mol của đề bài):</b> Lấy <code>3.20 × 22.4</code> ở điều kiện <code>0 °C, 1 atm</code> (dẫn tới đáp số sai <code>71.68 L</code>). Luôn đọc kỹ nhiệt độ – áp suất đề cho!</li><li><b>Bẫy 3 (Nhầm công thức natri azit NaN₃ với natri nitrua Na₃N):</b> Tính nhầm <code>M = 3 × 23 + 14 = 83 g/mol</code> làm sai lệch toàn bộ số mol đầu vào.</li></ul>`
+      },
+
+      exam3: {
+        title: 'Sự Giãn Nở Khí Quyển Của Bóng Thám Không Heli Trên Tầng Bình Lưu',
+        exam: 'ANCQ Hoàng Gia Úc (RACI — Australian National Chemistry Quiz)',
+        twistSummary: 'Kết hợp đồng thời Định luật Boyle (áp suất giảm 5 lần làm bóng nở) và Định luật Charles (nhiệt độ hạ từ 300 K xuống 225 K làm bóng co lại 1/4).',
+        answerUnit: 'm³',
+        answerTolerance: { value: 15, relTol: 0.005, absTol: 0.05 },
+        answerPlaceholder: 'Nhập thể tích V₂ của bóng ở tầng bình lưu (m³)...',
+        acceptedAnswers: ['15', '15.0'],
+        statementHtml: `
+          <p>Một quả bóng thám không khí tượng bằng cao su siêu đàn hồi được bơm một lượng khí heli <code>He</code> xác định, có thể tích ban đầu tại mặt đất là <code>V₁ = 4.00 m³</code> ở nơi có áp suất khí quyển <code>P₁ = 100 kPa</code> và nhiệt độ tuyệt đối <code>T₁ = 300 K</code>. Khi bóng bay cao lên tầng bình lưu của khí quyển, áp suất bên ngoài giảm mạnh xuống còn <code>P₂ = 20.0 kPa</code> đồng thời nhiệt độ không khí hạ lạnh xuống <code>T₂ = 225 K</code>. Coi khí heli là khí lý tưởng, vỏ bóng co giãn tự do sao cho áp suất khí trong bóng luôn bằng áp suất khí quyển xung quanh và không có sự rò rỉ khí.</p>
+          <p>Tính thể tích <code>V₂</code> (theo đơn vị <code>m³</code>) của bóng thám không khi lên tới tầng bình lưu.</p>
+        `,
+        hints: [
+          'Vì bóng được buộc kín không rò rỉ nên số mol khí heli <code>n</code> bên trong bóng là <b>không đổi</b> từ mặt đất lên tầng bình lưu.',
+          'Áp dụng phương trình trạng thái kết hợp Boyle – Charles cho một lượng khí xác định: <code>(P₁ × V₁) ÷ T₁ = (P₂ × V₂) ÷ T₂</code>.',
+          'Khi rút <code>V₂</code>, hãy kiểm tra trực giác vật lí: áp suất giảm <code>5</code> lần kéo thể tích tăng <code>× 5</code>, nhưng nhiệt độ hạ từ <code>300 K</code> xuống <code>225 K</code> kéo thể tích co lại theo tỉ số <code>225 ÷ 300 = 3/4</code>!'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao các kỹ sư khí tượng khi thả bóng thám không tại mặt đất bao giờ cũng chỉ bơm một lượng khí heli trông "nhăn nheo, lưng lửng" (<code>4.00 m³</code>) chứ tuyệt đối không bơm căng phồng tối đa? Bởi vì trên hành trình bay lên độ cao <code>12 – 20 km</code> ở tầng bình lưu, quả bóng chịu sự giằng co đồng thời của <b>hai quy luật nhiệt động học ngược chiều nhau</b>: áp suất khí quyển bên ngoài tụt dốc <code>5</code> lần (từ <code>100 kPa</code> xuống <code>20.0 kPa</code>) khiến các phân tử <code>He</code> bên trong đẩy vỏ cao su phồng to ra theo <b>Định luật Boyle</b> (<code>V ∝ 1/P</code>); ngược lại, cái lạnh âm sâu của tầng cao (<code>225 K = −48 °C</code> so với <code>300 K = 27 °C</code> ở mặt đất) làm động năng chuyển động nhiệt của nguyên tử <code>He</code> yếu bớt đi, kéo quả bóng co nhẹ lại theo <b>Định luật Charles</b> (<code>V ∝ T</code>). Lỗi chí mạng nhất của học sinh là chỉ nhớ một trong hai hiệu ứng, hoặc đặt ngược tỉ số nhiệt độ <code>T₁ ÷ T₂</code> thay vì <code>T₂ ÷ T₁</code>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Nhận diện bất biến n × R của khối khí kín):</b> Bóng không rò rỉ nên số mol <code>n</code> không đổi, do đó tỉ số <code>(P × V) ÷ T = n × R</code> ở mặt đất và ở tầng bình lưu phải bằng nhau tuyệt đối.</li>
+          <li><b>Mở khóa 2 (Rút biểu thức V₂ dưới dạng tích hai tỉ số không thứ nguyên):</b> Viết <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> để đơn vị <code>kPa</code> tự giản ước với <code>kPa</code>, <code>K</code> tự giản ước với <code>K</code> mà không cần đổi ra <code>Pa</code> hay <code>atm</code>!</li>
+          <li><b>Mở khóa 3 (Kiểm chứng chiều biến thiên từng thừa số):</b> Thừa số áp suất <code>100 ÷ 20.0 = 5 &gt; 1</code> (giãn nở do áp suất giảm), thừa số nhiệt độ <code>225 ÷ 300 = 0.75 &lt; 1</code> (co bớt do trời lạnh), tích hai hiệu ứng cho độ phồng thực tế <code>5 × 0.75 = 3.75</code> lần.</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt hai trạng thái khí tượng của bóng thám không &amp; Kiểm tra tính đồng nhất đơn vị):</b></p>
+          <ul>
+            <li><b>Trạng thái 1 (tại mặt đất):</b> áp suất <code>P₁ = 100 kPa</code>, thể tích <code>V₁ = 4.00 m³</code>, nhiệt độ tuyệt đối <code>T₁ = 300 K</code>.</li>
+            <li><b>Trạng thái 2 (tại tầng bình lưu):</b> áp suất <code>P₂ = 20.0 kPa</code>, nhiệt độ tuyệt đối <code>T₂ = 225 K</code>, thể tích cần tìm <code>V₂</code> (đơn vị: <code>m³</code>).</li>
+            <li>Điều kiện biên của hệ: khí <code>He</code> xem là khí lý tưởng, bóng kín không rò rỉ (<code>n₁ = n₂ = n = hằng số</code>), vỏ bóng đàn hồi tự do nên áp suất khí trong bóng cân bằng với áp suất khí quyển tại mọi độ cao.</li>
+            <li>Lưu ý đơn vị cực kỳ tiện lợi: cả <code>P₁, P₂</code> đều đã tính theo <code>kPa</code> và cả <code>T₁, T₂</code> đều đã ở thang nhiệt độ tuyệt đối Kelvin (<code>K</code>)!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Xác lập cặp trạng thái <code>(100 kPa, 4.00 m³, 300 K) ⟶ (20.0 kPa, V₂, 225 K)</code> với lượng khí <code>n</code> bảo toàn.</p>
+
+          <p><b>Bước 2 (Áp dụng Phương trình trạng thái khí lý tưởng kết hợp Boyle – Charles):</b> Với một lượng khí lý tưởng xác định (<code>n</code> không đổi), từ <code>P × V = n × R × T</code> suy ra đại lượng <code>(P × V) ÷ T</code> luôn bằng hằng số bất biến <code>n × R</code> ở mọi trạng thái:</p>
+          <div class="math-block">${H.frac('P₁ × V₁', 'T₁')} = ${H.frac('P₂ × V₂', 'T₂')} &nbsp;(= n × R = const)</div>
+          <p>Nhân chéo để giải tường minh <code>V₂</code> theo <code>V₁</code> cùng hai tỉ số áp suất và nhiệt độ tuyệt đối:</p>
+          <div class="math-block">V₂ = V₁ × ${H.frac('P₁', 'P₂')} × ${H.frac('T₂', 'T₁')}</div>
+          <ul>
+            <li>Thừa số <code>P₁ ÷ P₂</code> biểu diễn sự giãn nở theo Định luật Boyle (tỉ lệ nghịch với áp suất).</li>
+            <li>Thừa số <code>T₂ ÷ T₁</code> biểu diễn sự co giãn theo Định luật Charles (tỉ lệ thuận với nhiệt độ tuyệt đối <code>K</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức chuẩn <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> tự triệt tiêu đơn vị ở các phân số.</p>
+
+          <p><b>Bước 3 (Thay số rút gọn phân số tuần tự không nhảy bước):</b> Thay các giá trị đã biết của Trạng thái 1 và Trạng thái 2 vào biểu thức vừa rút:</p>
+          <div class="math-block">V₂ = 4.00 m³ × ${H.frac('100 kPa', '20.0 kPa')} × ${H.frac('225 K', '300 K')}</div>
+          <p>Tính riêng từng tỉ số không thứ nguyên (chia cả tử và mẫu của <code>225 ÷ 300</code> cho <code>75</code>):</p>
+          <div class="math-block">${H.frac('100', '20.0')} = 5.00 &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('225', '300')} = ${H.frac('3', '4')} = 0.750</div>
+          <p>Nhân ba thừa số để thu được thể tích <code>V₂</code> của bóng thám không:</p>
+          <div class="math-block">V₂ = 4.00 m³ × 5.00 × ${H.frac('3', '4')} = 1.00 × 5.00 × 3 m³ = 15.0 m³ = 15 m³</div>
+          <p>✅ <b>Chốt Bước 3:</b> Khi bay lên tầng bình lưu, thể tích của bóng thám không giãn nở đạt chính xác <code>15 m³</code> (<code>15.0 m³</code>).</p>
+
+          <p><b>Bước 4 (Thử lại bất biến trạng thái PV/T ở cả hai độ cao &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra thương số <code>P × V ÷ T</code> tại mặt đất:</b> <code>(100 kPa × 4.00 m³) ÷ 300 K = 400 ÷ 300 = 4/3 kPa·m³/K</code> (<code>≈ 1.333 kJ/K</code>, tương ứng <code>n = 1333.3 ÷ 8.314 ≈ 160.4 mol</code> khí <code>He</code>).</li>
+            <li><b>Kiểm tra thương số <code>P × V ÷ T</code> tại tầng bình lưu:</b> <code>(20.0 kPa × 15.0 m³) ÷ 225 K = 300 ÷ 225 = 4/3 kPa·m³/K</code> (bằng khít tuyệt đối <code>4/3</code>!).</li>
+            <li><b>Kết luận:</b> Thể tích <code>V₂</code> của bóng thám không trên tầng bình lưu là <code>15 m³</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Chia quá trình thực tế thành hai quá trình cơ bản nối tiếp qua trạng thái trung gian ảo):</b> Vì thể tích <code>V(P, T)</code> là một hàm trạng thái (chỉ phụ thuộc điểm đầu và điểm cuối, không phụ thuộc đường đi), ta tách hành trình thành hai bước cực dễ kiểm chứng trực giác:<br>
+          • <b>Chặng A — Giãn nở đẳng nhiệt Boyle ở <code>T₁ = 300 K</code>:</b> Hạ áp suất từ <code>100 kPa</code> xuống <code>20.0 kPa</code> (giảm <code>5</code> lần) tại nhiệt độ không đổi <code>300 K</code>, thể tích bóng tăng gấp <code>5</code> lần lên mức trung gian <code>V* = 4.00 × 5 = 20.0 m³</code>.</p>
+          <p><b>Bước 2 (Chặng B — Làm lạnh đẳng áp Charles ở P₂ = 20.0 kPa):</b> Giữ nguyên áp suất <code>20.0 kPa</code>, hạ nhiệt độ tuyệt đối từ <code>300 K</code> xuống <code>225 K</code>, theo Định luật Charles thể tích co lại tỉ lệ thuận với <code>T</code>:</p>
+          <div class="math-block">V₂ = V* × ${H.frac('T₂', 'T₁')} = 20.0 m³ × ${H.frac('225 K', '300 K')} = 20.0 × ${H.frac('3', '4')} = 15.0 m³</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Tư duy tách chặng "Đẳng nhiệt Boyle trước ⟶ Đẳng áp Charles sau" ở <b>Cách 2</b> là phao cứu sinh chống nhầm công thức số 1 trong phòng thi ANCQ / IJSO: không một ai có thể đặt nhầm <code>T₁ ÷ T₂</code> khi tự hỏi ở Chặng B <i>"làm lạnh khí ở cùng áp suất thì bóng phải co nhỏ lại hơn <code>20.0 m³</code> hay phồng to hơn <code>20.0 m³</code>?"</i> — chắc chắn phải co nhỏ hơn <code>20.0 m³</code>, nên bắt buộc phải nhân với phân số nhỏ hơn 1 là <code>225 ÷ 300</code> để ra <code>15.0 m³</code>!</p>
+      `,
+        finalAnswerHtml: 'Thể tích của bóng thám không trên tầng bình lưu là <code>15 m³</code>.',
+        answerCalcHtml: `<code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁) = 4.00 × (100 ÷ 20.0) × (225 ÷ 300) = 4.00 × 5.00 × 0.750 = 15 m³</code>.`,
+        answerVerifyHtml: `Kiểm tra hằng số khí bất biến <code>P₁V₁ ÷ T₁ = (100 × 4.00) ÷ 300 = 4/3 kPa·m³/K</code> và <code>P₂V₂ ÷ T₂ = (20.0 × 15.0) ÷ 225 = 300 ÷ 225 = 4/3 kPa·m³/K</code> (khớp tuyệt đối 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy đảo tỉ số nhiệt động học ở Bài 3</div><ul><li><b>Bẫy 1 (Đặt ngược tỉ số nhiệt độ T₁ ÷ T₂ thay vì T₂ ÷ T₁):</b> Tưởng nhiệt độ cũng tỉ lệ nghịch như áp suất nên tính <code>4.00 × (100 ÷ 20.0) × (300 ÷ 225)</code> (dẫn tới đáp số sai <code>26.67 m³</code> — trời lạnh đi mà bóng lại nở thêm!).</li><li><b>Bẫy 2 (Chỉ dùng Định luật Boyle mà bỏ quên sự giảm nhiệt độ trên tầng cao):</b> Lấy <code>V₂ = P₁V₁ ÷ P₂ = 100 × 4.00 ÷ 20.0</code> (dẫn tới đáp số sai <code>20 m³</code>).</li><li><b>Bẫy 3 (Đổi thừa sang độ Celsius t₁ = 27 °C và t₂ = −48 °C rồi đem chia):</b> Mọi định luật khí bắt buộc tính trên thang Kelvin (<code>K</code>); nếu lấy độ <code>°C</code> âm <code>−48 ÷ 27</code> sẽ ra thể tích âm vô nghĩa!</li></ul>`
+      },
+
+      exam4: {
+        title: 'Trộn Đẳng Nhiệt Hai Bình Cầu Khí Trơ Qua Khóa K (Định Luật Dalton)',
+        exam: 'Chemie – die stimmt! Bundesrunde (Đức) & All-Russian Olympiad Lớp 8',
+        twistSummary: 'Mở khóa nối thông hai bình cứng khác thể tích ở cùng nhiệt độ T: mỗi khí giãn đẳng nhiệt ra tổng thể tích hai bình và áp suất cuối là trung bình trọng số theo thể tích.',
+        answerUnit: 'atm',
+        answerTolerance: { value: 2.5, relTol: 0.005, absTol: 0.02 },
+        answerPlaceholder: 'Nhập áp suất tổng cộng sau khi mở khóa (atm)...',
+        acceptedAnswers: ['2.5', '2.50'],
+        statementHtml: `
+          <p>Hai bình cầu thủy tinh cứng có thể tích cố định được nối với nhau qua một khóa <code>K</code> (thể tích phần ống nối nhỏ không đáng kể) và đặt chìm trong cùng một bể điều nhiệt giữ nhiệt độ tuyệt đối <code>T</code> luôn không đổi. Khi khóa <code>K</code> đóng: bình <code>A</code> có dung tích <code>V<sub>A</sub> = 3.0 L</code> chứa khí nitơ <code>N₂</code> ở áp suất <code>P<sub>A</sub> = 4.0 atm</code>; bình <code>B</code> có dung tích <code>V<sub>B</sub> = 5.0 L</code> chứa khí agon <code>Ar</code> ở áp suất <code>P<sub>B</sub> = 1.6 atm</code>. Người ta mở khóa <code>K</code> để hai khí tự khuếch tán trộn lẫn hoàn toàn vào nhau ở cùng nhiệt độ <code>T</code>.</p>
+          <p>Tính áp suất tổng cộng <code>P<sub>sau</sub></code> (theo đơn vị <code>atm</code>) trong hệ hai bình cầu sau khi mở khóa cân bằng hoàn toàn.</p>
+        `,
+        hints: [
+          'Khí <code>N₂</code> và khí hiếm <code>Ar</code> hoàn toàn không phản ứng hóa học với nhau! Khi mở khóa <code>K</code>, tổng thể tích không gian chung mà mỗi khí được tự do chiếm chỗ là <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub> = 3.0 + 5.0 = 8.0 L</code>.',
+          'Áp dụng Định luật đẳng nhiệt Boyle (<code>P₁V₁ = P₂V₂</code>) riêng cho khí <code>N₂</code> (giãn từ <code>3.0 L</code> ra <code>8.0 L</code>) và riêng cho khí <code>Ar</code> (giãn từ <code>5.0 L</code> ra <code>8.0 L</code>) để tìm áp suất riêng phần mới của từng khí.',
+          'Cộng hai áp suất riêng phần theo Định luật Dalton để ra <code>P<sub>sau</sub></code> (kiểm tra xem giá trị này có nằm giữa <code>1.6 atm</code> và <code>4.0 atm</code> không!).'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là bài toán bản lề nối Vật lí phân tử với Hóa lí trong mọi kỳ thi <i>Chemie – die stimmt!</i> của Đức và Olympic Toàn Nga lớp 8. Phản xạ sai lầm phổ biến nhất là thấy chữ "Định luật cộng áp suất Dalton" liền lấy ngay <code>4.0 + 1.6 = 5.6 atm</code>, hoặc khá hơn một chút thì lấy trung bình cộng <code>(4.0 + 1.6) ÷ 2 = 2.8 atm</code>! Cả hai đều sai bản chất vật lí: định luật Dalton chỉ cho phép cộng các áp suất riêng phần khi hai khí <b>cùng chiếm chung một thể tích xác định</b>. Trước khi mở khóa, <code>N₂</code> bị nhốt trong <code>3.0 L</code> còn <code>Ar</code> nằm trong <code>5.0 L</code>; ngay khi mở khóa <code>K</code> ở nhiệt độ <code>T</code> không đổi, cả hai khí không phản ứng với nhau nên mỗi khí tự do tràn sang bình bên kia để chiếm trọn <b>tổng thể tích mới <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code></b>, làm áp suất riêng của từng khí đều sụt giảm trước khi cộng gộp lại! Vì bình <code>B</code> (<code>5.0 L</code>, áp suất thấp <code>1.6 atm</code>) rộng hơn bình <code>A</code> (<code>3.0 L</code>, áp suất cao <code>4.0 atm</code>), áp suất cân bằng cuối cùng bắt buộc phải bị kéo lệch về gần mốc <code>1.6 atm</code> hơn mốc <code>4.0 atm</code> (tức <code>P<sub>sau</sub> &lt; 2.8 atm</code>).</p>
+        <ol>
+          <li><b>Mở khóa 1 (Xác định thể tích chung V<sub>tổng</sub> và tính trơ hóa học của cặp N₂ – Ar):</b> Không có phản ứng hóa học nên số mol mỗi khí bảo toàn độc lập; thể tích bình chứa mới của cả hai khí đều bằng <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code>.</li>
+          <li><b>Mở khóa 2 (Giãn đẳng nhiệt Boyle độc lập cho từng khí):</b> Khí <code>N₂</code> giãn từ <code>3.0 L</code> ra <code>8.0 L</code> cho áp suất riêng phần <code>p(N₂) = P<sub>A</sub>V<sub>A</sub> ÷ V<sub>tổng</sub></code>; khí <code>Ar</code> giãn từ <code>5.0 L</code> ra <code>8.0 L</code> cho <code>p(Ar) = P<sub>B</sub>V<sub>B</sub> ÷ V<sub>tổng</sub></code>.</li>
+          <li><b>Mở khóa 3 (Tổng hợp áp suất Dalton trên cùng không gian 8.0 L):</b> Cộng <code>P<sub>sau</sub> = p(N₂) + p(Ar)</code> và đối chiếu bất đẳng thức kẹp <code>1.6 atm &lt; P<sub>sau</sub> &lt; 2.8 atm</code>.</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt thông số hệ hai bình cầu cứng nối thông đẳng nhiệt &amp; Điều kiện biên):</b></p>
+          <ul>
+            <li>Bình <code>A</code> (trước khi mở khóa <code>K</code>): thể tích <code>V<sub>A</sub> = 3.0 L</code>, chứa khí <code>N₂</code> ở áp suất <code>P<sub>A</sub> = 4.0 atm</code>, nhiệt độ <code>T</code>.</li>
+            <li>Bình <code>B</code> (trước khi mở khóa <code>K</code>): thể tích <code>V<sub>B</sub> = 5.0 L</code>, chứa khí hiếm <code>Ar</code> ở áp suất <code>P<sub>B</sub> = 1.6 atm</code>, cùng nhiệt độ <code>T</code>.</li>
+            <li>Sau khi mở khóa <code>K</code> (thể tích khóa và ống nối không đáng kể, bình cứng không biến dạng): tổng thể tích chung toàn hệ là <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub> = 3.0 L + 5.0 L = 8.0 L</code> ở cùng nhiệt độ <code>T</code>.</li>
+            <li>Bản chất hóa học: <code>N₂</code> và khí hiếm <code>Ar</code> hoàn toàn trơ với nhau, không xảy ra phản ứng làm thay đổi tổng số mol khí.</li>
+            <li>Đại lượng cần tìm: áp suất tổng cộng <code>P<sub>sau</sub></code> (đơn vị: <code>atm</code>) trong hệ ở trạng thái cân bằng.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Khóa tổng thể tích hệ sau khi mở khóa là <code>V<sub>tổng</sub> = 8.0 L</code> trong điều kiện đẳng nhiệt (<code>T = const</code>) và không phản ứng.</p>
+
+          <p><b>Bước 2 (Áp dụng Định luật Đẳng nhiệt Boyle cho từng khí &amp; Định luật Dalton cho hỗn hợp sau trộn):</b> Trong hỗn hợp khí lý tưởng không tương tác ở nhiệt độ <code>T</code> không đổi, mỗi cấu tử khí khuếch tán độc lập ra toàn bộ thể tích <code>V<sub>tổng</sub></code> như thể khí kia không có mặt. Áp dụng Định luật Boyle (<code>P<sub>đầu</sub> × V<sub>đầu</sub> = p<sub>sau</sub> × V<sub>tổng</sub></code>) riêng cho <code>N₂</code> và riêng cho <code>Ar</code>:</p>
+          <div class="math-block">p(N₂) = ${H.frac('P<sub>A</sub> × V<sub>A</sub>', 'V<sub>A</sub> + V<sub>B</sub>')} &nbsp;&nbsp;;&nbsp;&nbsp; p(Ar) = ${H.frac('P<sub>B</sub> × V<sub>B</sub>', 'V<sub>A</sub> + V<sub>B</sub>')}</div>
+          <p>Theo Định luật cộng áp suất riêng phần Dalton trên cùng thể tích <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub></code>, áp suất tổng cộng của hệ là:</p>
+          <div class="math-block">P<sub>sau</sub> = p(N₂) + p(Ar) = ${H.frac('P<sub>A</sub> × V<sub>A</sub> + P<sub>B</sub> × V<sub>B</sub>', 'V<sub>A</sub> + V<sub>B</sub>')}</div>
+          <p>✅ <b>Chốt Bước 2:</b> Chứng minh được công thức trung bình cộng có trọng số thể tích <code>P<sub>sau</sub> = (P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub>) ÷ (V<sub>A</sub> + V<sub>B</sub>)</code>.</p>
+
+          <p><b>Bước 3 (Thay số tính từng áp suất riêng phần và áp suất tổng tuần tự không nhảy bước):</b> Tính riêng áp suất riêng phần của từng khí trong không gian chung <code>V<sub>tổng</sub> = 8.0 L</code> sau khi mở khóa:</p>
+          <div class="math-block">p(N₂) = ${H.frac('4.0 atm × 3.0 L', '8.0 L')} = ${H.frac('12.0', '8.0')} atm = 1.50 atm</div>
+          <div class="math-block">p(Ar) = ${H.frac('1.6 atm × 5.0 L', '8.0 L')} = ${H.frac('8.0', '8.0')} atm = 1.00 atm</div>
+          <p>Cộng hai áp suất riêng phần để tìm áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ hai bình cầu:</p>
+          <div class="math-block">P<sub>sau</sub> = 1.50 atm + 1.00 atm = 2.50 atm = 2.5 atm</div>
+          <p>✅ <b>Chốt Bước 3:</b> Áp suất tổng cộng trong hệ sau khi mở khóa cân bằng là <code>P<sub>sau</sub> = 2.5 atm</code> (trong đó <code>N₂</code> góp <code>1.5 atm</code> và <code>Ar</code> góp <code>1.0 atm</code>, tỉ lệ phần mol <code>N₂ : Ar = 3 : 2</code>).</p>
+
+          <p><b>Bước 4 (Thử lại bằng Bảo toàn Tổng số mol khí n = PV/RT, Kiểm tra ngưỡng vật lí &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm toán Bảo toàn Số mol:</b> Trước khi mở khóa, tổng số mol hai khí là <code>n<sub>đầu</sub> = n<sub>A</sub> + n<sub>B</sub> = (4.0 × 3.0) ÷ (RT) + (1.6 × 5.0) ÷ (RT) = 20.0 ÷ (RT)</code>; sau khi mở khóa với <code>P<sub>sau</sub> = 2.5 atm</code> và <code>V<sub>tổng</sub> = 8.0 L</code>, tổng số mol là <code>n<sub>sau</sub> = (2.5 × 8.0) ÷ (RT) = 20.0 ÷ (RT)</code> (bảo toàn 100%!).</li>
+            <li><b>Kiểm tra cảm nhận vật lí:</b> Giá trị <code>2.5 atm</code> nằm nghiêm ngặt giữa <code>1.6 atm</code> và <code>4.0 atm</code>, đồng thời thấp hơn trung bình cộng <code>2.8 atm</code> đúng như dự đoán do bình <code>1.6 atm</code> có thể tích lớn hơn!</li>
+            <li><b>Kết luận:</b> Áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ bằng <code>2.5 atm</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Phương pháp Bảo toàn Tích năng lượng áp-thể tích PV từ tổng số mol bất biến):</b> Không cần tách từng áp suất riêng phần! Vì hệ đặt trong bể điều nhiệt giữ <code>T</code> không đổi và hai khí không phản ứng, bảo toàn tổng số mol phân tử khí toàn hệ cho ta <code>n<sub>sau</sub> = n<sub>A</sub> + n<sub>B</sub></code>. Nhân cả hai vế với thừa số không đổi <code>R × T</code> (nhớ rằng <code>n × R × T = P × V</code>):</p>
+          <div class="math-block">n<sub>sau</sub>RT = n<sub>A</sub>RT + n<sub>B</sub>RT &nbsp;&nbsp;⟺&nbsp;&nbsp; P<sub>sau</sub> × (V<sub>A</sub> + V<sub>B</sub>) = P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub></div>
+          <p><b>Bước 2 (Giải trực tiếp hoặc kiểm tra bằng Quy tắc đòn bẩy đường chéo áp suất – thể tích):</b> Thay số thẳng vào phương trình bảo toàn tích <code>PV</code>:</p>
+          <div class="math-block">P<sub>sau</sub> × (3.0 + 5.0) = 4.0 × 3.0 + 1.6 × 5.0 = 12.0 + 8.0 = 20.0 atm·L ⟹ P<sub>sau</sub> = ${H.frac('20.0', '8.0')} = 2.5 atm</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Đẳng thức <code>P<sub>sau</sub> ∑Vᵢ = ∑(PᵢVᵢ)</code> ở <b>Cách 2</b> mở rộng cực nhanh cho hệ <code>3, 4, ..., k</code> bình cầu nối thông nhau ở cùng nhiệt độ <code>T</code> chỉ bằng một dòng cộng tích <code>PᵢVᵢ</code> duy nhất! Ngược lại, nếu câu hỏi phụ của đề thi Olympiad Đức / Nga yêu cầu tính tiếp <i>phần trăm thể tích của <code>N₂</code> trong hỗn hợp sau trộn</i> hoặc xét trường hợp <i>hai khí có phản ứng với nhau (như <code>NH₃</code> ở bình A gặp <code>HCl</code> ở bình B kết tủa <code>NH₄Cl</code> rắn!)</i>, việc tính riêng số mol hay áp suất riêng phần từng khí ở <b>Cách 1</b> giúp bạn trừ đi lượng phản ứng một cách mạch lạc và không bao giờ nhầm lẫn.</p>
+      `,
+        finalAnswerHtml: 'Áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ sau khi mở khóa cân bằng là <code>2.5 atm</code>.',
+        answerCalcHtml: `<code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L; p(N₂) = (4.0 × 3.0) ÷ 8.0 = 1.50 atm; p(Ar) = (1.6 × 5.0) ÷ 8.0 = 1.00 atm ⟹ P<sub>sau</sub> = 1.50 + 1.00 = 2.5 atm</code>.`,
+        answerVerifyHtml: `Kiểm chứng đòn bẩy thể tích quanh điểm tựa <code>P<sub>sau</sub> = 2.5 atm</code>: <code>(P<sub>A</sub> − P<sub>sau</sub>) : (P<sub>sau</sub> − P<sub>B</sub>) = (4.0 − 2.5) : (2.5 − 1.6) = 1.5 : 0.9 = 5 : 3 = V<sub>B</sub> : V<sub>A</sub></code> (khớp tuyệt đối 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy cộng áp suất sai quy chiếu thể tích ở Bài 4</div><ul><li><b>Bẫy 1 (Cộng trực tiếp hai áp suất ban đầu 4.0 + 1.6 = 5.6 atm):</b> Áp dụng máy móc Định luật Dalton mà quên rằng hai áp suất ban đầu đo trên hai bình tách biệt trước khi giãn nở ra <code>8.0 L</code> (dẫn tới đáp số sai <code>5.6 atm</code> — mở khóa thông sang bình áp suất thấp mà áp suất lại tăng vọt là vô lý!).</li><li><b>Bẫy 2 (Lấy trung bình cộng không trọng số (4.0 + 1.6) ÷ 2 = 2.8 atm):</b> Quên rằng hai bình có dung tích khác nhau (<code>3.0 L ≠ 5.0 L</code>); trung bình cộng đơn giản chỉ đúng khi hai bình có thể tích bằng nhau (<code>V<sub>A</sub> = V<sub>B</sub></code>).</li><li><b>Bẫy 3 (Chia nhầm tích PV cho thể tích một bình riêng lẻ thay vì 8.0 L):</b> Quên cộng thể tích hai bình ở mẫu số (dẫn tới đáp số sai <code>6.67 atm</code> hoặc <code>4.0 atm</code>).</li></ul>`
+      }
+    },
+
+    /* ======================================================================
+       CHUYÊN ĐỀ 104: PHẢN ỨNG TỎA NHIỆT – THU NHIỆT & CÁC YẾU TỐ TỐC ĐỘ
+       ====================================================================== */
+    {
+      id: 104,
+      grade: 1,
+      domain: 'phys',
+      curriculumRank: 4,
+      traditions: ['asia', 'us'],
+      topic: 'Chuyên đề 04: Phản Ứng Tỏa Nhiệt – Thu Nhiệt & Các Yếu Tố Tốc Độ',
+      shortTitle: 'Phản Ứng Tỏa Nhiệt – Thu Nhiệt & Các Yếu Tố Tốc Độ',
+      title: 'Nhiệt Lượng Kế Cốc Xốp & Độ Tăng Nhiệt Độ Khi Tôi Vôi CaO',
+      exam: 'USNCO Local Intro & ANCQ Hoàng Gia Úc Junior',
+      stars: 2,
+      vizId: 'chem_104_exoendo',
+      vizTitle: 'Giản Đồ Enthalpy Phản Ứng (ΔH, Năng Lượng Hoạt Hóa) & Nhiệt Lượng Kế',
+      vizGuideHtml: 'Kéo thanh trượt lượng chất phản ứng hoặc bật/tắt chất xúc tác để quan sát đỉnh năng lượng hoạt hóa và sự thay đổi nhiệt độ trên nhiệt kế.',
+      answerUnit: '°C',
+      answerTolerance: { value: 13, relTol: 0.01, absTol: 0.1 },
+      answerPlaceholder: 'Nhập độ tăng nhiệt độ ΔT (°C)...',
+      acceptedAnswers: ['13', '13.0'],
+      statementHtml: `
+        <p>Cho <code>5.6 g</code> vôi sống (<code>CaO</code>) tinh khiết vào một nhiệt lượng kế cốc xốp cách nhiệt chứa sẵn nước dư. Phản ứng tôi vôi xảy ra hoàn toàn theo phương trình nhiệt hóa học:</p>
+        <div class="math-block">CaO(r) + H₂O(l) ${H.rxn('')} Ca(OH)₂(dd) &nbsp;&nbsp;&nbsp; (ΔH = −65 kJ/mol)</div>
+        <p>Giá trị <code>ΔH = −65 kJ/mol</code> cho biết cứ <code>1 mol</code> <code>CaO</code> phản ứng hết sẽ tỏa ra <code>65 kJ</code> nhiệt lượng. Giả sử toàn bộ nhiệt lượng này truyền hết cho hệ trong cốc có tổng nhiệt dung <code>C = 0.50 kJ/°C</code> (tức cứ nhận <code>0.50 kJ</code> thì nhiệt độ của cốc tăng thêm <code>1 °C</code>). Cho nguyên tử khối: <code>O = 16, Ca = 40</code>.</p>
+        <p>Tính độ tăng nhiệt độ <code>ΔT</code> (theo đơn vị <code>°C</code>) của hệ trong nhiệt lượng kế sau khi phản ứng kết thúc.</p>
+      `,
+      hints: [
+        'Dấu âm trong <code>ΔH = −65 kJ/mol</code> khẳng định đây là phản ứng <b>tỏa nhiệt</b> (năng lượng hóa học của chất đầu cao hơn sản phẩm và giải phóng ra môi trường làm nước nóng lên).',
+        'Tính số mol <code>CaO</code> trong <code>5.6 g</code> mẫu đem thí nghiệm, từ đó suy ra nhiệt lượng <code>Q</code> (<code>kJ</code>) tỏa ra.',
+        'Chia nhiệt lượng <code>Q</code> tỏa ra cho nhiệt dung <code>C = 0.50 kJ/°C</code> để tìm độ tăng nhiệt độ <code>ΔT</code>.'
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi mới tiếp xúc với Nhiệt hóa học, học sinh thường bị "ngược chiều trực giác" trước dấu âm của <code>ΔH = −65 kJ/mol</code>: tại sao <code>ΔH</code> mang dấu âm mà nước trong cốc xốp lại nóng bừng lên (<code>ΔT &gt; 0</code>)? Chìa khóa nằm ở chỗ <code>ΔH</code> đo sự thay đổi <i>tài khoản hóa năng bên trong các chất phản ứng</i> (<code>ΔH = H<sub>sản phẩm</sub> − H<sub>chất đầu</sub></code>): khi <code>CaO</code> tác dụng với nước tạo <code>Ca(OH)₂</code> bền vững hơn, tài khoản hóa năng của chất giảm đi <code>65 kJ/mol</code> (nên mang dấu <code>−</code>), và chính khoản năng lượng rút ra đó được <b>phóng thích sang môi trường nước xung quanh dưới dạng nhiệt năng</b> làm nhiệt kế tăng vọt!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Đổi khối lượng vôi sống phản ứng hết sang số mol):</b> Vì nước lấy dư nên toàn bộ <code>5.6 g CaO</code> (<code>M = 56 g/mol</code>) là chất giới hạn phản ứng hết <code>0.10 mol</code>.</li>
+          <li><b>Mở khóa 2 (Tính tổng nhiệt lượng Q truyền sang nhiệt lượng kế):</b> Nhân số mol <code>CaO</code> với độ lớn nhiệt tỏa ra trên mỗi mol (<code>|ΔH| = 65 kJ/mol</code>) để tìm tổng năng lượng nhiệt <code>Q</code> (<code>kJ</code>) mà hệ trong cốc nhận được.</li>
+          <li><b>Mở khóa 3 (Quy đổi nhiệt lượng sang độ tăng nhiệt độ qua nhiệt dung C):</b> Chia nhiệt lượng <code>Q (kJ)</code> cho tổng nhiệt dung <code>C = 0.50 kJ/°C</code> của hệ để xác định chính xác độ tăng nhiệt độ <code>ΔT (°C)</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: 'Cách 1: Cân bằng nhiệt lượng ★',
+          title: 'Tính nhiệt lượng tỏa ra từ số mol CaO và chia cho tổng nhiệt dung nhiệt lượng kế',
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện nhiệt lượng kế, Kiểm tra đồng bộ đơn vị &amp; Vai trò chất dư):</b></p>
+            <ul>
+              <li>Khối lượng vôi sống tinh khiết đem thí nghiệm: <code>m(CaO) = 5.6 g</code>; khối lượng mol <code>M(CaO) = 40 + 16 = 56 g/mol</code> (nước <code>H₂O</code> lấy dư nên <code>CaO</code> phản ứng hết 100%).</li>
+              <li>Biến thiên enthalpy chuẩn của phản ứng tôi vôi: <code>ΔH = −65 kJ/mol &lt; 0</code> (dấu âm khẳng định phản ứng <b>tỏa nhiệt</b>: cứ <code>1 mol CaO</code> phản ứng giải phóng <code>65 kJ</code> nhiệt năng).</li>
+              <li>Tổng nhiệt dung của toàn hệ trong cốc xốp cách nhiệt: <code>C = 0.50 kJ/°C</code> (đơn vị năng lượng đã đồng bộ sẵn ở <code>kJ</code> với <code>ΔH</code>!).</li>
+              <li>Đại lượng cần tìm: độ tăng nhiệt độ <code>ΔT = T<sub>cuối</sub> − T<sub>đầu</sub> &gt; 0</code> (đơn vị: <code>°C</code>).</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Xác nhận phản ứng tỏa nhiệt (<code>ΔH &lt; 0 ⟹ ΔT &gt; 0</code>), chất tính toán là <code>CaO</code> và hệ đơn vị <code>(g, mol, kJ, °C)</code> đã đồng bộ hoàn toàn.</p>
+
+            <p><b>Bước 2 (Áp dụng phương trình bảo toàn năng lượng trong nhiệt lượng kế đoạn nhiệt):</b> Xét phương trình nhiệt hóa học đã cân bằng với hệ số của <code>CaO</code> bằng <code>1</code>:</p>
+            <div class="math-block">CaO(r) + H₂O(l) ${H.rxn('')} Ca(OH)₂(dd) &nbsp;&nbsp;&nbsp; (ΔH = −65 kJ/mol)</div>
+            <p>Vì cốc xốp cách nhiệt lý tưởng (bỏ qua thất thoát nhiệt ra không khí bên ngoài), toàn bộ nhiệt lượng <code>Q<sub>tỏa</sub></code> do phản ứng hóa học giải phóng bằng đúng nhiệt lượng <code>Q<sub>nhận</sub></code> làm nóng hệ dung dịch trong cốc:</p>
+            <div class="math-block">n(CaO) = ${H.frac('m(CaO)', 'M(CaO)')} &nbsp;&nbsp;;&nbsp;&nbsp; Q<sub>nhận</sub> = Q<sub>tỏa</sub> = n(CaO) × |ΔH| = C × ΔT ⟹ ΔT = ${H.frac('Q<sub>tỏa</sub>', 'C')}</div>
+            <ul>
+              <li><code>Q<sub>tỏa</sub></code> (<code>kJ</code>): nhiệt lượng dương thực tế truyền từ liên kết hóa học sang chuyển động nhiệt của dung dịch.</li>
+              <li><code>C</code> (<code>kJ/°C</code>): nhiệt lượng cần cung cấp để nâng nhiệt độ toàn hệ trong cốc lên đúng <code>1 °C</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức liên hoàn <code>Q<sub>tỏa</sub> = n(CaO) × |ΔH|</code> và <code>ΔT = Q<sub>tỏa</sub> ÷ C</code>.</p>
+
+            <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>CaO</code> đã tham gia phản ứng và tổng nhiệt lượng <code>Q<sub>tỏa</sub></code> giải phóng trong cốc:</p>
+            <div class="math-block">n(CaO) = ${H.frac('5.6 g', '56 g/mol')} = 0.10 mol ⟹ Q<sub>tỏa</sub> = 0.10 mol × 65 kJ/mol = 6.5 kJ</div>
+            <p>Chia nhiệt lượng <code>Q<sub>tỏa</sub> = 6.5 kJ</code> cho nhiệt dung <code>C = 0.50 kJ/°C</code> để tìm độ tăng nhiệt độ <code>ΔT</code>:</p>
+            <div class="math-block">ΔT = ${H.frac('6.5 kJ', '0.50 kJ/°C')} = ${H.frac('6.5', '0.50')} °C = 13 °C</div>
+            <p>✅ <b>Chốt Bước 3:</b> Nhiệt độ của hệ trong nhiệt lượng kế cốc xốp tăng thêm chính xác <code>ΔT = 13 °C</code>.</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra giải tích thứ nguyên &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Kiểm tra khử thứ nguyên đơn vị:</b> <code>[g ÷ (g/mol)] × (kJ/mol) ÷ (kJ/°C) = mol × (kJ/mol) × (°C/kJ) = °C</code> (thứ nguyên khớp tuyệt đối!).</li>
+              <li><b>Thử ngược năng lượng:</b> Để hệ có nhiệt dung <code>0.50 kJ/°C</code> nóng thêm <code>13 °C</code> cần cung cấp <code>0.50 × 13 = 6.5 kJ</code>, đúng bằng lượng nhiệt do <code>0.10 mol CaO</code> (<code>5.6 g</code>) tỏa ra (<code>0.10 × 65 = 6.5 kJ</code>).</li>
+              <li><b>Kết luận:</b> Độ tăng nhiệt độ của hệ sau phản ứng là <code>ΔT = 13 °C</code>.</li>
+            </ul>
+      `
+        },
+        {
+          tab: 'Cách 2: Phân tích thứ nguyên & Hệ cô lập',
+          title: 'Phương trình bảo toàn tổng enthalpy hệ đoạn nhiệt (ΔH_hệ = 0) và chuỗi khử đơn vị 1 dòng',
+          bodyHtml: `
+            <p><b>Bước 1 (Thiết lập phương trình Nguyên lý I Nhiệt động lực học cho hệ đoạn nhiệt):</b> Trong nhiệt lượng kế cách nhiệt ở áp suất khí quyển không đổi, tổng biến thiên enthalpy của toàn hệ cô lập (gồm phần biến đổi hóa học <code>ΔH<sub>hóa</sub> = n × ΔH</code> và phần biến đổi nhiệt vật lí <code>ΔH<sub>nhiệt</sub> = C × ΔT</code>) luôn bằng <code>0</code>:</p>
+            <div class="math-block">n(CaO) × ΔH + C × ΔT = 0 ⟹ ΔT = ${H.frac('−n(CaO) × ΔH', 'C')} = ${H.frac('−0.10 × (−65)', '0.50')} = +13 °C</div>
+            <p><b>Bước 2 (Trình bày chuỗi thừa số khử thứ nguyên Factor-Label chuẩn USNCO):</b> Ghép liên tiếp các hệ số chuyển đổi sao cho từng cặp đơn vị <code>g</code>, <code>mol</code> và <code>kJ</code> ở tử và mẫu tự gạch chéo triệt tiêu nhau:</p>
+            <div class="math-block">ΔT = 5.6 g × ${H.frac('1 mol', '56 g')} × ${H.frac('65 kJ', '1 mol')} × ${H.frac('1 °C', '0.50 kJ')} = 13 °C</div>
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cách 1 phân chia từng đại lượng vật lí trung gian (<code>n → Q → ΔT</code>) rất sáng sủa. Trong khi đó, phương trình <code>n × ΔH + C × ΔT = 0</code> và chuỗi <b>Factor-Label</b> của <b>Cách 2</b> là chuẩn mực trình bày của kỳ thi Olympiad Hóa học Mỹ (USNCO) &amp; Úc (ANCQ): hai dấu trừ <code>−(−65)</code> tự động triệt tiêu cho ra <code>ΔT = +13 °C &gt; 0</code> và việc kiểm soát đơn vị ngay trên phân số giúp miễn nhiễm 100% với lỗi nhân nhầm <code>Q × C</code> thay vì chia <code>Q ÷ C</code>!</p>
+      `
+        }
+      ],
+      finalAnswerHtml: 'Nhiệt độ của hệ trong nhiệt lượng kế tăng thêm <code>ΔT = 13 °C</code>.',
+      answerCalcHtml: `<code>n(CaO) = 5.6 ÷ 56 = 0.10 mol ⟹ Q<sub>tỏa</sub> = 0.10 × 65 = 6.5 kJ ⟹ ΔT = Q<sub>tỏa</sub> ÷ C = 6.5 ÷ 0.50 = 13 °C</code>.`,
+      answerVerifyHtml: `Kiểm chứng năng lượng hai chiều: nhiệt lượng dung dịch hấp thụ <code>C × ΔT = 0.50 kJ/°C × 13 °C = 6.50 kJ</code>; biến thiên enthalpy hóa học <code>n × ΔH = 0.10 mol × (−65 kJ/mol) = −6.50 kJ</code>; tổng <code>6.50 + (−6.50) = 0</code> (bảo toàn năng lượng tuyệt đối).`,
+      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Hiểu ngược dấu âm của ΔH = −65 kJ/mol thành nhiệt độ nước bị giảm):</b> Nhầm lẫn dấu giảm hóa năng của chất phản ứng với dấu biến thiên nhiệt độ của nhiệt kế, điền dấu âm (dẫn tới đáp số sai <code>−13 °C</code>). Hãy nhớ: tôi vôi <code>CaO</code> ngoài đời thực làm nước sôi bốc khói!</li><li><b>Bẫy 2 (Nhân Q với nhiệt dung C thay vì chia cho C):</b> Không để ý đơn vị <code>kJ/°C</code> nên lấy <code>6.5 × 0.50</code> (dẫn tới đáp số sai <code>3.25 °C</code> và sai thứ nguyên thành <code>kJ²/°C</code>).</li><li><b>Bẫy 3 (Tính sai phân tử khối CaO thành 40 + 16 × 2 = 72):</b> Nhầm công thức vôi sống <code>CaO</code> (<code>M = 56</code>) sang <code>CaO₂</code> hoặc <code>Ca(OH)₂</code> (<code>M = 74</code>) làm sai lệch số mol ngay từ Bước 1 (dẫn tới đáp số sai <code>9.84 °C</code>).</li></ul>`,
+      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Cơ chế tỏa nhiệt của <code>CaO + H₂O</code> (hoặc <code>Mg + H₂O</code> có xúc tác muối sắt) chính là nguyên lý chế tạo <i>hộp cơm tự sôi</i> không cần lửa cho thám hiểm và cứu hộ!</p>`,
+
+      exam2: {
+        title: 'Túi Chườm Lạnh Khẩn Cấp NH₄NO₃ Hòa Tan Thu Nhiệt',
+        exam: 'ANCQ Junior & Vanda Science',
+        twistSummary: 'Quá trình thu nhiệt (ΔH > 0) lấy nhiệt từ chính dung dịch làm nhiệt độ hạ xuống, đồng thời đòi hỏi đồng bộ đơn vị kJ ↔ J.',
+        answerUnit: '°C',
+        answerTolerance: { value: 19, relTol: 0.005, absTol: 0.1 },
+        answerPlaceholder: 'Nhập nhiệt độ cuối cùng của túi chườm (°C)...',
+        acceptedAnswers: ['19', '19.0'],
+        statementHtml: `
+          <p>Một túi chườm lạnh thể thao gồm một ngăn nhỏ chứa <code>16.0 g</code> muối amoni nitrat khan (<code>NH₄NO₃</code>) đặt bên trong ngăn nước. Khi bóp vỡ vách ngăn, toàn bộ muối tan nhanh vào nước tạo thành <code>250 g</code> dung dịch; quá trình hòa tan này thu nhiệt mạnh với <code>ΔH = +25.0 kJ/mol</code> (hấp thụ <code>25.0 kJ</code> nhiệt lượng cho mỗi mol <code>NH₄NO₃</code> tan). Biết dung dịch có nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>, nhiệt độ ban đầu của túi trước khi bóp là <code>24.0 °C</code> và bỏ qua trao đổi nhiệt với bên ngoài. Cho nguyên tử khối: <code>H = 1, N = 14, O = 16</code>.</p>
+          <p>Tính nhiệt độ cuối cùng (theo đơn vị <code>°C</code>) của túi chườm lạnh ngay sau khi muối tan hết.</p>
+        `,
+        hints: [
+          'Tính phân tử khối của <code>NH₄NO₃</code> (chú ý có <b>2</b> nguyên tử nitơ trong phân tử!) để tìm số mol muối hòa tan và nhiệt lượng bị thu vào theo đơn vị <code>J</code>.',
+          'Đổi <code>Q</code> từ <code>kJ</code> sang <code>J</code> (<code>1 kJ = 1000 J</code>) cho khớp với đơn vị nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>!',
+          'Vì quá trình có <code>ΔH &gt; 0</code> (thu nhiệt), dung dịch bị mất nhiệt nên nhiệt độ cuối cùng phải bằng <code>24.0 °C − ΔT</code>.'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Trái ngược với phản ứng tôi vôi tỏa nhiệt ở Bài 1, khi tinh thể muối amoni nitrat <code>NH₄NO₃</code> tan vào nước trong túi chườm lạnh thể thao, năng lượng cần thiết để phá vỡ mạng lưới tinh thể ion <code>NH₄⁺ — NO₃⁻</code> lớn vượt trội so với năng lượng giải phóng khi các phân tử nước bao bọc (hiđrat hóa) các ion đó. Kết quả là quá trình hòa tan có <code>ΔH = +25.0 kJ/mol &gt; 0</code> (<b>thu nhiệt</b>): muối buộc phải "rút trộm" động năng nhiệt trực tiếp từ chính <code>250 g</code> dung dịch trong túi, làm nhiệt độ của túi tụt xuống dưới nhiệt độ phòng <code>24.0 °C</code>! Bài toán cài sẵn hai chốt chặn kỹ thuật cực hay: sự lệch bậc đơn vị giữa <code>kJ</code> và <code>J</code>, và công thức <code>NH₄NO₃</code> có tới <b>hai</b> nguyên tử nitơ ở hai đầu.</p>
+        <ol>
+          <li><b>Mở khóa 1 (Tính đúng M = 80 g/mol và đổi nhiệt lượng thu vào sang đơn vị Jun):</b> Đếm đủ <code>2N + 4H + 3O = 80 g/mol</code> để tìm <code>n = 0.20 mol</code>, tính <code>Q<sub>thu</sub> = 5.0 kJ</code> rồi đổi ngay thành <code>5000 J</code> cho khớp với nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>.</li>
+          <li><b>Mở khóa 2 (Tính độ sụt giảm nhiệt độ ΔT<sub>giảm</sub> trên đúng 250 g dung dịch):</b> Đề nêu rõ muối tan vào nước <i>"tạo thành 250 g dung dịch"</i>, nên tổng nhiệt dung của dung dịch là <code>250 × 4.0 = 1000 J/°C</code>, từ đó suy ra độ hạ nhiệt độ <code>5.0 °C</code>.</li>
+          <li><b>Mở khóa 3 (Trừ khỏi nhiệt độ ban đầu vì quá trình thu nhiệt):</b> Lấy nhiệt độ phòng ban đầu <code>24.0 °C</code> trừ đi độ giảm <code>5.0 °C</code> để ra nhiệt độ lạnh cuối cùng của túi chườm.</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện túi chườm lạnh, Tính khối lượng mol &amp; Đồng bộ đơn vị SI/Jun):</b></p>
+          <ul>
+            <li>Khối lượng muối amoni nitrat khan: <code>m(NH₄NO₃) = 16.0 g</code>; phân tử khối tính đủ cả 2 nguyên tử nitơ: <code>M(NH₄NO₃) = 14 + 4 × 1 + 14 + 3 × 16 = 14 + 4 + 14 + 48 = 80 g/mol</code>.</li>
+            <li>Tổng khối lượng dung dịch thu được sau khi muối tan hết vào nước: <code>m<sub>dd</sub> = 250 g</code>; nhiệt dung riêng của dung dịch: <code>c = 4.0 J/(g·°C)</code>.</li>
+            <li>Enthalpy hòa tan mol: <code>ΔH = +25.0 kJ/mol &gt; 0</code> (quá trình <b>thu nhiệt</b>). Đổi sang đơn vị Jun (<code>1 kJ = 1000 J</code>) để khớp với <code>c</code>: <code>ΔH = +25000 J/mol</code>.</li>
+            <li>Nhiệt độ ban đầu trước khi bóp vỡ vách ngăn: <code>T<sub>đầu</sub> = 24.0 °C</code> (hệ đoạn nhiệt, bỏ qua trao đổi nhiệt với môi trường ngoài).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Khóa chính xác <code>M(NH₄NO₃) = 80 g/mol</code>, đồng bộ năng lượng về đơn vị <code>J</code> (<code>ΔH = +25000 J/mol</code>) và xác nhận <code>m<sub>dd</sub> = 250 g</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng phương trình cân bằng nhiệt cho quá trình hòa tan thu nhiệt):</b> Khi <code>n</code> mol <code>NH₄NO₃</code> hòa tan phân ly theo phương trình <code>NH₄NO₃(r) ${H.rxn('H₂O')} NH₄⁺(dd) + NO₃⁻(dd)</code> (<code>ΔH = +25.0 kJ/mol &gt; 0</code>) trong túi chườm cô lập nhiệt, lượng nhiệt <code>Q<sub>thu</sub></code> mà quá trình phá vỡ mạng tinh thể hấp thụ được rút hoàn toàn từ nhiệt năng của <code>250 g</code> dung dịch:</p>
+          <div class="math-block">n(NH₄NO₃) = ${H.frac('m(NH₄NO₃)', 'M(NH₄NO₃)')} &nbsp;&nbsp;;&nbsp;&nbsp; Q<sub>thu</sub> = n(NH₄NO₃) × ΔH</div>
+          <p>Do bị mất nhiệt lượng <code>Q<sub>thu</sub></code>, dung dịch hạ nhiệt độ một lượng <code>ΔT<sub>giảm</sub> &gt; 0</code> đến nhiệt độ cuối <code>T<sub>cuối</sub></code> theo hệ thức:</p>
+          <div class="math-block">Q<sub>dd nhường</sub> = m<sub>dd</sub> × c × ΔT<sub>giảm</sub> = Q<sub>thu</sub> ⟹ ΔT<sub>giảm</sub> = ${H.frac('Q<sub>thu</sub>', 'm<sub>dd</sub> × c')} ⟹ T<sub>cuối</sub> = T<sub>đầu</sub> − ΔT<sub>giảm</sub></div>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập rõ dấu trừ vật lí <code>T<sub>cuối</sub> = T<sub>đầu</sub> − Q<sub>thu</sub> ÷ (m<sub>dd</sub> × c)</code> đặc trưng của mọi quá trình thu nhiệt.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>NH₄NO₃</code> hòa tan và tổng nhiệt lượng <code>Q<sub>thu</sub></code> tính theo cả <code>kJ</code> và <code>J</code>:</p>
+          <div class="math-block">n(NH₄NO₃) = ${H.frac('16.0 g', '80 g/mol')} = 0.20 mol ⟹ Q<sub>thu</sub> = 0.20 mol × 25.0 kJ/mol = 5.0 kJ = 5000 J</div>
+          <p>Tính tổng nhiệt dung của <code>250 g</code> dung dịch và độ giảm nhiệt độ <code>ΔT<sub>giảm</sub></code>:</p>
+          <div class="math-block">C<sub>dd</sub> = m<sub>dd</sub> × c = 250 g × 4.0 J/(g·°C) = 1000 J/°C ⟹ ΔT<sub>giảm</sub> = ${H.frac('5000 J', '1000 J/°C')} = 5.0 °C</div>
+          <p>Suy ra nhiệt độ cuối cùng của túi chườm lạnh ngay khi muối vừa tan hết:</p>
+          <div class="math-block">T<sub>cuối</sub> = 24.0 °C − 5.0 °C = 19.0 °C = 19 °C</div>
+          <p>✅ <b>Chốt Bước 3:</b> Nhiệt độ túi chườm hạ đi <code>5.0 °C</code>, đạt nhiệt độ cuối cùng là <code>T<sub>cuối</sub> = 19 °C</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra tính hợp lí thực tế &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra chiều biến thiên thực tế:</b> Túi chườm lạnh sơ cứu chấn thương bắt buộc phải mát hơn nhiệt độ phòng (<code>19 °C &lt; 24.0 °C</code>, hợp lí hoàn toàn).</li>
+            <li><b>Thử ngược cân bằng Jun:</b> Khi <code>250 g</code> dung dịch (<code>c = 4.0 J/(g·°C)</code>) hạ từ <code>24.0 °C</code> xuống <code>19.0 °C</code>, nó nhường ra <code>250 × 4.0 × 5.0 = 5000 J = 5.0 kJ</code>, vừa khít năng lượng hòa tan <code>0.20 mol × 25.0 kJ/mol = 5.0 kJ</code>!</li>
+            <li><b>Kết luận:</b> Nhiệt độ cuối cùng của túi chườm lạnh là <code>19 °C</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Áp dụng phương trình bảo toàn tổng enthalpy có dấu cho hệ cô lập):</b> Xem toàn bộ túi chườm là một hệ đoạn nhiệt kín tại áp suất không đổi (<code>ΔH<sub>toàn hệ</sub> = 0</code>). Tổng đại số của biến thiên enthalpy hòa tan (<code>+n × ΔH</code>) và biến thiên enthalpy nhiệt của dung dịch (<code>m<sub>dd</sub> × c × (T<sub>cuối</sub> − T<sub>đầu</sub>)</code>) luôn bằng <code>0</code>:</p>
+          <div class="math-block">n × ΔH + m<sub>dd</sub> × c × (T<sub>cuối</sub> − T<sub>đầu</sub>) = 0</div>
+          <p><b>Bước 2 (Thay trực tiếp các đại lượng kèm dấu chuẩn Jun và giải T<sub>cuối</sub>):</b> Với <code>n = 0.20 mol</code>, <code>ΔH = +25000 J/mol</code>, <code>m<sub>dd</sub> = 250 g</code>, <code>c = 4.0 J/(g·°C)</code> và <code>T<sub>đầu</sub> = 24.0 °C</code>:</p>
+          <div class="math-block">0.20 × (+25000) + 250 × 4.0 × (T<sub>cuối</sub> − 24.0) = 0 ⟹ 5000 + 1000(T<sub>cuối</sub> − 24.0) = 0 ⟹ T<sub>cuối</sub> = 24.0 − 5.0 = 19 °C</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cách 1 tính độ lớn <code>ΔT<sub>giảm</sub></code> rồi mới trừ thủ công khỏi <code>T<sub>đầu</sub></code>; còn phương trình đại số <code>nΔH + mc(T<sub>cuối</sub> − T<sub>đầu</sub>) = 0</code> ở <b>Cách 2</b> là quy tắc vàng tự động xử lý dấu: nếu <code>ΔH &gt; 0</code> thì <code>(T<sub>cuối</sub> − T<sub>đầu</sub>)</code> tự khắc ra âm (lạnh đi), nếu <code>ΔH &lt; 0</code> thì tự khắc ra dương (nóng lên), loại bỏ 100% tai nạn cộng nhầm dấu trong phòng thi áp lực cao!</p>
+      `,
+        finalAnswerHtml: 'Nhiệt độ cuối cùng của túi chườm lạnh là <code>19 °C</code>.',
+        answerCalcHtml: `<code>n(NH₄NO₃) = 16.0 ÷ 80 = 0.20 mol ⟹ Q<sub>thu</sub> = 0.20 × 25.0 kJ = 5000 J ⟹ ΔT<sub>giảm</sub> = 5000 ÷ (250 × 4.0) = 5.0 °C ⟹ T<sub>cuối</sub> = 24.0 − 5.0 = 19 °C</code>.`,
+        answerVerifyHtml: `Thay <code>T<sub>cuối</sub> = 19 °C</code> vào phương trình đoạn nhiệt: <code>ΔH<sub>hệ</sub> = 0.20 × (+25000 J) + 250 × 4.0 × (19 − 24) J = +5000 J − 5000 J = 0 J</code> (khớp 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Ba cái bẫy liên hoàn khiến thí sinh mất điểm nhiều nhất ở Bài 2</div><ul><li><b>Bẫy 1 (Cộng nhầm +5.0 °C vì thấy dấu dương trong ΔH = +25.0 kJ/mol):</b> Lấy <code>24.0 + 5.0</code> làm túi chườm lạnh biến thành túi sưởi (dẫn tới đáp số sai <code>29 °C</code>)! Nhớ kỹ: <code>ΔH &gt; 0</code> là hệ thu nhiệt từ nước nên nước phải lạnh đi!</li><li><b>Bẫy 2 (Quên đổi 5.0 kJ sang 5000 J hoặc đếm sót nguyên tử N thứ hai trong NH₄NO₃):</b> Nếu quên nhân <code>1000</code> sẽ ra <code>ΔT = 0.005 °C</code> (đáp số sai <code>23.995 °C</code>); nếu quên <code>N</code> trong gốc <code>NO₃⁻</code> tính nhầm <code>M = 66 g/mol</code> sẽ ra <code>ΔT = 6.06 °C</code> (đáp số sai <code>17.94 °C</code>).</li><li><b>Bẫy 3 (Cộng lặp khối lượng muối 16 g vào 250 g dung dịch):</b> Đề đã ghi rõ <i>"tạo thành 250 g dung dịch"</i> (tức <code>234 g H₂O + 16 g muối = 250 g</code>); nếu cộng thêm thành <code>266 g</code> sẽ chia lệch nhiệt dung (dẫn tới đáp số sai <code>19.3 °C</code>).</li></ul>`
+      },
+
+      exam3: {
+        title: 'Tốc Độ Trung Bình Phân Hủy H₂O₂ Có Xúc Tác MnO₂ Qua Lượng Khí O₂',
+        exam: 'ANCQ Junior & KHTN Lớp 8 Nâng Cao',
+        twistSummary: 'Liên hệ tốc độ tiêu thụ chất đầu H₂O₂ với lượng sản phẩm khí O₂ thoát ra qua hệ số tỉ lượng 2 : 1 và thể tích dung dịch.',
+        answerUnit: 'mol/(L·s)',
+        answerTolerance: { value: 0.015, relTol: 0.01, absTol: 0.0002 },
+        answerPlaceholder: 'Nhập tốc độ trung bình theo H₂O₂ (mol/(L·s))...',
+        acceptedAnswers: ['0.015', '3/200'],
+        statementHtml: `
+          <p>Khi thêm một lượng nhỏ bột xúc tác <code>MnO₂</code> vào bình chứa <code>100 mL</code> (<code>0.10 L</code>) dung dịch hiđro peoxit <code>H₂O₂</code> (coi thể tích dung dịch không đổi trong suốt thí nghiệm), phản ứng phân hủy xảy ra nhanh theo phương trình:</p>
+          <div class="math-block">2H₂O₂(dd) ${H.rxn('MnO₂')} 2H₂O(l) + O₂(k)↑</div>
+          <p>Đo thể tích khí thoát ra trong <code>40 giây</code> đầu tiên thấy thu được đúng <code>0.030 mol</code> khí <code>O₂</code>.</p>
+          <p>Tính tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> theo nồng độ mol (tức đại lượng <code>v̄(H₂O₂) = −ΔC(H₂O₂) ÷ Δt</code>, theo đơn vị <code>mol/(L·s)</code>).</p>
+        `,
+        hints: [
+          'Nhìn kỹ hệ số phương trình hóa học: cứ tạo ra <code>1 mol</code> khí <code>O₂</code> thì đã có <b><code>2 mol</code></b> <code>H₂O₂</code> bị phân hủy!',
+          'Chia số mol <code>H₂O₂</code> đã phản ứng cho thể tích dung dịch <code>V = 0.10 L</code> để tìm độ giảm nồng độ <code>|ΔC(H₂O₂)|</code> (<code>mol/L</code>).',
+          'Chia độ giảm nồng độ <code>|ΔC(H₂O₂)|</code> cho khoảng thời gian <code>Δt = 40 s</code> để được tốc độ trung bình.'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong thực hành Động hóa học, việc cắm cảm biến đo trực tiếp nồng độ <code>H₂O₂</code> giảm đi từng giây trong dung dịch đang sủi bọt là rất khó, nên các nhà hóa học dẫn khí <code>O₂</code> thoát ra vào ống đong khí úp ngược để đo gián tiếp. Muốn quy từ lượng bọt khí <code>O₂</code> thu được về <b>tốc độ tiêu thụ trung bình theo nồng độ của <code>H₂O₂</code></b> (đơn vị <code>mol/(L·s)</code>), bạn bắt buộc phải đi qua hai trạm kiểm soát mà công thức máy móc hay bỏ quên: (1) <b>Trạm tỉ lượng phương trình</b> — cứ <code>1</code> phân tử <code>O₂</code> bay ra là đã có <code>2</code> phân tử <code>H₂O₂</code> hy sinh; và (2) <b>Trạm mật độ thể tích</b> — tốc độ phản ứng trong dung dịch tính trên <i>mỗi Lít dung dịch</i> (<code>0.10 L</code>) chứ không phải chỉ chia số mol cho thời gian!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Quy đổi số mol sản phẩm khí O₂ về số mol chất tham gia H₂O₂):</b> Nhìn hệ số cân bằng <code>2H₂O₂ ⟶ 2H₂O + 1O₂↑</code>, nhân đôi lượng <code>O₂</code> (<code>0.030 mol</code>) để được lượng <code>H₂O₂</code> đã phân hủy (<code>0.060 mol</code>).</li>
+          <li><b>Mở khóa 2 (Chia cho thể tích dung dịch chuẩn Lít để tìm độ giảm nồng độ mol):</b> Với thể tích bình <code>V = 100 mL = 0.10 L</code> không đổi, nồng độ <code>H₂O₂</code> đã giảm một lượng <code>|ΔC(H₂O₂)| = 0.060 ÷ 0.10 = 0.60 mol/L</code>.</li>
+          <li><b>Mở khóa 3 (Chia độ giảm nồng độ cho khoảng thời gian Δt = 40 s):</b> Tính thương số <code>0.60 ÷ 40</code> để chốt tốc độ trung bình đúng thứ nguyên <code>mol/(L·s)</code>.</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện động học thực nghiệm &amp; Đổi đơn vị thể tích chuẩn Lít):</b></p>
+          <ul>
+            <li>Thể tích dung dịch <code>H₂O₂</code> trong bình phản ứng (coi không đổi): <code>V<sub>dd</sub> = 100 mL = 100 ÷ 1000 L = 0.10 L</code>.</li>
+            <li>Khoảng thời gian theo dõi phản ứng ban đầu: <code>Δt = 40 s</code> (giây).</li>
+            <li>Lượng sản phẩm khí oxi thu được sau <code>40 s</code>: <code>n(O₂) = 0.030 mol</code> (chất <code>MnO₂</code> chỉ đóng vai trò xúc tác dị thể tăng tốc phản ứng, không bị tiêu hao).</li>
+            <li>Đại lượng cần tính: tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> theo nồng độ <code>v̄(H₂O₂) = −ΔC(H₂O₂) ÷ Δt</code> (đơn vị: <code>mol/(L·s)</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Chuẩn hóa thể tích dung dịch về <code>V<sub>dd</sub> = 0.10 L</code>, thời gian <code>Δt = 40 s</code> và lượng khí <code>n(O₂) = 0.030 mol</code>.</p>
+
+          <p><b>Bước 2 (Áp dụng tỉ lượng phương trình hóa học &amp; Định nghĩa tốc độ trung bình theo nồng độ):</b> Xét phương trình hóa học phân hủy hiđro peoxit đã cân bằng hệ số nguyên:</p>
+          <div class="math-block">2H₂O₂(dd) ${H.rxn('MnO₂')} 2H₂O(l) + O₂(k)↑</div>
+          <ul>
+            <li>Theo tỉ lệ hệ số hợp thức <code>2 : 1</code> giữa <code>H₂O₂</code> và <code>O₂</code>, lượng <code>H₂O₂</code> đã tiêu thụ luôn gấp đôi lượng <code>O₂</code> sinh ra: <code>n(H₂O₂<sub>pư</sub>) = 2 × n(O₂)</code>.</li>
+            <li>Vì <code>H₂O₂</code> là chất tham gia bị giảm nồng độ nên độ biến thiên nồng độ của nó mang dấu âm: <code>ΔC(H₂O₂) = C<sub>sau</sub> − C<sub>đầu</sub> = −n(H₂O₂<sub>pư</sub>) ÷ V<sub>dd</sub></code>.</li>
+            <li>Theo định nghĩa tốc độ tiêu thụ chất phản ứng (luôn là số dương, có dấu trừ phía trước <code>ΔC</code> để khử dấu âm):</li>
+          </ul>
+          <div class="math-block">v̄(H₂O₂) = ${H.frac('−ΔC(H₂O₂)', 'Δt')} = ${H.frac('n(H₂O₂<sub>pư</sub>)', 'V<sub>dd</sub> × Δt')} = ${H.frac('2 × n(O₂)', 'V<sub>dd</sub> × Δt')}</div>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức tường minh <code>v̄(H₂O₂) = [2 × n(O₂)] ÷ (V<sub>dd</sub> × Δt)</code> đảm bảo chuẩn cả hệ số tỉ lượng lẫn thứ nguyên.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>H₂O₂</code> đã bị phân hủy và độ biến thiên nồng độ mol <code>ΔC(H₂O₂)</code> sau <code>40 giây</code>:</p>
+          <div class="math-block">n(H₂O₂<sub>pư</sub>) = 2 × 0.030 mol = 0.060 mol ⟹ ΔC(H₂O₂) = −${H.frac('0.060 mol', '0.10 L')} = −0.60 mol/L</div>
+          <p>Thay <code>ΔC(H₂O₂) = −0.60 mol/L</code> và <code>Δt = 40 s</code> vào biểu thức tốc độ trung bình:</p>
+          <div class="math-block">v̄(H₂O₂) = ${H.frac('−(−0.60 mol/L)', '40 s')} = ${H.frac('0.60', '40')} mol/(L·s) = 0.015 mol/(L·s)</div>
+          <p>✅ <b>Chốt Bước 3:</b> Tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> trong <code>40 giây</code> đầu bằng <code>0.015 mol/(L·s)</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra thứ nguyên động học &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra thứ nguyên:</b> Tử số là nồng độ <code>mol/L</code>, mẫu số là thời gian <code>s</code> ⇒ thương số có đơn vị <code>(mol/L) ÷ s = mol/(L·s)</code> (khớp 100% đơn vị đề bài yêu cầu).</li>
+            <li><b>Thử ngược lại lượng khí O₂:</b> Với tốc độ giảm nồng độ <code>0.015 mol/(L·s)</code> duy trì trong <code>40 s</code> trên bình <code>0.10 L</code>, số mol <code>H₂O₂</code> mất đi là <code>0.015 × 40 × 0.10 = 0.060 mol</code>, giải phóng đúng <code>0.060 ÷ 2 = 0.030 mol O₂</code>!</li>
+            <li><b>Kết luận:</b> Tốc độ trung bình tiêu thụ <code>H₂O₂</code> là <code>0.015 mol/(L·s)</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tính tốc độ trung bình chuẩn hóa của toàn phản ứng theo sản phẩm O₂):</b> Theo chuẩn IUPAC cho phản ứng tổng quát <code>aA ⟶ bB</code>, tốc độ trung bình chuẩn hóa <code>v̄<sub>pư</sub></code> (chia cho hệ số tỉ lượng của từng chất) là một đại lượng duy nhất cho mọi chất trong phương trình: <code>v̄<sub>pư</sub> = v̄(H₂O₂) ÷ 2 = v̄(O₂) ÷ 1</code>. Tính ngay tốc độ hình thành khí <code>O₂</code> quy về một đơn vị thể tích dung dịch:</p>
+          <div class="math-block">v̄<sub>pư</sub> = v̄(O₂) = ${H.frac('Δn(O₂)', 'V<sub>dd</sub> × Δt')} = ${H.frac('0.030 mol', '0.10 L × 40 s')} = ${H.frac('0.030', '4.0')} = 0.0075 mol/(L·s)</div>
+          <p><b>Bước 2 (Nhân hệ số tỉ lượng ν = 2 để suy ra tốc độ riêng của H₂O₂):</b> Từ đẳng thức bất biến <code>v̄(H₂O₂) ÷ 2 = v̄<sub>pư</sub></code>, ta nhân với hệ số <code>2</code> của <code>H₂O₂</code>:</p>
+          <div class="math-block">v̄(H₂O₂) = 2 × v̄<sub>pư</sub> = 2 × 0.0075 mol/(L·s) = 0.015 mol/(L·s)</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều dẫn về phép tính <code>0.060 ÷ 4.0 = 0.015 mol/(L·s)</code>. Cách 1 rất tự nhiên khi chỉ hỏi 1 chất; còn tư duy <b>tốc độ chuẩn hóa <code>v̄<sub>pư</sub> = |ΔCᵢ| ÷ (νᵢ Δt)</code></b> của <b>Cách 2</b> là công cụ bắt buộc ở các bài thi Hóa Lý Olympiad khi phương trình có các hệ số chéo lẻ phức tạp (như <code>5H₂O₂ + 2MnO₄⁻ + 6H⁺ ⟶ 2Mn²⁺ + 5O₂ + 8H₂O</code>, chỉ cần tính <code>v̄<sub>pư</sub></code> một lần là suy ra tốc độ của cả 6 chất!).</p>
+      `,
+        finalAnswerHtml: 'Tốc độ trung bình tiêu thụ <code>H₂O₂</code> trong <code>40 giây</code> đầu là <code>0.015 mol/(L·s)</code>.',
+        answerCalcHtml: `<code>n(H₂O₂<sub>pư</sub>) = 2 × 0.030 = 0.060 mol; |ΔC(H₂O₂)| = 0.060 ÷ 0.10 = 0.60 M ⟹ v̄(H₂O₂) = 0.60 ÷ 40 = 0.015 mol/(L·s)</code>.`,
+        answerVerifyHtml: `Đối chiếu qua tốc độ chuẩn hóa: <code>v̄(O₂) = 0.030 ÷ (0.10 × 40) = 0.0075 mol/(L·s)</code> và <code>v̄(H₂O₂) = 0.015 mol/(L·s)</code>; tỉ số <code>v̄(H₂O₂) : v̄(O₂) = 0.015 : 0.0075 = 2 : 1</code> (khớp 100% hệ số cân bằng!).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy hệ số tỉ lượng &amp; thể tích dung dịch ở Bài 3</div><ul><li><b>Bẫy 1 (Quên nhân hệ số tỉ lượng 2 của H₂O₂ trên phương trình):</b> Tính thẳng tốc độ theo số mol <code>O₂</code> bằng <code>0.030 ÷ (0.10 × 40)</code> mà quên rằng mỗi mol <code>O₂</code> tiêu tốn tới <code>2 mol H₂O₂</code> (dẫn tới đáp số sai mất một nửa: <code>0.0075 mol/(L·s)</code>).</li><li><b>Bẫy 2 (Quên chia cho thể tích dung dịch 0.10 L hoặc quên đổi 100 mL sang Lít):</b> Nếu lấy trực tiếp số mol chia thời gian <code>0.060 ÷ 40</code> sẽ ra <code>0.0015 mol/s</code> (sai thứ nguyên!); còn nếu để nguyên <code>V = 100 mL</code> chia <code>0.060 ÷ (100 × 40)</code> sẽ lệch 1000 lần (dẫn tới đáp số sai <code>0.000015</code>).</li></ul>`
+      },
+
+      exam4: {
+        title: 'Giản Đồ Rào Thế Năng Lượng Hoạt Hóa Khi Có Mặt Chất Xúc Tác',
+        exam: 'IJSO Junior & USNCO / ANCQ Physical Chemistry',
+        twistSummary: 'Chất xúc tác hạ thấp đỉnh trạng thái chuyển tiếp một lượng như nhau cho cả chiều thuận và chiều nghịch nhưng giữ nguyên biến thiên enthalpy ΔH.',
+        answerUnit: 'kJ/mol',
+        answerTolerance: { value: 95, relTol: 0.005, absTol: 0.2 },
+        answerPlaceholder: 'Nhập năng lượng hoạt hóa nghịch khi có xúc tác (kJ/mol)...',
+        acceptedAnswers: ['95', '95.0'],
+        statementHtml: `
+          <p>Xét phản ứng thuận nghịch tổng hợp khí <code>A + B ⇌ C</code>. Khi <b>chưa có chất xúc tác</b>, năng lượng hoạt hóa của phản ứng thuận (chiều cao rào thế từ mức chất đầu <code>A + B</code> lên đỉnh trạng thái chuyển tiếp) là <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>, và biến thiên enthalpy của phản ứng thuận là <code>ΔH = −40 kJ/mol</code> (mức năng lượng của sản phẩm <code>C</code> nằm thấp hơn mức chất đầu <code>40 kJ/mol</code>). Khi đưa chất xúc tác kim loại <code>Pt</code> vào hệ, đỉnh rào thế năng lượng hoạt hóa của phản ứng thuận được hạ thấp xuống một đoạn <code>30 kJ/mol</code>.</p>
+          <p>Tính năng lượng hoạt hóa của phản ứng <b>nghịch</b> khi có mặt chất xúc tác <code>Pt</code> (<code>E'<sub>a,nghịch</sub></code>, theo đơn vị <code>kJ/mol</code>).</p>
+        `,
+        hints: [
+          'Trên giản đồ năng lượng, sản phẩm <code>C</code> nằm thấp hơn chất đầu <code>A + B</code> một bậc là <code>40 kJ/mol</code> (vì <code>ΔH = −40 kJ/mol</code>). Vậy để đi ngược từ <code>C</code> lên đỉnh rào thế ban đầu, phân tử phải leo cao hơn chiều thuận bao nhiêu <code>kJ/mol</code>?',
+          'Chất xúc tác chỉ mở con đường mới có đỉnh rào thế thấp hơn <code>30 kJ/mol</code>, hoàn toàn <b>không làm thay đổi</b> vị trí mức năng lượng của chất đầu <code>A + B</code> cũng như sản phẩm <code>C</code> (tức <code>ΔH = −40 kJ/mol</code> giữ nguyên bất biến!).',
+          'Áp dụng hệ thức bất biến trên giản đồ thế năng: <code>ΔH = E′<sub>a,thuận</sub> − E′<sub>a,nghịch</sub></code>.'
+        ],
+        thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Hãy hình dung giản đồ thế năng của phản ứng thuận nghịch <code>A + B ⇌ C</code> như một cung đường đèo nối hai thung lũng: <b>Thung lũng Chất đầu <code>(A + B)</code></b> nằm ở độ cao mốc <code>0 kJ/mol</code>, còn <b>Thung lũng Sản phẩm <code>C</code></b> nằm sâu hơn ở độ cao <code>−40 kJ/mol</code> (vì <code>ΔH = −40 kJ/mol</code>). Muốn đi từ <code>A + B</code> sang <code>C</code> khi chưa có xúc tác, phân tử phải leo qua <b>Đỉnh đèo Trạng thái chuyển tiếp</b> cao <code>+85 kJ/mol</code>. Khi thêm xúc tác kim loại <code>Pt</code>, nó giống hệt việc đào một <i>đường hầm xuyên núi thấp hơn đỉnh đèo cũ <code>30 kJ/mol</code></i> (đỉnh hầm mới ở <code>+55 kJ/mol</code>), nhưng <b>tuyệt đối không nâng hay hạ nền đất của hai thung lũng hai bên</b>! Vì vậy người đi ngược từ đáy thung lũng sâu <code>C (−40)</code> lên đỉnh hầm <code>(+55)</code> phải leo cả đoạn từ <code>−40</code> lên <code>0</code> cộng thêm từ <code>0</code> lên <code>+55</code>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Hạ đỉnh rào thế chiều thuận khi có xúc tác Pt):</b> Lấy năng lượng hoạt hóa thuận ban đầu <code>85 kJ/mol</code> trừ đi độ hạ đỉnh <code>30 kJ/mol</code> được rào thế thuận mới <code>E'<sub>a,thuận</sub> = 55 kJ/mol</code>.</li>
+          <li><b>Mở khóa 2 (Khóa bất biến nhiệt động học ΔH = −40 kJ/mol):</b> Enthalpy là hàm trạng thái chỉ phụ thuộc đầu và cuối, nên có hay không có xúc tác <code>Pt</code> thì hiệu mức năng lượng <code>ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></code> vẫn giữ nguyên bằng <code>−40 kJ/mol</code>.</li>
+          <li><b>Mở khóa 3 (Giải tìm rào thế nghịch có chú ý dấu âm kép):</b> Từ <code>−40 = 55 − E'<sub>a,nghịch</sub></code> suy ra <code>E'<sub>a,nghịch</sub> = 55 − (−40) = 95 kJ/mol</code>.</li>
+        </ol>
+      `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt thông số giản đồ thế năng trước và sau khi thêm xúc tác Pt):</b></p>
+          <ul>
+            <li>Phản ứng thuận nghịch đang khảo sát: <code>A + B</code> ${H.eqRxn('')} <code>C</code>.</li>
+            <li>Khi <b>chưa có chất xúc tác</b>: năng lượng hoạt hóa chiều thuận <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>; biến thiên enthalpy của phản ứng thuận <code>ΔH = −40 kJ/mol</code> (mức sản phẩm <code>C</code> thấp hơn mức chất đầu <code>A + B</code> một bậc <code>40 kJ/mol</code>).</li>
+            <li>Tác động của chất xúc tác <code>Pt</code>: mở cơ chế hấp phụ bề mặt mới có đỉnh rào thế năng lượng hoạt hóa chiều thuận thấp hơn trước một đoạn <code>ΔE<sub>a</sub> = 30 kJ/mol</code>.</li>
+            <li>Đại lượng cần tìm: năng lượng hoạt hóa của phản ứng <b>nghịch</b> khi có mặt xúc tác <code>Pt</code>, ký hiệu <code>E'<sub>a,nghịch</sub></code> (đơn vị: <code>kJ/mol</code>).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Xác định rõ ba thông số gốc trên trục năng lượng (<code>E<sub>a,thuận</sub> = 85</code>, <code>ΔH = −40</code>, độ hạ rào thế <code>ΔE<sub>a</sub> = 30 kJ/mol</code>).</p>
+
+          <p><b>Bước 2 (Áp dụng hai định luật nền tảng của Giản đồ Năng lượng Hoạt hóa &amp; Xúc tác):</b> Trên bề mặt thế năng của một phản ứng thuận nghịch đi qua cùng trạng thái chuyển tiếp xúc tác, ta luôn có hai quy luật vật lí bất di bất dịch:</p>
+          <ul>
+            <li><b>Quy luật 1 (Tính bất biến của hàm trạng thái Enthalpy):</b> Chất xúc tác <code>Pt</code> hoàn toàn không tham gia vào thành phần chất đầu <code>(A + B)</code> hay sản phẩm cuối <code>(C)</code>, nên mức enthalpy của hai trạng thái biên không đổi ⇒ <code>ΔH<sub>có xúc tác</sub> = ΔH<sub>không xúc tác</sub> = −40 kJ/mol</code>, và <code>E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub></code>.</li>
+            <li><b>Quy luật 2 (Hệ thức nối rào thế hai chiều với ΔH):</b> Hiệu giữa rào thế chiều thuận và rào thế chiều nghịch luôn bằng biến thiên enthalpy của phản ứng thuận:</li>
+          </ul>
+          <div class="math-block">E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub> &nbsp;&nbsp;;&nbsp;&nbsp; ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></div>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập cặp phương trình chuẩn dấu <code>E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub></code> và <code>E'<sub>a,nghịch</sub> = E'<sub>a,thuận</sub> − ΔH</code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm dấu âm tường minh):</b> Trước hết tính năng lượng hoạt hóa của chiều thuận khi có mặt xúc tác <code>Pt</code>:</p>
+          <div class="math-block">E'<sub>a,thuận</sub> = 85 kJ/mol − 30 kJ/mol = 55 kJ/mol</div>
+          <p>Thay <code>E'<sub>a,thuận</sub> = 55 kJ/mol</code> và <code>ΔH = −40 kJ/mol</code> (đặt trong ngoặc đơn để tuyệt đối không nhầm dấu trừ!) vào phương trình liên hệ <code>ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></code>:</p>
+          <div class="math-block">−40 = 55 − E'<sub>a,nghịch</sub> ⟹ E'<sub>a,nghịch</sub> = 55 − (−40) = 55 + 40 = 95 kJ/mol</div>
+          <p>✅ <b>Chốt Bước 3:</b> Năng lượng hoạt hóa của phản ứng nghịch khi có mặt chất xúc tác <code>Pt</code> bằng chính xác <code>E'<sub>a,nghịch</sub> = 95 kJ/mol</code>.</p>
+
+          <p><b>Bước 4 (Thử lại trên hệ trục tọa độ năng lượng tuyệt đối &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra bằng hệ trục cao độ năng lượng:</b> Chọn mốc <code>H(A + B) = 0 kJ/mol</code> ⇒ mức sản phẩm <code>H(C) = −40 kJ/mol</code>; đỉnh chuyển tiếp ban đầu ở <code>+85 kJ/mol</code>, sau khi có <code>Pt</code> hạ xuống mức <code>+85 − 30 = +55 kJ/mol</code>. Độ cao leo ngược từ <code>C (−40)</code> lên đỉnh mới <code>(+55)</code> là <code>(+55) − (−40) = 95 kJ/mol</code>!</li>
+            <li><b>Kiểm tra bất đẳng thức nhiệt động:</b> Vì chiều thuận tỏa nhiệt (<code>ΔH &lt; 0</code>) nên chiều nghịch là chiều thu nhiệt, bắt buộc rào thế nghịch phải cao hơn rào thế thuận (<code>95 kJ/mol &gt; 55 kJ/mol</code>, hiệu số <code>55 − 95 = −40 = ΔH</code>, khớp 100%).</li>
+            <li><b>Kết luận:</b> Giá trị năng lượng hoạt hóa nghịch khi có xúc tác là <code>95 kJ/mol</code>.</li>
+          </ul>
+      `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tính năng lượng hoạt hóa nghịch khi CHƯA có xúc tác trước):</b> Khi chưa đưa <code>Pt</code> vào hệ, phân tử sản phẩm <code>C</code> (nằm thấp hơn chất đầu <code>40 kJ/mol</code>) muốn quay ngược về <code>A + B</code> phải vượt qua đỉnh rào thế ban đầu bằng tổng của độ chênh thung lũng <code>40 kJ/mol</code> và rào thế thuận ban đầu <code>85 kJ/mol</code>:</p>
+          <div class="math-block">E<sub>a,nghịch</sub> = E<sub>a,thuận</sub> − ΔH = 85 − (−40) = 125 kJ/mol</div>
+          <p><b>Bước 2 (Áp dụng định lý hạ rào thế đối xứng hai chiều của chất xúc tác):</b> Vì chất xúc tác chỉ hạ thấp đỉnh trạng thái chuyển tiếp chung một đoạn <code>ΔE<sub>a</sub> = 30 kJ/mol</code> trong khi đáy sản phẩm <code>C</code> đứng yên, nên rào thế chiều nghịch cũng được giảm đi <b>cùng một lượng <code>30 kJ/mol</code> y hệt chiều thuận</b>:</p>
+          <div class="math-block">E'<sub>a,nghịch</sub> = E<sub>a,nghịch</sub> − ΔE<sub>a</sub> = 125 kJ/mol − 30 kJ/mol = 95 kJ/mol</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Ý nghĩa sâu sắc trong đề thi Olympiad):</b> Cả hai lộ trình đều hội tụ về <code>95 kJ/mol</code>. Việc nhìn ra <code>E<sub>a,thuận</sub></code> và <code>E<sub>a,nghịch</sub></code> cùng giảm đúng <code>30 kJ/mol</code> ở <b>Cách 2</b> còn chứng minh trực tiếp một định lý cốt tử của Hóa Lý (rất hay hỏi ở phần Đúng/Sai của IJSO &amp; USNCO): chất xúc tác làm tăng tốc độ phản ứng thuận và tốc độ phản ứng nghịch lên <i>cùng một hệ số lần như nhau</i>, do đó giúp hệ nhanh đạt cân bằng hơn nhưng <b>không bao giờ làm dịch chuyển vị trí cân bằng hóa học</b>!</p>
+      `,
+        finalAnswerHtml: 'Năng lượng hoạt hóa của phản ứng nghịch khi có chất xúc tác là <code>95 kJ/mol</code>.',
+        answerCalcHtml: `<code>E'<sub>a,thuận</sub> = 85 − 30 = 55 kJ/mol; ΔH = −40 kJ/mol ⟹ E'<sub>a,nghịch</sub> = E'<sub>a,thuận</sub> − ΔH = 55 − (−40) = 95 kJ/mol</code>.`,
+        answerVerifyHtml: `Kiểm chứng đối xứng hai chiều: khi chưa xúc tác <code>E<sub>a,thuận</sub> − E<sub>a,nghịch</sub> = 85 − 125 = −40 kJ/mol</code>; khi có xúc tác <code>E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub> = 55 − 95 = −40 kJ/mol</code> (cả hai rào thế đều hạ đúng <code>30 kJ/mol</code> và bảo toàn <code>ΔH</code>!).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Hai bẫy dấu và ngộ nhận khái niệm xúc tác ở Bài 4</div><ul><li><b>Bẫy 1 (Quên dấu âm của ΔH = −40 kJ/mol khi chuyển vế):</b> Nhẩm vội <code>E'<sub>a,nghịch</sub> = 55 − 40</code> thay vì <code>55 − (−40)</code>, dẫn tới kết quả rào thế nghịch thấp hơn cả độ sâu thung lũng sản phẩm (dẫn tới đáp số sai <code>15 kJ/mol</code>).</li><li><b>Bẫy 2 (Ngộ nhận xúc tác làm giảm rào thế chiều thuận thì phải làm TĂNG rào thế chiều nghịch):</b> Lầm tưởng chất xúc tác "ưu ái một chiều" nên lấy <code>125 + 30</code> cho chiều nghịch (dẫn tới đáp số sai <code>155 kJ/mol</code> — điều này vi phạm Nguyên lý II Nhiệt động lực học!).</li><li><b>Bẫy 3 (Quên trừ độ hạ 30 kJ/mol của xúc tác):</b> Dừng lại ở năng lượng hoạt hóa nghịch khi chưa có xúc tác <code>85 + 40</code> (dẫn tới đáp số sai <code>125 kJ/mol</code>).</li></ul>`
+      }
+    },
+
+    /* ======================================================================
        CHUYÊN ĐỀ 103: PHA TRỘN DUNG DỊCH ĐƯỜNG CHÉO & ĐỘ TAN KẾT TINH MUỐI
        ====================================================================== */
     {
       id: 103,
       grade: 1,
       domain: 'analyt',
-      curriculumRank: 3,
+      curriculumRank: 5,
       traditions: ['vn', 'ru_eu'],
-      topic: 'Dạng 3: Pha Trộn Dung Dịch Đường Chéo & Độ Tan Kết Tinh Muối',
+      topic: 'Chuyên đề 05: Pha Trộn Dung Dịch Đường Chéo & Độ Tan Kết Tinh Muối',
       shortTitle: 'Pha Trộn Dung Dịch Đường Chéo & Độ Tan Kết Tinh Muối',
       title: 'Pha Chế Nước Muối Sinh Học Bằng Quy Tắc Đường Chéo Khối Lượng',
       exam: 'KHTN Lớp 8 & Tuyển Tập Bồi Dưỡng HSG Hóa THCS',
-      stars: 2,
+      stars: 3,
       vizId: 'chem_103_solub',
       vizTitle: 'Đòn Bẩy Pha Trộn Đường Chéo & Cốc Kết Tinh Theo Đường Cong Độ Tan S(T)',
       vizGuideHtml: 'Kéo thanh trượt khối lượng dung dịch hoặc hạ nhiệt độ cốc dung dịch bão hòa để quan sát lớp tinh thể muối kết tinh dưới đáy cốc.',
@@ -892,14 +1509,14 @@
           <ul>
             <li>Ở <code>T₁ = 85 °C</code>: độ tan <code>S₈₅ = 58 g CuSO₄ / 100 g H₂O</code> ⇒ <code>100 + 58 = 158 g</code> dung dịch bão hòa chuẩn chứa <code>58 g CuSO₄</code> khan và <code>100 g H₂O</code>.</li>
             <li>Ở <code>T₂ = 30 °C</code>: độ tan giảm xuống <code>S₃₀ = 25 g CuSO₄ / 100 g H₂O</code> (tỉ số chất tan khan trên nước ở trạng thái bão hòa là <code>25 ÷ 100 = 1 ÷ 4</code>).</li>
-            <li>Khối lượng mol từ nguyên tử khối (<code>H = 1, O = 16, S = 32, Cu = 64</code>): <code>M(CuSO₄) = 64 + 32 + 4 × 16 = 160 g/mol</code>; phần nước kết tinh <code>M(5H₂O) = 5 × 18 = 90 g/mol</code>; phân tử khối tinh thể hidrat <code>M(CuSO₄·5H₂O) = 160 + 90 = 250 g/mol</code>.</li>
+            <li>Khối lượng mol từ nguyên tử khối (<code>H = 1, O = 16, S = 32, Cu = 64</code>): <code>M(CuSO₄) = 64 + 32 + 4 × 16 = 160 g/mol</code>; <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code> ⇒ phần nước kết tinh <code>M(5H₂O) = 5 × 18 = 90 g/mol</code>; phân tử khối tinh thể hidrat <code>M(CuSO₄·5H₂O) = 64 + 32 + 4 × 16 + 5 × 18 = 160 + 90 = 250 g/mol</code>.</li>
             <li>Gọi <code>x</code> (đơn vị: <code>mol</code>; <code>x &gt; 0</code>) là số mol tinh thể <code>CuSO₄·5H₂O</code> kết tinh tách ra khi hạ nhiệt <code>316 g</code> dung dịch từ <code>85 °C</code> xuống <code>30 °C</code> ⇒ khối lượng tinh thể cần tìm là <code>m = 250x</code> (<code>g</code>).</li>
           </ul>
           <p>✅ <b>Chốt Bước 1:</b> Thiết lập ẩn số mol tinh thể <code>x</code> với ba mốc khối lượng mol nguyên chẵn <code>160 g/mol</code> (<code>CuSO₄</code>), <code>90 g/mol</code> (<code>5H₂O</code>) và <code>250 g/mol</code> (<code>CuSO₄·5H₂O</code>).</p>
 
           <p><b>Bước 2 (Phân tích thành phần đầu ở 85 °C &amp; Lập phương trình cân bằng bão hòa ở 30 °C):</b> Trong <code>316 g</code> dung dịch bão hòa ở <code>85 °C</code> (gấp <code>316 ÷ 158 = 2.0</code> lần mẫu chuẩn), lượng chất tan khan và lượng nước ban đầu là:</p>
           <div class="math-block">m(CuSO₄<sub>đầu</sub>) = 316 × ${H.frac('58', '158')} = 116 g &nbsp;&nbsp;;&nbsp;&nbsp; m(H₂O<sub>đầu</sub>) = 316 × ${H.frac('100', '158')} = 200 g</div>
-          <p>Khi có <code>x</code> mol tinh thể <code>CuSO₄·5H₂O</code> tách sang pha rắn và không có nước bay hơi ra ngoài môi trường:</p>
+          <p>Khi hạ nhiệt độ xuống <code>30 °C</code>, có <code>x</code> mol tinh thể tách sang pha rắn theo cân bằng kết tinh <code>CuSO₄(dd) + 5H₂O(l) ${H.rxn('30 °C')} CuSO₄·5H₂O(r)↓</code> và không có nước bay hơi ra ngoài môi trường:</p>
           <ul>
             <li>Khối lượng <code>CuSO₄</code> khan còn hòa tan trong dung dịch ở <code>30 °C</code> là: <code>m(CuSO₄<sub>còn</sub>) = 116 − 160x</code> (<code>g</code>).</li>
             <li>Khối lượng dung môi <code>H₂O</code> tự do còn lại trong dung dịch ở <code>30 °C</code> là: <code>m(H₂O<sub>còn</sub>) = 200 − 90x</code> (<code>g</code>).</li>
@@ -937,310 +1554,310 @@
     },
 
     /* ======================================================================
-       CHUYÊN ĐỀ 104: PHẢN ỨNG TỎA NHIỆT – THU NHIỆT & CÁC YẾU TỐ TỐC ĐỘ
+       CHUYÊN ĐỀ 107: THANG pH, CHỈ THỊ BẮP CẢI TÍM ANTHOCYANIN & TRUNG HÒA KHÁNG AXIT
        ====================================================================== */
     {
-      id: 104,
+      id: 107,
       grade: 1,
-      domain: 'phys',
-      curriculumRank: 4,
-      traditions: ['asia', 'us'],
-      topic: 'Dạng 4: Phản Ứng Tỏa Nhiệt – Thu Nhiệt & Các Yếu Tố Tốc Độ',
-      shortTitle: 'Phản Ứng Tỏa Nhiệt – Thu Nhiệt & Các Yếu Tố Tốc Độ',
-      title: 'Nhiệt Lượng Kế Cốc Xốp & Độ Tăng Nhiệt Độ Khi Tôi Vôi CaO',
-      exam: 'USNCO Local Intro & ANCQ Hoàng Gia Úc Junior',
-      stars: 2,
-      vizId: 'chem_104_exoendo',
-      vizTitle: 'Giản Đồ Enthalpy Phản Ứng (ΔH, Năng Lượng Hoạt Hóa) & Nhiệt Lượng Kế',
-      vizGuideHtml: 'Kéo thanh trượt lượng chất phản ứng hoặc bật/tắt chất xúc tác để quan sát đỉnh năng lượng hoạt hóa và sự thay đổi nhiệt độ trên nhiệt kế.',
-      answerUnit: '°C',
-      answerTolerance: { value: 13, relTol: 0.01, absTol: 0.1 },
-      answerPlaceholder: 'Nhập độ tăng nhiệt độ ΔT (°C)...',
-      acceptedAnswers: ['13', '13.0'],
+      domain: 'analyt',
+      curriculumRank: 6,
+      traditions: ['us', 'uk_eu', 'eu_cont'],
+      topic: 'Chuyên đề 06: Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit',
+      shortTitle: 'Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit',
+      title: 'Khả Năng Trung Hòa Dịch Vị Của Viên Thuốc Kháng Axit Hỗn Hợp',
+      exam: 'CEF You Be The Chemist Challenge (Mỹ) & RSC Top of the Bench (Anh)',
+      stars: 3,
+      vizId: 'chem_107_phind',
+      vizTitle: 'Phổ Màu Chỉ Thị Bắp Cải Tím Anthocyanin, Thang Lôgarit pH & Trung Hòa Kháng Axit',
+      vizGuideHtml: 'Kéo thanh trượt pH hoặc liều lượng thuốc kháng axit để quan sát sự chuyển màu của sắc tố anthocyanin bắp cải tím và quá trình trung hòa ion H⁺.',
+      answerUnit: 'mmol',
+      answerTolerance: { value: 15, relTol: 0.005, absTol: 0.05 },
+      answerPlaceholder: 'Nhập tổng số mmol HCl tối đa được trung hòa...',
+      acceptedAnswers: ['15', '15.0'],
       statementHtml: `
-        <p>Cho <code>5.6 g</code> vôi sống (<code>CaO</code>) tinh khiết vào một nhiệt lượng kế cốc xốp cách nhiệt chứa sẵn nước dư. Phản ứng tôi vôi xảy ra hoàn toàn theo phương trình nhiệt hóa học:</p>
-        <div class="math-block">CaO(r) + H₂O(l) ${H.rxn('')} Ca(OH)₂(dd) &nbsp;&nbsp;&nbsp; (ΔH = −65 kJ/mol)</div>
-        <p>Giá trị <code>ΔH = −65 kJ/mol</code> cho biết cứ <code>1 mol</code> <code>CaO</code> phản ứng hết sẽ tỏa ra <code>65 kJ</code> nhiệt lượng. Giả sử toàn bộ nhiệt lượng này truyền hết cho hệ trong cốc có tổng nhiệt dung <code>C = 0.50 kJ/°C</code> (tức cứ nhận <code>0.50 kJ</code> thì nhiệt độ của cốc tăng thêm <code>1 °C</code>). Cho nguyên tử khối: <code>O = 16, Ca = 40</code>.</p>
-        <p>Tính độ tăng nhiệt độ <code>ΔT</code> (theo đơn vị <code>°C</code>) của hệ trong nhiệt lượng kế sau khi phản ứng kết thúc.</p>
+        <p>Một viên thuốc kháng axit dạ dày (<i>Antacid</i>) dùng điều trị chứng ợ nóng chứa đồng thời <code>290 mg</code> magie hiđroxit <code>Mg(OH)₂</code> (<code>M = 58.0 g/mol</code>) và <code>420 mg</code> natri hiđrocacbonat <code>NaHCO₃</code> (<code>M = 84.0 g/mol</code>), phần khối lượng còn lại của viên thuốc là tá dược trơ không tác dụng với axit. Khi uống vào dạ dày, cả hai hoạt chất phản ứng hoàn toàn với axit clohiđric <code>HCl</code> trong dịch vị tạo thành các muối clorua tương ứng.</p>
+        <p>Tính tổng số milimol (theo đơn vị <code>mmol</code>) axit <code>HCl</code> tối đa được trung hòa bởi <code>1</code> viên thuốc kháng axit trên.</p>
       `,
       hints: [
-        'Dấu âm trong <code>ΔH = −65 kJ/mol</code> khẳng định đây là phản ứng <b>tỏa nhiệt</b> (năng lượng hóa học của chất đầu cao hơn sản phẩm và giải phóng ra môi trường làm nước nóng lên).',
-        'Tính số mol <code>CaO</code> trong <code>5.6 g</code> mẫu đem thí nghiệm, từ đó suy ra nhiệt lượng <code>Q</code> (<code>kJ</code>) tỏa ra.',
-        'Chia nhiệt lượng <code>Q</code> tỏa ra cho nhiệt dung <code>C = 0.50 kJ/°C</code> để tìm độ tăng nhiệt độ <code>ΔT</code>.'
+        'Sử dụng đơn vị tương thích <code>mg</code> và <code>mmol</code> rất tiện lợi: khối lượng mol <code>M = 58.0 g/mol</code> cũng chính là <code>58.0 mg/mmol</code>, giúp bạn tính thẳng số <code>mmol</code> của từng hoạt chất mà không cần đổi qua <code>0.290 g</code>!',
+        'Viết riêng hai phương trình trung hòa với <code>HCl</code>: bazơ hai nấc <code>Mg(OH)₂</code> có <code>2</code> nhóm <code>OH⁻</code> nên trung hòa <code>2</code> phân tử <code>HCl</code>, trong khi muối axit <code>NaHCO₃</code> chỉ trung hòa <code>1</code> phân tử <code>HCl</code>.',
+        'Cộng số milimol <code>HCl</code> tiêu thụ ở cả hai phản ứng (tá dược trơ không tiêu tốn <code>HCl</code>).'
       ],
       thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi mới tiếp xúc với Nhiệt hóa học, học sinh thường bị "ngược chiều trực giác" trước dấu âm của <code>ΔH = −65 kJ/mol</code>: tại sao <code>ΔH</code> mang dấu âm mà nước trong cốc xốp lại nóng bừng lên (<code>ΔT &gt; 0</code>)? Chìa khóa nằm ở chỗ <code>ΔH</code> đo sự thay đổi <i>tài khoản hóa năng bên trong các chất phản ứng</i> (<code>ΔH = H<sub>sản phẩm</sub> − H<sub>chất đầu</sub></code>): khi <code>CaO</code> tác dụng với nước tạo <code>Ca(OH)₂</code> bền vững hơn, tài khoản hóa năng của chất giảm đi <code>65 kJ/mol</code> (nên mang dấu <code>−</code>), và chính khoản năng lượng rút ra đó được <b>phóng thích sang môi trường nước xung quanh dưới dạng nhiệt năng</b> làm nhiệt kế tăng vọt!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Dịch vị dạ dày người khỏe mạnh chứa axit <code>HCl</code> ở nồng độ khoảng <code>0.03 – 0.10 M</code> (<code>pH ≈ 1.0 – 1.5</code>) để hoạt hóa enzyme pepsin tiêu hóa protein; khi tiết quá mức sẽ gây viêm loét và trào ngược. Các dược sĩ phối hợp hai hoạt chất trong cùng một viên <i>Antacid</i> không phải ngẫu nhiên: <code>NaHCO₃</code> tan cực nhanh cắt cơn đau tức thì, còn <code>Mg(OH)₂</code> ít tan giải phóng từ từ giúp duy trì vùng đệm êm dịu lâu dài mà không đẩy pH dạ dày vượt quá mức kiềm. Phép cộng số mol ngây thơ <code>n(Mg(OH)₂) + n(NaHCO₃)</code> thất bại hoàn toàn vì <b>khả năng nhận proton <code>H⁺</code> (dung lượng trung hòa ANC)</b> của hai phân tử khác nhau về chất: một phân tử <code>Mg(OH)₂</code> sở hữu tới <b>hai</b> nhóm <code>OH⁻</code> (tiêu diệt <code>2 H⁺</code>), còn một phân tử <code>NaHCO₃</code> chỉ có <b>một</b> gốc <code>HCO₃⁻</code> nhận thêm <code>1 H⁺</code> tạo <code>CO₂ + H₂O</code>!</p>
         <ol>
-          <li><b>Mở khóa 1 (Đổi khối lượng vôi sống phản ứng hết sang số mol):</b> Vì nước lấy dư nên toàn bộ <code>5.6 g CaO</code> (<code>M = 56 g/mol</code>) là chất giới hạn phản ứng hết <code>0.10 mol</code>.</li>
-          <li><b>Mở khóa 2 (Tính tổng nhiệt lượng Q truyền sang nhiệt lượng kế):</b> Nhân số mol <code>CaO</code> với độ lớn nhiệt tỏa ra trên mỗi mol (<code>|ΔH| = 65 kJ/mol</code>) để tìm tổng năng lượng nhiệt <code>Q</code> (<code>kJ</code>) mà hệ trong cốc nhận được.</li>
-          <li><b>Mở khóa 3 (Quy đổi nhiệt lượng sang độ tăng nhiệt độ qua nhiệt dung C):</b> Chia nhiệt lượng <code>Q (kJ)</code> cho tổng nhiệt dung <code>C = 0.50 kJ/°C</code> của hệ để xác định chính xác độ tăng nhiệt độ <code>ΔT (°C)</code>.</li>
+          <li><b>Mở khóa 1 (Quy đổi trực tiếp mg sang mmol không qua số thập phân rườm rà):</b> Vì <code>1 g = 1000 mg</code> và <code>1 mol = 1000 mmol</code> nên tỉ số <code>g/mol</code> đồng nhất tuyệt đối với <code>mg/mmol</code>; chia thẳng <code>290 ÷ 58.0</code> và <code>420 ÷ 84.0</code> ra ngay số milimol mỗi hoạt chất.</li>
+          <li><b>Mở khóa 2 (Gắn đúng hệ số tỉ lượng proton cho từng gốc kiềm):</b> Nhân số milimol <code>Mg(OH)₂</code> với hệ số <code>2</code> và nhân số milimol <code>NaHCO₃</code> với hệ số <code>1</code> (bỏ qua hoàn toàn tá dược trơ như tinh bột, talc).</li>
+          <li><b>Mở khóa 3 (Cộng dung lượng kháng axit tổng cộng ANC):</b> Tổng hợp hai nguồn tiêu thụ <code>HCl</code> để thu được tổng số milimol <code>HCl</code> tối đa bị trung hòa bởi một viên thuốc.</li>
         </ol>
       `,
       solutions: [
         {
-          tab: 'Cách 1: Cân bằng nhiệt lượng ★',
-          title: 'Tính nhiệt lượng tỏa ra từ số mol CaO và chia cho tổng nhiệt dung nhiệt lượng kế',
+          tab: 'Cách 1: Tỉ lượng hai phương trình ★',
+          title: 'Tính số milimol từng hoạt chất và cộng lượng HCl theo hai phương trình phân tử',
           bodyHtml: `
-            <p><b>Bước 1 (Tóm tắt dữ kiện nhiệt lượng kế, Kiểm tra đồng bộ đơn vị &amp; Vai trò chất dư):</b></p>
+            <p><b>Bước 1 (Tóm tắt thành phần dược chất, Đổi hệ đơn vị mg/mmol chuẩn &amp; Xác định vai trò tá dược):</b></p>
             <ul>
-              <li>Khối lượng vôi sống tinh khiết đem thí nghiệm: <code>m(CaO) = 5.6 g</code>; khối lượng mol <code>M(CaO) = 40 + 16 = 56 g/mol</code> (nước <code>H₂O</code> lấy dư nên <code>CaO</code> phản ứng hết 100%).</li>
-              <li>Biến thiên enthalpy chuẩn của phản ứng tôi vôi: <code>ΔH = −65 kJ/mol &lt; 0</code> (dấu âm khẳng định phản ứng <b>tỏa nhiệt</b>: cứ <code>1 mol CaO</code> phản ứng giải phóng <code>65 kJ</code> nhiệt năng).</li>
-              <li>Tổng nhiệt dung của toàn hệ trong cốc xốp cách nhiệt: <code>C = 0.50 kJ/°C</code> (đơn vị năng lượng đã đồng bộ sẵn ở <code>kJ</code> với <code>ΔH</code>!).</li>
-              <li>Đại lượng cần tìm: độ tăng nhiệt độ <code>ΔT = T<sub>cuối</sub> − T<sub>đầu</sub> &gt; 0</code> (đơn vị: <code>°C</code>).</li>
+              <li>Hoạt chất 1 — Magie hiđroxit <code>Mg(OH)₂</code>: khối lượng <code>m₁ = 290 mg</code> (<code>= 0.290 g</code>), khối lượng mol <code>M₁ = M(Mg(OH)₂) = 24.0 + 2 × (16.0 + 1.0) = 58.0 g/mol = 58.0 mg/mmol</code>.</li>
+              <li>Hoạt chất 2 — Natri hiđrocacbonat <code>NaHCO₃</code>: khối lượng <code>m₂ = 420 mg</code> (<code>= 0.420 g</code>), khối lượng mol <code>M₂ = M(NaHCO₃) = 23.0 + 1.0 + 12.0 + 3 × 16.0 = 84.0 g/mol = 84.0 mg/mmol</code>.</li>
+              <li>Phần tá dược trơ: không tham gia phản ứng hóa học với <code>HCl</code> nên lượng <code>HCl</code> tiêu tốn cho tá dược bằng <code>0 mmol</code>.</li>
+              <li>Đại lượng cần tìm: tổng lượng axit <code>n<sub>tổng</sub>(HCl)</code> tối đa (đơn vị: <code>mmol</code>) phản ứng hoàn toàn với <code>1</code> viên thuốc tạo muối clorua (<code>MgCl₂</code> và <code>NaCl</code>).</li>
             </ul>
-            <p>✅ <b>Chốt Bước 1:</b> Xác nhận phản ứng tỏa nhiệt (<code>ΔH &lt; 0 ⟹ ΔT &gt; 0</code>), chất tính toán là <code>CaO</code> và hệ đơn vị <code>(g, mol, kJ, °C)</code> đã đồng bộ hoàn toàn.</p>
+            <p>✅ <b>Chốt Bước 1:</b> Sử dụng cặp đơn vị đồng bộ <code>(mg, mmol, mg/mmol)</code> giúp triệt tiêu hệ số <code>10⁻³</code> ở cả tử và mẫu, loại bỏ hoàn toàn nguy cơ nhầm dấu phẩy thập phân.</p>
 
-            <p><b>Bước 2 (Áp dụng phương trình bảo toàn năng lượng trong nhiệt lượng kế đoạn nhiệt):</b> Xét phương trình nhiệt hóa học đã cân bằng với hệ số của <code>CaO</code> bằng <code>1</code>:</p>
-            <div class="math-block">CaO(r) + H₂O(l) ${H.rxn('')} Ca(OH)₂(dd) &nbsp;&nbsp;&nbsp; (ΔH = −65 kJ/mol)</div>
-            <p>Vì cốc xốp cách nhiệt lý tưởng (bỏ qua thất thoát nhiệt ra không khí bên ngoài), toàn bộ nhiệt lượng <code>Q<sub>tỏa</sub></code> do phản ứng hóa học giải phóng bằng đúng nhiệt lượng <code>Q<sub>nhận</sub></code> làm nóng hệ dung dịch trong cốc:</p>
-            <div class="math-block">n(CaO) = ${H.frac('m(CaO)', 'M(CaO)')} &nbsp;&nbsp;;&nbsp;&nbsp; Q<sub>nhận</sub> = Q<sub>tỏa</sub> = n(CaO) × |ΔH| = C × ΔT ⟹ ΔT = ${H.frac('Q<sub>tỏa</sub>', 'C')}</div>
+            <p><b>Bước 2 (Thiết lập hai phương trình phản ứng trung hòa &amp; Biểu thức tỉ lượng HCl):</b> Vì đề bài xác nhận cả hai hoạt chất phản ứng hoàn toàn với axit mạnh <code>HCl</code> tạo muối clorua trung hòa, các phản ứng xảy ra độc lập và định lượng 100% theo hai phương trình hóa học đã cân bằng:</p>
+            <div class="math-block">Mg(OH)₂ + 2HCl ${H.rxn('')} MgCl₂ + 2H₂O &nbsp;(1) &nbsp;&nbsp;;&nbsp;&nbsp; NaHCO₃ + HCl ${H.rxn('')} NaCl + CO₂↑ + H₂O &nbsp;(2)</div>
             <ul>
-              <li><code>Q<sub>tỏa</sub></code> (<code>kJ</code>): nhiệt lượng dương thực tế truyền từ liên kết hóa học sang chuyển động nhiệt của dung dịch.</li>
-              <li><code>C</code> (<code>kJ/°C</code>): nhiệt lượng cần cung cấp để nâng nhiệt độ toàn hệ trong cốc lên đúng <code>1 °C</code>.</li>
+              <li>Theo phương trình <code>(1)</code>: cứ <code>1 mmol Mg(OH)₂</code> trung hòa đúng <code>2 mmol HCl</code>, tức <code>n₁(HCl) = 2 × n(Mg(OH)₂)</code>.</li>
+              <li>Theo phương trình <code>(2)</code>: cứ <code>1 mmol NaHCO₃</code> trung hòa đúng <code>1 mmol HCl</code>, tức <code>n₂(HCl) = 1 × n(NaHCO₃)</code>.</li>
             </ul>
-            <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức liên hoàn <code>Q<sub>tỏa</sub> = n(CaO) × |ΔH|</code> và <code>ΔT = Q<sub>tỏa</sub> ÷ C</code>.</p>
+            <div class="math-block">n<sub>tổng</sub>(HCl) = 2 × ${H.frac('m(Mg(OH)₂)', 'M(Mg(OH)₂)')} + 1 × ${H.frac('m(NaHCO₃)', 'M(NaHCO₃)')}</div>
+            <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức cộng dung lượng trung hòa có trọng số hóa trị <code>n<sub>tổng</sub>(HCl) = 2n₁ + n₂</code>.</p>
 
-            <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>CaO</code> đã tham gia phản ứng và tổng nhiệt lượng <code>Q<sub>tỏa</sub></code> giải phóng trong cốc:</p>
-            <div class="math-block">n(CaO) = ${H.frac('5.6 g', '56 g/mol')} = 0.10 mol ⟹ Q<sub>tỏa</sub> = 0.10 mol × 65 kJ/mol = 6.5 kJ</div>
-            <p>Chia nhiệt lượng <code>Q<sub>tỏa</sub> = 6.5 kJ</code> cho nhiệt dung <code>C = 0.50 kJ/°C</code> để tìm độ tăng nhiệt độ <code>ΔT</code>:</p>
-            <div class="math-block">ΔT = ${H.frac('6.5 kJ', '0.50 kJ/°C')} = ${H.frac('6.5', '0.50')} °C = 13 °C</div>
-            <p>✅ <b>Chốt Bước 3:</b> Nhiệt độ của hệ trong nhiệt lượng kế cốc xốp tăng thêm chính xác <code>ΔT = 13 °C</code>.</p>
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính riêng số milimol của từng hoạt chất có mặt trong một viên thuốc kháng axit:</p>
+            <div class="math-block">n(Mg(OH)₂) = ${H.frac('290 mg', '58.0 mg/mmol')} = 5.00 mmol &nbsp;&nbsp;;&nbsp;&nbsp; n(NaHCO₃) = ${H.frac('420 mg', '84.0 mg/mmol')} = 5.00 mmol</div>
+            <p>Thay hai giá trị số mol vừa tìm được vào biểu thức tổng lượng <code>HCl</code> bị trung hòa ở Bước 2:</p>
+            <div class="math-block">n<sub>tổng</sub>(HCl) = 2 × 5.00 mmol + 1 × 5.00 mmol = 10.0 mmol + 5.00 mmol = 15.0 mmol</div>
+            <p>✅ <b>Chốt Bước 3:</b> Một viên thuốc kháng axit trung hòa tối đa chính xác <code>15 mmol</code> (<code>15.0 mmol</code> hay <code>0.0150 mol</code>) axit <code>HCl</code>.</p>
 
-            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra giải tích thứ nguyên &amp; Kết luận):</b></p>
+            <p><b>Bước 4 (Thử lại bằng Bảo toàn Điện tích dung dịch muối clorua cuối &amp; Kết luận):</b></p>
             <ul>
-              <li><b>Kiểm tra khử thứ nguyên đơn vị:</b> <code>[g ÷ (g/mol)] × (kJ/mol) ÷ (kJ/°C) = mol × (kJ/mol) × (°C/kJ) = °C</code> (thứ nguyên khớp tuyệt đối!).</li>
-              <li><b>Thử ngược năng lượng:</b> Để hệ có nhiệt dung <code>0.50 kJ/°C</code> nóng thêm <code>13 °C</code> cần cung cấp <code>0.50 × 13 = 6.5 kJ</code>, đúng bằng lượng nhiệt do <code>0.10 mol CaO</code> (<code>5.6 g</code>) tỏa ra (<code>0.10 × 65 = 6.5 kJ</code>).</li>
-              <li><b>Kết luận:</b> Độ tăng nhiệt độ của hệ sau phản ứng là <code>ΔT = 13 °C</code>.</li>
+              <li><b>Kiểm toán Bảo toàn Điện tích sau phản ứng:</b> Toàn bộ cation kim loại từ viên thuốc chuyển vào dung dịch gồm <code>5.00 mmol Mg²⁺</code> và <code>5.00 mmol Na⁺</code>; để trung hòa điện tích dương của chúng bằng anion <code>Cl⁻</code> từ <code>HCl</code>, ta bắt buộc phải có <code>n(Cl⁻) = 2 × n(Mg²⁺) + 1 × n(Na⁺) = 2 × 5.00 + 5.00 = 15.0 mmol</code>, suy ra <code>n(HCl) = n(Cl⁻) = 15.0 mmol</code> (khớp tuyệt đối 100%!).</li>
+              <li><b>Ý nghĩa sinh lý thực tế:</b> Với dịch vị dạ dày đang tăng tiết axit ở <code>pH = 1.0</code> (<code>[H⁺] = 0.10 mmol/mL</code>), lượng <code>15.0 mmol</code> này đủ sức trung hòa hoàn toàn <code>150 mL</code> dịch vị đậm đặc!</li>
+              <li><b>Kết luận:</b> Tổng số milimol <code>HCl</code> tối đa được trung hòa bởi <code>1</code> viên thuốc là <code>15 mmol</code>.</li>
             </ul>
       `
         },
         {
-          tab: 'Cách 2: Phân tích thứ nguyên & Hệ cô lập',
-          title: 'Phương trình bảo toàn tổng enthalpy hệ đoạn nhiệt (ΔH_hệ = 0) và chuỗi khử đơn vị 1 dòng',
+          tab: 'Cách 2: Đương lượng & Bảo toàn proton',
+          title: 'Phương pháp khối lượng đương lượng kháng axit (mEq) của Dược điển Quốc tế USP/BP',
           bodyHtml: `
-            <p><b>Bước 1 (Thiết lập phương trình Nguyên lý I Nhiệt động lực học cho hệ đoạn nhiệt):</b> Trong nhiệt lượng kế cách nhiệt ở áp suất khí quyển không đổi, tổng biến thiên enthalpy của toàn hệ cô lập (gồm phần biến đổi hóa học <code>ΔH<sub>hóa</sub> = n × ΔH</code> và phần biến đổi nhiệt vật lí <code>ΔH<sub>nhiệt</sub> = C × ΔT</code>) luôn bằng <code>0</code>:</p>
-            <div class="math-block">n(CaO) × ΔH + C × ΔT = 0 ⟹ ΔT = ${H.frac('−n(CaO) × ΔH', 'C')} = ${H.frac('−0.10 × (−65)', '0.50')} = +13 °C</div>
-            <p><b>Bước 2 (Trình bày chuỗi thừa số khử thứ nguyên Factor-Label chuẩn USNCO):</b> Ghép liên tiếp các hệ số chuyển đổi sao cho từng cặp đơn vị <code>g</code>, <code>mol</code> và <code>kJ</code> ở tử và mẫu tự gạch chéo triệt tiêu nhau:</p>
-            <div class="math-block">ΔT = 5.6 g × ${H.frac('1 mol', '56 g')} × ${H.frac('65 kJ', '1 mol')} × ${H.frac('1 °C', '0.50 kJ')} = 13 °C</div>
-            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cách 1 phân chia từng đại lượng vật lí trung gian (<code>n → Q → ΔT</code>) rất sáng sủa. Trong khi đó, phương trình <code>n × ΔH + C × ΔT = 0</code> và chuỗi <b>Factor-Label</b> của <b>Cách 2</b> là chuẩn mực trình bày của kỳ thi Olympiad Hóa học Mỹ (USNCO) &amp; Úc (ANCQ): hai dấu trừ <code>−(−65)</code> tự động triệt tiêu cho ra <code>ΔT = +13 °C &gt; 0</code> và việc kiểm soát đơn vị ngay trên phân số giúp miễn nhiễm 100% với lỗi nhân nhầm <code>Q × C</code> thay vì chia <code>Q ÷ C</code>!</p>
+            <p><b>Bước 1 (Định nghĩa khối lượng đương lượng trung hòa E đối với 1 mmol H⁺):</b> Trong Dược điển Mỹ (USP) và Dược điển Anh (BP), năng lực kháng axit (<i>Acid-Neutralizing Capacity — ANC</i>) được đo trực tiếp bằng <i>mili-đương lượng</i> (<code>1 mEq = 1 mmol H⁺</code> bị khử). Thay vì tính số mol phân tử rồi viết từng phương trình, ta chia thẳng khối lượng mol <code>M</code> cho số proton <code>z</code> mà một phân tử hoạt chất nhận được để tìm <b>khối lượng đương lượng <code>E = M ÷ z</code></b> (số <code>mg</code> hoạt chất cần để diệt đúng <code>1 mmol HCl</code>):</p>
+            <ul>
+              <li>Với <code>Mg(OH)₂</code> (nhận <code>z₁ = 2</code> proton qua <code>2OH⁻ + 2H⁺ ⟶ 2H₂O</code>): <code>E₁ = 58.0 ÷ 2 = 29.0 mg/mEq</code>.</li>
+              <li>Với <code>NaHCO₃</code> (nhận <code>z₂ = 1</code> proton qua <code>HCO₃⁻ + H⁺ ⟶ CO₂↑ + H₂O</code>): <code>E₂ = 84.0 ÷ 1 = 84.0 mg/mEq</code>.</li>
+            </ul>
+            <p><b>Bước 2 (Tính trực tiếp tổng mili-đương lượng HCl tiêu thụ trong một dòng duy nhất):</b> Chia khối lượng mỗi hoạt chất cho khối lượng đương lượng tương ứng của nó:</p>
+            <div class="math-block">ANC = n(HCl) = ${H.frac('m₁', 'E₁')} + ${H.frac('m₂', 'E₂')} = ${H.frac('290 mg', '29.0 mg/mmol')} + ${H.frac('420 mg', '84.0 mg/mmol')} = 10.0 + 5.0 = 15.0 mmol</div>
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Con số <code>E₁ = 29.0 mg/mmol</code> ở <b>Cách 2</b> phơi bày ngay một sự thật dược học thú vị: dù trong viên thuốc <code>Mg(OH)₂</code> có khối lượng nhỏ hơn <code>NaHCO₃</code> (<code>290 mg &lt; 420 mg</code>), nó lại gánh tới <b>hai phần ba</b> công suất trung hòa axit (<code>10.0 mmol</code> so với <code>5.0 mmol</code>) vì mỗi miligam <code>Mg(OH)₂</code> hiệu quả gấp gần <code>3</code> lần <code>NaHCO₃</code> (<code>84.0 ÷ 29.0 ≈ 2.90</code> lần)! Trong các đề thi Olympiad thực nghiệm RSC / USNCO phân tích viên thuốc hỗn hợp 3–4 thành phần (<code>Al(OH)₃</code> có <code>E = 78 ÷ 3 = 26</code>, <code>CaCO₃</code> có <code>E = 100 ÷ 2 = 50</code>), phương pháp đương lượng giúp nhẩm thẳng đáp số cực nhanh và so sánh ngay hiệu năng từng dược chất trên mỗi gam thuốc.</p>
       `
         }
       ],
-      finalAnswerHtml: 'Nhiệt độ của hệ trong nhiệt lượng kế tăng thêm <code>ΔT = 13 °C</code>.',
-      answerCalcHtml: `<code>n(CaO) = 5.6 ÷ 56 = 0.10 mol ⟹ Q<sub>tỏa</sub> = 0.10 × 65 = 6.5 kJ ⟹ ΔT = Q<sub>tỏa</sub> ÷ C = 6.5 ÷ 0.50 = 13 °C</code>.`,
-      answerVerifyHtml: `Kiểm chứng năng lượng hai chiều: nhiệt lượng dung dịch hấp thụ <code>C × ΔT = 0.50 kJ/°C × 13 °C = 6.50 kJ</code>; biến thiên enthalpy hóa học <code>n × ΔH = 0.10 mol × (−65 kJ/mol) = −6.50 kJ</code>; tổng <code>6.50 + (−6.50) = 0</code> (bảo toàn năng lượng tuyệt đối).`,
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Hiểu ngược dấu âm của ΔH = −65 kJ/mol thành nhiệt độ nước bị giảm):</b> Nhầm lẫn dấu giảm hóa năng của chất phản ứng với dấu biến thiên nhiệt độ của nhiệt kế, điền dấu âm (dẫn tới đáp số sai <code>−13 °C</code>). Hãy nhớ: tôi vôi <code>CaO</code> ngoài đời thực làm nước sôi bốc khói!</li><li><b>Bẫy 2 (Nhân Q với nhiệt dung C thay vì chia cho C):</b> Không để ý đơn vị <code>kJ/°C</code> nên lấy <code>6.5 × 0.50</code> (dẫn tới đáp số sai <code>3.25 °C</code> và sai thứ nguyên thành <code>kJ²/°C</code>).</li><li><b>Bẫy 3 (Tính sai phân tử khối CaO thành 40 + 16 × 2 = 72):</b> Nhầm công thức vôi sống <code>CaO</code> (<code>M = 56</code>) sang <code>CaO₂</code> hoặc <code>Ca(OH)₂</code> (<code>M = 74</code>) làm sai lệch số mol ngay từ Bước 1 (dẫn tới đáp số sai <code>9.84 °C</code>).</li></ul>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Cơ chế tỏa nhiệt của <code>CaO + H₂O</code> (hoặc <code>Mg + H₂O</code> có xúc tác muối sắt) chính là nguyên lý chế tạo <i>hộp cơm tự sôi</i> không cần lửa cho thám hiểm và cứu hộ!</p>`,
+      finalAnswerHtml: 'Một viên thuốc kháng axit trung hòa được tối đa <code>15 mmol</code> axit <code>HCl</code>.',
+      answerCalcHtml: `<code>n(Mg(OH)₂) = 290 ÷ 58.0 = 5.00 mmol; n(NaHCO₃) = 420 ÷ 84.0 = 5.00 mmol ⟹ n(HCl) = 2 × 5.00 + 1 × 5.00 = 10.0 + 5.00 = 15 mmol</code>.`,
+      answerVerifyHtml: `Bảo toàn điện tích dung dịch muối clorua sau trung hòa hoàn toàn: <code>n(Cl⁻) = 2n(Mg²⁺) + n(Na⁺) = 2 × (290 ÷ 58.0) + (420 ÷ 84.0) = 10.0 + 5.0 = 15.0 mmol = n(HCl)</code> (khớp tuyệt đối 100%).`,
+      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Quên hệ số tỉ lượng 2 của bazơ hai nấc Mg(OH)₂):</b> Tính đúng mỗi chất có <code>5.00 mmol</code> nhưng cộng ngang <code>5.00 + 5.00</code> như hai bazơ một nấc (dẫn tới đáp số sai <code>10 mmol</code>).</li><li><b>Bẫy 2 (Nhầm muối hiđrocacbonat NaHCO₃ với muối cacbonat trung hòa Na₂CO₃):</b> Tưởng nhầm <code>NaHCO₃</code> cũng cần <code>2 HCl</code> như <code>Na₂CO₃</code> nên nhân đôi cả hai chất <code>2 × 5.00 + 2 × 5.00</code> (dẫn tới đáp số sai <code>20 mmol</code>).</li><li><b>Bẫy 3 (Đổi sang gam rồi quên nhân lại 1000 khi điền vào ô đơn vị mmol):</b> Tính theo đơn vị chuẩn <code>mol</code> ra <code>0.015 mol</code> rồi nhập thẳng <code>0.015</code> vào ô đáp án yêu cầu <code>mmol</code> (sai lệch <code>1000</code> lần!).</li></ul>`,
+      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi giải bài toán trung hòa hỗn hợp nhiều bazơ / muối cacbonat bằng axit, không cần tách từng phản ứng phức tạp — chỉ cần áp dụng quy luật bảo toàn proton: <code>n(H⁺ phản ứng) = n(OH⁻) + n(HCO₃⁻) + 2n(CO₃²⁻) + 2n(O²⁻)</code>!</p>`,
 
       exam2: {
-        title: 'Túi Chườm Lạnh Khẩn Cấp NH₄NO₃ Hòa Tan Thu Nhiệt',
-        exam: 'ANCQ Junior & Vanda Science',
-        twistSummary: 'Quá trình thu nhiệt (ΔH > 0) lấy nhiệt từ chính dung dịch làm nhiệt độ hạ xuống, đồng thời đòi hỏi đồng bộ đơn vị kJ ↔ J.',
-        answerUnit: '°C',
-        answerTolerance: { value: 19, relTol: 0.005, absTol: 0.1 },
-        answerPlaceholder: 'Nhập nhiệt độ cuối cùng của túi chườm (°C)...',
-        acceptedAnswers: ['19', '19.0'],
+        title: 'Độ Chênh Lệch Bậc 10 Nồng Độ Ion H⁺ Trong Mưa Axit Qua Chỉ Thị Bắp Cải Tím',
+        exam: 'Vanda Science Global Finals & ANCQ Hoàng Gia Úc (RACI Junior)',
+        twistSummary: 'Giải mã bản chất hàm mũ cơ số 10 của thang pH: mỗi đơn vị pH giảm xuống tương ứng nồng độ ion H⁺ nhân gấp 10 lần chứ không phải cộng tuyến tính.',
+        answerUnit: 'lần',
+        answerTolerance: { value: 100, relTol: 0.005, absTol: 0.1 },
+        answerPlaceholder: 'Nhập số lần nồng độ H⁺ cao hơn...',
+        acceptedAnswers: ['100'],
         statementHtml: `
-          <p>Một túi chườm lạnh thể thao gồm một ngăn nhỏ chứa <code>16.0 g</code> muối amoni nitrat khan (<code>NH₄NO₃</code>) đặt bên trong ngăn nước. Khi bóp vỡ vách ngăn, toàn bộ muối tan nhanh vào nước tạo thành <code>250 g</code> dung dịch; quá trình hòa tan này thu nhiệt mạnh với <code>ΔH = +25.0 kJ/mol</code> (hấp thụ <code>25.0 kJ</code> nhiệt lượng cho mỗi mol <code>NH₄NO₃</code> tan). Biết dung dịch có nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>, nhiệt độ ban đầu của túi trước khi bóp là <code>24.0 °C</code> và bỏ qua trao đổi nhiệt với bên ngoài. Cho nguyên tử khối: <code>H = 1, N = 14, O = 16</code>.</p>
-          <p>Tính nhiệt độ cuối cùng (theo đơn vị <code>°C</code>) của túi chườm lạnh ngay sau khi muối tan hết.</p>
+          <p>Nước mưa tự nhiên ở vùng không khí sạch vẫn có tính axit rất nhẹ với <code>pH₁ = 5.6</code> do hòa tan cân bằng khí <code>CO₂</code> trong khí quyển (khi nhỏ dịch chiết chỉ thị <i>anthocyanin</i> từ bắp cải tím vào sẽ cho màu tím hồng). Tại một khu công nghiệp phát thải nhiều khí <code>SO₂</code> và <code>NO<sub>x</sub></code>, mẫu nước mưa axit thu được có <code>pH₂ = 3.6</code> (làm dịch chiết <i>anthocyanin</i> bắp cải tím chuyển hẳn sang màu đỏ tươi). Biết rằng cứ mỗi bậc giảm <code>1.0</code> đơn vị <code>pH</code> thì nồng độ mol của ion <code>H⁺</code> trong dung dịch tăng lên gấp <code>10</code> lần.</p>
+          <p>Hỏi nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp bao nhiêu lần so với trong nước mưa tự nhiên sạch?</p>
         `,
         hints: [
-          'Tính phân tử khối của <code>NH₄NO₃</code> (chú ý có <b>2</b> nguyên tử nitơ trong phân tử!) để tìm số mol muối hòa tan và nhiệt lượng bị thu vào theo đơn vị <code>J</code>.',
-          'Đổi <code>Q</code> từ <code>kJ</code> sang <code>J</code> (<code>1 kJ = 1000 J</code>) cho khớp với đơn vị nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>!',
-          'Vì quá trình có <code>ΔH &gt; 0</code> (thu nhiệt), dung dịch bị mất nhiệt nên nhiệt độ cuối cùng phải bằng <code>24.0 °C − ΔT</code>.'
+          'Tính độ giảm của giá trị pH khi chuyển từ nước mưa sạch (<code>pH₁ = 5.6</code>) sang mẫu mưa axit khu công nghiệp (<code>pH₂ = 3.6</code>): giảm đi bao nhiêu đơn vị pH?',
+          'Hãy cẩn thận: giảm <code>2.0</code> đơn vị pH là qua <b>hai bậc nhân 10 liên tiếp</b> (<code>× 10</code> rồi lại <code>× 10</code>), hoàn toàn không phải lấy <code>2 × 10 = 20</code>!',
+          'Kiểm tra lại bằng quy tắc lũy thừa cơ số 10: <code>[H⁺]₂ ÷ [H⁺]₁ = 10<sup>(pH₁ − pH₂)</sup></code>.'
         ],
         thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Trái ngược với phản ứng tôi vôi tỏa nhiệt ở Bài 1, khi tinh thể muối amoni nitrat <code>NH₄NO₃</code> tan vào nước trong túi chườm lạnh thể thao, năng lượng cần thiết để phá vỡ mạng lưới tinh thể ion <code>NH₄⁺ — NO₃⁻</code> lớn vượt trội so với năng lượng giải phóng khi các phân tử nước bao bọc (hiđrat hóa) các ion đó. Kết quả là quá trình hòa tan có <code>ΔH = +25.0 kJ/mol &gt; 0</code> (<b>thu nhiệt</b>): muối buộc phải "rút trộm" động năng nhiệt trực tiếp từ chính <code>250 g</code> dung dịch trong túi, làm nhiệt độ của túi tụt xuống dưới nhiệt độ phòng <code>24.0 °C</code>! Bài toán cài sẵn hai chốt chặn kỹ thuật cực hay: sự lệch bậc đơn vị giữa <code>kJ</code> và <code>J</code>, và công thức <code>NH₄NO₃</code> có tới <b>hai</b> nguyên tử nitơ ở hai đầu.</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Năm 1909, nhà hóa sinh người Đan Mạch Søren Sørensen phát minh ra thang <code>pH</code> để nén một dải nồng độ ion <code>H⁺</code> trải rộng hàng chục tỉ tỉ lần (từ <code>1 mol/L</code> đến <code>0.00000000000001 mol/L</code>) vào một thước đo gọn gàng từ <code>0</code> đến <code>14</code>. Cái giá của sự nén gọn ấy là thang <code>pH</code> hoạt động theo <b>cấp số nhân cơ số 10 (thang lôgarit âm)</b> giống hệt thang độ lớn động đất Richter hay thang cường độ âm thanh Bel: chỉ thị tự nhiên <i>anthocyanin</i> trong bắp cải tím đổi cấu trúc vòng flavylium từ tím hồng (<code>pH = 5.6</code>) sang cation đỏ tươi (<code>pH = 3.6</code>) chỉ cách nhau vẻn vẹn <code>2.0</code> con số trên máy đo, nhưng sự tàn phá sinh thái đối với mang cá và lá thông lại tăng vọt theo hàm mũ lũy thừa <code>10<sup>ΔpH</sup></code>! Mọi phép chia tỉ lệ thuận ngây thơ <code>5.6 ÷ 3.6</code> hay phép nhân tuyến tính <code>2 × 10 = 20</code> đều hiểu sai hoàn toàn ngôn ngữ lôgarit của Hóa Phân tích.</p>
         <ol>
-          <li><b>Mở khóa 1 (Tính đúng M = 80 g/mol và đổi nhiệt lượng thu vào sang đơn vị Jun):</b> Đếm đủ <code>2N + 4H + 3O = 80 g/mol</code> để tìm <code>n = 0.20 mol</code>, tính <code>Q<sub>thu</sub> = 5.0 kJ</code> rồi đổi ngay thành <code>5000 J</code> cho khớp với nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>.</li>
-          <li><b>Mở khóa 2 (Tính độ sụt giảm nhiệt độ ΔT<sub>giảm</sub> trên đúng 250 g dung dịch):</b> Đề nêu rõ muối tan vào nước <i>"tạo thành 250 g dung dịch"</i>, nên tổng nhiệt dung của dung dịch là <code>250 × 4.0 = 1000 J/°C</code>, từ đó suy ra độ hạ nhiệt độ <code>5.0 °C</code>.</li>
-          <li><b>Mở khóa 3 (Trừ khỏi nhiệt độ ban đầu vì quá trình thu nhiệt):</b> Lấy nhiệt độ phòng ban đầu <code>24.0 °C</code> trừ đi độ giảm <code>5.0 °C</code> để ra nhiệt độ lạnh cuối cùng của túi chườm.</li>
+          <li><b>Mở khóa 1 (Xác định độ dịch chuyển bậc thang ΔpH và chiều biến thiên axit):</b> Giá trị <code>pH</code> giảm từ <code>5.6</code> xuống <code>3.6</code>, tức giảm đi đúng <code>ΔpH = 5.6 − 3.6 = 2.0</code> bậc đơn vị (<code>pH</code> càng thấp thì tính axit và nồng độ <code>[H⁺]</code> càng cao).</li>
+          <li><b>Mở khóa 2 (Nhân chuỗi hai bậc thang cơ số 10 liên tiếp):</b> Đi qua bậc thứ nhất (từ <code>5.6</code> xuống <code>4.6</code>) nồng độ <code>[H⁺]</code> tăng <code>10</code> lần; đi tiếp qua bậc thứ hai (từ <code>4.6</code> xuống <code>3.6</code>) nồng độ mới lại được nhân thêm <code>10</code> lần nữa!</li>
+          <li><b>Mở khóa 3 (Tổng quát hóa bằng định luật lũy thừa 10<sup>ΔpH</sup>):</b> Lập tỉ số <code>10<sup>−3.6</sup> ÷ 10<sup>−5.6</sup> = 10<sup>2.0</sup></code> để khẳng định kết quả bất biến kể cả với các số pH lẻ thập phân.</li>
         </ol>
       `,
         solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện túi chườm lạnh, Tính khối lượng mol &amp; Đồng bộ đơn vị SI/Jun):</b></p>
+          <p><b>Bước 1 (Tóm tắt dữ kiện hai mẫu nước mưa, Màu sắc chỉ thị Anthocyanin &amp; Quy luật thang pH):</b></p>
           <ul>
-            <li>Khối lượng muối amoni nitrat khan: <code>m(NH₄NO₃) = 16.0 g</code>; phân tử khối tính đủ cả 2 nguyên tử nitơ: <code>M(NH₄NO₃) = 14 + 4 × 1 + 14 + 3 × 16 = 14 + 4 + 14 + 48 = 80 g/mol</code>.</li>
-            <li>Tổng khối lượng dung dịch thu được sau khi muối tan hết vào nước: <code>m<sub>dd</sub> = 250 g</code>; nhiệt dung riêng của dung dịch: <code>c = 4.0 J/(g·°C)</code>.</li>
-            <li>Enthalpy hòa tan mol: <code>ΔH = +25.0 kJ/mol &gt; 0</code> (quá trình <b>thu nhiệt</b>). Đổi sang đơn vị Jun (<code>1 kJ = 1000 J</code>) để khớp với <code>c</code>: <code>ΔH = +25000 J/mol</code>.</li>
-            <li>Nhiệt độ ban đầu trước khi bóp vỡ vách ngăn: <code>T<sub>đầu</sub> = 24.0 °C</code> (hệ đoạn nhiệt, bỏ qua trao đổi nhiệt với môi trường ngoài).</li>
+            <li>Mẫu 1 — Nước mưa tự nhiên sạch (hòa tan <code>CO₂ + H₂O ⇌ H₂CO₃</code>): <code>pH₁ = 5.6</code>, nồng độ ion hiđro tương ứng là <code>[H⁺]₁</code> (chỉ thị bắp cải tím có màu tím hồng).</li>
+            <li>Mẫu 2 — Nước mưa axit khu công nghiệp (chứa <code>H₂SO₄, HNO₃</code> tạo từ <code>SO₂, NO<sub>x</sub></code>): <code>pH₂ = 3.6</code>, nồng độ ion hiđro tương ứng là <code>[H⁺]₂</code> (chỉ thị bắp cải tím chuyển sang màu đỏ tươi).</li>
+            <li>Quy luật định lượng của thang đo: mỗi khi <code>pH</code> giảm đi <code>1.0</code> đơn vị thì nồng độ mol <code>[H⁺]</code> tăng lên gấp <code>10</code> lần.</li>
+            <li>Đại lượng cần tìm: tỉ số độ mạnh axit theo nồng độ ion hiđro <code>k = [H⁺]₂ ÷ [H⁺]₁</code> (đơn vị: <code>lần</code>).</li>
           </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Khóa chính xác <code>M(NH₄NO₃) = 80 g/mol</code>, đồng bộ năng lượng về đơn vị <code>J</code> (<code>ΔH = +25000 J/mol</code>) và xác nhận <code>m<sub>dd</sub> = 250 g</code>.</p>
+          <p>✅ <b>Chốt Bước 1:</b> Nhận diện rõ <code>pH₂ &lt; pH₁</code> nghĩa là mẫu mưa axit có nồng độ <code>[H⁺]₂ &gt; [H⁺]₁</code>, do đó tỉ số cần tìm <code>k</code> bắt buộc phải lớn hơn <code>1</code>.</p>
 
-          <p><b>Bước 2 (Áp dụng phương trình cân bằng nhiệt cho quá trình hòa tan thu nhiệt):</b> Khi <code>n</code> mol <code>NH₄NO₃</code> hòa tan với <code>ΔH &gt; 0</code> trong túi chườm cô lập nhiệt, lượng nhiệt <code>Q<sub>thu</sub></code> mà quá trình phá vỡ mạng tinh thể hấp thụ được rút hoàn toàn từ nhiệt năng của <code>250 g</code> dung dịch:</p>
-          <div class="math-block">n(NH₄NO₃) = ${H.frac('m(NH₄NO₃)', 'M(NH₄NO₃)')} &nbsp;&nbsp;;&nbsp;&nbsp; Q<sub>thu</sub> = n(NH₄NO₃) × ΔH</div>
-          <p>Do bị mất nhiệt lượng <code>Q<sub>thu</sub></code>, dung dịch hạ nhiệt độ một lượng <code>ΔT<sub>giảm</sub> &gt; 0</code> đến nhiệt độ cuối <code>T<sub>cuối</sub></code> theo hệ thức:</p>
-          <div class="math-block">Q<sub>dd nhường</sub> = m<sub>dd</sub> × c × ΔT<sub>giảm</sub> = Q<sub>thu</sub> ⟹ ΔT<sub>giảm</sub> = ${H.frac('Q<sub>thu</sub>', 'm<sub>dd</sub> × c')} ⟹ T<sub>cuối</sub> = T<sub>đầu</sub> − ΔT<sub>giảm</sub></div>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập rõ dấu trừ vật lí <code>T<sub>cuối</sub> = T<sub>đầu</sub> − Q<sub>thu</sub> ÷ (m<sub>dd</sub> × c)</code> đặc trưng của mọi quá trình thu nhiệt.</p>
-
-          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>NH₄NO₃</code> hòa tan và tổng nhiệt lượng <code>Q<sub>thu</sub></code> tính theo cả <code>kJ</code> và <code>J</code>:</p>
-          <div class="math-block">n(NH₄NO₃) = ${H.frac('16.0 g', '80 g/mol')} = 0.20 mol ⟹ Q<sub>thu</sub> = 0.20 mol × 25.0 kJ/mol = 5.0 kJ = 5000 J</div>
-          <p>Tính tổng nhiệt dung của <code>250 g</code> dung dịch và độ giảm nhiệt độ <code>ΔT<sub>giảm</sub></code>:</p>
-          <div class="math-block">C<sub>dd</sub> = m<sub>dd</sub> × c = 250 g × 4.0 J/(g·°C) = 1000 J/°C ⟹ ΔT<sub>giảm</sub> = ${H.frac('5000 J', '1000 J/°C')} = 5.0 °C</div>
-          <p>Suy ra nhiệt độ cuối cùng của túi chườm lạnh ngay khi muối vừa tan hết:</p>
-          <div class="math-block">T<sub>cuối</sub> = 24.0 °C − 5.0 °C = 19.0 °C = 19 °C</div>
-          <p>✅ <b>Chốt Bước 3:</b> Nhiệt độ túi chườm hạ đi <code>5.0 °C</code>, đạt nhiệt độ cuối cùng là <code>T<sub>cuối</sub> = 19 °C</code>.</p>
-
-          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra tính hợp lí thực tế &amp; Kết luận):</b></p>
+          <p><b>Bước 2 (Thiết lập quan hệ hàm mũ cơ số 10 giữa độ giảm ΔpH và tỉ số nồng độ [H⁺]):</b> Theo định nghĩa chuẩn của thang đo <code>pH</code> đối với dung dịch loãng (<code>[H⁺] = 10<sup>−pH</sup> mol/L</code>), mỗi bước giảm <code>1.0</code> đơn vị <code>pH</code> là một phép nhân nồng độ với thừa số <code>10</code>. Nếu gọi độ giảm của <code>pH</code> là <code>ΔpH = pH₁ − pH₂</code> (với <code>ΔpH &gt; 0</code>), thì sau <code>ΔpH</code> bậc giảm liên tiếp, tỉ số nồng độ ion <code>H⁺</code> tuân theo quy luật lũy thừa:</p>
+          <div class="math-block">ΔpH = pH₁ − pH₂ &nbsp;&nbsp;⟹&nbsp;&nbsp; k = ${H.frac('[H⁺]₂', '[H⁺]₁')} = ${H.frac('10<sup>−pH₂</sup>', '10<sup>−pH₁</sup>')} = 10<sup>(pH₁ − pH₂)</sup> = 10<sup>ΔpH</sup></div>
           <ul>
-            <li><b>Kiểm tra chiều biến thiên thực tế:</b> Túi chườm lạnh sơ cứu chấn thương bắt buộc phải mát hơn nhiệt độ phòng (<code>19 °C &lt; 24.0 °C</code>, hợp lí hoàn toàn).</li>
-            <li><b>Thử ngược cân bằng Jun:</b> Khi <code>250 g</code> dung dịch (<code>c = 4.0 J/(g·°C)</code>) hạ từ <code>24.0 °C</code> xuống <code>19.0 °C</code>, nó nhường ra <code>250 × 4.0 × 5.0 = 5000 J = 5.0 kJ</code>, vừa khít năng lượng hòa tan <code>0.20 mol × 25.0 kJ/mol = 5.0 kJ</code>!</li>
-            <li><b>Kết luận:</b> Nhiệt độ cuối cùng của túi chườm lạnh là <code>19 °C</code>.</li>
+            <li>Lưu ý bản chất toán học: <code>ΔpH</code> nằm ở vị trí <b>số mũ của cơ số 10</b> (phép nhân lặp <code>10 × 10 × ···</code>), tuyệt đối không phải hệ số nhân tuyến tính <code>10 × ΔpH</code>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập được công thức bắc cầu chính xác <code>[H⁺]₂ ÷ [H⁺]₁ = 10<sup>(pH₁ − pH₂)</sup></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi tuần tự qua từng nấc pH trung gian &amp; Thay số tường minh):</b> Trước hết tính độ chênh lệch giá trị <code>pH</code> giữa nước mưa tự nhiên sạch và mẫu mưa axit:</p>
+          <div class="math-block">ΔpH = pH₁ − pH₂ = 5.6 − 3.6 = 2.0 &nbsp;(đơn vị pH)</div>
+          <p>Ta có thể theo dõi sự nhân lên từng bậc tròn <code>1.0</code> đơn vị qua mốc trung gian <code>pH* = 4.6</code> (hoặc thay trực tiếp vào công thức lũy thừa):</p>
+          <ul>
+            <li>Nấc giảm thứ nhất từ <code>pH₁ = 5.6</code> xuống <code>pH* = 4.6</code> (giảm <code>1.0</code> đơn vị): <code>[H⁺]* = 10 × [H⁺]₁</code>.</li>
+            <li>Nấc giảm thứ hai từ <code>pH* = 4.6</code> xuống <code>pH₂ = 3.6</code> (giảm thêm <code>1.0</code> đơn vị): <code>[H⁺]₂ = 10 × [H⁺]* = 10 × (10 × [H⁺]₁) = 100 × [H⁺]₁</code>.</li>
+          </ul>
+          <div class="math-block">k = ${H.frac('[H⁺]₂', '[H⁺]₁')} = 10<sup>2.0</sup> = 10 × 10 = 100 &nbsp;(lần)</div>
+          <p>✅ <b>Chốt Bước 3:</b> Nồng độ ion <code>H⁺</code> trong mẫu mưa axit (<code>pH = 3.6</code>) cao gấp chính xác <code>100 lần</code> so với nước mưa tự nhiên sạch (<code>pH = 5.6</code>).</p>
+
+          <p><b>Bước 4 (Thử lại bằng giá trị nồng độ mol/L cụ thể, Đối chiếu mốc mưa axit quốc tế &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Thử lại trực tiếp bằng nồng độ mol/L:</b> Tại <code>pH₁ = 5.6</code>, ta có <code>[H⁺]₁ = 10<sup>−5.6</sup> = 10<sup>0.4</sup> × 10<sup>−6</sup> ≈ 2.512 × 10<sup>−6</sup> mol/L</code>; tại <code>pH₂ = 3.6</code>, ta có <code>[H⁺]₂ = 10<sup>−3.6</sup> = 10<sup>0.4</sup> × 10<sup>−4</sup> ≈ 2.512 × 10<sup>−4</sup> mol/L</code>. Chia hai giá trị: <code>(2.512 × 10<sup>−4</sup>) ÷ (2.512 × 10<sup>−6</sup>) = 10<sup>2</sup> = 100</code> (khớp tuyệt đối, phần lẻ <code>10<sup>0.4</sup></code> tự triệt tiêu hoàn toàn!).</li>
+            <li><b>Ý nghĩa môi trường:</b> Chính vì nước mưa sạch tự nhiên đã có <code>pH ≈ 5.6</code> (do cân bằng với <code>~400 ppm CO₂</code> khí quyển), Tổ chức Khí tượng Thế giới quy ước chỉ những cơn mưa có <b><code>pH &lt; 5.6</code></b> mới được gọi là <i>mưa axit</i>!</li>
+            <li><b>Kết luận:</b> Nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp <code>100 lần</code> so với nước mưa tự nhiên sạch.</li>
           </ul>
       `,
         secondWayHtml: `
-          <p><b>Bước 1 (Áp dụng phương trình bảo toàn tổng enthalpy có dấu cho hệ cô lập):</b> Xem toàn bộ túi chườm là một hệ đoạn nhiệt kín tại áp suất không đổi (<code>ΔH<sub>toàn hệ</sub> = 0</code>). Tổng đại số của biến thiên enthalpy hòa tan (<code>+n × ΔH</code>) và biến thiên enthalpy nhiệt của dung dịch (<code>m<sub>dd</sub> × c × (T<sub>cuối</sub> − T<sub>đầu</sub>)</code>) luôn bằng <code>0</code>:</p>
-          <div class="math-block">n × ΔH + m<sub>dd</sub> × c × (T<sub>cuối</sub> − T<sub>đầu</sub>) = 0</div>
-          <p><b>Bước 2 (Thay trực tiếp các đại lượng kèm dấu chuẩn Jun và giải T<sub>cuối</sub>):</b> Với <code>n = 0.20 mol</code>, <code>ΔH = +25000 J/mol</code>, <code>m<sub>dd</sub> = 250 g</code>, <code>c = 4.0 J/(g·°C)</code> và <code>T<sub>đầu</sub> = 24.0 °C</code>:</p>
-          <div class="math-block">0.20 × (+25000) + 250 × 4.0 × (T<sub>cuối</sub> − 24.0) = 0 ⟹ 5000 + 1000(T<sub>cuối</sub> − 24.0) = 0 ⟹ T<sub>cuối</sub> = 24.0 − 5.0 = 19 °C</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cách 1 tính độ lớn <code>ΔT<sub>giảm</sub></code> rồi mới trừ thủ công khỏi <code>T<sub>đầu</sub></code>; còn phương trình đại số <code>nΔH + mc(T<sub>cuối</sub> − T<sub>đầu</sub>) = 0</code> ở <b>Cách 2</b> là quy tắc vàng tự động xử lý dấu: nếu <code>ΔH &gt; 0</code> thì <code>(T<sub>cuối</sub> − T<sub>đầu</sub>)</code> tự khắc ra âm (lạnh đi), nếu <code>ΔH &lt; 0</code> thì tự khắc ra dương (nóng lên), loại bỏ 100% tai nạn cộng nhầm dấu trong phòng thi áp lực cao!</p>
+          <p><b>Bước 1 (Tách phần nguyên và phần thập phân của số mũ âm trong nồng độ mol [H⁺]):</b> Để học sinh lớp 7 thấy tận mắt vì sao hai con số lẻ thập phân <code>5.6</code> và <code>3.6</code> lại cho ra tỉ số chẵn tròn <code>100</code> mà không cần bấm máy tính hàm <code>log</code>, ta viết <code>−5.6 = −6 + 0.4</code> và <code>−3.6 = −4 + 0.4</code>. Áp dụng quy tắc nhân hai lũy thừa cùng cơ số <code>10<sup>a + b</sup> = 10<sup>a</sup> × 10<sup>b</sup></code>:</p>
+          <ul>
+            <li>Nước mưa sạch: <code>[H⁺]₁ = 10<sup>−5.6</sup> = 10<sup>0.4</sup> × 10<sup>−6</sup> M</code> (tức <code>10<sup>0.4</sup> μmol/L</code>).</li>
+            <li>Mẫu mưa axit: <code>[H⁺]₂ = 10<sup>−3.6</sup> = 10<sup>0.4</sup> × 10<sup>−4</sup> M</code> (tức <code>100 × 10<sup>0.4</sup> μmol/L</code>).</li>
+          </ul>
+          <p><b>Bước 2 (Giản ước thừa số chung 10<sup>0.4</sup> để thu ngay tỉ số nguyên):</b> Chia trực tiếp hai biểu thức vừa tách:</p>
+          <div class="math-block">${H.frac('[H⁺]₂', '[H⁺]₁')} = ${H.frac('10<sup>0.4</sup> × 10<sup>−4</sup>', '10<sup>0.4</sup> × 10<sup>−6</sup>')} = ${H.frac('10<sup>−4</sup>', '10<sup>−6</sup>')} = 10<sup>−4 − (−6)</sup> = 10<sup>2</sup> = 100 &nbsp;(lần)</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ về <code>100 lần</code>. Kỹ thuật tách phần bù thập phân ở <b>Cách 2</b> là mẹo tính nhẩm cực mạnh trong các vòng thi <i>không cho dùng máy tính bỏ túi</i> (như vòng loại ANCQ hoặc Chemie – die stimmt! lớp 7–8): ngay cả khi đề hỏi chênh lệch <code>ΔpH = 2.3</code> đơn vị (ví dụ từ <code>pH = 5.6</code> xuống <code>pH = 3.3</code>), biết sẵn <code>10<sup>0.3</sup> ≈ 2</code> giúp bạn nhẩm ngay <code>10<sup>2.3</sup> = 10<sup>2</sup> × 10<sup>0.3</sup> ≈ 100 × 2 = 200 lần</code> chỉ trong 5 giây!</p>
       `,
-        finalAnswerHtml: 'Nhiệt độ cuối cùng của túi chườm lạnh là <code>19 °C</code>.',
-        answerCalcHtml: `<code>n(NH₄NO₃) = 16.0 ÷ 80 = 0.20 mol ⟹ Q<sub>thu</sub> = 0.20 × 25.0 kJ = 5000 J ⟹ ΔT<sub>giảm</sub> = 5000 ÷ (250 × 4.0) = 5.0 °C ⟹ T<sub>cuối</sub> = 24.0 − 5.0 = 19 °C</code>.`,
-        answerVerifyHtml: `Thay <code>T<sub>cuối</sub> = 19 °C</code> vào phương trình đoạn nhiệt: <code>ΔH<sub>hệ</sub> = 0.20 × (+25000 J) + 250 × 4.0 × (19 − 24) J = +5000 J − 5000 J = 0 J</code> (khớp 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Ba cái bẫy liên hoàn khiến thí sinh mất điểm nhiều nhất ở Bài 2</div><ul><li><b>Bẫy 1 (Cộng nhầm +5.0 °C vì thấy dấu dương trong ΔH = +25.0 kJ/mol):</b> Lấy <code>24.0 + 5.0</code> làm túi chườm lạnh biến thành túi sưởi (dẫn tới đáp số sai <code>29 °C</code>)! Nhớ kỹ: <code>ΔH &gt; 0</code> là hệ thu nhiệt từ nước nên nước phải lạnh đi!</li><li><b>Bẫy 2 (Quên đổi 5.0 kJ sang 5000 J hoặc đếm sót nguyên tử N thứ hai trong NH₄NO₃):</b> Nếu quên nhân <code>1000</code> sẽ ra <code>ΔT = 0.005 °C</code> (đáp số sai <code>23.995 °C</code>); nếu quên <code>N</code> trong gốc <code>NO₃⁻</code> tính nhầm <code>M = 66 g/mol</code> sẽ ra <code>ΔT = 6.06 °C</code> (đáp số sai <code>17.94 °C</code>).</li><li><b>Bẫy 3 (Cộng lặp khối lượng muối 16 g vào 250 g dung dịch):</b> Đề đã ghi rõ <i>"tạo thành 250 g dung dịch"</i> (tức <code>234 g H₂O + 16 g muối = 250 g</code>); nếu cộng thêm thành <code>266 g</code> sẽ chia lệch nhiệt dung (dẫn tới đáp số sai <code>19.3 °C</code>).</li></ul>`
+        finalAnswerHtml: 'Nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp <code>100 lần</code> so với nước mưa tự nhiên sạch.',
+        answerCalcHtml: `<code>ΔpH = pH₁ − pH₂ = 5.6 − 3.6 = 2.0 (đơn vị pH) ⟹ k = [H⁺]₂ ÷ [H⁺]₁ = 10<sup>ΔpH</sup> = 10<sup>2.0</sup> = 10 × 10 = 100 lần</code>.`,
+        answerVerifyHtml: `Kiểm chứng trực tiếp qua nồng độ mol: <code>[H⁺]₁ = 10<sup>−5.6</sup> ≈ 2.512 × 10<sup>−6</sup> M</code> và <code>[H⁺]₂ = 10<sup>−3.6</sup> ≈ 2.512 × 10<sup>−4</sup> M ⟹ (2.512 × 10<sup>−4</sup>) ÷ (2.512 × 10<sup>−6</sup>) = 100</code> (khớp 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy tư duy tuyến tính kinh điển về thang pH ở Bài 2</div><ul><li><b>Bẫy 1 (Nhân tuyến tính độ giảm ΔpH với 10 thay vì lấy lũy thừa 10<sup>ΔpH</sup>):</b> Thấy giảm <code>2.0</code> đơn vị pH và mỗi đơn vị ứng với <code>10</code> lần liền lấy <code>2 × 10 = 20</code> (dẫn tới đáp số sai <code>20 lần</code>; tương tự nếu giảm <code>3</code> đơn vị sẽ nhầm thành <code>30</code> thay vì <code>1000</code>!).</li><li><b>Bẫy 2 (Lập tỉ số trực tiếp của hai con số pH):</b> Lấy <code>5.6 ÷ 3.6 ≈ 1.56</code> (dẫn tới đáp số sai <code>1.56 lần</code>, đánh giá thấp mức độ độc hại của mưa axit gần 65 lần!).</li><li><b>Bẫy 3 (Ngộ nhận nước mưa tự nhiên sạch phải có pH = 7.0):</b> Nếu tự ý thay <code>pH₁ = 5.6</code> của đề bài bằng <code>7.0</code> của nước cất tinh khiết không tiếp xúc không khí, bạn sẽ tính ra <code>10<sup>7.0 − 3.6</sup> = 10<sup>3.4</sup> ≈ 2512 lần</code> (sai câu hỏi của đề!).</li></ul>`
       },
 
       exam3: {
-        title: 'Tốc Độ Trung Bình Phân Hủy H₂O₂ Có Xúc Tác MnO₂ Qua Lượng Khí O₂',
-        exam: 'ANCQ Junior & KHTN Lớp 8 Nâng Cao',
-        twistSummary: 'Liên hệ tốc độ tiêu thụ chất đầu H₂O₂ với lượng sản phẩm khí O₂ thoát ra qua hệ số tỉ lượng 2 : 1 và thể tích dung dịch.',
-        answerUnit: 'mol/(L·s)',
-        answerTolerance: { value: 0.015, relTol: 0.01, absTol: 0.0002 },
-        answerPlaceholder: 'Nhập tốc độ trung bình theo H₂O₂ (mol/(L·s))...',
-        acceptedAnswers: ['0.015', '3/200'],
+        title: 'Pha Loãng Axit Mạnh HCl Trong Bình Định Mức & Sự Dịch Chuyển pH',
+        exam: 'Chemie – die stimmt! (Đức — Vòng Tiểu Bang Landesrunde)',
+        twistSummary: 'Đọc chuẩn thao tác bình định mức "thêm nước đến vạch 1000 mL" để tính hệ số pha loãng 100 lần và độ tăng pH tương ứng.',
+        answerUnit: '',
+        answerTolerance: { value: 3, relTol: 0.005, absTol: 0.02 },
+        answerPlaceholder: 'Nhập giá trị pH của dung dịch sau pha loãng...',
+        acceptedAnswers: ['3', '3.0'],
         statementHtml: `
-          <p>Khi thêm một lượng nhỏ bột xúc tác <code>MnO₂</code> vào bình chứa <code>100 mL</code> (<code>0.10 L</code>) dung dịch hiđro peoxit <code>H₂O₂</code> (coi thể tích dung dịch không đổi trong suốt thí nghiệm), phản ứng phân hủy xảy ra nhanh theo phương trình:</p>
-          <div class="math-block">2H₂O₂(dd) ${H.rxn('MnO₂')} 2H₂O(l) + O₂(k)↑</div>
-          <p>Đo thể tích khí thoát ra trong <code>40 giây</code> đầu tiên thấy thu được đúng <code>0.030 mol</code> khí <code>O₂</code>.</p>
-          <p>Tính tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> theo nồng độ mol (tức đại lượng <code>v̄(H₂O₂) = −ΔC(H₂O₂) ÷ Δt</code>, theo đơn vị <code>mol/(L·s)</code>).</p>
+          <p>Trong phòng thí nghiệm Hóa Phân tích, một học sinh dùng pipet hút chính xác <code>10.0 mL</code> dung dịch axit mạnh <code>HCl</code> có <code>pH = 1.0</code> (tương ứng nồng độ ion hiđro <code>[H⁺] = 0.10 M</code>) cho vào bình định mức dung tích <code>1000 mL</code>, sau đó châm thêm nước cất tinh khiết đến đúng vạch khắc <code>1000 mL</code> (<code>1.00 L</code>) và đậy nút lắc đều đồng nhất. Bỏ qua sự điện ly rất nhỏ của nước nguyên chất.</p>
+          <p>Tính giá trị <code>pH</code> của dung dịch axit <code>HCl</code> sau khi pha loãng.</p>
         `,
         hints: [
-          'Nhìn kỹ hệ số phương trình hóa học: cứ tạo ra <code>1 mol</code> khí <code>O₂</code> thì đã có <b><code>2 mol</code></b> <code>H₂O₂</code> bị phân hủy!',
-          'Chia số mol <code>H₂O₂</code> đã phản ứng cho thể tích dung dịch <code>V = 0.10 L</code> để tìm độ giảm nồng độ <code>|ΔC(H₂O₂)|</code> (<code>mol/L</code>).',
-          'Chia độ giảm nồng độ <code>|ΔC(H₂O₂)|</code> cho khoảng thời gian <code>Δt = 40 s</code> để được tốc độ trung bình.'
+          'Chú ý thao tác thực hành bình định mức: "thêm nước đến đúng vạch <code>1000 mL</code>" nghĩa là thể tích cuối cùng của cả dung dịch là <code>V₂ = 1000 mL</code> (không phải <code>1010 mL</code>!).',
+          'Khi pha loãng bằng nước cất, số mol ion <code>H⁺</code> từ <code>HCl</code> được bảo toàn: <code>C₁ × V₁ = C₂ × V₂</code>. Hãy tính nồng độ <code>[H⁺]₂</code> mới!',
+          'Đổi nồng độ <code>[H⁺]₂</code> về dạng lũy thừa <code>10<sup>−k</sup> M</code> để đọc thẳng giá trị <code>pH = k</code>.'
         ],
         thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong thực hành Động hóa học, việc cắm cảm biến đo trực tiếp nồng độ <code>H₂O₂</code> giảm đi từng giây trong dung dịch đang sủi bọt là rất khó, nên các nhà hóa học dẫn khí <code>O₂</code> thoát ra vào ống đong khí úp ngược để đo gián tiếp. Muốn quy từ lượng bọt khí <code>O₂</code> thu được về <b>tốc độ tiêu thụ trung bình theo nồng độ của <code>H₂O₂</code></b> (đơn vị <code>mol/(L·s)</code>), bạn bắt buộc phải đi qua hai trạm kiểm soát mà công thức máy móc hay bỏ quên: (1) <b>Trạm tỉ lượng phương trình</b> — cứ <code>1</code> phân tử <code>O₂</code> bay ra là đã có <code>2</code> phân tử <code>H₂O₂</code> hy sinh; và (2) <b>Trạm mật độ thể tích</b> — tốc độ phản ứng trong dung dịch tính trên <i>mỗi Lít dung dịch</i> (<code>0.10 L</code>) chứ không phải chỉ chia số mol cho thời gian!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi pha loãng một dung dịch axit mạnh đã điện ly hoàn toàn như <code>HCl → H⁺ + Cl⁻</code> bằng nước cất, tổng số hạt ion <code>H⁺</code> bơi trong bình không hề mất đi (chỉ có khoảng cách trung bình giữa chúng giãn rộng ra do thể tích dung dịch tăng lên). Bài toán kiểm tra đồng thời hai năng lực cốt lõi của thí sinh Olympiad thực nghiệm: thứ nhất là hiểu đúng <b>cấu tạo bình định mức (<i>volumetric flask</i>)</b> — vạch tròn khắc trên cổ bình đo <i>tổng thể tích cuối cùng <code>V₂ = 1000 mL</code></i> chứ không phải thể tích nước đổ thêm; thứ hai là nắm vững chiều biến thiên ngược pha giữa nồng độ <code>[H⁺]</code> và <code>pH</code> — pha loãng làm axit <b>yếu bớt đi</b> nên nồng độ <code>[H⁺]</code> giảm xuống, kéo theo giá trị <code>pH</code> phải <b>tăng lên tiến dần về mốc trung tính <code>7.0</code></b> (nhưng không bao giờ vượt qua <code>7.0</code>)!</p>
         <ol>
-          <li><b>Mở khóa 1 (Quy đổi số mol sản phẩm khí O₂ về số mol chất tham gia H₂O₂):</b> Nhìn hệ số cân bằng <code>2H₂O₂ ⟶ 2H₂O + 1O₂↑</code>, nhân đôi lượng <code>O₂</code> (<code>0.030 mol</code>) để được lượng <code>H₂O₂</code> đã phân hủy (<code>0.060 mol</code>).</li>
-          <li><b>Mở khóa 2 (Chia cho thể tích dung dịch chuẩn Lít để tìm độ giảm nồng độ mol):</b> Với thể tích bình <code>V = 100 mL = 0.10 L</code> không đổi, nồng độ <code>H₂O₂</code> đã giảm một lượng <code>|ΔC(H₂O₂)| = 0.060 ÷ 0.10 = 0.60 mol/L</code>.</li>
-          <li><b>Mở khóa 3 (Chia độ giảm nồng độ cho khoảng thời gian Δt = 40 s):</b> Tính thương số <code>0.60 ÷ 40</code> để chốt tốc độ trung bình đúng thứ nguyên <code>mol/(L·s)</code>.</li>
+          <li><b>Mở khóa 1 (Bảo toàn số mol H⁺ trong bình định mức 1000 mL):</b> Tính lượng chất <code>n(H⁺) = [H⁺]₁ × V₁</code> nằm trong <code>10.0 mL</code> dung dịch gốc rồi chia cho tổng thể tích sau định mức <code>V₂ = 1000 mL = 1.00 L</code>.</li>
+          <li><b>Mở khóa 2 (Kiểm tra điều kiện bỏ qua sự tự điện ly của nước):</b> Đối chiếu nồng độ <code>[H⁺]₂</code> mới với nồng độ <code>1.0 × 10<sup>−7</sup> M</code> của nước tinh khiết để chắc chắn nguồn <code>H⁺</code> từ <code>HCl</code> vẫn áp đảo tuyệt đối.</li>
+          <li><b>Mở khóa 3 (Quy đổi lũy thừa cơ số 10 sang giá trị pH):</b> Viết <code>[H⁺]₂ = 10<sup>−3</sup> M</code> để suy ra ngay <code>pH₂ = 3.0</code>.</li>
         </ol>
       `,
         solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện động học thực nghiệm &amp; Đổi đơn vị thể tích chuẩn Lít):</b></p>
+          <p><b>Bước 1 (Tóm tắt thông số trước – sau định mức &amp; Đổi đơn vị thể tích chuẩn SI):</b></p>
           <ul>
-            <li>Thể tích dung dịch <code>H₂O₂</code> trong bình phản ứng (coi không đổi): <code>V<sub>dd</sub> = 100 mL = 100 ÷ 1000 L = 0.10 L</code>.</li>
-            <li>Khoảng thời gian theo dõi phản ứng ban đầu: <code>Δt = 40 s</code> (giây).</li>
-            <li>Lượng sản phẩm khí oxi thu được sau <code>40 s</code>: <code>n(O₂) = 0.030 mol</code> (chất <code>MnO₂</code> chỉ đóng vai trò xúc tác dị thể tăng tốc phản ứng, không bị tiêu hao).</li>
-            <li>Đại lượng cần tính: tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> theo nồng độ <code>v̄(H₂O₂) = −ΔC(H₂O₂) ÷ Δt</code> (đơn vị: <code>mol/(L·s)</code>).</li>
+            <li>Dung dịch axit mạnh <code>HCl</code> ban đầu hút bằng pipet: thể tích <code>V₁ = 10.0 mL = 0.0100 L</code>; độ axit <code>pH₁ = 1.0</code> tương ứng nồng độ <code>[H⁺]₁ = C₁ = 0.10 mol/L = 1.0 × 10<sup>−1</sup> mol/L</code>.</li>
+            <li>Dung dịch sau khi thêm nước cất đến đúng vạch bình định mức: tổng thể tích dung dịch thu được là <code>V₂ = 1000 mL = 1.00 L</code> (lượng nước cất đã châm vào xấp xỉ <code>990 mL</code>).</li>
+            <li>Giả thiết hóa lí: <code>HCl</code> là chất điện ly mạnh phân ly một chiều hoàn toàn 100% theo phương trình <code>HCl(dd) ${H.rxn('')} H⁺(dd) + Cl⁻(dd)</code>, và bỏ qua lượng <code>H⁺</code> cực nhỏ do nước tự phân ly (<code>10<sup>−7</sup> M</code>).</li>
+            <li>Đại lượng cần tìm: giá trị <code>pH₂</code> (không có đơn vị) của dung dịch sau pha loãng.</li>
           </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Chuẩn hóa thể tích dung dịch về <code>V<sub>dd</sub> = 0.10 L</code>, thời gian <code>Δt = 40 s</code> và lượng khí <code>n(O₂) = 0.030 mol</code>.</p>
+          <p>✅ <b>Chốt Bước 1:</b> Khóa chính xác cặp thể tích trước – sau của bình định mức là <code>V₁ = 10.0 mL</code> và <code>V₂ = 1000 mL</code> (tỉ lệ thể tích tăng đúng <code>100</code> lần).</p>
 
-          <p><b>Bước 2 (Áp dụng tỉ lượng phương trình hóa học &amp; Định nghĩa tốc độ trung bình theo nồng độ):</b> Xét phương trình hóa học phân hủy hiđro peoxit đã cân bằng hệ số nguyên:</p>
-          <div class="math-block">2H₂O₂(dd) ${H.rxn('MnO₂')} 2H₂O(l) + O₂(k)↑</div>
+          <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Số mol khi pha loãng &amp; Liên hệ [H⁺] – pH):</b> Khi chỉ thêm nước tinh khiết vào dung dịch <code>HCl</code> (và ở vùng nồng độ đủ lớn hơn rất nhiều so với <code>10<sup>−7</sup> M</code>), tổng số mol ion <code>H⁺</code> trước và sau khi pha loãng là không đổi:</p>
+          <div class="math-block">n(H⁺) = [H⁺]₁ × V₁ = [H⁺]₂ × V₂ &nbsp;&nbsp;⟹&nbsp;&nbsp; [H⁺]₂ = [H⁺]₁ × ${H.frac('V₁', 'V₂')}</div>
+          <p>Khi nồng độ mới được biểu diễn dưới dạng lũy thừa âm của cơ số <code>10</code> là <code>[H⁺]₂ = 1.0 × 10<sup>−p</sup> mol/L</code> (với <code>p ≤ 6</code> để <code>10<sup>−p</sup> ≫ 10<sup>−7</sup></code>), giá trị <code>pH</code> của dung dịch bằng đúng số đối của số mũ: <code>pH₂ = p</code>.</p>
+          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức pha loãng <code>[H⁺]₂ = [H⁺]₁ × (V₁ ÷ V₂)</code> và kiểm soát điều kiện áp dụng <code>[H⁺]₂ ≫ 10<sup>−7</sup> M</code>.</p>
+
+          <p><b>Bước 3 (Thay số tính toán tuần tự không nhảy bước &amp; Suy ra giá trị pH₂):</b> Tính số mol ion <code>H⁺</code> lấy vào từ <code>10.0 mL</code> dung dịch gốc và nồng độ mol <code>[H⁺]₂</code> trong bình định mức <code>1.00 L</code>:</p>
+          <div class="math-block">n(H⁺) = 0.10 mol/L × 0.0100 L = 0.00100 mol = 1.0 × 10<sup>−3</sup> mol</div>
+          <div class="math-block">[H⁺]₂ = ${H.frac('1.0 × 10<sup>−3</sup> mol', '1.00 L')} = 0.0010 mol/L = 1.0 × 10<sup>−3</sup> M</div>
+          <p>Vì <code>1.0 × 10<sup>−3</sup> M</code> lớn gấp <code>10 000</code> lần nồng độ <code>1.0 × 10<sup>−7</sup> M</code> của nước tinh khiết, phép bỏ qua sự điện ly của nước hoàn toàn chính xác. Từ <code>[H⁺]₂ = 10<sup>−3.0</sup> M</code>, ta đọc trực tiếp giá trị <code>pH</code> mới:</p>
+          <div class="math-block">pH₂ = 3.0 &nbsp;(hay viết gọn là 3)</div>
+          <p>✅ <b>Chốt Bước 3:</b> Sau khi pha loãng lên <code>1000 mL</code>, nồng độ <code>[H⁺]</code> giảm xuống <code>10<sup>−3</sup> M</code> và dung dịch có <code>pH = 3.0</code>.</p>
+
+          <p><b>Bước 4 (Thử lại theo quy luật bậc thang lôgarit, Kiểm tra giới hạn trung tính &amp; Kết luận):</b></p>
           <ul>
-            <li>Theo tỉ lệ hệ số hợp thức <code>2 : 1</code> giữa <code>H₂O₂</code> và <code>O₂</code>, lượng <code>H₂O₂</code> đã tiêu thụ luôn gấp đôi lượng <code>O₂</code> sinh ra: <code>n(H₂O₂<sub>pư</sub>) = 2 × n(O₂)</code>.</li>
-            <li>Vì <code>H₂O₂</code> là chất tham gia bị giảm nồng độ nên độ biến thiên nồng độ của nó mang dấu âm: <code>ΔC(H₂O₂) = C<sub>sau</sub> − C<sub>đầu</sub> = −n(H₂O₂<sub>pư</sub>) ÷ V<sub>dd</sub></code>.</li>
-            <li>Theo định nghĩa tốc độ tiêu thụ chất phản ứng (luôn là số dương, có dấu trừ phía trước <code>ΔC</code> để khử dấu âm):</li>
-          </ul>
-          <div class="math-block">v̄(H₂O₂) = ${H.frac('−ΔC(H₂O₂)', 'Δt')} = ${H.frac('n(H₂O₂<sub>pư</sub>)', 'V<sub>dd</sub> × Δt')} = ${H.frac('2 × n(O₂)', 'V<sub>dd</sub> × Δt')}</div>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức tường minh <code>v̄(H₂O₂) = [2 × n(O₂)] ÷ (V<sub>dd</sub> × Δt)</code> đảm bảo chuẩn cả hệ số tỉ lượng lẫn thứ nguyên.</p>
-
-          <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước kèm đơn vị):</b> Tính số mol <code>H₂O₂</code> đã bị phân hủy và độ biến thiên nồng độ mol <code>ΔC(H₂O₂)</code> sau <code>40 giây</code>:</p>
-          <div class="math-block">n(H₂O₂<sub>pư</sub>) = 2 × 0.030 mol = 0.060 mol ⟹ ΔC(H₂O₂) = −${H.frac('0.060 mol', '0.10 L')} = −0.60 mol/L</div>
-          <p>Thay <code>ΔC(H₂O₂) = −0.60 mol/L</code> và <code>Δt = 40 s</code> vào biểu thức tốc độ trung bình:</p>
-          <div class="math-block">v̄(H₂O₂) = ${H.frac('−(−0.60 mol/L)', '40 s')} = ${H.frac('0.60', '40')} mol/(L·s) = 0.015 mol/(L·s)</div>
-          <p>✅ <b>Chốt Bước 3:</b> Tốc độ trung bình của sự tiêu thụ <code>H₂O₂</code> trong <code>40 giây</code> đầu bằng <code>0.015 mol/(L·s)</code>.</p>
-
-          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra thứ nguyên động học &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm tra thứ nguyên:</b> Tử số là nồng độ <code>mol/L</code>, mẫu số là thời gian <code>s</code> ⇒ thương số có đơn vị <code>(mol/L) ÷ s = mol/(L·s)</code> (khớp 100% đơn vị đề bài yêu cầu).</li>
-            <li><b>Thử ngược lại lượng khí O₂:</b> Với tốc độ giảm nồng độ <code>0.015 mol/(L·s)</code> duy trì trong <code>40 s</code> trên bình <code>0.10 L</code>, số mol <code>H₂O₂</code> mất đi là <code>0.015 × 40 × 0.10 = 0.060 mol</code>, giải phóng đúng <code>0.060 ÷ 2 = 0.030 mol O₂</code>!</li>
-            <li><b>Kết luận:</b> Tốc độ trung bình tiêu thụ <code>H₂O₂</code> là <code>0.015 mol/(L·s)</code>.</li>
+            <li><b>Thử lại bằng quy luật bậc 10:</b> Thể tích tăng từ <code>10.0 mL</code> lên <code>1000 mL</code> (gấp <code>100 = 10<sup>2</sup></code> lần) làm nồng độ <code>[H⁺]</code> giảm đi <code>10<sup>2</sup></code> lần, tương ứng <code>pH</code> phải tăng thêm <code>2.0</code> đơn vị: <code>1.0 + 2.0 = 3.0</code> (khớp 100%!).</li>
+            <li><b>Kiểm tra giới hạn vật lí của axit:</b> Dung dịch axit loãng vẫn phải có tính axit (<code>1.0 &lt; pH₂ &lt; 7.0</code>); giá trị <code>3.0</code> nằm hoàn toàn hợp lý trong miền axit.</li>
+            <li><b>Kết luận:</b> Giá trị <code>pH</code> của dung dịch sau khi pha loãng bằng <code>3</code> (<code>3.0</code>).</li>
           </ul>
       `,
         secondWayHtml: `
-          <p><b>Bước 1 (Tính tốc độ trung bình chuẩn hóa của toàn phản ứng theo sản phẩm O₂):</b> Theo chuẩn IUPAC cho phản ứng tổng quát <code>aA ⟶ bB</code>, tốc độ trung bình chuẩn hóa <code>v̄<sub>pư</sub></code> (chia cho hệ số tỉ lượng của từng chất) là một đại lượng duy nhất cho mọi chất trong phương trình: <code>v̄<sub>pư</sub> = v̄(H₂O₂) ÷ 2 = v̄(O₂) ÷ 1</code>. Tính ngay tốc độ hình thành khí <code>O₂</code> quy về một đơn vị thể tích dung dịch:</p>
-          <div class="math-block">v̄<sub>pư</sub> = v̄(O₂) = ${H.frac('Δn(O₂)', 'V<sub>dd</sub> × Δt')} = ${H.frac('0.030 mol', '0.10 L × 40 s')} = ${H.frac('0.030', '4.0')} = 0.0075 mol/(L·s)</div>
-          <p><b>Bước 2 (Nhân hệ số tỉ lượng ν = 2 để suy ra tốc độ riêng của H₂O₂):</b> Từ đẳng thức bất biến <code>v̄(H₂O₂) ÷ 2 = v̄<sub>pư</sub></code>, ta nhân với hệ số <code>2</code> của <code>H₂O₂</code>:</p>
-          <div class="math-block">v̄(H₂O₂) = 2 × v̄<sub>pư</sub> = 2 × 0.0075 mol/(L·s) = 0.015 mol/(L·s)</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều dẫn về phép tính <code>0.060 ÷ 4.0 = 0.015 mol/(L·s)</code>. Cách 1 rất tự nhiên khi chỉ hỏi 1 chất; còn tư duy <b>tốc độ chuẩn hóa <code>v̄<sub>pư</sub> = |ΔCᵢ| ÷ (νᵢ Δt)</code></b> của <b>Cách 2</b> là công cụ bắt buộc ở các bài thi Hóa Lý Olympiad khi phương trình có các hệ số chéo lẻ phức tạp (như <code>5H₂O₂ + 2MnO₄⁻ + 6H⁺ ⟶ 2Mn²⁺ + 5O₂ + 8H₂O</code>, chỉ cần tính <code>v̄<sub>pư</sub></code> một lần là suy ra tốc độ của cả 6 chất!).</p>
+          <p><b>Bước 1 (Tính hệ số pha loãng thể tích F của quy trình định mức):</b> Gọi <code>F = V₂ ÷ V₁</code> là hệ số pha loãng (<i>Dilution Factor</i>). Khi đưa <code>V₁ = 10.0 mL</code> lên thành <code>V₂ = 1000 mL</code>, hệ số pha loãng bằng:</p>
+          <div class="math-block">F = ${H.frac('V₂', 'V₁')} = ${H.frac('1000 mL', '10.0 mL')} = 100 = 10<sup>2</sup></div>
+          <p><b>Bước 2 (Áp dụng công thức cộng số mũ pha loãng trên thang pH):</b> Với mọi dung dịch axit mạnh một nấc hoặc nhiều nấc đã phân ly hoàn toàn (miễn là sau pha loãng vẫn thỏa mãn <code>pH<sub>sau</sub> ≤ 6.0</code>), pha loãng gấp <code>F = 10<sup>k</sup></code> lần sẽ cộng trực tiếp <code>+k</code> đơn vị vào giá trị <code>pH</code> ban đầu mà không cần biết nồng độ <code>0.10 M</code> trung gian:</p>
+          <div class="math-block">pH₂ = pH₁ + k = 1.0 + 2.0 = 3.0</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Cạm bẫy kinh điển ở vùng siêu loãng pH → 7):</b> Ở bài toán này, <b>Cách 2</b> cho phép nhẩm ra đáp số <code>3.0</code> chỉ trong 2 giây ngay cả khi đề bài cho số lẻ (ví dụ pha loãng dung dịch <code>HCl</code> có <code>pH = 1.37</code> đi <code>100</code> lần thì thu ngay <code>pH = 3.37</code> không cần đổi ra nồng độ!). Tuy nhiên, một học sinh Olympiad sắc sảo luôn nhớ "vạch đỏ cảnh giới" từ <b>Cách 1</b>: nếu lấy axit <code>pH = 5.0</code> pha loãng <code>1000 = 10<sup>3</sup></code> lần mà máy móc cộng <code>5.0 + 3.0 = 8.0</code> (axit biến thành bazơ!) thì sẽ sập bẫy chấn động nhất Hóa Phân tích — vì ở vùng <code>[H⁺] ≤ 10<sup>−6</sup> M</code> bắt buộc phải cộng thêm <code>H⁺</code> tự điện ly của nước để <code>pH</code> chỉ tiệm cận sát <code>6.98 &lt; 7.0</code>!</p>
       `,
-        finalAnswerHtml: 'Tốc độ trung bình tiêu thụ <code>H₂O₂</code> trong <code>40 giây</code> đầu là <code>0.015 mol/(L·s)</code>.',
-        answerCalcHtml: `<code>n(H₂O₂<sub>pư</sub>) = 2 × 0.030 = 0.060 mol; |ΔC(H₂O₂)| = 0.060 ÷ 0.10 = 0.60 M ⟹ v̄(H₂O₂) = 0.60 ÷ 40 = 0.015 mol/(L·s)</code>.`,
-        answerVerifyHtml: `Đối chiếu qua tốc độ chuẩn hóa: <code>v̄(O₂) = 0.030 ÷ (0.10 × 40) = 0.0075 mol/(L·s)</code> và <code>v̄(H₂O₂) = 0.015 mol/(L·s)</code>; tỉ số <code>v̄(H₂O₂) : v̄(O₂) = 0.015 : 0.0075 = 2 : 1</code> (khớp 100% hệ số cân bằng!).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy hệ số tỉ lượng &amp; thể tích dung dịch ở Bài 3</div><ul><li><b>Bẫy 1 (Quên nhân hệ số tỉ lượng 2 của H₂O₂ trên phương trình):</b> Tính thẳng tốc độ theo số mol <code>O₂</code> bằng <code>0.030 ÷ (0.10 × 40)</code> mà quên rằng mỗi mol <code>O₂</code> tiêu tốn tới <code>2 mol H₂O₂</code> (dẫn tới đáp số sai mất một nửa: <code>0.0075 mol/(L·s)</code>).</li><li><b>Bẫy 2 (Quên chia cho thể tích dung dịch 0.10 L hoặc quên đổi 100 mL sang Lít):</b> Nếu lấy trực tiếp số mol chia thời gian <code>0.060 ÷ 40</code> sẽ ra <code>0.0015 mol/s</code> (sai thứ nguyên!); còn nếu để nguyên <code>V = 100 mL</code> chia <code>0.060 ÷ (100 × 40)</code> sẽ lệch 1000 lần (dẫn tới đáp số sai <code>0.000015</code>).</li></ul>`
+        finalAnswerHtml: 'Giá trị <code>pH</code> của dung dịch <code>HCl</code> sau khi pha loãng bằng <code>3</code> (<code>3.0</code>).',
+        answerCalcHtml: `<code>F = V₂ ÷ V₁ = 1000 ÷ 10.0 = 100 = 10<sup>2</sup> ⟹ [H⁺]₂ = 0.10 ÷ 100 = 1.0 × 10<sup>−3</sup> M ⟹ pH₂ = 1.0 + 2.0 = 3.0</code>.`,
+        answerVerifyHtml: `Kiểm tra bảo toàn số mol <code>H⁺</code>: trước pha loãng <code>n₁ = 10<sup>−1</sup> M × 0.0100 L = 1.00 × 10<sup>−3</sup> mol</code>; sau pha loãng ở <code>pH = 3.0</code> có <code>n₂ = 10<sup>−3</sup> M × 1.00 L = 1.00 × 10<sup>−3</sup> mol</code> (khớp 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy dụng cụ bình định mức &amp; chiều dịch chuyển pH ở Bài 3</div><ul><li><b>Bẫy 1 (Cộng nhầm thể tích cuối thành 10.0 + 1000 = 1010 mL):</b> Chưa quen thao tác bình định mức nên đọc nhầm "thêm nước đến vạch <code>1000 mL</code>" thành "đổ thêm <code>1000 mL</code> nước vào <code>10 mL</code> axit" (tính ra <code>[H⁺]₂ = 1 ÷ 1010 M</code>, làm lệch kết quả).</li><li><b>Bẫy 2 (Trừ ngược pH hoặc nhân chia trực tiếp trên con số pH):</b> Nghĩ "nồng độ giảm 100 lần thì pH cũng giảm 100 lần" (<code>1.0 ÷ 100 = 0.01</code>) hoặc trừ ngược <code>1.0 − 2.0 = −1.0</code>. Hãy nhớ: axit càng loãng thì <code>pH</code> càng tăng tiến về <code>7</code>!</li><li><b>Bẫy 3 (Kèm đơn vị M hoặc mol/L vào giá trị pH):</b> Đại lượng <code>pH</code> là lôgarit không thứ nguyên nên hoàn toàn không có đơn vị.</li></ul>`
       },
 
       exam4: {
-        title: 'Giản Đồ Rào Thế Năng Lượng Hoạt Hóa Khi Có Mặt Chất Xúc Tác',
-        exam: 'IJSO Junior & USNCO / ANCQ Physical Chemistry',
-        twistSummary: 'Chất xúc tác hạ thấp đỉnh trạng thái chuyển tiếp một lượng như nhau cho cả chiều thuận và chiều nghịch nhưng giữ nguyên biến thiên enthalpy ΔH.',
-        answerUnit: 'kJ/mol',
-        answerTolerance: { value: 95, relTol: 0.005, absTol: 0.2 },
-        answerPlaceholder: 'Nhập năng lượng hoạt hóa nghịch khi có xúc tác (kJ/mol)...',
-        acceptedAnswers: ['95', '95.0'],
+        title: 'Phục Hồi Hồ Nước Ngọt Bắc Âu Nhiễm Mưa Axit Bằng Bột Đá Vôi CaCO₃',
+        exam: 'Nordic / Swedish Junior Chemistry Challenge — Hóa Học Môi Trường',
+        twistSummary: 'Tính toán chiến dịch rải bột đá vôi quy mô hồ sinh thái 20 triệu lít nước với phương trình trung hòa hai ion H⁺ trên mỗi phân tử CaCO₃.',
+        answerUnit: 'kg',
+        answerTolerance: { value: 100, relTol: 0.005, absTol: 0.2 },
+        answerPlaceholder: 'Nhập khối lượng CaCO₃ tối thiểu cần dùng (kg)...',
+        acceptedAnswers: ['100'],
         statementHtml: `
-          <p>Xét phản ứng thuận nghịch tổng hợp khí <code>A + B ⇌ C</code>. Khi <b>chưa có chất xúc tác</b>, năng lượng hoạt hóa của phản ứng thuận (chiều cao rào thế từ mức chất đầu <code>A + B</code> lên đỉnh trạng thái chuyển tiếp) là <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>, và biến thiên enthalpy của phản ứng thuận là <code>ΔH = −40 kJ/mol</code> (mức năng lượng của sản phẩm <code>C</code> nằm thấp hơn mức chất đầu <code>40 kJ/mol</code>). Khi đưa chất xúc tác kim loại <code>Pt</code> vào hệ, đỉnh rào thế năng lượng hoạt hóa của phản ứng thuận được hạ thấp xuống một đoạn <code>30 kJ/mol</code>.</p>
-          <p>Tính năng lượng hoạt hóa của phản ứng <b>nghịch</b> khi có mặt chất xúc tác <code>Pt</code> (<code>E'<sub>a,nghịch</sub></code>, theo đơn vị <code>kJ/mol</code>).</p>
+          <p>Tại bán đảo Scandinavia (Bắc Âu), hàng nghìn hồ nước ngọt trên nền đá granit nghèo khoáng bị axit hóa do mưa axit xuyên biên giới, đe dọa sự sống của cá hồi. Xét một hồ nước ngọt nhỏ có thể tích nước <code>V = 2.0 × 10⁷ L</code> bị nhiễm axit đến <code>pH = 4.0</code> (tương ứng nồng độ ion <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>). Các nhà khoa học môi trường dùng trực thăng rải bột đá vôi tinh khiết <code>CaCO₃</code> (<code>M = 100 g/mol</code>) xuống mặt hồ để trung hòa vừa hết toàn bộ lượng ion <code>H⁺</code> dư theo phương trình ion rút gọn: <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code>.</p>
+          <p>Tính khối lượng <code>CaCO₃</code> tinh khiết tối thiểu cần dùng (theo đơn vị <code>kg</code>) để trung hòa hết lượng ion <code>H⁺</code> dư trong hồ.</p>
         `,
         hints: [
-          'Trên giản đồ năng lượng, sản phẩm <code>C</code> nằm thấp hơn chất đầu <code>A + B</code> một bậc là <code>40 kJ/mol</code> (vì <code>ΔH = −40 kJ/mol</code>). Vậy để đi ngược từ <code>C</code> lên đỉnh rào thế ban đầu, phân tử phải leo cao hơn chiều thuận bao nhiêu <code>kJ/mol</code>?',
-          'Chất xúc tác chỉ mở con đường mới có đỉnh rào thế thấp hơn <code>30 kJ/mol</code>, hoàn toàn <b>không làm thay đổi</b> vị trí mức năng lượng của chất đầu <code>A + B</code> cũng như sản phẩm <code>C</code> (tức <code>ΔH = −40 kJ/mol</code> giữ nguyên bất biến!).',
-          'Áp dụng hệ thức bất biến trên giản đồ thế năng: <code>ΔH = E′<sub>a,thuận</sub> − E′<sub>a,nghịch</sub></code>.'
+          'Nhân nồng độ ion <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code> với tổng thể tích hồ <code>V = 2.0 × 10⁷ L</code> (áp dụng quy tắc nhân lũy thừa <code>10⁻⁴ × 10⁷ = 10³</code>) để tìm tổng số mol <code>H⁺</code> trong toàn bộ hồ.',
+          'Quan sát kỹ hệ số phương trình: <code>1 mol CaCO₃</code> tiêu diệt được <code>2 mol H⁺</code>, vậy số mol <code>CaCO₃</code> bằng <b>một nửa</b> số mol <code>H⁺</code>!',
+          'Tính khối lượng <code>CaCO₃</code> ra đơn vị gam (<code>g</code>) rồi chia cho <code>1000</code> để đổi sang đơn vị kilôgam (<code>kg</code>) theo đúng yêu cầu đề bài.'
         ],
         thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Hãy hình dung giản đồ thế năng của phản ứng thuận nghịch <code>A + B ⇌ C</code> như một cung đường đèo nối hai thung lũng: <b>Thung lũng Chất đầu <code>(A + B)</code></b> nằm ở độ cao mốc <code>0 kJ/mol</code>, còn <b>Thung lũng Sản phẩm <code>C</code></b> nằm sâu hơn ở độ cao <code>−40 kJ/mol</code> (vì <code>ΔH = −40 kJ/mol</code>). Muốn đi từ <code>A + B</code> sang <code>C</code> khi chưa có xúc tác, phân tử phải leo qua <b>Đỉnh đèo Trạng thái chuyển tiếp</b> cao <code>+85 kJ/mol</code>. Khi thêm xúc tác kim loại <code>Pt</code>, nó giống hệt việc đào một <i>đường hầm xuyên núi thấp hơn đỉnh đèo cũ <code>30 kJ/mol</code></i> (đỉnh hầm mới ở <code>+55 kJ/mol</code>), nhưng <b>tuyệt đối không nâng hay hạ nền đất của hai thung lũng hai bên</b>! Vì vậy người đi ngược từ đáy thung lũng sâu <code>C (−40)</code> lên đỉnh hầm <code>(+55)</code> phải leo cả đoạn từ <code>−40</code> lên <code>0</code> cộng thêm từ <code>0</code> lên <code>+55</code>!</p>
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Ở Thụy Điển và Na Uy từ thập niên 1970, kỹ thuật rải bột đá vôi mịn (<i>lake liming</i>) được ưu tiên tuyệt đối thay vì đổ xút ăn da <code>NaOH</code> hay vôi sống <code>CaO</code>, bởi vì đá vôi <code>CaCO₃</code> là một chất trung hòa "tự điều tiết sinh thái": nó hòa tan nhanh khi gặp môi trường axit (<code>pH = 4.0</code>), nhưng nếu lỡ rải hơi dư một chút thì phần <code>CaCO₃</code> dư cũng chỉ lắng êm dịu ở đáy hồ ở mức <code>pH ≈ 7.5 – 8.2</code> chứ không bao giờ gây sốc kiềm giết chết thủy sinh vật! Về mặt tính toán định lượng quy mô lớn (<code>2.0 × 10⁷ L</code>), hai chướng ngại lớn nhất hạ gục thí sinh là: quên chia đôi số mol <code>H⁺</code> theo tỉ lệ <code>1 CaCO₃ : 2 H⁺</code>, và rối loạn các con số <code>0</code> khi nhân lũy thừa <code>10⁷ × 10⁻⁴</code> rồi đổi từ <code>gam</code> sang <code>kilôgam</code>.</p>
         <ol>
-          <li><b>Mở khóa 1 (Hạ đỉnh rào thế chiều thuận khi có xúc tác Pt):</b> Lấy năng lượng hoạt hóa thuận ban đầu <code>85 kJ/mol</code> trừ đi độ hạ đỉnh <code>30 kJ/mol</code> được rào thế thuận mới <code>E'<sub>a,thuận</sub> = 55 kJ/mol</code>.</li>
-          <li><b>Mở khóa 2 (Khóa bất biến nhiệt động học ΔH = −40 kJ/mol):</b> Enthalpy là hàm trạng thái chỉ phụ thuộc đầu và cuối, nên có hay không có xúc tác <code>Pt</code> thì hiệu mức năng lượng <code>ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></code> vẫn giữ nguyên bằng <code>−40 kJ/mol</code>.</li>
-          <li><b>Mở khóa 3 (Giải tìm rào thế nghịch có chú ý dấu âm kép):</b> Từ <code>−40 = 55 − E'<sub>a,nghịch</sub></code> suy ra <code>E'<sub>a,nghịch</sub> = 55 − (−40) = 95 kJ/mol</code>.</li>
+          <li><b>Mở khóa 1 (Kiểm toán tổng lượng mol ion H⁺ trên toàn bộ thể tích hồ bằng quy tắc số mũ):</b> Nhân <code>(1.0 × 10⁻⁴ mol/L) × (2.0 × 10⁷ L)</code>, gom riêng phần số mũ <code>10<sup>−4 + 7</sup> = 10³</code> để thu gọn ngay <code>n(H⁺) = 2000 mol</code> không sợ đếm thiếu số <code>0</code>.</li>
+          <li><b>Mở khóa 2 (Áp dụng tỉ lệ tỉ lượng 1 : 2 của gốc cacbonat CO₃²⁻):</b> Mỗi gốc <code>CO₃²⁻</code> gắn với <code>2</code> ion <code>H⁺</code> để thoát ra <code>CO₂ + H₂O</code>, nên lượng đá vôi tối thiểu chỉ bằng <code>n(CaCO₃) = n(H⁺) ÷ 2 = 1000 mol</code>.</li>
+          <li><b>Mở khóa 3 (Quy đổi khối lượng mol sang đơn vị thực địa kilôgam):</b> Biết <code>1 mol CaCO₃ = 100 g = 0.100 kg</code>, nhân với <code>1000 mol</code> để khóa gọn đáp số theo <code>kg</code>.</li>
         </ol>
       `,
         solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt thông số giản đồ thế năng trước và sau khi thêm xúc tác Pt):</b></p>
+          <p><b>Bước 1 (Tóm tắt thông số thủy văn hồ Bắc Âu, Khối lượng mol theo kg &amp; Mục tiêu tính toán):</b></p>
           <ul>
-            <li>Phản ứng thuận nghịch đang khảo sát: <code>A + B</code> ${H.eqRxn('')} <code>C</code>.</li>
-            <li>Khi <b>chưa có chất xúc tác</b>: năng lượng hoạt hóa chiều thuận <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>; biến thiên enthalpy của phản ứng thuận <code>ΔH = −40 kJ/mol</code> (mức sản phẩm <code>C</code> thấp hơn mức chất đầu <code>A + B</code> một bậc <code>40 kJ/mol</code>).</li>
-            <li>Tác động của chất xúc tác <code>Pt</code>: mở cơ chế hấp phụ bề mặt mới có đỉnh rào thế năng lượng hoạt hóa chiều thuận thấp hơn trước một đoạn <code>ΔE<sub>a</sub> = 30 kJ/mol</code>.</li>
-            <li>Đại lượng cần tìm: năng lượng hoạt hóa của phản ứng <b>nghịch</b> khi có mặt xúc tác <code>Pt</code>, ký hiệu <code>E'<sub>a,nghịch</sub></code> (đơn vị: <code>kJ/mol</code>).</li>
+            <li>Thể tích nước trong hồ: <code>V = 2.0 × 10⁷ L</code> (<code>20 000 000 L</code> hay <code>20 000 m³</code>).</li>
+            <li>Độ axit hiện tại của nước hồ: <code>pH = 4.0</code>, ứng với nồng độ mol ion hiđro <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>.</li>
+            <li>Tác nhân xử lý: bột đá vôi tinh khiết <code>CaCO₃</code> có khối lượng mol <code>M(CaCO₃) = 40 + 12 + 3 × 16 = 100 g/mol = 0.100 kg/mol</code>.</li>
+            <li>Đại lượng cần tìm: khối lượng <code>m(CaCO₃)</code> tối thiểu cần rải (đơn vị: <code>kg</code>) khi phản ứng xảy ra vừa đủ 100% trên toàn bộ thể tích hồ.</li>
           </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Xác định rõ ba thông số gốc trên trục năng lượng (<code>E<sub>a,thuận</sub> = 85</code>, <code>ΔH = −40</code>, độ hạ rào thế <code>ΔE<sub>a</sub> = 30 kJ/mol</code>).</p>
+          <p>✅ <b>Chốt Bước 1:</b> Đổi sẵn khối lượng mol <code>M(CaCO₃) = 100 g/mol = 0.100 kg/mol</code> giúp nối thẳng từ số mol ra kilôgam cực kỳ an toàn.</p>
 
-          <p><b>Bước 2 (Áp dụng hai định luật nền tảng của Giản đồ Năng lượng Hoạt hóa &amp; Xúc tác):</b> Trên bề mặt thế năng của một phản ứng thuận nghịch đi qua cùng trạng thái chuyển tiếp xúc tác, ta luôn có hai quy luật vật lí bất di bất dịch:</p>
+          <p><b>Bước 2 (Áp dụng công thức tổng số mol chất tan &amp; Phương trình tỉ lượng trung hòa đá vôi):</b> Giả sử nước hồ khuấy trộn đồng đều ở <code>pH = 4.0</code> và toàn bộ bột <code>CaCO₃</code> mịn tiếp xúc phản ứng hoàn toàn với ion <code>H⁺</code> dư (bỏ qua hệ đệm axit yếu tự nhiên khác trong nước hồ). Phương trình ion rút gọn là:</p>
+          <div class="math-block">CaCO₃(r) + 2H⁺(dd) ${H.rxn('')} Ca²⁺(dd) + CO₂↑ + H₂O(l)</div>
+          <p>Từ định nghĩa nồng độ mol <code>n(H⁺) = [H⁺] × V</code> và tỉ lệ hệ số cân bằng <code>n(CaCO₃) : n(H⁺) = 1 : 2</code>, ta thiết lập biểu thức chữ tổng hợp:</p>
+          <div class="math-block">n(CaCO₃) = ${H.frac('n(H⁺)', '2')} = ${H.frac('[H⁺] × V', '2')} &nbsp;&nbsp;⟹&nbsp;&nbsp; m(CaCO₃) = ${H.frac('[H⁺] × V', '2')} × M(CaCO₃)</div>
+          <p>✅ <b>Chốt Bước 2:</b> Khóa chặt mẫu số <code>2</code> trong công thức <code>m(CaCO₃) = ([H⁺] × V ÷ 2) × M(CaCO₃)</code>.</p>
+
+          <p><b>Bước 3 (Thay số biến đổi lũy thừa cơ số 10 tuần tự không nhảy bước):</b> Tính tổng số mol ion <code>H⁺</code> đang tồn tại trong <code>2.0 × 10⁷ L</code> nước hồ:</p>
+          <div class="math-block">n(H⁺) = (1.0 × 10⁻⁴ mol/L) × (2.0 × 10⁷ L) = 2.0 × 10<sup>−4 + 7</sup> mol = 2.0 × 10³ mol = 2000 mol</div>
+          <p>Tính số mol bột đá vôi <code>CaCO₃</code> tối thiểu cần dùng để trung hòa vừa hết <code>2000 mol H⁺</code>:</p>
+          <div class="math-block">n(CaCO₃) = ${H.frac('2000 mol', '2')} = 1000 mol</div>
+          <p>Tính khối lượng <code>CaCO₃</code> theo đơn vị gam rồi quy đổi chuẩn xác sang kilôgam (<code>1 kg = 1000 g</code>):</p>
+          <div class="math-block">m(CaCO₃) = 1000 mol × 100 g/mol = 100 000 g = ${H.frac('100 000', '1000')} kg = 100 kg</div>
+          <p>✅ <b>Chốt Bước 3:</b> Lượng bột đá vôi <code>CaCO₃</code> tinh khiết tối thiểu cần rải xuống hồ là chính xác <code>100 kg</code>.</p>
+
+          <p><b>Bước 4 (Thử lại từ 100 kg đá vôi suy ngược ra độ axit của hồ &amp; Kết luận):</b></p>
           <ul>
-            <li><b>Quy luật 1 (Tính bất biến của hàm trạng thái Enthalpy):</b> Chất xúc tác <code>Pt</code> hoàn toàn không tham gia vào thành phần chất đầu <code>(A + B)</code> hay sản phẩm cuối <code>(C)</code>, nên mức enthalpy của hai trạng thái biên không đổi ⇒ <code>ΔH<sub>có xúc tác</sub> = ΔH<sub>không xúc tác</sub> = −40 kJ/mol</code>, và <code>E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub></code>.</li>
-            <li><b>Quy luật 2 (Hệ thức nối rào thế hai chiều với ΔH):</b> Hiệu giữa rào thế chiều thuận và rào thế chiều nghịch luôn bằng biến thiên enthalpy của phản ứng thuận:</li>
-          </ul>
-          <div class="math-block">E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub> &nbsp;&nbsp;;&nbsp;&nbsp; ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></div>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập cặp phương trình chuẩn dấu <code>E'<sub>a,thuận</sub> = E<sub>a,thuận</sub> − ΔE<sub>a</sub></code> và <code>E'<sub>a,nghịch</sub> = E'<sub>a,thuận</sub> − ΔH</code>.</p>
-
-          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm dấu âm tường minh):</b> Trước hết tính năng lượng hoạt hóa của chiều thuận khi có mặt xúc tác <code>Pt</code>:</p>
-          <div class="math-block">E'<sub>a,thuận</sub> = 85 kJ/mol − 30 kJ/mol = 55 kJ/mol</div>
-          <p>Thay <code>E'<sub>a,thuận</sub> = 55 kJ/mol</code> và <code>ΔH = −40 kJ/mol</code> (đặt trong ngoặc đơn để tuyệt đối không nhầm dấu trừ!) vào phương trình liên hệ <code>ΔH = E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub></code>:</p>
-          <div class="math-block">−40 = 55 − E'<sub>a,nghịch</sub> ⟹ E'<sub>a,nghịch</sub> = 55 − (−40) = 55 + 40 = 95 kJ/mol</div>
-          <p>✅ <b>Chốt Bước 3:</b> Năng lượng hoạt hóa của phản ứng nghịch khi có mặt chất xúc tác <code>Pt</code> bằng chính xác <code>E'<sub>a,nghịch</sub> = 95 kJ/mol</code>.</p>
-
-          <p><b>Bước 4 (Thử lại trên hệ trục tọa độ năng lượng tuyệt đối &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm tra bằng hệ trục cao độ năng lượng:</b> Chọn mốc <code>H(A + B) = 0 kJ/mol</code> ⇒ mức sản phẩm <code>H(C) = −40 kJ/mol</code>; đỉnh chuyển tiếp ban đầu ở <code>+85 kJ/mol</code>, sau khi có <code>Pt</code> hạ xuống mức <code>+85 − 30 = +55 kJ/mol</code>. Độ cao leo ngược từ <code>C (−40)</code> lên đỉnh mới <code>(+55)</code> là <code>(+55) − (−40) = 95 kJ/mol</code>!</li>
-            <li><b>Kiểm tra bất đẳng thức nhiệt động:</b> Vì chiều thuận tỏa nhiệt (<code>ΔH &lt; 0</code>) nên chiều nghịch là chiều thu nhiệt, bắt buộc rào thế nghịch phải cao hơn rào thế thuận (<code>95 kJ/mol &gt; 55 kJ/mol</code>, hiệu số <code>55 − 95 = −40 = ΔH</code>, khớp 100%).</li>
-            <li><b>Kết luận:</b> Giá trị năng lượng hoạt hóa nghịch khi có xúc tác là <code>95 kJ/mol</code>.</li>
+            <li><b>Thử lại ngược về pH đầu:</b> <code>100 kg = 100 000 g CaCO₃</code> tương ứng <code>100 000 ÷ 100 = 1000 mol CaCO₃</code>, tiêu thụ tối đa <code>2 × 1000 = 2000 mol H⁺</code>. Chia cho thể tích hồ <code>2.0 × 10⁷ L</code> cho nồng độ <code>[H⁺] = 2000 ÷ (2.0 × 10⁷) = 1.0 × 10⁻⁴ mol/L</code>, tức <code>pH = 4.0</code> (khớp 100% đề gốc!).</li>
+            <li><b>Nhận xét thực tiễn môi trường:</b> Trong thực tế tại Thụy Điển, các kỹ sư thường rải lượng bột đá vôi cao hơn mức lý thuyết tối thiểu <code>100 kg</code> khoảng <code>1.5 – 2</code> lần để tạo thêm hệ đệm <code>HCO₃⁻</code> dự phòng cho các đợt tuyết axit tan vào mùa xuân và bù cho phần hạt đá to lắng bùn chưa kịp tan hết.</li>
+            <li><b>Kết luận:</b> Khối lượng <code>CaCO₃</code> tối thiểu cần dùng là <code>100 kg</code>.</li>
           </ul>
       `,
         secondWayHtml: `
-          <p><b>Bước 1 (Tính năng lượng hoạt hóa nghịch khi CHƯA có xúc tác trước):</b> Khi chưa đưa <code>Pt</code> vào hệ, phân tử sản phẩm <code>C</code> (nằm thấp hơn chất đầu <code>40 kJ/mol</code>) muốn quay ngược về <code>A + B</code> phải vượt qua đỉnh rào thế ban đầu bằng tổng của độ chênh thung lũng <code>40 kJ/mol</code> và rào thế thuận ban đầu <code>85 kJ/mol</code>:</p>
-          <div class="math-block">E<sub>a,nghịch</sub> = E<sub>a,thuận</sub> − ΔH = 85 − (−40) = 125 kJ/mol</div>
-          <p><b>Bước 2 (Áp dụng định lý hạ rào thế đối xứng hai chiều của chất xúc tác):</b> Vì chất xúc tác chỉ hạ thấp đỉnh trạng thái chuyển tiếp chung một đoạn <code>ΔE<sub>a</sub> = 30 kJ/mol</code> trong khi đáy sản phẩm <code>C</code> đứng yên, nên rào thế chiều nghịch cũng được giảm đi <b>cùng một lượng <code>30 kJ/mol</code> y hệt chiều thuận</b>:</p>
-          <div class="math-block">E'<sub>a,nghịch</sub> = E<sub>a,nghịch</sub> − ΔE<sub>a</sub> = 125 kJ/mol − 30 kJ/mol = 95 kJ/mol</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Ý nghĩa sâu sắc trong đề thi Olympiad):</b> Cả hai lộ trình đều hội tụ về <code>95 kJ/mol</code>. Việc nhìn ra <code>E<sub>a,thuận</sub></code> và <code>E<sub>a,nghịch</sub></code> cùng giảm đúng <code>30 kJ/mol</code> ở <b>Cách 2</b> còn chứng minh trực tiếp một định lý cốt tử của Hóa Lý (rất hay hỏi ở phần Đúng/Sai của IJSO &amp; USNCO): chất xúc tác làm tăng tốc độ phản ứng thuận và tốc độ phản ứng nghịch lên <i>cùng một hệ số lần như nhau</i>, do đó giúp hệ nhanh đạt cân bằng hơn nhưng <b>không bao giờ làm dịch chuyển vị trí cân bằng hóa học</b>!</p>
+          <p><b>Bước 1 (Tính định mức liều lượng đá vôi chuẩn trên mỗi mét khối nước hồ ở pH = 4.0):</b> Các kỹ sư môi trường Bắc Âu luôn lập sẵn định mức <i>số gam đá vôi cho <code>1 m³</code> (<code>1000 L</code>) nước hồ</i>. Xét <code>1 m³ = 10³ L</code> nước hồ ở <code>pH = 4.0</code> (<code>[H⁺] = 10⁻⁴ mol/L</code>): lượng ion <code>H⁺</code> trong mỗi mét khối là <code>10³ × 10⁻⁴ = 0.10 mol H⁺</code>, cần <code>0.10 ÷ 2 = 0.050 mol CaCO₃</code>, tương ứng định mức khối lượng:</p>
+          <div class="math-block">D<sub>chuẩn</sub>(pH = 4.0) = 0.050 mol/m³ × 100 g/mol = 5.0 g/m³ = 0.0050 kg/m³</div>
+          <p><b>Bước 2 (Nhân định mức với tổng dung tích hồ tính theo mét khối):</b> Đổi thể tích hồ <code>V = 2.0 × 10⁷ L</code> sang đơn vị mét khối (<code>1 m³ = 10³ L</code>) được <code>V = 2.0 × 10⁴ m³ = 20 000 m³</code>, rồi nhân với định mức:</p>
+          <div class="math-block">m(CaCO₃) = 0.0050 kg/m³ × 20 000 m³ = 100 kg</div>
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> <b>Cách 2</b> chia nhỏ bài toán khổng lồ <code>10⁷ L</code> thành bài toán <code>1 m³</code> cực kỳ gọn nhẹ (<code>5.0 g/m³</code> — chỉ bằng một thìa cà phê bột đá vôi cho mỗi bồn nước <code>1 m³</code>!), giúp người làm có trực giác kiểm soát độ lớn con số ngay lập tức (<code>20 000</code> bồn nước × <code>5 g</code> = <code>100 kg</code>) và không bao giờ trượt nhầm một bậc <code>10</code> nào khi quy đổi giữa <code>g</code>, <code>kg</code> và <code>tấn</code> trong đề thi Hóa học Môi trường!</p>
       `,
-        finalAnswerHtml: 'Năng lượng hoạt hóa của phản ứng nghịch khi có chất xúc tác là <code>95 kJ/mol</code>.',
-        answerCalcHtml: `<code>E'<sub>a,thuận</sub> = 85 − 30 = 55 kJ/mol; ΔH = −40 kJ/mol ⟹ E'<sub>a,nghịch</sub> = E'<sub>a,thuận</sub> − ΔH = 55 − (−40) = 95 kJ/mol</code>.`,
-        answerVerifyHtml: `Kiểm chứng đối xứng hai chiều: khi chưa xúc tác <code>E<sub>a,thuận</sub> − E<sub>a,nghịch</sub> = 85 − 125 = −40 kJ/mol</code>; khi có xúc tác <code>E'<sub>a,thuận</sub> − E'<sub>a,nghịch</sub> = 55 − 95 = −40 kJ/mol</code> (cả hai rào thế đều hạ đúng <code>30 kJ/mol</code> và bảo toàn <code>ΔH</code>!).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Hai bẫy dấu và ngộ nhận khái niệm xúc tác ở Bài 4</div><ul><li><b>Bẫy 1 (Quên dấu âm của ΔH = −40 kJ/mol khi chuyển vế):</b> Nhẩm vội <code>E'<sub>a,nghịch</sub> = 55 − 40</code> thay vì <code>55 − (−40)</code>, dẫn tới kết quả rào thế nghịch thấp hơn cả độ sâu thung lũng sản phẩm (dẫn tới đáp số sai <code>15 kJ/mol</code>).</li><li><b>Bẫy 2 (Ngộ nhận xúc tác làm giảm rào thế chiều thuận thì phải làm TĂNG rào thế chiều nghịch):</b> Lầm tưởng chất xúc tác "ưu ái một chiều" nên lấy <code>125 + 30</code> cho chiều nghịch (dẫn tới đáp số sai <code>155 kJ/mol</code> — điều này vi phạm Nguyên lý II Nhiệt động lực học!).</li><li><b>Bẫy 3 (Quên trừ độ hạ 30 kJ/mol của xúc tác):</b> Dừng lại ở năng lượng hoạt hóa nghịch khi chưa có xúc tác <code>85 + 40</code> (dẫn tới đáp số sai <code>125 kJ/mol</code>).</li></ul>`
+        finalAnswerHtml: 'Khối lượng bột đá vôi <code>CaCO₃</code> tối thiểu cần dùng để trung hòa hồ nước là <code>100 kg</code>.',
+        answerCalcHtml: `<code>n(H⁺) = (1.0 × 10⁻⁴) × (2.0 × 10⁷) = 2000 mol ⟹ n(CaCO₃) = 2000 ÷ 2 = 1000 mol ⟹ m(CaCO₃) = 1000 × 100 g = 100 000 g = 100 kg</code>.`,
+        answerVerifyHtml: `Định mức trên mỗi <code>1 L</code> nước hồ: <code>0.5 × 10⁻⁴ mol CaCO₃/L × 100 g/mol = 5.0 × 10⁻³ g/L</code>; nhân với <code>2.0 × 10⁷ L</code> cho <code>1.0 × 10⁵ g = 100 kg</code> (khớp tuyệt đối 100%).`,
+        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy tỉ lượng &amp; quy đổi bậc lũy thừa ở Bài 4</div><ul><li><b>Bẫy 1 (Quên chia đôi số mol theo hệ số 1 CaCO₃ : 2 H⁺):</b> Gán nhầm <code>n(CaCO₃) = n(H⁺) = 2000 mol</code> rồi nhân <code>0.100 kg/mol</code> (dẫn tới đáp số sai gấp đôi: <code>200 kg</code>).</li><li><b>Bẫy 2 (Điền khối lượng theo gam thay vì đổi sang kilôgam):</b> Tính đúng <code>100 000 g</code> nhưng quên chia cho <code>1000</code> trước khi điền vào ô đáp án có đơn vị <code>kg</code> (dẫn tới đáp số sai <code>100000</code>).</li><li><b>Bẫy 3 (Cộng trừ nhầm số mũ lũy thừa 10⁻⁴ × 10⁷):</b> Nhẩm nhầm <code>−4 + 7 = 2</code> hoặc <code>4</code> khiến kết quả bị lệch một bậc mười (dẫn tới đáp số sai <code>10 kg</code> hoặc <code>1000 kg</code>).</li></ul>`
       }
     },
 
@@ -1251,13 +1868,13 @@
       id: 105,
       grade: 1,
       domain: 'org',
-      curriculumRank: 5,
+      curriculumRank: 7,
       traditions: ['asia', 'uk_eu'],
-      topic: 'Dạng 5: Đốt Cháy Hiđrocacbon Cơ Bản & Lập Công Thức Thực Nghiệm',
+      topic: 'Chuyên đề 07: Đốt Cháy Hiđrocacbon Cơ Bản & Lập Công Thức Thực Nghiệm',
       shortTitle: 'Đốt Cháy Hiđrocacbon Cơ Bản & Lập Công Thức Thực Nghiệm',
       title: 'Dây Chuyền Bình Hấp Thụ H₂O – CO₂ & Bảo Toàn Nguyên Tố C, H',
       exam: 'ANCQ Junior & UK RSC Introductory Organic Analysis',
-      stars: 2,
+      stars: 3,
       vizId: 'chem_105_fuel',
       vizTitle: 'Buồng Đốt Phân Tích Nguyên Tố Liebig: Ống Hấp Thụ H₂O & Bình Kiềm Hấp Thụ CO₂',
       vizGuideHtml: 'Kéo thanh trượt chọn công thức phân tử hoặc tiến độ đốt cháy để quan sát độ tăng khối lượng riêng biệt tại bình H₂SO₄ đặc (giữ H₂O) và bình KOH (giữ CO₂).',
@@ -1318,7 +1935,7 @@
 
             <p><b>Bước 4 (Nhận diện phân tử thực tế, Thử lại bằng phương trình cháy &amp; Kết luận):</b></p>
             <ul>
-              <li><b>Nhận diện chất thực tế:</b> Tỉ lệ nguyên tử <code>n(C) : n(H) = 0.30 : 0.80 = 3 : 8</code>. Với hiđrocacbon no, giá trị <code>y ≤ 2x + 2</code> mà ở đây <code>8 = 2 × 3 + 2</code> vừa chạm trần bão hòa ⇒ <code>X</code> chính là khí propan <code>C₃H₈</code> (<code>M = 44 g/mol</code>, lượng đốt <code>0.10 mol = 4.4 g</code>)!</li>
+              <li><b>Nhận diện chất thực tế:</b> Tỉ lệ nguyên tử <code>n(C) : n(H) = 0.30 : 0.80 = 3 : 8</code>. Với hiđrocacbon no, giá trị <code>y ≤ 2x + 2</code> mà ở đây <code>8 = 2 × 3 + 2</code> vừa chạm trần bão hòa ⇒ <code>X</code> chính là khí propan <code>C₃H₈</code> (<code>M(C₃H₈) = 3 × 12 + 8 × 1 = 44 g/mol</code>, lượng đốt <code>0.10 mol = 4.4 g</code>, cháy với <code>O₂</code> có <code>M(O₂) = 2 × 16 = 32 g/mol</code>)!</li>
               <li><b>Thử lại phương trình cháy:</b> <code>0.10 mol C₃H₈ (4.4 g) + 0.50 mol O₂ (16.0 g) ⟶ 0.30 mol CO₂ (13.2 g) + 0.40 mol H₂O (7.2 g)</code>; tổng hai vế <code>4.4 + 16.0 = 13.2 + 7.2 = 20.4 g</code> (khớp 100%).</li>
               <li><b>Kết luận:</b> Khối lượng mẫu hiđrocacbon <code>X</code> đã đốt là <code>4.4 g</code>.</li>
             </ul>
@@ -1330,7 +1947,7 @@
           bodyHtml: `
             <p><b>Bước 1 (Áp dụng Bảo toàn Nguyên tố Oxi để tìm lượng khí O₂ đã tham gia đốt cháy):</b> Vì hiđrocacbon <code>X</code> hoàn toàn không chứa oxi, toàn bộ nguyên tử oxi nằm trong <code>0.30 mol CO₂</code> và <code>0.40 mol H₂O</code> đều do khí <code>O₂</code> phản ứng cung cấp:</p>
             <div class="math-block">2 × n(O₂<sub>pư</sub>) = 2 × n(CO₂) + 1 × n(H₂O) = 2 × 0.30 + 0.40 = 1.00 mol ⟹ n(O₂<sub>pư</sub>) = 0.50 mol</div>
-            <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Khối lượng Lomonosov – Lavoisier):</b> Khối lượng khí <code>O₂</code> đã phản ứng là <code>m(O₂<sub>pư</sub>) = 0.50 mol × 32 g/mol = 16.0 g</code>. Từ phương trình cân bằng khối lượng <code>m(X) + m(O₂<sub>pư</sub>) = m(CO₂) + m(H₂O)</code>, rút ngay ra <code>m(X)</code>:</p>
+            <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Khối lượng Lomonosov – Lavoisier):</b> Khối lượng khí <code>O₂</code> (<code>M(O₂) = 2 × 16 = 32 g/mol</code>) đã phản ứng là <code>m(O₂<sub>pư</sub>) = 0.50 mol × 32 g/mol = 16.0 g</code>. Từ phương trình cân bằng khối lượng <code>m(X) + m(O₂<sub>pư</sub>) = m(CO₂) + m(H₂O)</code>, rút ngay ra <code>m(X)</code>:</p>
             <div class="math-block">m(X) = m(CO₂) + m(H₂O) − m(O₂<sub>pư</sub>) = 13.2 g + 7.2 g − 16.0 g = 20.4 g − 16.0 g = 4.4 g</div>
             <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Khi đã biết cả <code>m(CO₂)</code> và <code>m(H₂O)</code> của một hiđrocacbon như bài này, <b>Cách 1</b> cộng thẳng <code>m(C) + m(H)</code> là gọn nhất. Tuy nhiên, chuỗi liên hoàn <b>Bảo toàn Oxi + Bảo toàn Khối lượng</b> ở <b>Cách 2</b> là chìa khóa giải cứu cực mạnh trong các đề thi HSG khi đề bài <i>chỉ cho độ tăng khối lượng của MỘT bình</i> kèm theo thể tích khí <code>O₂</code> đã đốt (hoặc khi đốt hỗn hợp các hợp chất hữu cơ chứa oxi biết trước lượng <code>O₂</code>)!</p>
       `
@@ -1372,7 +1989,7 @@
             <li>Chất đem phân tích: hiđrocacbon <code>Y</code> (thể khí ở điều kiện thường), đặt công thức phân tử tổng quát là <code>C<sub>x</sub>H<sub>y</sub></code> (với <code>x, y ∈ ℕ*</code>).</li>
             <li>Sản phẩm đốt cháy hoàn toàn: khối lượng khí cacbon đioxit <code>m(CO₂) = 17.6 g</code>; khối lượng hơi nước <code>m(H₂O) = 7.2 g</code>.</li>
             <li>Tỉ khối hơi đối với khí metan (<code>CH₄</code>) ở cùng <code>(T, P)</code>: <code>d<sub>Y/CH₄</sub> = 3.5</code>.</li>
-            <li>Khối lượng mol chuẩn (<code>H = 1, C = 12, O = 16</code>): <code>M(CO₂) = 44 g/mol</code>; <code>M(H₂O) = 18 g/mol</code>; khí chuẩn metan <code>M(CH₄) = 12 + 4 × 1 = 16 g/mol</code>.</li>
+            <li>Khối lượng mol chuẩn từ nguyên tử khối (<code>H = 1, C = 12, O = 16</code>): <code>M(CO₂) = 12 + 2 × 16 = 44 g/mol</code>; <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>; khí chuẩn metan <code>M(CH₄) = 12 + 4 × 1 = 16 g/mol</code>.</li>
           </ul>
           <p>✅ <b>Chốt Bước 1:</b> Xác lập mô hình tìm công thức phân tử <code>C<sub>x</sub>H<sub>y</sub></code> với mục tiêu cuối cùng là tổng số nguyên tử <code>x + y</code>.</p>
 
@@ -1393,7 +2010,7 @@
           <p><b>Bước 4 (Kiểm tra trạng thái vật lí, Thử lại vào dữ kiện gốc &amp; Kết luận):</b></p>
           <ul>
             <li><b>Kiểm tra điều kiện thể khí ở nhiệt độ thường:</b> Các hiđrocacbon có số nguyên tử cacbon từ <code>C₁</code> đến <code>C₄</code> đều ở thể khí ở điều kiện thường — công thức <code>C₄H₈</code> (buten hoặc xiclobutan) khớp hoàn hảo với mô tả thực nghiệm của đề!</li>
-            <li><b>Thử lại lượng chất đốt:</b> Khối lượng mẫu đã đốt là <code>0.40 × 12 + 0.80 × 1 = 5.6 g</code>, ứng với <code>5.6 ÷ 56 = 0.10 mol C₄H₈</code>; khi cháy tạo <code>0.40 mol CO₂ (17.6 g)</code> và <code>0.40 mol H₂O (7.2 g)</code>, tỉ khối <code>56 ÷ 16 = 3.5</code> (khớp 100%).</li>
+            <li><b>Thử lại trên phương trình cháy cân bằng:</b> <code>C₄H₈(k) + 6O₂(k) ${H.rxn('t°')} 4CO₂(k) + 4H₂O(h)</code>; khối lượng mẫu đã đốt là <code>0.40 × 12 + 0.80 × 1 = 5.6 g</code>, ứng với <code>5.6 ÷ (4 × 12 + 8 × 1) = 0.10 mol C₄H₈</code>, sinh <code>0.40 mol CO₂ (17.6 g)</code> và <code>0.40 mol H₂O (7.2 g)</code>, tỉ khối <code>56 ÷ 16 = 3.5</code> (khớp 100%).</li>
             <li><b>Kết luận:</b> Tổng số nguyên tử trong một phân tử hiđrocacbon <code>Y</code> là <code>12</code> nguyên tử.</li>
           </ul>
       `,
@@ -1440,7 +2057,7 @@
           <ul>
             <li>Hỗn hợp khí <code>G</code> có tổng số mol <code>n(G) = 0.30 mol</code>, gồm hai hiđrocacbon no mạch hở (ankan): metan <code>CH₄</code> (ứng với <code>n = 1</code>) và propan <code>C₃H₈</code> (ứng với <code>n = 3</code>), đều tuân theo công thức chung <code>C<sub>n</sub>H<sub>2n+2</sub></code>.</li>
             <li>Sản phẩm đốt cháy hoàn toàn bằng lượng khí <code>O₂</code> vừa đủ: thu được <code>m(CO₂) = 22.0 g</code> và hơi nước <code>H₂O</code>.</li>
-            <li>Khối lượng mol chuẩn (<code>H = 1, C = 12, O = 16</code>): <code>M(CO₂) = 12 + 2 × 16 = 44 g/mol</code>.</li>
+            <li>Khối lượng mol chuẩn (<code>H = 1, C = 12, O = 16</code>): <code>M(CO₂) = 12 + 2 × 16 = 44 g/mol</code>, <code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>, <code>M(O₂) = 2 × 16 = 32 g/mol</code>.</li>
             <li>Đại lượng cần tìm: số mol khí <code>O₂</code> vừa đủ đã tham gia phản ứng đốt cháy (đơn vị: <code>mol</code>).</li>
           </ul>
           <p>✅ <b>Chốt Bước 1:</b> Nhận diện cả hai chất trong <code>0.30 mol G</code> đều thuộc dãy ankan <code>C<sub>n</sub>H<sub>2n+2</sub></code> (không chứa nguyên tố oxi).</p>
@@ -1472,7 +2089,7 @@
         secondWayHtml: `
           <p><b>Bước 1 (Thiết lập hệ phương trình đại số giải riêng số mol CH₄ và C₃H₈):</b> Gọi <code>x = n(CH₄)</code> và <code>y = n(C₃H₈)</code> (đơn vị: <code>mol</code>; <code>x, y &gt; 0</code>). Theo tổng số mol hỗn hợp khí <code>G</code> và bảo toàn nguyên tố cacbon tạo <code>0.50 mol CO₂</code>, ta có hệ phương trình:</p>
           <div class="math-block">x + y = 0.30 &nbsp;(1) &nbsp;&nbsp;&nbsp;và&nbsp;&nbsp;&nbsp; 1x + 3y = 0.50 &nbsp;(2)</div>
-          <p><b>Bước 2 (Giải tìm x, y và cộng lượng O₂ theo hai phương trình đốt cháy riêng lẻ):</b> Lấy <code>(2) − (1)</code> được <code>2y = 0.20 ⟹ y = 0.10 mol C₃H₈</code> và <code>x = 0.30 − 0.10 = 0.20 mol CH₄</code>. Viết hai phương trình cháy: <code>CH₄ + 2O₂ ⟶ CO₂ + 2H₂O</code> và <code>C₃H₈ + 5O₂ ⟶ 3CO₂ + 4H₂O</code>:</p>
+          <p><b>Bước 2 (Giải tìm x, y và cộng lượng O₂ theo hai phương trình đốt cháy riêng lẻ):</b> Lấy <code>(2) − (1)</code> được <code>2y = 0.20 ⟹ y = 0.10 mol C₃H₈</code> và <code>x = 0.30 − 0.10 = 0.20 mol CH₄</code>. Viết hai phương trình cháy hoàn toàn: <code>CH₄ + 2O₂ ${H.rxn('t°')} CO₂ + 2H₂O</code> và <code>C₃H₈ + 5O₂ ${H.rxn('t°')} 3CO₂ + 4H₂O</code>:</p>
           <div class="math-block">n(O₂) = 2x + 5y = 2 × 0.20 + 5 × 0.10 = 0.40 + 0.50 = 0.90 mol</div>
           <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Với hỗn hợp chỉ gồm 2 khí cụ thể, <b>Cách 2</b> rất tường minh và cho biết thêm thành phần phần trăm thể tích từng khí (<code>66.67% CH₄</code> và <code>33.33% C₃H₈</code>). Nhưng khi bước vào các đề thi Olympic ANCQ / Chuyên Hóa, đề thường cho hỗn hợp khí thiên nhiên gồm <b>cả 4 chất</b> <code>CH₄, C₂H₆, C₃H₈, C₄H₁₀</code> vẫn với đúng hai con số <code>0.30 mol G</code> và <code>22.0 g CO₂</code> — lúc đó hệ phương trình ở Cách 2 bất lực vì có 4 ẩn, trong khi <b>Cách 1</b> vẫn cho đáp số <code>0.90 mol O₂</code> chỉ trong 3 dòng!</p>
       `,
@@ -1512,7 +2129,7 @@
           <p><b>Bước 1 (Tóm tắt dữ kiện phân tích đốt cháy hợp chất C, H, O &amp; Khối lượng mol):</b></p>
           <ul>
             <li>Khối lượng mẫu hợp chất hữu cơ <code>Z</code> (chứa <code>C, H, O</code>) đem đốt: <code>m(Z) = 4.40 g</code>; phân tử khối thực từ tỉ khối hơi: <code>M(Z) = 88 g/mol</code>.</li>
-            <li>Sản phẩm cháy thu được trọn vẹn: <code>m(CO₂) = 8.80 g</code> (<code>M = 44 g/mol</code>) và <code>m(H₂O) = 3.60 g</code> (<code>M = 18 g/mol</code>).</li>
+            <li>Sản phẩm cháy thu được trọn vẹn: <code>m(CO₂) = 8.80 g</code> (<code>M(CO₂) = 12 + 2 × 16 = 44 g/mol</code>) và <code>m(H₂O) = 3.60 g</code> (<code>M(H₂O) = 2 × 1 + 16 = 18 g/mol</code>).</li>
             <li>Phương trình đốt cháy cần cân bằng với các hệ số nguyên dương tối giản (<code>ƯCLN(a, b, c, d) = 1</code>): <code>a Z + b O₂</code> ${H.rxn('t°')} <code>c CO₂ + d H₂O</code>.</li>
             <li>Đại lượng cần tìm: tổng bốn hệ số cân bằng <code>S = a + b + c + d</code>.</li>
           </ul>
@@ -1541,7 +2158,7 @@
           </ul>
       `,
         secondWayHtml: `
-          <p><b>Bước 1 (Tìm trực tiếp số mol thực nghiệm của cả 4 chất tham gia &amp; sản phẩm bằng Bảo toàn Khối lượng):</b> Không cần tìm công thức phân tử của <code>Z</code> trước! Ta đã có <code>n(Z) = 4.40 ÷ 88 = 0.05 mol</code>, <code>n(CO₂) = 8.80 ÷ 44 = 0.20 mol</code> và <code>n(H₂O) = 3.60 ÷ 18 = 0.20 mol</code>. Áp dụng Định luật Bảo toàn Khối lượng <code>m(Z) + m(O₂) = m(CO₂) + m(H₂O)</code> để tìm ngay số mol khí <code>O₂</code> đã phản ứng:</p>
+          <p><b>Bước 1 (Tìm trực tiếp số mol thực nghiệm của cả 4 chất tham gia &amp; sản phẩm bằng Bảo toàn Khối lượng):</b> Không cần tìm công thức phân tử của <code>Z</code> trước! Ta đã có <code>n(Z) = 4.40 ÷ 88 = 0.05 mol</code>, <code>n(CO₂) = 8.80 ÷ 44 = 0.20 mol</code> và <code>n(H₂O) = 3.60 ÷ 18 = 0.20 mol</code>. Áp dụng Định luật Bảo toàn Khối lượng <code>m(Z) + m(O₂) = m(CO₂) + m(H₂O)</code> (với <code>M(O₂) = 2 × 16 = 32 g/mol</code>) để tìm ngay số mol khí <code>O₂</code> đã phản ứng:</p>
           <div class="math-block">m(O₂) = 8.80 + 3.60 − 4.40 = 8.00 g ⟹ n(O₂) = ${H.frac('8.00 g', '32 g/mol')} = 0.25 mol</div>
           <p><b>Bước 2 (Rút gọn tỉ lệ số mol thực nghiệm thành thẳng bộ hệ số phương trình a : b : c : d):</b> Theo định luật tỉ lượng phản ứng, tỉ lệ các hệ số cân bằng bằng đúng tỉ lệ số mol thực tế đã phản ứng và sinh ra. Chia cả bốn số mol cho <code>0.05</code>:</p>
           <div class="math-block">a : b : c : d = n(Z) : n(O₂) : n(CO₂) : n(H₂O) = 0.05 : 0.25 : 0.20 : 0.20 = 1 : 5 : 4 : 4 ⟹ a + b + c + d = 14</div>
@@ -1561,13 +2178,13 @@
       id: 106,
       grade: 1,
       domain: 'lab',
-      curriculumRank: 6,
+      curriculumRank: 8,
       traditions: ['asia', 'uk_eu'],
-      topic: 'Dạng 6: Chiết, Chưng Cất, Kết Tinh & Hệ Số Rf Sắc Ký Giấy',
+      topic: 'Chuyên đề 08: Chiết, Chưng Cất, Kết Tinh & Hệ Số Rf Sắc Ký Giấy',
       shortTitle: 'Chiết, Chưng Cất, Kết Tinh & Hệ Số Rf Sắc Ký Giấy',
       title: 'Đo Hệ Số Lưu Giữ Rf Trong Sắc Ký Giấy Tách Sắc Tố Diệp Lục',
       exam: 'ANCQ Hoàng Gia Úc Junior & RSC Practical Chemistry',
-      stars: 2,
+      stars: 3,
       vizId: 'chem_106_separ',
       vizTitle: 'Bình Triển Khai Sắc Ký Giấy, Hệ Số Lưu Giữ Rf & Phễu Chiết Tách Pha',
       vizGuideHtml: 'Kéo thanh trượt thời gian chạy dung môi trên bản sắc ký giấy để quan sát các vết sắc tố tách rời theo hệ số Rf bất biến.',
@@ -1745,7 +2362,7 @@
           <p><b>Bước 1 (Tóm tắt thông số hệ chiết lỏng – lỏng hai bậc &amp; Đặt ẩn khối lượng từng bậc):</b></p>
           <ul>
             <li>Pha nước ban đầu: thể tích cố định <code>V<sub>nước</sub> = 100 mL</code> (không tan lẫn với dung môi hữu cơ), hòa tan khối lượng iot ban đầu <code>m₀ = 0.60 g</code>.</li>
-            <li>Hệ số phân bố nồng độ ở nhiệt độ phòng: <code>K<sub>D</sub> = C<sub>hữu cơ</sub> ÷ C<sub>nước</sub> = 8.0</code> (tính theo cùng đơn vị nồng độ <code>g/mL</code> sau khi lắc đạt cân bằng nhiệt động).</li>
+            <li>Cân bằng phân bố pha thuận nghịch <code>I₂(nước) ${H.eqRxn('')} I₂(hữu cơ)</code> có hệ số phân bố nồng độ ở nhiệt độ phòng: <code>K<sub>D</sub> = C<sub>hữu cơ</sub> ÷ C<sub>nước</sub> = 8.0</code> (tính theo cùng đơn vị nồng độ <code>g/mL</code> sau khi lắc đạt cân bằng nhiệt động).</li>
             <li>Quy trình chia dung môi chiết lặp: tổng <code>100 mL</code> dung môi hữu cơ sạch được chia làm <code>2</code> lần chiết liên tiếp, mỗi lần dùng đúng <code>V<sub>hc</sub> = 50 mL</code> dung môi mới tinh khiết.</li>
             <li>Gọi <code>m₁</code> và <code>m₂</code> (đơn vị: <code>g</code>; <code>0 &lt; m₂ &lt; m₁ &lt; 0.60</code>) lần lượt là khối lượng <code>I₂</code> còn sót lại trong <code>100 mL</code> lớp nước sau Lần chiết 1 và sau Lần chiết 2.</li>
           </ul>
@@ -1858,628 +2475,11 @@
         answerVerifyHtml: `Kiểm toán 3 cấu tử trong <code>250 g</code> mẫu gốc: Etanol <code>(95.0 + 5.0 = 100.0 g, 40%)</code> + Nước <code>(5.0 + 130.0 = 135.0 g, 54%)</code> + Glixerol <code>(0 + 15.0 = 15.0 g, 6%)</code> = <code>250.0 g (100%)</code> (khớp tuyệt đối).`,
         altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy quy chiếu mẫu số &amp; điểm đẳng phí ở Bài 4</div><ul><li><b>Bẫy 1 (Chia nhầm 15.0 g glixerol cho khối lượng cặn trong bình cầu 150 g thay vì mẫu đầu 250 g):</b> Tính đúng <code>m(glixerol) = 15.0 g</code> nhưng lấy <code>15.0 ÷ 150 × 100%</code> ra nồng độ glixerol trong phần bã sau chưng cất chứ không phải trong mẫu rượu thô ban đầu (dẫn tới đáp số sai <code>10%</code>).</li><li><b>Bẫy 2 (Quên cộng 5.0 g nước bay theo dịch cất hoặc 5.0 g etanol còn sót ở bình cầu):</b> Ngộ nhận chưng cất tách tuyệt đối 100% etanol sang bình hứng và 100% nước ở lại bình cầu, lấy <code>250 − 95.0 − 130.0 = 25.0 g</code> rồi chia cho <code>250</code> (dẫn tới đáp số sai <code>10%</code>). Thực tế ở <code>78.15 °C</code> etanol và nước tạo hỗn hợp đẳng phí <code>~95.6%</code> etanol nên luôn có ~<code>5%</code> nước bay sang cùng!</li></ul>`
       }
-    },
-
-    /* ======================================================================
-       CHUYÊN ĐỀ 107: THANG pH, CHỈ THỊ BẮP CẢI TÍM ANTHOCYANIN & TRUNG HÒA KHÁNG AXIT
-       ====================================================================== */
-    {
-      id: 107,
-      grade: 1,
-      domain: 'analyt',
-      curriculumRank: 7,
-      traditions: ['us', 'uk_eu', 'eu_cont'],
-      topic: 'Dạng 7: Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit',
-      shortTitle: 'Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit',
-      title: 'Khả Năng Trung Hòa Dịch Vị Của Viên Thuốc Kháng Axit Hỗn Hợp',
-      exam: 'CEF You Be The Chemist Challenge (Mỹ) & RSC Top of the Bench (Anh)',
-      stars: 2,
-      vizId: 'chem_107_phind',
-      vizTitle: 'Phổ Màu Chỉ Thị Bắp Cải Tím Anthocyanin, Thang Lôgarit pH & Trung Hòa Kháng Axit',
-      vizGuideHtml: 'Kéo thanh trượt pH hoặc liều lượng thuốc kháng axit để quan sát sự chuyển màu của sắc tố anthocyanin bắp cải tím và quá trình trung hòa ion H⁺.',
-      answerUnit: 'mmol',
-      answerTolerance: { value: 15, relTol: 0.005, absTol: 0.05 },
-      answerPlaceholder: 'Nhập tổng số mmol HCl tối đa được trung hòa...',
-      acceptedAnswers: ['15', '15.0'],
-      statementHtml: `
-        <p>Một viên thuốc kháng axit dạ dày (<i>Antacid</i>) dùng điều trị chứng ợ nóng chứa đồng thời <code>290 mg</code> magie hiđroxit <code>Mg(OH)₂</code> (<code>M = 58.0 g/mol</code>) và <code>420 mg</code> natri hiđrocacbonat <code>NaHCO₃</code> (<code>M = 84.0 g/mol</code>), phần khối lượng còn lại của viên thuốc là tá dược trơ không tác dụng với axit. Khi uống vào dạ dày, cả hai hoạt chất phản ứng hoàn toàn với axit clohiđric <code>HCl</code> trong dịch vị tạo thành các muối clorua tương ứng.</p>
-        <p>Tính tổng số milimol (theo đơn vị <code>mmol</code>) axit <code>HCl</code> tối đa được trung hòa bởi <code>1</code> viên thuốc kháng axit trên.</p>
-      `,
-      hints: [
-        'Sử dụng đơn vị tương thích <code>mg</code> và <code>mmol</code> rất tiện lợi: khối lượng mol <code>M = 58.0 g/mol</code> cũng chính là <code>58.0 mg/mmol</code>, giúp bạn tính thẳng số <code>mmol</code> của từng hoạt chất mà không cần đổi qua <code>0.290 g</code>!',
-        'Viết riêng hai phương trình trung hòa với <code>HCl</code>: bazơ hai nấc <code>Mg(OH)₂</code> có <code>2</code> nhóm <code>OH⁻</code> nên trung hòa <code>2</code> phân tử <code>HCl</code>, trong khi muối axit <code>NaHCO₃</code> chỉ trung hòa <code>1</code> phân tử <code>HCl</code>.',
-        'Cộng số milimol <code>HCl</code> tiêu thụ ở cả hai phản ứng (tá dược trơ không tiêu tốn <code>HCl</code>).'
-      ],
-      thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Dịch vị dạ dày người khỏe mạnh chứa axit <code>HCl</code> ở nồng độ khoảng <code>0.03 – 0.10 M</code> (<code>pH ≈ 1.0 – 1.5</code>) để hoạt hóa enzyme pepsin tiêu hóa protein; khi tiết quá mức sẽ gây viêm loét và trào ngược. Các dược sĩ phối hợp hai hoạt chất trong cùng một viên <i>Antacid</i> không phải ngẫu nhiên: <code>NaHCO₃</code> tan cực nhanh cắt cơn đau tức thì, còn <code>Mg(OH)₂</code> ít tan giải phóng từ từ giúp duy trì vùng đệm êm dịu lâu dài mà không đẩy pH dạ dày vượt quá mức kiềm. Phép cộng số mol ngây thơ <code>n(Mg(OH)₂) + n(NaHCO₃)</code> thất bại hoàn toàn vì <b>khả năng nhận proton <code>H⁺</code> (dung lượng trung hòa ANC)</b> của hai phân tử khác nhau về chất: một phân tử <code>Mg(OH)₂</code> sở hữu tới <b>hai</b> nhóm <code>OH⁻</code> (tiêu diệt <code>2 H⁺</code>), còn một phân tử <code>NaHCO₃</code> chỉ có <b>một</b> gốc <code>HCO₃⁻</code> nhận thêm <code>1 H⁺</code> tạo <code>CO₂ + H₂O</code>!</p>
-        <ol>
-          <li><b>Mở khóa 1 (Quy đổi trực tiếp mg sang mmol không qua số thập phân rườm rà):</b> Vì <code>1 g = 1000 mg</code> và <code>1 mol = 1000 mmol</code> nên tỉ số <code>g/mol</code> đồng nhất tuyệt đối với <code>mg/mmol</code>; chia thẳng <code>290 ÷ 58.0</code> và <code>420 ÷ 84.0</code> ra ngay số milimol mỗi hoạt chất.</li>
-          <li><b>Mở khóa 2 (Gắn đúng hệ số tỉ lượng proton cho từng gốc kiềm):</b> Nhân số milimol <code>Mg(OH)₂</code> với hệ số <code>2</code> và nhân số milimol <code>NaHCO₃</code> với hệ số <code>1</code> (bỏ qua hoàn toàn tá dược trơ như tinh bột, talc).</li>
-          <li><b>Mở khóa 3 (Cộng dung lượng kháng axit tổng cộng ANC):</b> Tổng hợp hai nguồn tiêu thụ <code>HCl</code> để thu được tổng số milimol <code>HCl</code> tối đa bị trung hòa bởi một viên thuốc.</li>
-        </ol>
-      `,
-      solutions: [
-        {
-          tab: 'Cách 1: Tỉ lượng hai phương trình ★',
-          title: 'Tính số milimol từng hoạt chất và cộng lượng HCl theo hai phương trình phân tử',
-          bodyHtml: `
-            <p><b>Bước 1 (Tóm tắt thành phần dược chất, Đổi hệ đơn vị mg/mmol chuẩn &amp; Xác định vai trò tá dược):</b></p>
-            <ul>
-              <li>Hoạt chất 1 — Magie hiđroxit <code>Mg(OH)₂</code>: khối lượng <code>m₁ = 290 mg</code> (<code>= 0.290 g</code>), khối lượng mol <code>M₁ = 58.0 g/mol = 58.0 mg/mmol</code>.</li>
-              <li>Hoạt chất 2 — Natri hiđrocacbonat <code>NaHCO₃</code>: khối lượng <code>m₂ = 420 mg</code> (<code>= 0.420 g</code>), khối lượng mol <code>M₂ = 84.0 g/mol = 84.0 mg/mmol</code>.</li>
-              <li>Phần tá dược trơ: không tham gia phản ứng hóa học với <code>HCl</code> nên lượng <code>HCl</code> tiêu tốn cho tá dược bằng <code>0 mmol</code>.</li>
-              <li>Đại lượng cần tìm: tổng lượng axit <code>n<sub>tổng</sub>(HCl)</code> tối đa (đơn vị: <code>mmol</code>) phản ứng hoàn toàn với <code>1</code> viên thuốc tạo muối clorua (<code>MgCl₂</code> và <code>NaCl</code>).</li>
-            </ul>
-            <p>✅ <b>Chốt Bước 1:</b> Sử dụng cặp đơn vị đồng bộ <code>(mg, mmol, mg/mmol)</code> giúp triệt tiêu hệ số <code>10⁻³</code> ở cả tử và mẫu, loại bỏ hoàn toàn nguy cơ nhầm dấu phẩy thập phân.</p>
-
-            <p><b>Bước 2 (Thiết lập hai phương trình phản ứng trung hòa &amp; Biểu thức tỉ lượng HCl):</b> Vì đề bài xác nhận cả hai hoạt chất phản ứng hoàn toàn với axit mạnh <code>HCl</code> tạo muối clorua trung hòa, các phản ứng xảy ra độc lập và định lượng 100% theo hai phương trình hóa học đã cân bằng:</p>
-            <div class="math-block">Mg(OH)₂ + 2HCl ${H.rxn('')} MgCl₂ + 2H₂O &nbsp;(1) &nbsp;&nbsp;;&nbsp;&nbsp; NaHCO₃ + HCl ${H.rxn('')} NaCl + CO₂↑ + H₂O &nbsp;(2)</div>
-            <ul>
-              <li>Theo phương trình <code>(1)</code>: cứ <code>1 mmol Mg(OH)₂</code> trung hòa đúng <code>2 mmol HCl</code>, tức <code>n₁(HCl) = 2 × n(Mg(OH)₂)</code>.</li>
-              <li>Theo phương trình <code>(2)</code>: cứ <code>1 mmol NaHCO₃</code> trung hòa đúng <code>1 mmol HCl</code>, tức <code>n₂(HCl) = 1 × n(NaHCO₃)</code>.</li>
-            </ul>
-            <div class="math-block">n<sub>tổng</sub>(HCl) = 2 × ${H.frac('m(Mg(OH)₂)', 'M(Mg(OH)₂)')} + 1 × ${H.frac('m(NaHCO₃)', 'M(NaHCO₃)')}</div>
-            <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức cộng dung lượng trung hòa có trọng số hóa trị <code>n<sub>tổng</sub>(HCl) = 2n₁ + n₂</code>.</p>
-
-            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính riêng số milimol của từng hoạt chất có mặt trong một viên thuốc kháng axit:</p>
-            <div class="math-block">n(Mg(OH)₂) = ${H.frac('290 mg', '58.0 mg/mmol')} = 5.00 mmol &nbsp;&nbsp;;&nbsp;&nbsp; n(NaHCO₃) = ${H.frac('420 mg', '84.0 mg/mmol')} = 5.00 mmol</div>
-            <p>Thay hai giá trị số mol vừa tìm được vào biểu thức tổng lượng <code>HCl</code> bị trung hòa ở Bước 2:</p>
-            <div class="math-block">n<sub>tổng</sub>(HCl) = 2 × 5.00 mmol + 1 × 5.00 mmol = 10.0 mmol + 5.00 mmol = 15.0 mmol</div>
-            <p>✅ <b>Chốt Bước 3:</b> Một viên thuốc kháng axit trung hòa tối đa chính xác <code>15 mmol</code> (<code>15.0 mmol</code> hay <code>0.0150 mol</code>) axit <code>HCl</code>.</p>
-
-            <p><b>Bước 4 (Thử lại bằng Bảo toàn Điện tích dung dịch muối clorua cuối &amp; Kết luận):</b></p>
-            <ul>
-              <li><b>Kiểm toán Bảo toàn Điện tích sau phản ứng:</b> Toàn bộ cation kim loại từ viên thuốc chuyển vào dung dịch gồm <code>5.00 mmol Mg²⁺</code> và <code>5.00 mmol Na⁺</code>; để trung hòa điện tích dương của chúng bằng anion <code>Cl⁻</code> từ <code>HCl</code>, ta bắt buộc phải có <code>n(Cl⁻) = 2 × n(Mg²⁺) + 1 × n(Na⁺) = 2 × 5.00 + 5.00 = 15.0 mmol</code>, suy ra <code>n(HCl) = n(Cl⁻) = 15.0 mmol</code> (khớp tuyệt đối 100%!).</li>
-              <li><b>Ý nghĩa sinh lý thực tế:</b> Với dịch vị dạ dày đang tăng tiết axit ở <code>pH = 1.0</code> (<code>[H⁺] = 0.10 mmol/mL</code>), lượng <code>15.0 mmol</code> này đủ sức trung hòa hoàn toàn <code>150 mL</code> dịch vị đậm đặc!</li>
-              <li><b>Kết luận:</b> Tổng số milimol <code>HCl</code> tối đa được trung hòa bởi <code>1</code> viên thuốc là <code>15 mmol</code>.</li>
-            </ul>
-      `
-        },
-        {
-          tab: 'Cách 2: Đương lượng & Bảo toàn proton',
-          title: 'Phương pháp khối lượng đương lượng kháng axit (mEq) của Dược điển Quốc tế USP/BP',
-          bodyHtml: `
-            <p><b>Bước 1 (Định nghĩa khối lượng đương lượng trung hòa E đối với 1 mmol H⁺):</b> Trong Dược điển Mỹ (USP) và Dược điển Anh (BP), năng lực kháng axit (<i>Acid-Neutralizing Capacity — ANC</i>) được đo trực tiếp bằng <i>mili-đương lượng</i> (<code>1 mEq = 1 mmol H⁺</code> bị khử). Thay vì tính số mol phân tử rồi viết từng phương trình, ta chia thẳng khối lượng mol <code>M</code> cho số proton <code>z</code> mà một phân tử hoạt chất nhận được để tìm <b>khối lượng đương lượng <code>E = M ÷ z</code></b> (số <code>mg</code> hoạt chất cần để diệt đúng <code>1 mmol HCl</code>):</p>
-            <ul>
-              <li>Với <code>Mg(OH)₂</code> (nhận <code>z₁ = 2</code> proton qua <code>2OH⁻ + 2H⁺ ⟶ 2H₂O</code>): <code>E₁ = 58.0 ÷ 2 = 29.0 mg/mEq</code>.</li>
-              <li>Với <code>NaHCO₃</code> (nhận <code>z₂ = 1</code> proton qua <code>HCO₃⁻ + H⁺ ⟶ CO₂↑ + H₂O</code>): <code>E₂ = 84.0 ÷ 1 = 84.0 mg/mEq</code>.</li>
-            </ul>
-            <p><b>Bước 2 (Tính trực tiếp tổng mili-đương lượng HCl tiêu thụ trong một dòng duy nhất):</b> Chia khối lượng mỗi hoạt chất cho khối lượng đương lượng tương ứng của nó:</p>
-            <div class="math-block">ANC = n(HCl) = ${H.frac('m₁', 'E₁')} + ${H.frac('m₂', 'E₂')} = ${H.frac('290 mg', '29.0 mg/mmol')} + ${H.frac('420 mg', '84.0 mg/mmol')} = 10.0 + 5.0 = 15.0 mmol</div>
-            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Con số <code>E₁ = 29.0 mg/mmol</code> ở <b>Cách 2</b> phơi bày ngay một sự thật dược học thú vị: dù trong viên thuốc <code>Mg(OH)₂</code> có khối lượng nhỏ hơn <code>NaHCO₃</code> (<code>290 mg &lt; 420 mg</code>), nó lại gánh tới <b>hai phần ba</b> công suất trung hòa axit (<code>10.0 mmol</code> so với <code>5.0 mmol</code>) vì mỗi miligam <code>Mg(OH)₂</code> hiệu quả gấp gần <code>3</code> lần <code>NaHCO₃</code> (<code>84.0 ÷ 29.0 ≈ 2.90</code> lần)! Trong các đề thi Olympiad thực nghiệm RSC / USNCO phân tích viên thuốc hỗn hợp 3–4 thành phần (<code>Al(OH)₃</code> có <code>E = 78 ÷ 3 = 26</code>, <code>CaCO₃</code> có <code>E = 100 ÷ 2 = 50</code>), phương pháp đương lượng giúp nhẩm thẳng đáp số cực nhanh và so sánh ngay hiệu năng từng dược chất trên mỗi gam thuốc.</p>
-      `
-        }
-      ],
-      finalAnswerHtml: 'Một viên thuốc kháng axit trung hòa được tối đa <code>15 mmol</code> axit <code>HCl</code>.',
-      answerCalcHtml: `<code>n(Mg(OH)₂) = 290 ÷ 58.0 = 5.00 mmol; n(NaHCO₃) = 420 ÷ 84.0 = 5.00 mmol ⟹ n(HCl) = 2 × 5.00 + 1 × 5.00 = 10.0 + 5.00 = 15 mmol</code>.`,
-      answerVerifyHtml: `Bảo toàn điện tích dung dịch muối clorua sau trung hòa hoàn toàn: <code>n(Cl⁻) = 2n(Mg²⁺) + n(Na⁺) = 2 × (290 ÷ 58.0) + (420 ÷ 84.0) = 10.0 + 5.0 = 15.0 mmol = n(HCl)</code> (khớp tuyệt đối 100%).`,
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Quên hệ số tỉ lượng 2 của bazơ hai nấc Mg(OH)₂):</b> Tính đúng mỗi chất có <code>5.00 mmol</code> nhưng cộng ngang <code>5.00 + 5.00</code> như hai bazơ một nấc (dẫn tới đáp số sai <code>10 mmol</code>).</li><li><b>Bẫy 2 (Nhầm muối hiđrocacbonat NaHCO₃ với muối cacbonat trung hòa Na₂CO₃):</b> Tưởng nhầm <code>NaHCO₃</code> cũng cần <code>2 HCl</code> như <code>Na₂CO₃</code> nên nhân đôi cả hai chất <code>2 × 5.00 + 2 × 5.00</code> (dẫn tới đáp số sai <code>20 mmol</code>).</li><li><b>Bẫy 3 (Đổi sang gam rồi quên nhân lại 1000 khi điền vào ô đơn vị mmol):</b> Tính theo đơn vị chuẩn <code>mol</code> ra <code>0.015 mol</code> rồi nhập thẳng <code>0.015</code> vào ô đáp án yêu cầu <code>mmol</code> (sai lệch <code>1000</code> lần!).</li></ul>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi giải bài toán trung hòa hỗn hợp nhiều bazơ / muối cacbonat bằng axit, không cần tách từng phản ứng phức tạp — chỉ cần áp dụng quy luật bảo toàn proton: <code>n(H⁺ phản ứng) = n(OH⁻) + n(HCO₃⁻) + 2n(CO₃²⁻) + 2n(O²⁻)</code>!</p>`,
-
-      exam2: {
-        title: 'Độ Chênh Lệch Bậc 10 Nồng Độ Ion H⁺ Trong Mưa Axit Qua Chỉ Thị Bắp Cải Tím',
-        exam: 'Vanda Science Global Finals & ANCQ Hoàng Gia Úc (RACI Junior)',
-        twistSummary: 'Giải mã bản chất hàm mũ cơ số 10 của thang pH: mỗi đơn vị pH giảm xuống tương ứng nồng độ ion H⁺ nhân gấp 10 lần chứ không phải cộng tuyến tính.',
-        answerUnit: 'lần',
-        answerTolerance: { value: 100, relTol: 0.005, absTol: 0.1 },
-        answerPlaceholder: 'Nhập số lần nồng độ H⁺ cao hơn...',
-        acceptedAnswers: ['100'],
-        statementHtml: `
-          <p>Nước mưa tự nhiên ở vùng không khí sạch vẫn có tính axit rất nhẹ với <code>pH₁ = 5.6</code> do hòa tan cân bằng khí <code>CO₂</code> trong khí quyển (khi nhỏ dịch chiết chỉ thị <i>anthocyanin</i> từ bắp cải tím vào sẽ cho màu tím hồng). Tại một khu công nghiệp phát thải nhiều khí <code>SO₂</code> và <code>NO<sub>x</sub></code>, mẫu nước mưa axit thu được có <code>pH₂ = 3.6</code> (làm dịch chiết <i>anthocyanin</i> bắp cải tím chuyển hẳn sang màu đỏ tươi). Biết rằng cứ mỗi bậc giảm <code>1.0</code> đơn vị <code>pH</code> thì nồng độ mol của ion <code>H⁺</code> trong dung dịch tăng lên gấp <code>10</code> lần.</p>
-          <p>Hỏi nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp bao nhiêu lần so với trong nước mưa tự nhiên sạch?</p>
-        `,
-        hints: [
-          'Tính độ giảm của giá trị pH khi chuyển từ nước mưa sạch (<code>pH₁ = 5.6</code>) sang mẫu mưa axit khu công nghiệp (<code>pH₂ = 3.6</code>): giảm đi bao nhiêu đơn vị pH?',
-          'Hãy cẩn thận: giảm <code>2.0</code> đơn vị pH là qua <b>hai bậc nhân 10 liên tiếp</b> (<code>× 10</code> rồi lại <code>× 10</code>), hoàn toàn không phải lấy <code>2 × 10 = 20</code>!',
-          'Kiểm tra lại bằng quy tắc lũy thừa cơ số 10: <code>[H⁺]₂ ÷ [H⁺]₁ = 10<sup>(pH₁ − pH₂)</sup></code>.'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Năm 1909, nhà hóa sinh người Đan Mạch Søren Sørensen phát minh ra thang <code>pH</code> để nén một dải nồng độ ion <code>H⁺</code> trải rộng hàng chục tỉ tỉ lần (từ <code>1 mol/L</code> đến <code>0.00000000000001 mol/L</code>) vào một thước đo gọn gàng từ <code>0</code> đến <code>14</code>. Cái giá của sự nén gọn ấy là thang <code>pH</code> hoạt động theo <b>cấp số nhân cơ số 10 (thang lôgarit âm)</b> giống hệt thang độ lớn động đất Richter hay thang cường độ âm thanh Bel: chỉ thị tự nhiên <i>anthocyanin</i> trong bắp cải tím đổi cấu trúc vòng flavylium từ tím hồng (<code>pH = 5.6</code>) sang cation đỏ tươi (<code>pH = 3.6</code>) chỉ cách nhau vẻn vẹn <code>2.0</code> con số trên máy đo, nhưng sự tàn phá sinh thái đối với mang cá và lá thông lại tăng vọt theo hàm mũ lũy thừa <code>10<sup>ΔpH</sup></code>! Mọi phép chia tỉ lệ thuận ngây thơ <code>5.6 ÷ 3.6</code> hay phép nhân tuyến tính <code>2 × 10 = 20</code> đều hiểu sai hoàn toàn ngôn ngữ lôgarit của Hóa Phân tích.</p>
-        <ol>
-          <li><b>Mở khóa 1 (Xác định độ dịch chuyển bậc thang ΔpH và chiều biến thiên axit):</b> Giá trị <code>pH</code> giảm từ <code>5.6</code> xuống <code>3.6</code>, tức giảm đi đúng <code>ΔpH = 5.6 − 3.6 = 2.0</code> bậc đơn vị (<code>pH</code> càng thấp thì tính axit và nồng độ <code>[H⁺]</code> càng cao).</li>
-          <li><b>Mở khóa 2 (Nhân chuỗi hai bậc thang cơ số 10 liên tiếp):</b> Đi qua bậc thứ nhất (từ <code>5.6</code> xuống <code>4.6</code>) nồng độ <code>[H⁺]</code> tăng <code>10</code> lần; đi tiếp qua bậc thứ hai (từ <code>4.6</code> xuống <code>3.6</code>) nồng độ mới lại được nhân thêm <code>10</code> lần nữa!</li>
-          <li><b>Mở khóa 3 (Tổng quát hóa bằng định luật lũy thừa 10<sup>ΔpH</sup>):</b> Lập tỉ số <code>10<sup>−3.6</sup> ÷ 10<sup>−5.6</sup> = 10<sup>2.0</sup></code> để khẳng định kết quả bất biến kể cả với các số pH lẻ thập phân.</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện hai mẫu nước mưa, Màu sắc chỉ thị Anthocyanin &amp; Quy luật thang pH):</b></p>
-          <ul>
-            <li>Mẫu 1 — Nước mưa tự nhiên sạch (hòa tan <code>CO₂ + H₂O ⇌ H₂CO₃</code>): <code>pH₁ = 5.6</code>, nồng độ ion hiđro tương ứng là <code>[H⁺]₁</code> (chỉ thị bắp cải tím có màu tím hồng).</li>
-            <li>Mẫu 2 — Nước mưa axit khu công nghiệp (chứa <code>H₂SO₄, HNO₃</code> tạo từ <code>SO₂, NO<sub>x</sub></code>): <code>pH₂ = 3.6</code>, nồng độ ion hiđro tương ứng là <code>[H⁺]₂</code> (chỉ thị bắp cải tím chuyển sang màu đỏ tươi).</li>
-            <li>Quy luật định lượng của thang đo: mỗi khi <code>pH</code> giảm đi <code>1.0</code> đơn vị thì nồng độ mol <code>[H⁺]</code> tăng lên gấp <code>10</code> lần.</li>
-            <li>Đại lượng cần tìm: tỉ số độ mạnh axit theo nồng độ ion hiđro <code>k = [H⁺]₂ ÷ [H⁺]₁</code> (đơn vị: <code>lần</code>).</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Nhận diện rõ <code>pH₂ &lt; pH₁</code> nghĩa là mẫu mưa axit có nồng độ <code>[H⁺]₂ &gt; [H⁺]₁</code>, do đó tỉ số cần tìm <code>k</code> bắt buộc phải lớn hơn <code>1</code>.</p>
-
-          <p><b>Bước 2 (Thiết lập quan hệ hàm mũ cơ số 10 giữa độ giảm ΔpH và tỉ số nồng độ [H⁺]):</b> Theo định nghĩa chuẩn của thang đo <code>pH</code> đối với dung dịch loãng (<code>[H⁺] = 10<sup>−pH</sup> mol/L</code>), mỗi bước giảm <code>1.0</code> đơn vị <code>pH</code> là một phép nhân nồng độ với thừa số <code>10</code>. Nếu gọi độ giảm của <code>pH</code> là <code>ΔpH = pH₁ − pH₂</code> (với <code>ΔpH &gt; 0</code>), thì sau <code>ΔpH</code> bậc giảm liên tiếp, tỉ số nồng độ ion <code>H⁺</code> tuân theo quy luật lũy thừa:</p>
-          <div class="math-block">ΔpH = pH₁ − pH₂ &nbsp;&nbsp;⟹&nbsp;&nbsp; k = ${H.frac('[H⁺]₂', '[H⁺]₁')} = ${H.frac('10<sup>−pH₂</sup>', '10<sup>−pH₁</sup>')} = 10<sup>(pH₁ − pH₂)</sup> = 10<sup>ΔpH</sup></div>
-          <ul>
-            <li>Lưu ý bản chất toán học: <code>ΔpH</code> nằm ở vị trí <b>số mũ của cơ số 10</b> (phép nhân lặp <code>10 × 10 × ···</code>), tuyệt đối không phải hệ số nhân tuyến tính <code>10 × ΔpH</code>!</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập được công thức bắc cầu chính xác <code>[H⁺]₂ ÷ [H⁺]₁ = 10<sup>(pH₁ − pH₂)</sup></code>.</p>
-
-          <p><b>Bước 3 (Biến đổi tuần tự qua từng nấc pH trung gian &amp; Thay số tường minh):</b> Trước hết tính độ chênh lệch giá trị <code>pH</code> giữa nước mưa tự nhiên sạch và mẫu mưa axit:</p>
-          <div class="math-block">ΔpH = pH₁ − pH₂ = 5.6 − 3.6 = 2.0 &nbsp;(đơn vị pH)</div>
-          <p>Ta có thể theo dõi sự nhân lên từng bậc tròn <code>1.0</code> đơn vị qua mốc trung gian <code>pH* = 4.6</code> (hoặc thay trực tiếp vào công thức lũy thừa):</p>
-          <ul>
-            <li>Nấc giảm thứ nhất từ <code>pH₁ = 5.6</code> xuống <code>pH* = 4.6</code> (giảm <code>1.0</code> đơn vị): <code>[H⁺]* = 10 × [H⁺]₁</code>.</li>
-            <li>Nấc giảm thứ hai từ <code>pH* = 4.6</code> xuống <code>pH₂ = 3.6</code> (giảm thêm <code>1.0</code> đơn vị): <code>[H⁺]₂ = 10 × [H⁺]* = 10 × (10 × [H⁺]₁) = 100 × [H⁺]₁</code>.</li>
-          </ul>
-          <div class="math-block">k = ${H.frac('[H⁺]₂', '[H⁺]₁')} = 10<sup>2.0</sup> = 10 × 10 = 100 &nbsp;(lần)</div>
-          <p>✅ <b>Chốt Bước 3:</b> Nồng độ ion <code>H⁺</code> trong mẫu mưa axit (<code>pH = 3.6</code>) cao gấp chính xác <code>100 lần</code> so với nước mưa tự nhiên sạch (<code>pH = 5.6</code>).</p>
-
-          <p><b>Bước 4 (Thử lại bằng giá trị nồng độ mol/L cụ thể, Đối chiếu mốc mưa axit quốc tế &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Thử lại trực tiếp bằng nồng độ mol/L:</b> Tại <code>pH₁ = 5.6</code>, ta có <code>[H⁺]₁ = 10<sup>−5.6</sup> = 10<sup>0.4</sup> × 10<sup>−6</sup> ≈ 2.512 × 10<sup>−6</sup> mol/L</code>; tại <code>pH₂ = 3.6</code>, ta có <code>[H⁺]₂ = 10<sup>−3.6</sup> = 10<sup>0.4</sup> × 10<sup>−4</sup> ≈ 2.512 × 10<sup>−4</sup> mol/L</code>. Chia hai giá trị: <code>(2.512 × 10<sup>−4</sup>) ÷ (2.512 × 10<sup>−6</sup>) = 10<sup>2</sup> = 100</code> (khớp tuyệt đối, phần lẻ <code>10<sup>0.4</sup></code> tự triệt tiêu hoàn toàn!).</li>
-            <li><b>Ý nghĩa môi trường:</b> Chính vì nước mưa sạch tự nhiên đã có <code>pH ≈ 5.6</code> (do cân bằng với <code>~400 ppm CO₂</code> khí quyển), Tổ chức Khí tượng Thế giới quy ước chỉ những cơn mưa có <b><code>pH &lt; 5.6</code></b> mới được gọi là <i>mưa axit</i>!</li>
-            <li><b>Kết luận:</b> Nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp <code>100 lần</code> so với nước mưa tự nhiên sạch.</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tách phần nguyên và phần thập phân của số mũ âm trong nồng độ mol [H⁺]):</b> Để học sinh lớp 7 thấy tận mắt vì sao hai con số lẻ thập phân <code>5.6</code> và <code>3.6</code> lại cho ra tỉ số chẵn tròn <code>100</code> mà không cần bấm máy tính hàm <code>log</code>, ta viết <code>−5.6 = −6 + 0.4</code> và <code>−3.6 = −4 + 0.4</code>. Áp dụng quy tắc nhân hai lũy thừa cùng cơ số <code>10<sup>a + b</sup> = 10<sup>a</sup> × 10<sup>b</sup></code>:</p>
-          <ul>
-            <li>Nước mưa sạch: <code>[H⁺]₁ = 10<sup>−5.6</sup> = 10<sup>0.4</sup> × 10<sup>−6</sup> M</code> (tức <code>10<sup>0.4</sup> μmol/L</code>).</li>
-            <li>Mẫu mưa axit: <code>[H⁺]₂ = 10<sup>−3.6</sup> = 10<sup>0.4</sup> × 10<sup>−4</sup> M</code> (tức <code>100 × 10<sup>0.4</sup> μmol/L</code>).</li>
-          </ul>
-          <p><b>Bước 2 (Giản ước thừa số chung 10<sup>0.4</sup> để thu ngay tỉ số nguyên):</b> Chia trực tiếp hai biểu thức vừa tách:</p>
-          <div class="math-block">${H.frac('[H⁺]₂', '[H⁺]₁')} = ${H.frac('10<sup>0.4</sup> × 10<sup>−4</sup>', '10<sup>0.4</sup> × 10<sup>−6</sup>')} = ${H.frac('10<sup>−4</sup>', '10<sup>−6</sup>')} = 10<sup>−4 − (−6)</sup> = 10<sup>2</sup> = 100 &nbsp;(lần)</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ về <code>100 lần</code>. Kỹ thuật tách phần bù thập phân ở <b>Cách 2</b> là mẹo tính nhẩm cực mạnh trong các vòng thi <i>không cho dùng máy tính bỏ túi</i> (như vòng loại ANCQ hoặc Chemie – die stimmt! lớp 7–8): ngay cả khi đề hỏi chênh lệch <code>ΔpH = 2.3</code> đơn vị (ví dụ từ <code>pH = 5.6</code> xuống <code>pH = 3.3</code>), biết sẵn <code>10<sup>0.3</sup> ≈ 2</code> giúp bạn nhẩm ngay <code>10<sup>2.3</sup> = 10<sup>2</sup> × 10<sup>0.3</sup> ≈ 100 × 2 = 200 lần</code> chỉ trong 5 giây!</p>
-      `,
-        finalAnswerHtml: 'Nồng độ ion <code>H⁺</code> trong mẫu mưa axit cao gấp <code>100 lần</code> so với nước mưa tự nhiên sạch.',
-        answerCalcHtml: `<code>ΔpH = pH₁ − pH₂ = 5.6 − 3.6 = 2.0 (đơn vị pH) ⟹ k = [H⁺]₂ ÷ [H⁺]₁ = 10<sup>ΔpH</sup> = 10<sup>2.0</sup> = 10 × 10 = 100 lần</code>.`,
-        answerVerifyHtml: `Kiểm chứng trực tiếp qua nồng độ mol: <code>[H⁺]₁ = 10<sup>−5.6</sup> ≈ 2.512 × 10<sup>−6</sup> M</code> và <code>[H⁺]₂ = 10<sup>−3.6</sup> ≈ 2.512 × 10<sup>−4</sup> M ⟹ (2.512 × 10<sup>−4</sup>) ÷ (2.512 × 10<sup>−6</sup>) = 100</code> (khớp 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy tư duy tuyến tính kinh điển về thang pH ở Bài 2</div><ul><li><b>Bẫy 1 (Nhân tuyến tính độ giảm ΔpH với 10 thay vì lấy lũy thừa 10<sup>ΔpH</sup>):</b> Thấy giảm <code>2.0</code> đơn vị pH và mỗi đơn vị ứng với <code>10</code> lần liền lấy <code>2 × 10 = 20</code> (dẫn tới đáp số sai <code>20 lần</code>; tương tự nếu giảm <code>3</code> đơn vị sẽ nhầm thành <code>30</code> thay vì <code>1000</code>!).</li><li><b>Bẫy 2 (Lập tỉ số trực tiếp của hai con số pH):</b> Lấy <code>5.6 ÷ 3.6 ≈ 1.56</code> (dẫn tới đáp số sai <code>1.56 lần</code>, đánh giá thấp mức độ độc hại của mưa axit gần 65 lần!).</li><li><b>Bẫy 3 (Ngộ nhận nước mưa tự nhiên sạch phải có pH = 7.0):</b> Nếu tự ý thay <code>pH₁ = 5.6</code> của đề bài bằng <code>7.0</code> của nước cất tinh khiết không tiếp xúc không khí, bạn sẽ tính ra <code>10<sup>7.0 − 3.6</sup> = 10<sup>3.4</sup> ≈ 2512 lần</code> (sai câu hỏi của đề!).</li></ul>`
-      },
-
-      exam3: {
-        title: 'Pha Loãng Axit Mạnh HCl Trong Bình Định Mức & Sự Dịch Chuyển pH',
-        exam: 'Chemie – die stimmt! (Đức — Vòng Tiểu Bang Landesrunde)',
-        twistSummary: 'Đọc chuẩn thao tác bình định mức "thêm nước đến vạch 1000 mL" để tính hệ số pha loãng 100 lần và độ tăng pH tương ứng.',
-        answerUnit: '',
-        answerTolerance: { value: 3, relTol: 0.005, absTol: 0.02 },
-        answerPlaceholder: 'Nhập giá trị pH của dung dịch sau pha loãng...',
-        acceptedAnswers: ['3', '3.0'],
-        statementHtml: `
-          <p>Trong phòng thí nghiệm Hóa Phân tích, một học sinh dùng pipet hút chính xác <code>10.0 mL</code> dung dịch axit mạnh <code>HCl</code> có <code>pH = 1.0</code> (tương ứng nồng độ ion hiđro <code>[H⁺] = 0.10 M</code>) cho vào bình định mức dung tích <code>1000 mL</code>, sau đó châm thêm nước cất tinh khiết đến đúng vạch khắc <code>1000 mL</code> (<code>1.00 L</code>) và đậy nút lắc đều đồng nhất. Bỏ qua sự điện ly rất nhỏ của nước nguyên chất.</p>
-          <p>Tính giá trị <code>pH</code> của dung dịch axit <code>HCl</code> sau khi pha loãng.</p>
-        `,
-        hints: [
-          'Chú ý thao tác thực hành bình định mức: "thêm nước đến đúng vạch <code>1000 mL</code>" nghĩa là thể tích cuối cùng của cả dung dịch là <code>V₂ = 1000 mL</code> (không phải <code>1010 mL</code>!).',
-          'Khi pha loãng bằng nước cất, số mol ion <code>H⁺</code> từ <code>HCl</code> được bảo toàn: <code>C₁ × V₁ = C₂ × V₂</code>. Hãy tính nồng độ <code>[H⁺]₂</code> mới!',
-          'Đổi nồng độ <code>[H⁺]₂</code> về dạng lũy thừa <code>10<sup>−k</sup> M</code> để đọc thẳng giá trị <code>pH = k</code>.'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Khi pha loãng một dung dịch axit mạnh đã điện ly hoàn toàn như <code>HCl → H⁺ + Cl⁻</code> bằng nước cất, tổng số hạt ion <code>H⁺</code> bơi trong bình không hề mất đi (chỉ có khoảng cách trung bình giữa chúng giãn rộng ra do thể tích dung dịch tăng lên). Bài toán kiểm tra đồng thời hai năng lực cốt lõi của thí sinh Olympiad thực nghiệm: thứ nhất là hiểu đúng <b>cấu tạo bình định mức (<i>volumetric flask</i>)</b> — vạch tròn khắc trên cổ bình đo <i>tổng thể tích cuối cùng <code>V₂ = 1000 mL</code></i> chứ không phải thể tích nước đổ thêm; thứ hai là nắm vững chiều biến thiên ngược pha giữa nồng độ <code>[H⁺]</code> và <code>pH</code> — pha loãng làm axit <b>yếu bớt đi</b> nên nồng độ <code>[H⁺]</code> giảm xuống, kéo theo giá trị <code>pH</code> phải <b>tăng lên tiến dần về mốc trung tính <code>7.0</code></b> (nhưng không bao giờ vượt qua <code>7.0</code>)!</p>
-        <ol>
-          <li><b>Mở khóa 1 (Bảo toàn số mol H⁺ trong bình định mức 1000 mL):</b> Tính lượng chất <code>n(H⁺) = [H⁺]₁ × V₁</code> nằm trong <code>10.0 mL</code> dung dịch gốc rồi chia cho tổng thể tích sau định mức <code>V₂ = 1000 mL = 1.00 L</code>.</li>
-          <li><b>Mở khóa 2 (Kiểm tra điều kiện bỏ qua sự tự điện ly của nước):</b> Đối chiếu nồng độ <code>[H⁺]₂</code> mới với nồng độ <code>1.0 × 10<sup>−7</sup> M</code> của nước tinh khiết để chắc chắn nguồn <code>H⁺</code> từ <code>HCl</code> vẫn áp đảo tuyệt đối.</li>
-          <li><b>Mở khóa 3 (Quy đổi lũy thừa cơ số 10 sang giá trị pH):</b> Viết <code>[H⁺]₂ = 10<sup>−3</sup> M</code> để suy ra ngay <code>pH₂ = 3.0</code>.</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt thông số trước – sau định mức &amp; Đổi đơn vị thể tích chuẩn SI):</b></p>
-          <ul>
-            <li>Dung dịch axit mạnh <code>HCl</code> ban đầu hút bằng pipet: thể tích <code>V₁ = 10.0 mL = 0.0100 L</code>; độ axit <code>pH₁ = 1.0</code> tương ứng nồng độ <code>[H⁺]₁ = C₁ = 0.10 mol/L = 1.0 × 10<sup>−1</sup> mol/L</code>.</li>
-            <li>Dung dịch sau khi thêm nước cất đến đúng vạch bình định mức: tổng thể tích dung dịch thu được là <code>V₂ = 1000 mL = 1.00 L</code> (lượng nước cất đã châm vào xấp xỉ <code>990 mL</code>).</li>
-            <li>Giả thiết vật lí: <code>HCl</code> là chất điện ly mạnh phân ly hoàn toàn 100%, và bỏ qua lượng <code>H⁺</code> cực nhỏ do nước tự phân ly (<code>10<sup>−7</sup> M</code>).</li>
-            <li>Đại lượng cần tìm: giá trị <code>pH₂</code> (không có đơn vị) của dung dịch sau pha loãng.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Khóa chính xác cặp thể tích trước – sau của bình định mức là <code>V₁ = 10.0 mL</code> và <code>V₂ = 1000 mL</code> (tỉ lệ thể tích tăng đúng <code>100</code> lần).</p>
-
-          <p><b>Bước 2 (Áp dụng Định luật Bảo toàn Số mol khi pha loãng &amp; Liên hệ [H⁺] – pH):</b> Khi chỉ thêm nước tinh khiết vào dung dịch <code>HCl</code> (và ở vùng nồng độ đủ lớn hơn rất nhiều so với <code>10<sup>−7</sup> M</code>), tổng số mol ion <code>H⁺</code> trước và sau khi pha loãng là không đổi:</p>
-          <div class="math-block">n(H⁺) = [H⁺]₁ × V₁ = [H⁺]₂ × V₂ &nbsp;&nbsp;⟹&nbsp;&nbsp; [H⁺]₂ = [H⁺]₁ × ${H.frac('V₁', 'V₂')}</div>
-          <p>Khi nồng độ mới được biểu diễn dưới dạng lũy thừa âm của cơ số <code>10</code> là <code>[H⁺]₂ = 1.0 × 10<sup>−p</sup> mol/L</code> (với <code>p ≤ 6</code> để <code>10<sup>−p</sup> ≫ 10<sup>−7</sup></code>), giá trị <code>pH</code> của dung dịch bằng đúng số đối của số mũ: <code>pH₂ = p</code>.</p>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức pha loãng <code>[H⁺]₂ = [H⁺]₁ × (V₁ ÷ V₂)</code> và kiểm soát điều kiện áp dụng <code>[H⁺]₂ ≫ 10<sup>−7</sup> M</code>.</p>
-
-          <p><b>Bước 3 (Thay số tính toán tuần tự không nhảy bước &amp; Suy ra giá trị pH₂):</b> Tính số mol ion <code>H⁺</code> lấy vào từ <code>10.0 mL</code> dung dịch gốc và nồng độ mol <code>[H⁺]₂</code> trong bình định mức <code>1.00 L</code>:</p>
-          <div class="math-block">n(H⁺) = 0.10 mol/L × 0.0100 L = 0.00100 mol = 1.0 × 10<sup>−3</sup> mol</div>
-          <div class="math-block">[H⁺]₂ = ${H.frac('1.0 × 10<sup>−3</sup> mol', '1.00 L')} = 0.0010 mol/L = 1.0 × 10<sup>−3</sup> M</div>
-          <p>Vì <code>1.0 × 10<sup>−3</sup> M</code> lớn gấp <code>10 000</code> lần nồng độ <code>1.0 × 10<sup>−7</sup> M</code> của nước tinh khiết, phép bỏ qua sự điện ly của nước hoàn toàn chính xác. Từ <code>[H⁺]₂ = 10<sup>−3.0</sup> M</code>, ta đọc trực tiếp giá trị <code>pH</code> mới:</p>
-          <div class="math-block">pH₂ = 3.0 &nbsp;(hay viết gọn là 3)</div>
-          <p>✅ <b>Chốt Bước 3:</b> Sau khi pha loãng lên <code>1000 mL</code>, nồng độ <code>[H⁺]</code> giảm xuống <code>10<sup>−3</sup> M</code> và dung dịch có <code>pH = 3.0</code>.</p>
-
-          <p><b>Bước 4 (Thử lại theo quy luật bậc thang lôgarit, Kiểm tra giới hạn trung tính &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Thử lại bằng quy luật bậc 10:</b> Thể tích tăng từ <code>10.0 mL</code> lên <code>1000 mL</code> (gấp <code>100 = 10<sup>2</sup></code> lần) làm nồng độ <code>[H⁺]</code> giảm đi <code>10<sup>2</sup></code> lần, tương ứng <code>pH</code> phải tăng thêm <code>2.0</code> đơn vị: <code>1.0 + 2.0 = 3.0</code> (khớp 100%!).</li>
-            <li><b>Kiểm tra giới hạn vật lí của axit:</b> Dung dịch axit loãng vẫn phải có tính axit (<code>1.0 &lt; pH₂ &lt; 7.0</code>); giá trị <code>3.0</code> nằm hoàn toàn hợp lý trong miền axit.</li>
-            <li><b>Kết luận:</b> Giá trị <code>pH</code> của dung dịch sau khi pha loãng bằng <code>3</code> (<code>3.0</code>).</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tính hệ số pha loãng thể tích F của quy trình định mức):</b> Gọi <code>F = V₂ ÷ V₁</code> là hệ số pha loãng (<i>Dilution Factor</i>). Khi đưa <code>V₁ = 10.0 mL</code> lên thành <code>V₂ = 1000 mL</code>, hệ số pha loãng bằng:</p>
-          <div class="math-block">F = ${H.frac('V₂', 'V₁')} = ${H.frac('1000 mL', '10.0 mL')} = 100 = 10<sup>2</sup></div>
-          <p><b>Bước 2 (Áp dụng công thức cộng số mũ pha loãng trên thang pH):</b> Với mọi dung dịch axit mạnh một nấc hoặc nhiều nấc đã phân ly hoàn toàn (miễn là sau pha loãng vẫn thỏa mãn <code>pH<sub>sau</sub> ≤ 6.0</code>), pha loãng gấp <code>F = 10<sup>k</sup></code> lần sẽ cộng trực tiếp <code>+k</code> đơn vị vào giá trị <code>pH</code> ban đầu mà không cần biết nồng độ <code>0.10 M</code> trung gian:</p>
-          <div class="math-block">pH₂ = pH₁ + k = 1.0 + 2.0 = 3.0</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Cạm bẫy kinh điển ở vùng siêu loãng pH → 7):</b> Ở bài toán này, <b>Cách 2</b> cho phép nhẩm ra đáp số <code>3.0</code> chỉ trong 2 giây ngay cả khi đề bài cho số lẻ (ví dụ pha loãng dung dịch <code>HCl</code> có <code>pH = 1.37</code> đi <code>100</code> lần thì thu ngay <code>pH = 3.37</code> không cần đổi ra nồng độ!). Tuy nhiên, một học sinh Olympiad sắc sảo luôn nhớ "vạch đỏ cảnh giới" từ <b>Cách 1</b>: nếu lấy axit <code>pH = 5.0</code> pha loãng <code>1000 = 10<sup>3</sup></code> lần mà máy móc cộng <code>5.0 + 3.0 = 8.0</code> (axit biến thành bazơ!) thì sẽ sập bẫy chấn động nhất Hóa Phân tích — vì ở vùng <code>[H⁺] ≤ 10<sup>−6</sup> M</code> bắt buộc phải cộng thêm <code>H⁺</code> tự điện ly của nước để <code>pH</code> chỉ tiệm cận sát <code>6.98 &lt; 7.0</code>!</p>
-      `,
-        finalAnswerHtml: 'Giá trị <code>pH</code> của dung dịch <code>HCl</code> sau khi pha loãng bằng <code>3</code> (<code>3.0</code>).',
-        answerCalcHtml: `<code>F = V₂ ÷ V₁ = 1000 ÷ 10.0 = 100 = 10<sup>2</sup> ⟹ [H⁺]₂ = 0.10 ÷ 100 = 1.0 × 10<sup>−3</sup> M ⟹ pH₂ = 1.0 + 2.0 = 3.0</code>.`,
-        answerVerifyHtml: `Kiểm tra bảo toàn số mol <code>H⁺</code>: trước pha loãng <code>n₁ = 10<sup>−1</sup> M × 0.0100 L = 1.00 × 10<sup>−3</sup> mol</code>; sau pha loãng ở <code>pH = 3.0</code> có <code>n₂ = 10<sup>−3</sup> M × 1.00 L = 1.00 × 10<sup>−3</sup> mol</code> (khớp 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy dụng cụ bình định mức &amp; chiều dịch chuyển pH ở Bài 3</div><ul><li><b>Bẫy 1 (Cộng nhầm thể tích cuối thành 10.0 + 1000 = 1010 mL):</b> Chưa quen thao tác bình định mức nên đọc nhầm "thêm nước đến vạch <code>1000 mL</code>" thành "đổ thêm <code>1000 mL</code> nước vào <code>10 mL</code> axit" (tính ra <code>[H⁺]₂ = 1 ÷ 1010 M</code>, làm lệch kết quả).</li><li><b>Bẫy 2 (Trừ ngược pH hoặc nhân chia trực tiếp trên con số pH):</b> Nghĩ "nồng độ giảm 100 lần thì pH cũng giảm 100 lần" (<code>1.0 ÷ 100 = 0.01</code>) hoặc trừ ngược <code>1.0 − 2.0 = −1.0</code>. Hãy nhớ: axit càng loãng thì <code>pH</code> càng tăng tiến về <code>7</code>!</li><li><b>Bẫy 3 (Kèm đơn vị M hoặc mol/L vào giá trị pH):</b> Đại lượng <code>pH</code> là lôgarit không thứ nguyên nên hoàn toàn không có đơn vị.</li></ul>`
-      },
-
-      exam4: {
-        title: 'Phục Hồi Hồ Nước Ngọt Bắc Âu Nhiễm Mưa Axit Bằng Bột Đá Vôi CaCO₃',
-        exam: 'Nordic / Swedish Junior Chemistry Challenge — Hóa Học Môi Trường',
-        twistSummary: 'Tính toán chiến dịch rải bột đá vôi quy mô hồ sinh thái 20 triệu lít nước với phương trình trung hòa hai ion H⁺ trên mỗi phân tử CaCO₃.',
-        answerUnit: 'kg',
-        answerTolerance: { value: 100, relTol: 0.005, absTol: 0.2 },
-        answerPlaceholder: 'Nhập khối lượng CaCO₃ tối thiểu cần dùng (kg)...',
-        acceptedAnswers: ['100'],
-        statementHtml: `
-          <p>Tại bán đảo Scandinavia (Bắc Âu), hàng nghìn hồ nước ngọt trên nền đá granit nghèo khoáng bị axit hóa do mưa axit xuyên biên giới, đe dọa sự sống của cá hồi. Xét một hồ nước ngọt nhỏ có thể tích nước <code>V = 2.0 × 10⁷ L</code> bị nhiễm axit đến <code>pH = 4.0</code> (tương ứng nồng độ ion <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>). Các nhà khoa học môi trường dùng trực thăng rải bột đá vôi tinh khiết <code>CaCO₃</code> (<code>M = 100 g/mol</code>) xuống mặt hồ để trung hòa vừa hết toàn bộ lượng ion <code>H⁺</code> dư theo phương trình ion rút gọn: <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code>.</p>
-          <p>Tính khối lượng <code>CaCO₃</code> tinh khiết tối thiểu cần dùng (theo đơn vị <code>kg</code>) để trung hòa hết lượng ion <code>H⁺</code> dư trong hồ.</p>
-        `,
-        hints: [
-          'Nhân nồng độ ion <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code> với tổng thể tích hồ <code>V = 2.0 × 10⁷ L</code> (áp dụng quy tắc nhân lũy thừa <code>10⁻⁴ × 10⁷ = 10³</code>) để tìm tổng số mol <code>H⁺</code> trong toàn bộ hồ.',
-          'Quan sát kỹ hệ số phương trình: <code>1 mol CaCO₃</code> tiêu diệt được <code>2 mol H⁺</code>, vậy số mol <code>CaCO₃</code> bằng <b>một nửa</b> số mol <code>H⁺</code>!',
-          'Tính khối lượng <code>CaCO₃</code> ra đơn vị gam (<code>g</code>) rồi chia cho <code>1000</code> để đổi sang đơn vị kilôgam (<code>kg</code>) theo đúng yêu cầu đề bài.'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Ở Thụy Điển và Na Uy từ thập niên 1970, kỹ thuật rải bột đá vôi mịn (<i>lake liming</i>) được ưu tiên tuyệt đối thay vì đổ xút ăn da <code>NaOH</code> hay vôi sống <code>CaO</code>, bởi vì đá vôi <code>CaCO₃</code> là một chất trung hòa "tự điều tiết sinh thái": nó hòa tan nhanh khi gặp môi trường axit (<code>pH = 4.0</code>), nhưng nếu lỡ rải hơi dư một chút thì phần <code>CaCO₃</code> dư cũng chỉ lắng êm dịu ở đáy hồ ở mức <code>pH ≈ 7.5 – 8.2</code> chứ không bao giờ gây sốc kiềm giết chết thủy sinh vật! Về mặt tính toán định lượng quy mô lớn (<code>2.0 × 10⁷ L</code>), hai chướng ngại lớn nhất hạ gục thí sinh là: quên chia đôi số mol <code>H⁺</code> theo tỉ lệ <code>1 CaCO₃ : 2 H⁺</code>, và rối loạn các con số <code>0</code> khi nhân lũy thừa <code>10⁷ × 10⁻⁴</code> rồi đổi từ <code>gam</code> sang <code>kilôgam</code>.</p>
-        <ol>
-          <li><b>Mở khóa 1 (Kiểm toán tổng lượng mol ion H⁺ trên toàn bộ thể tích hồ bằng quy tắc số mũ):</b> Nhân <code>(1.0 × 10⁻⁴ mol/L) × (2.0 × 10⁷ L)</code>, gom riêng phần số mũ <code>10<sup>−4 + 7</sup> = 10³</code> để thu gọn ngay <code>n(H⁺) = 2000 mol</code> không sợ đếm thiếu số <code>0</code>.</li>
-          <li><b>Mở khóa 2 (Áp dụng tỉ lệ tỉ lượng 1 : 2 của gốc cacbonat CO₃²⁻):</b> Mỗi gốc <code>CO₃²⁻</code> gắn với <code>2</code> ion <code>H⁺</code> để thoát ra <code>CO₂ + H₂O</code>, nên lượng đá vôi tối thiểu chỉ bằng <code>n(CaCO₃) = n(H⁺) ÷ 2 = 1000 mol</code>.</li>
-          <li><b>Mở khóa 3 (Quy đổi khối lượng mol sang đơn vị thực địa kilôgam):</b> Biết <code>1 mol CaCO₃ = 100 g = 0.100 kg</code>, nhân với <code>1000 mol</code> để khóa gọn đáp số theo <code>kg</code>.</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt thông số thủy văn hồ Bắc Âu, Khối lượng mol theo kg &amp; Mục tiêu tính toán):</b></p>
-          <ul>
-            <li>Thể tích nước trong hồ: <code>V = 2.0 × 10⁷ L</code> (<code>20 000 000 L</code> hay <code>20 000 m³</code>).</li>
-            <li>Độ axit hiện tại của nước hồ: <code>pH = 4.0</code>, ứng với nồng độ mol ion hiđro <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>.</li>
-            <li>Tác nhân xử lý: bột đá vôi tinh khiết <code>CaCO₃</code> có khối lượng mol <code>M(CaCO₃) = 40 + 12 + 3 × 16 = 100 g/mol = 0.100 kg/mol</code>.</li>
-            <li>Đại lượng cần tìm: khối lượng <code>m(CaCO₃)</code> tối thiểu cần rải (đơn vị: <code>kg</code>) khi phản ứng xảy ra vừa đủ 100% trên toàn bộ thể tích hồ.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Đổi sẵn khối lượng mol <code>M(CaCO₃) = 100 g/mol = 0.100 kg/mol</code> giúp nối thẳng từ số mol ra kilôgam cực kỳ an toàn.</p>
-
-          <p><b>Bước 2 (Áp dụng công thức tổng số mol chất tan &amp; Phương trình tỉ lượng trung hòa đá vôi):</b> Giả sử nước hồ khuấy trộn đồng đều ở <code>pH = 4.0</code> và toàn bộ bột <code>CaCO₃</code> mịn tiếp xúc phản ứng hoàn toàn với ion <code>H⁺</code> dư (bỏ qua hệ đệm axit yếu tự nhiên khác trong nước hồ). Phương trình ion rút gọn là:</p>
-          <div class="math-block">CaCO₃(r) + 2H⁺(dd) ${H.rxn('')} Ca²⁺(dd) + CO₂↑ + H₂O(l)</div>
-          <p>Từ định nghĩa nồng độ mol <code>n(H⁺) = [H⁺] × V</code> và tỉ lệ hệ số cân bằng <code>n(CaCO₃) : n(H⁺) = 1 : 2</code>, ta thiết lập biểu thức chữ tổng hợp:</p>
-          <div class="math-block">n(CaCO₃) = ${H.frac('n(H⁺)', '2')} = ${H.frac('[H⁺] × V', '2')} &nbsp;&nbsp;⟹&nbsp;&nbsp; m(CaCO₃) = ${H.frac('[H⁺] × V', '2')} × M(CaCO₃)</div>
-          <p>✅ <b>Chốt Bước 2:</b> Khóa chặt mẫu số <code>2</code> trong công thức <code>m(CaCO₃) = ([H⁺] × V ÷ 2) × M(CaCO₃)</code>.</p>
-
-          <p><b>Bước 3 (Thay số biến đổi lũy thừa cơ số 10 tuần tự không nhảy bước):</b> Tính tổng số mol ion <code>H⁺</code> đang tồn tại trong <code>2.0 × 10⁷ L</code> nước hồ:</p>
-          <div class="math-block">n(H⁺) = (1.0 × 10⁻⁴ mol/L) × (2.0 × 10⁷ L) = 2.0 × 10<sup>−4 + 7</sup> mol = 2.0 × 10³ mol = 2000 mol</div>
-          <p>Tính số mol bột đá vôi <code>CaCO₃</code> tối thiểu cần dùng để trung hòa vừa hết <code>2000 mol H⁺</code>:</p>
-          <div class="math-block">n(CaCO₃) = ${H.frac('2000 mol', '2')} = 1000 mol</div>
-          <p>Tính khối lượng <code>CaCO₃</code> theo đơn vị gam rồi quy đổi chuẩn xác sang kilôgam (<code>1 kg = 1000 g</code>):</p>
-          <div class="math-block">m(CaCO₃) = 1000 mol × 100 g/mol = 100 000 g = ${H.frac('100 000', '1000')} kg = 100 kg</div>
-          <p>✅ <b>Chốt Bước 3:</b> Lượng bột đá vôi <code>CaCO₃</code> tinh khiết tối thiểu cần rải xuống hồ là chính xác <code>100 kg</code>.</p>
-
-          <p><b>Bước 4 (Thử lại từ 100 kg đá vôi suy ngược ra độ axit của hồ &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Thử lại ngược về pH đầu:</b> <code>100 kg = 100 000 g CaCO₃</code> tương ứng <code>100 000 ÷ 100 = 1000 mol CaCO₃</code>, tiêu thụ tối đa <code>2 × 1000 = 2000 mol H⁺</code>. Chia cho thể tích hồ <code>2.0 × 10⁷ L</code> cho nồng độ <code>[H⁺] = 2000 ÷ (2.0 × 10⁷) = 1.0 × 10⁻⁴ mol/L</code>, tức <code>pH = 4.0</code> (khớp 100% đề gốc!).</li>
-            <li><b>Nhận xét thực tiễn môi trường:</b> Trong thực tế tại Thụy Điển, các kỹ sư thường rải lượng bột đá vôi cao hơn mức lý thuyết tối thiểu <code>100 kg</code> khoảng <code>1.5 – 2</code> lần để tạo thêm hệ đệm <code>HCO₃⁻</code> dự phòng cho các đợt tuyết axit tan vào mùa xuân và bù cho phần hạt đá to lắng bùn chưa kịp tan hết.</li>
-            <li><b>Kết luận:</b> Khối lượng <code>CaCO₃</code> tối thiểu cần dùng là <code>100 kg</code>.</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tính định mức liều lượng đá vôi chuẩn trên mỗi mét khối nước hồ ở pH = 4.0):</b> Các kỹ sư môi trường Bắc Âu luôn lập sẵn định mức <i>số gam đá vôi cho <code>1 m³</code> (<code>1000 L</code>) nước hồ</i>. Xét <code>1 m³ = 10³ L</code> nước hồ ở <code>pH = 4.0</code> (<code>[H⁺] = 10⁻⁴ mol/L</code>): lượng ion <code>H⁺</code> trong mỗi mét khối là <code>10³ × 10⁻⁴ = 0.10 mol H⁺</code>, cần <code>0.10 ÷ 2 = 0.050 mol CaCO₃</code>, tương ứng định mức khối lượng:</p>
-          <div class="math-block">D<sub>chuẩn</sub>(pH = 4.0) = 0.050 mol/m³ × 100 g/mol = 5.0 g/m³ = 0.0050 kg/m³</div>
-          <p><b>Bước 2 (Nhân định mức với tổng dung tích hồ tính theo mét khối):</b> Đổi thể tích hồ <code>V = 2.0 × 10⁷ L</code> sang đơn vị mét khối (<code>1 m³ = 10³ L</code>) được <code>V = 2.0 × 10⁴ m³ = 20 000 m³</code>, rồi nhân với định mức:</p>
-          <div class="math-block">m(CaCO₃) = 0.0050 kg/m³ × 20 000 m³ = 100 kg</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> <b>Cách 2</b> chia nhỏ bài toán khổng lồ <code>10⁷ L</code> thành bài toán <code>1 m³</code> cực kỳ gọn nhẹ (<code>5.0 g/m³</code> — chỉ bằng một thìa cà phê bột đá vôi cho mỗi bồn nước <code>1 m³</code>!), giúp người làm có trực giác kiểm soát độ lớn con số ngay lập tức (<code>20 000</code> bồn nước × <code>5 g</code> = <code>100 kg</code>) và không bao giờ trượt nhầm một bậc <code>10</code> nào khi quy đổi giữa <code>g</code>, <code>kg</code> và <code>tấn</code> trong đề thi Hóa học Môi trường!</p>
-      `,
-        finalAnswerHtml: 'Khối lượng bột đá vôi <code>CaCO₃</code> tối thiểu cần dùng để trung hòa hồ nước là <code>100 kg</code>.',
-        answerCalcHtml: `<code>n(H⁺) = (1.0 × 10⁻⁴) × (2.0 × 10⁷) = 2000 mol ⟹ n(CaCO₃) = 2000 ÷ 2 = 1000 mol ⟹ m(CaCO₃) = 1000 × 100 g = 100 000 g = 100 kg</code>.`,
-        answerVerifyHtml: `Định mức trên mỗi <code>1 L</code> nước hồ: <code>0.5 × 10⁻⁴ mol CaCO₃/L × 100 g/mol = 5.0 × 10⁻³ g/L</code>; nhân với <code>2.0 × 10⁷ L</code> cho <code>1.0 × 10⁵ g = 100 kg</code> (khớp tuyệt đối 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy tỉ lượng &amp; quy đổi bậc lũy thừa ở Bài 4</div><ul><li><b>Bẫy 1 (Quên chia đôi số mol theo hệ số 1 CaCO₃ : 2 H⁺):</b> Gán nhầm <code>n(CaCO₃) = n(H⁺) = 2000 mol</code> rồi nhân <code>0.100 kg/mol</code> (dẫn tới đáp số sai gấp đôi: <code>200 kg</code>).</li><li><b>Bẫy 2 (Điền khối lượng theo gam thay vì đổi sang kilôgam):</b> Tính đúng <code>100 000 g</code> nhưng quên chia cho <code>1000</code> trước khi điền vào ô đáp án có đơn vị <code>kg</code> (dẫn tới đáp số sai <code>100000</code>).</li><li><b>Bẫy 3 (Cộng trừ nhầm số mũ lũy thừa 10⁻⁴ × 10⁷):</b> Nhẩm nhầm <code>−4 + 7 = 2</code> hoặc <code>4</code> khiến kết quả bị lệch một bậc mười (dẫn tới đáp số sai <code>10 kg</code> hoặc <code>1000 kg</code>).</li></ul>`
-      }
-    },
-
-    /* ======================================================================
-       CHUYÊN ĐỀ 108: ĐỊNH LUẬT KHÍ BOYLE–CHARLES, TÚI KHÍ NaN₃ & THU KHÍ ĐẨY NƯỚC
-       ====================================================================== */
-    {
-      id: 108,
-      grade: 1,
-      domain: 'phys',
-      curriculumRank: 8,
-      traditions: ['eu_cont', 'us', 'asia'],
-      topic: 'Dạng 8: Định Luật Khí Boyle–Charles, Túi Khí NaN₃ & Thu Khí Đẩy Nước',
-      shortTitle: 'Định Luật Khí Boyle–Charles, Túi Khí NaN₃ & Thu Khí Đẩy Nước',
-      title: 'Hiệu Chỉnh Áp Suất Hơi Nước Bão Hòa Khi Thu Khí O₂ Bằng Ống Đo Khí Eudiometer',
-      exam: 'Chemie – die stimmt! (Đức) & Waterloo Avogadro Prep (Canada)',
-      stars: 2,
-      vizId: 'chem_108_gaslaw',
-      vizTitle: 'Ống Đo Khí Eudiometer Đẩy Nước, Định Luật Boyle–Charles & Túi Khí NaN₃',
-      vizGuideHtml: 'Điều chỉnh áp suất, nhiệt độ tuyệt đối Kelvin và độ bão hòa hơi nước để quan sát thể tích thực của chất khí lý tưởng.',
-      answerUnit: 'mmol',
-      answerTolerance: { value: 25, relTol: 0.008, absTol: 0.15 },
-      answerPlaceholder: 'Nhập số mmol khí O₂ khô thu được...',
-      acceptedAnswers: ['25', '25.0'],
-      statementHtml: `
-        <p>Trong thí nghiệm thu khí oxi <code>O₂</code> bằng phương pháp đẩy nước bên trong ống đo khí chia vạch (<i>Eudiometer</i>) ở nhiệt độ phòng <code>27 °C</code> (<code>T = 300 K</code>), học sinh nâng hạ ống sao cho mực nước bên trong ống ngang bằng với mực nước ngoài chậu; khi đó tổng áp suất hỗn hợp khí ẩm trong ống đúng bằng áp suất khí quyển bên ngoài <code>P<sub>tổng</sub> = 786.7 mmHg</code> và thể tích khí đọc được trên ống là <code>V = 615 mL</code> (<code>0.615 L</code>). Biết áp suất hơi nước bão hòa ở <code>27 °C</code> là <code>P(H₂O) = 26.7 mmHg</code>, quy đổi <code>1.000 atm = 760.0 mmHg</code> và hằng số khí lý tưởng <code>R = 0.0820 L·atm/(mol·K)</code>.</p>
-        <p>Tính số milimol (theo đơn vị <code>mmol</code>) khí <code>O₂</code> khô thực tế thu được trong ống đo khí.</p>
-      `,
-      hints: [
-        'Khí thu được phía trên mặt nước luôn là <b>hỗn hợp khí ẩm</b> gồm <code>O₂</code> và hơi nước bão hòa! Theo Định luật Dalton, hãy lấy <code>P<sub>tổng</sub> − P(H₂O)</code> để tìm áp suất riêng phần của riêng khí <code>O₂</code> khô.',
-        'Đổi áp suất riêng phần của <code>O₂</code> khô từ <code>mmHg</code> sang <code>atm</code> (chia cho <code>760.0</code>), dùng thể tích <code>V = 0.615 L</code> và nhiệt độ tuyệt đối <code>T = 300 K</code>.',
-        'Áp dụng phương trình trạng thái khí lý tưởng <code>P × V = n × R × T</code> để tìm số <code>mol</code> khí <code>O₂</code>, sau đó nhân <code>1000</code> để đổi ra <code>mmol</code>.'
-      ],
-      thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Phương pháp thu khí đẩy nước vào ống úp ngược <i>Eudiometer</i> là kỹ thuật cổ điển nhất để đo thể tích các khí ít tan trong nước như <code>O₂, H₂, N₂</code>. Thế nhưng không gian khí phía trên mặt nước trong ống hoàn toàn không phải là <code>O₂</code> tinh khiết 100%! Ngay khi bọt khí sục qua cột nước ở <code>27 °C</code>, các phân tử nước lỏng lập tức bay hơi trộn lẫn vào khoảng không đó cho đến khi đạt trạng thái cân bằng bão hòa hơi nước với áp suất riêng phần <code>P(H₂O) = 26.7 mmHg</code>. Thao tác thực hành "chỉnh mực nước trong ống ngang bằng mực nước ngoài chậu" giúp triệt tiêu áp suất cột nước thủy tĩnh để đảm bảo <code>P<sub>khí trong ống</sub> = P<sub>khí quyển</sub> = 786.7 mmHg</code>; nhưng nếu bạn đem thẳng con số <code>786.7 mmHg</code> lắp vào phương trình <code>PV = nRT</code>, bạn đã đếm gộp cả số mol hơi nước thành số mol <code>O₂</code>! Bắt buộc phải dùng <b>Định luật áp suất riêng phần Dalton</b> trừ bỏ phần áp suất hơi nước trước tiên.</p>
-        <ol>
-          <li><b>Mở khóa 1 (Tách áp suất riêng phần của O₂ khô khỏi hơi nước bão hòa):</b> Theo Định luật Dalton, <code>P(O₂) = P<sub>tổng</sub> − P(H₂O) = 786.7 − 26.7 = 760.0 mmHg</code>, đổi sang đơn vị chuẩn khí quyển vừa đẹp tròn <code>1.000 atm</code>.</li>
-          <li><b>Mở khóa 2 (Đồng bộ hóa tứ giác đơn vị P – V – T – R):</b> Để khớp với hằng số <code>R = 0.0820 L·atm/(mol·K)</code>, các đại lượng phải ở đúng hệ <code>P (atm)</code>, <code>V = 0.615 L</code> và nhiệt độ tuyệt đối <code>T = 27 + 273 = 300 K</code>.</li>
-          <li><b>Mở khóa 3 (Giải phương trình trạng thái và quy đổi sang milimol):</b> Tính <code>n(O₂) = (P × V) ÷ (R × T)</code> ra đơn vị <code>mol</code> rồi nhân <code>1000</code> về đúng đơn vị <code>mmol</code> đề yêu cầu.</li>
-        </ol>
-      `,
-      solutions: [
-        {
-          tab: 'Cách 1: Định luật Dalton & PV = nRT ★',
-          title: 'Trừ áp suất hơi nước bão hòa và giải phương trình trạng thái khí lý tưởng',
-          bodyHtml: `
-            <p><b>Bước 1 (Tóm tắt dữ kiện ống đo khí Eudiometer &amp; Đồng bộ hóa hệ đơn vị chuẩn với hằng số R):</b></p>
-            <ul>
-              <li>Điều kiện cân bằng thủy tĩnh (hai mặt thoáng trong và ngoài ống ngang nhau): tổng áp suất khí ẩm trong ống bằng áp suất khí quyển <code>P<sub>tổng</sub> = 786.7 mmHg</code>.</li>
-              <li>Áp suất hơi nước bão hòa ở <code>t = 27 °C</code>: <code>P(H₂O) = 26.7 mmHg</code>; hệ số đổi đơn vị: <code>1.000 atm = 760.0 mmHg</code>.</li>
-              <li>Thể tích toàn phần của vùng khí trong ống (cũng là thể tích mà riêng <code>O₂</code> chiếm chỗ): <code>V = 615 mL = 0.615 L</code>.</li>
-              <li>Nhiệt độ tuyệt đối Kelvin: <code>T = 27 + 273 = 300 K</code>; hằng số khí lý tưởng: <code>R = 0.0820 L·atm/(mol·K)</code>.</li>
-              <li>Đại lượng cần tìm: lượng chất <code>n(O₂)</code> của riêng khí oxi khô thu được (đơn vị: <code>mmol</code>, với <code>1 mol = 1000 mmol</code>).</li>
-            </ul>
-            <p>✅ <b>Chốt Bước 1:</b> Khớp hoàn toàn bốn đơn vị <code>(atm, L, K, mol)</code> với thứ nguyên của hằng số khí <code>R = 0.0820 L·atm/(mol·K)</code>.</p>
-
-            <p><b>Bước 2 (Áp dụng Định luật Áp suất riêng phần Dalton &amp; Phương trình trạng thái khí lý tưởng):</b> Vì khí oxi và hơi nước không phản ứng hóa học với nhau và ở áp suất gần <code>1 atm</code> cư xử như hỗn hợp khí lý tưởng, theo Định luật Dalton tổng áp suất trong ống bằng tổng áp suất riêng phần của khí <code>O₂</code> khô và áp suất hơi nước bão hòa:</p>
-            <div class="math-block">P<sub>tổng</sub> = P(O₂) + P(H₂O) &nbsp;&nbsp;⟹&nbsp;&nbsp; P(O₂) = P<sub>tổng</sub> − P(H₂O)</div>
-            <p>Áp dụng phương trình trạng thái Clapeyron – Mendeleev riêng cho thành phần khí <code>O₂</code> trong thể tích bình chứa <code>V</code> ở nhiệt độ tuyệt đối <code>T</code>:</p>
-            <div class="math-block">P(O₂) × V = n(O₂) × R × T &nbsp;&nbsp;⟹&nbsp;&nbsp; n(O₂) = ${H.frac('P(O₂) × V', 'R × T')}</div>
-            <p>✅ <b>Chốt Bước 2:</b> Thiết lập chuỗi hai công thức khép kín tách bỏ hoàn toàn sai số do hơi nước gây ra.</p>
-
-            <p><b>Bước 3 (Thay số biến đổi tuần tự không nhảy bước &amp; Đổi sang milimol):</b> Tính áp suất riêng phần của khí <code>O₂</code> khô theo <code>mmHg</code> rồi quy đổi sang <code>atm</code>:</p>
-            <div class="math-block">P(O₂) = 786.7 mmHg − 26.7 mmHg = 760.0 mmHg = ${H.frac('760.0 mmHg', '760.0 mmHg/atm')} = 1.000 atm</div>
-            <p>Thay <code>P(O₂) = 1.000 atm</code>, <code>V = 0.615 L</code>, <code>R = 0.0820 L·atm/(mol·K)</code> và <code>T = 300 K</code> vào biểu thức số mol:</p>
-            <div class="math-block">n(O₂) = ${H.frac('1.000 atm × 0.615 L', '0.0820 L·atm/(mol·K) × 300 K')} = ${H.frac('0.615', '24.6')} mol = 0.0250 mol</div>
-            <p>Quy đổi từ đơn vị <code>mol</code> sang đơn vị <code>mmol</code> (<code>× 1000</code>):</p>
-            <div class="math-block">n(O₂) = 0.0250 mol × 1000 mmol/mol = 25.0 mmol = 25 mmol</div>
-            <p>✅ <b>Chốt Bước 3:</b> Số milimol khí <code>O₂</code> khô thực tế thu được trong ống Eudiometer bằng chính xác <code>25 mmol</code> (<code>25.0 mmol</code>).</p>
-
-            <p><b>Bước 4 (Thử lại bằng kiểm toán cả số mol hơi nước trong ống &amp; Kết luận):</b></p>
-            <ul>
-              <li><b>Kiểm toán số mol hơi nước đi kèm:</b> Trong cùng ống <code>615 mL</code> ở <code>300 K</code>, số mol hơi nước bão hòa là <code>n(H₂O) = [(26.7 ÷ 760.0) × 0.615] ÷ 24.6 = 0.878 mmol</code>, nên tổng số mol hỗn hợp khí ẩm là <code>25.0 + 0.878 = 25.878 mmol</code>.</li>
-              <li><b>Thử lại tổng áp suất:</b> <code>P<sub>tổng</sub> = (0.025878 × 24.6 ÷ 0.615) × 760.0 = 1.03513 × 760.0 = 786.7 mmHg</code> (khớp 100% số đo khí áp kế!).</li>
-              <li><b>Kết luận:</b> Số milimol khí <code>O₂</code> khô thu được bằng <code>25 mmol</code>.</li>
-            </ul>
-      `
-        },
-        {
-          tab: 'Cách 2: Thể tích mol mL/mmol trực tiếp',
-          title: 'Dùng thể tích mol chuẩn Vm(300 K, 1 atm) = 24.6 mL/mmol không cần đổi mL sang L',
-          bodyHtml: `
-            <p><b>Bước 1 (Tính thể tích mol V<sub>m</sub> của khí lý tưởng tại điều kiện chuẩn thực tế 1.000 atm và 300 K):</b> Vì áp suất riêng phần của <code>O₂</code> khô là <code>P(O₂) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm</code>, ta tính ngay thể tích mà <code>1 mol</code> khí chiếm chỗ tại <code>(1.000 atm, 300 K)</code> — lưu ý thứ nguyên <code>L/mol</code> đồng nhất tuyệt đối với <code>mL/mmol</code>:</p>
-            <div class="math-block">V<sub>m</sub>(300 K, 1 atm) = ${H.frac('R × T', 'P')} = ${H.frac('0.0820 × 300', '1.000')} = 24.6 L/mol = 24.6 mL/mmol</div>
-            <p><b>Bước 2 (Chia trực tiếp thể tích đọc trên vạch chia mL cho V<sub>m</sub> để ra thẳng mmol):</b> Không cần đổi <code>615 mL</code> sang lít và cũng không cần đổi <code>mol</code> sang <code>mmol</code>:</p>
-            <div class="math-block">n(O₂) = ${H.frac('V', 'V<sub>m</sub>')} = ${H.frac('615 mL', '24.6 mL/mmol')} = 25.0 mmol</div>
-            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Con số <code>V<sub>m</sub>(300 K, 1 atm) = 24.6 mL/mmol</code> (cùng với <code>V<sub>m</sub>(298 K, 1 atm) ≈ 24.5 mL/mmol</code> và <code>V<sub>m</sub>(273.15 K, 1 atm) = 22.4 mL/mmol</code>) ở <b>Cách 2</b> là ba mốc "thể tích mol bỏ túi" lợi hại nhất trong các đề thi Waterloo Avogadro / Chemie – die stimmt! Khi thể tích ống buret khí luôn đo bằng <code>mL</code> và lượng chất phản ứng tính bằng <code>mmol</code>, phép chia trực tiếp <code>mL ÷ (mL/mmol)</code> rút ngắn một nửa bước đổi đơn vị và chặn đứng lỗi trượt hệ số <code>1000</code>.</p>
-      `
-        }
-      ],
-      finalAnswerHtml: 'Số milimol khí <code>O₂</code> khô thu được trong ống đo khí là <code>25 mmol</code>.',
-      answerCalcHtml: `<code>P(O₂) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm ⟹ n(O₂) = (1.000 × 0.615) ÷ (0.0820 × 300) = 0.615 ÷ 24.6 = 0.0250 mol = 25 mmol</code>.`,
-      answerVerifyHtml: `Kiểm chứng ngược: <code>25.0 mmol = 0.0250 mol O₂</code> ở <code>300 K</code> và <code>0.615 L</code> gây ra áp suất <code>P(O₂) = 0.0250 × 24.6 ÷ 0.615 = 1.000 atm = 760.0 mmHg</code>; cộng <code>P(H₂O) = 26.7 mmHg</code> ra đúng <code>P<sub>tổng</sub> = 786.7 mmHg</code>.`,
-      trapHtml: `<div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp</div><ul><li><b>Bẫy 1 (Quên trừ áp suất hơi nước bão hòa 26.7 mmHg khi thu khí qua nước):</b> Đưa thẳng <code>P<sub>tổng</sub> = 786.7 mmHg</code> vào công thức tính số mol <code>O₂</code> (dẫn tới đáp số sai <code>25.88 mmol</code>, thừa khoảng <code>3.5%</code> do đếm nhầm cả hơi nước!).</li><li><b>Bẫy 2 (Thay nhiệt độ bách phân t = 27 °C thay vì nhiệt độ tuyệt đối T = 300 K):</b> Tính <code>0.615 ÷ (0.0820 × 27)</code> làm kết quả phình gấp hơn 11 lần (dẫn tới đáp số sai <code>277.8 mmol</code>).</li><li><b>Bẫy 3 (Quên đổi 0.025 mol sang mmol hoặc quên đổi 615 mL sang 0.615 L):</b> Điền <code>0.025</code> hoặc <code>25000</code> vào ô kết quả.</li></ul>`,
-      mindsetHtml: `<p><b>Mở rộng &amp; Tổng quát hóa:</b> Trong bài toán nâng cao hơn của IChO, nếu mực nước bên trong ống Eudiometer còn nằm <b>cao hơn</b> mặt nước ngoài chậu một đoạn <code>h (mm)</code> (chưa kịp san bằng mực nước), bạn chỉ cần trừ thêm cột áp thủy tĩnh quy đổi ra thủy ngân <code>h ÷ 13.6 (mmHg)</code>: <code>P(khí khô) = P<sub>khí quyển</sub> − (h ÷ 13.6) − P(H₂O)</code>!</p>`,
-
-      exam2: {
-        title: 'Hóa Học Túi Khí An Toàn Ô Tô: Chuỗi Phân Hủy Kép Natri Azit NaN₃',
-        exam: 'ACS ChemClub / CEF You Be The Chemist Challenge (Mỹ)',
-        twistSummary: 'Không chỉ phản ứng nổ sơ cấp của NaN₃ sinh khí N₂, mà toàn bộ kim loại Na độc hại sinh ra tiếp tục khử KNO₃ giải phóng thêm một lượng khí N₂ thứ cấp!',
-        answerUnit: 'L',
-        answerTolerance: { value: 78.4, relTol: 0.005, absTol: 0.2 },
-        answerPlaceholder: 'Nhập tổng thể tích khí N₂ sinh ra (L)...',
-        acceptedAnswers: ['78.4'],
-        statementHtml: `
-          <p>Khi cảm biến gia tốc phát hiện va chạm mạnh, túi khí an toàn trên ô tô bung căng chỉ trong vòng <code>30 – 40 mili-giây</code> nhờ kích nổ điện hỗn hợp rắn chứa natri azit <code>NaN₃</code> (<code>M = 65.0 g/mol</code>) trộn sẵn với kali nitrat <code>KNO₃</code> dư (nhằm khử ngay lập tức kim loại natri <code>Na</code> nóng chảy dễ gây bỏng nổ thành oxit bền, sau đó các oxit kiềm được <code>SiO₂</code> khóa thành thủy tinh silicat trơ). Quá trình sinh khí diễn ra hoàn toàn qua chuỗi hai phản ứng nối tiếp:</p>
-          <p><code>(1) 2NaN₃(r) ⟶ 2Na(r) + 3N₂(k)</code> &nbsp;&nbsp;và&nbsp;&nbsp; <code>(2) 10Na(r) + 2KNO₃(r) ⟶ K₂O(r) + 5Na₂O(r) + N₂(k)</code>.</p>
-          <p>Nếu bộ tạo khí nạp <code>130 g NaN₃</code> tinh khiết cùng lượng dư <code>KNO₃</code> (lấy thể tích mol của khí lý tưởng ở <code>25 °C, 1 atm</code> bằng <code>24.5 L/mol</code>).</p>
-          <p>Tính tổng thể tích khí <code>N₂</code> sinh ra (theo đơn vị <code>L</code>) ở điều kiện <code>25 °C, 1 atm</code> sau khi chuỗi hai phản ứng kết thúc hoàn toàn.</p>
-        `,
-        hints: [
-          'Tính số mol <code>NaN₃</code> ban đầu từ <code>130 g</code> và <code>M = 65.0 g/mol</code>. Từ phương trình <code>(1)</code>, tìm được bao nhiêu mol khí <code>N₂</code> đợt một và bao nhiêu mol kim loại trung gian <code>Na</code>?',
-          'Đừng dừng lại ở phản ứng <code>(1)</code>! Đem toàn bộ số mol <code>Na</code> vừa sinh ra thế tiếp vào phương trình <code>(2)</code> (vì <code>KNO₃</code> lấy dư nên <code>Na</code> phản ứng hết 100%) để tính lượng khí <code>N₂</code> đợt hai!',
-          'Cộng tổng số mol <code>N₂</code> của cả hai phản ứng rồi nhân với thể tích mol <code>24.5 L/mol</code> đề bài đã cho.'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Thiết kế túi khí ô tô là một kiệt tác của Hóa học Kỹ thuật an toàn: hợp chất ion <code>NaN₃</code> (chứa anion azit mạch thẳng <code>N₃⁻</code> giàu năng lượng) bền ở nhiệt độ thường nhưng khi nhận xung nhiệt <code>300 °C</code> từ kíp nổ điện sẽ sập gãy giải phóng khí <code>N₂</code> trơ cực nhanh làm phồng túi đỡ đầu tài xế. Tuy nhiên, sản phẩm phụ của bước <code>(1)</code> lại là <b>kim loại kiềm <code>Na</code> nguyên chất</b> cực kỳ nguy hiểm (bốc cháy dữ dội nếu gặp hơi ẩm hoặc mồ hôi!). Vì vậy các kỹ sư Mỹ bắt buộc trộn thêm chất oxi hóa <code>KNO₃</code> ở bước <code>(2)</code> để "dọn sạch" 100% <code>Na</code> thành oxit rắn, đồng thời tận thu thêm <code>1</code> phân tử <code>N₂</code> quý giá trên mỗi <code>10</code> nguyên tử <code>Na</code>! Thí sinh vội vàng chỉ tính khí <code>N₂</code> ở phương trình <code>(1)</code> mà quên cộng phần <code>N₂</code> phụ trội từ <code>KNO₃</code> ở phương trình <code>(2)</code> sẽ làm hụt mất hơn <code>6%</code> thể tích túi khí!</p>
-        <ol>
-          <li><b>Mở khóa 1 (Theo dõi đồng thời hai sản phẩm của phản ứng sơ cấp 1):</b> Từ <code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol</code>, xác định đồng thời cả lượng khí chính <code>n₁(N₂)</code> lẫn lượng chất trung gian chuyển tiếp <code>n(Na)</code>.</li>
-          <li><b>Mở khóa 2 (Nối cầu chất trung gian Na sang phản ứng thứ cấp 2):</b> Vì <code>KNO₃</code> dùng dư nên toàn bộ <code>n(Na)</code> là chất hết quyết định số mol khí bổ sung <code>n₂(N₂) = n(Na) ÷ 10</code>.</li>
-          <li><b>Mở khóa 3 (Gom tổng số mol N₂ và nhân đúng thể tích mol 24.5 L/mol ở 25 °C):</b> Cộng <code>n₁(N₂) + n₂(N₂)</code> rồi nhân <code>24.5 L/mol</code> (tuyệt đối không bấm theo quán tính <code>22.4 L/mol</code>!).</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện bộ tạo khí túi khí ô tô &amp; Tính số mol nguyên liệu đầu NaN₃):</b></p>
-          <ul>
-            <li>Khối lượng natri azit nạp vào bộ tạo khí: <code>m(NaN₃) = 130 g</code>; phân tử khối <code>M(NaN₃) = 23.0 + 3 × 14.0 = 65.0 g/mol</code>.</li>
-            <li>Số mol <code>NaN₃</code> ban đầu: <code>n(NaN₃) = 130 g ÷ 65.0 g/mol = 2.00 mol</code>.</li>
-            <li>Chất oxi hóa phụ trợ <code>KNO₃</code>: lấy dư, đảm bảo tiêu thụ hoàn toàn 100% kim loại <code>Na</code> sinh ra từ phản ứng <code>(1)</code>.</li>
-            <li>Thể tích mol khí ở điều kiện đo (<code>25 °C, 1 atm</code>): <code>V<sub>m</sub> = 24.5 L/mol</code>.</li>
-            <li>Đại lượng cần tìm: tổng thể tích khí nitơ <code>V<sub>tổng</sub>(N₂)</code> (đơn vị: <code>L</code>) thu được từ cả hai phản ứng.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Khóa số mol chất nguồn duy nhất quyết định toàn chuỗi là <code>n(NaN₃) = 2.00 mol</code>.</p>
-
-          <p><b>Bước 2 (Thiết lập tỉ lượng nối tiếp qua chất trung gian Na trên hai phương trình phản ứng):</b> Vì cả hai phản ứng xảy ra hoàn toàn và <code>KNO₃</code> dư, lượng kim loại <code>Na</code> sinh ra ở phản ứng <code>(1)</code> bằng đúng lượng <code>Na</code> tham gia phản ứng <code>(2)</code>:</p>
-          <div class="math-block">(1) &nbsp; 2NaN₃(r) ${H.rxn('t°')} 2Na(r) + 3N₂(k) &nbsp;&nbsp;⟹&nbsp;&nbsp; n₁(N₂) = ${H.frac('3', '2')} n(NaN₃) &nbsp;;&nbsp; n(Na) = n(NaN₃)</div>
-          <div class="math-block">(2) &nbsp; 10Na(r) + 2KNO₃(r) ${H.rxn('t°')} K₂O(r) + 5Na₂O(r) + N₂(k) &nbsp;&nbsp;⟹&nbsp;&nbsp; n₂(N₂) = ${H.frac('1', '10')} n(Na)</div>
-          <p>Cộng hai nguồn khí nitơ và nhân với thể tích mol <code>V<sub>m</sub></code>:</p>
-          <div class="math-block">n<sub>tổng</sub>(N₂) = n₁(N₂) + n₂(N₂) &nbsp;&nbsp;⟹&nbsp;&nbsp; V<sub>tổng</sub>(N₂) = n<sub>tổng</sub>(N₂) × V<sub>m</sub></div>
-          <p>✅ <b>Chốt Bước 2:</b> Lập xong sơ đồ dòng chảy số mol không bỏ sót lượng khí <code>N₂</code> thứ cấp từ phản ứng khử <code>KNO₃</code>.</p>
-
-          <p><b>Bước 3 (Thay số tính toán tuần tự từng chặng không nhảy bước):</b> Thay <code>n(NaN₃) = 2.00 mol</code> vào các hệ thức tỉ lượng của phản ứng <code>(1)</code>:</p>
-          <div class="math-block">n₁(N₂) = ${H.frac('3', '2')} × 2.00 mol = 3.00 mol &nbsp;&nbsp;;&nbsp;&nbsp; n(Na) = 1 × 2.00 mol = 2.00 mol</div>
-          <p>Thay toàn bộ <code>n(Na) = 2.00 mol</code> sang phản ứng <code>(2)</code> để tính số mol khí <code>N₂</code> sinh thêm:</p>
-          <div class="math-block">n₂(N₂) = ${H.frac('1', '10')} × 2.00 mol = 0.20 mol</div>
-          <p>Cộng tổng số mol khí <code>N₂</code> của hai giai đoạn và quy ra thể tích ở <code>25 °C, 1 atm</code>:</p>
-          <div class="math-block">n<sub>tổng</sub>(N₂) = 3.00 mol + 0.20 mol = 3.20 mol &nbsp;&nbsp;⟹&nbsp;&nbsp; V<sub>tổng</sub>(N₂) = 3.20 mol × 24.5 L/mol = 78.4 L</div>
-          <p>✅ <b>Chốt Bước 3:</b> Tổng lượng khí <code>N₂</code> thu được là <code>3.20 mol</code>, làm phồng túi khí tới thể tích chính xác <code>78.4 L</code>.</p>
-
-          <p><b>Bước 4 (Thử lại bằng Định luật Bảo toàn Nguyên tố Nitơ trên toàn hệ &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm toán Bảo toàn Nguyên tố N:</b> <code>2.00 mol NaN₃</code> mang vào <code>2.00 × 3 = 6.00 mol</code> nguyên tử <code>N</code>; mặt khác <code>2.00 mol Na</code> tác dụng vừa đủ với <code>(2 ÷ 10) × 2.00 = 0.40 mol KNO₃</code>, kéo thêm <code>0.40 × 1 = 0.40 mol</code> nguyên tử <code>N</code> từ muối nitrat. Tổng số mol nguyên tử <code>N</code> đi vào pha khí là <code>6.00 + 0.40 = 6.40 mol N</code>, ghép đôi tạo thành <code>6.40 ÷ 2 = 3.20 mol</code> phân tử <code>N₂</code> (<code>3.20 × 24.5 = 78.4 L</code> — khớp tuyệt đối 100%!).</li>
-            <li><b>Ý nghĩa kỹ thuật thực tế:</b> Chỉ với <code>130 g</code> bột rắn nằm gọn trong vô-lăng (nhỏ bằng một hộp sữa chua), phản ứng bung ra gần <code>80 lít</code> khí nitơ mát và trơ trong nháy mắt để cứu mạng người lái!</li>
-            <li><b>Kết luận:</b> Tổng thể tích khí <code>N₂</code> sinh ra là <code>78.4 L</code>.</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tổ hợp đại số hai phương trình thành một phương trình tổng quát khử sạch kim loại Na):</b> Để triệt tiêu chất trung gian <code>Na(r)</code> giữa hai phương trình, ta nhân cả hai vế của phương trình <code>(1)</code> với hệ số <code>5</code> (thu được <code>10NaN₃ ⟶ 10Na + 15N₂</code>) rồi cộng vế theo vế với phương trình <code>(2)</code>:</p>
-          <div class="math-block">10NaN₃(r) + 2KNO₃(r) ${H.rxn('t°')} K₂O(r) + 5Na₂O(r) + 16N₂(k)</div>
-          <p><b>Bước 2 (Áp dụng tỉ số vàng 16 : 10 = 1.6 tính thẳng thể tích N₂ trong một phép nhân):</b> Phương trình gộp cho thấy cứ <code>10 mol NaN₃</code> luôn sinh ra tổng cộng <code>16 mol N₂</code> (gồm <code>15</code> phần từ azit và <code>1</code> phần từ nitrat), tức hệ số khuếch đại số mol là <code>1.6</code>:</p>
-          <div class="math-block">V<sub>tổng</sub>(N₂) = ${H.frac('16', '10')} × n(NaN₃) × V<sub>m</sub> = 1.6 × ${H.frac('130', '65.0')} × 24.5 = 1.6 × 2.00 × 24.5 = 78.4 L</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> <b>Cách 2</b> là kỹ thuật chuẩn của Olympiad Hóa học khi xử lý các dây chuyền sản xuất công nghiệp nhiều giai đoạn (như sản xuất axit sunfuric tiếp xúc hay axit nitric Ostwald): việc cộng gộp phương trình khử chất trung gian giúp ta nhìn thấu ngay tỉ lệ đầu – cuối <code>10 NaN₃ ⟶ 16 N₂</code>, rất thuận tiện cho bài toán ngược "cần nạp bao nhiêu gam <code>NaN₃</code> để bơm đầy túi khí ghế phụ dung tích <code>120 L</code>?" (chỉ cần bấm <code>120 ÷ (24.5 × 1.6) × 65.0</code> trong 5 giây!).</p>
-      `,
-        finalAnswerHtml: 'Tổng thể tích khí <code>N₂</code> sinh ra ở <code>25 °C, 1 atm</code> là <code>78.4 L</code>.',
-        answerCalcHtml: `<code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol ⟹ n(N₂) = (3 ÷ 2) × 2.00 + (1 ÷ 10) × 2.00 = 3.00 + 0.20 = 3.20 mol ⟹ V(N₂) = 3.20 × 24.5 = 78.4 L</code>.`,
-        answerVerifyHtml: `Phương trình tổng gộp khử <code>Na</code>: <code>10NaN₃ + 2KNO₃ ⟶ K₂O + 5Na₂O + 16N₂</code> cho tỉ lệ <code>n(N₂) = 1.6 × n(NaN₃) = 1.6 × 2.00 = 3.20 mol</code>; nhân <code>24.5 L/mol</code> bằng đúng <code>78.4 L</code> (khớp 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy dây chuyền phản ứng &amp; điều kiện thể tích mol ở Bài 2</div><ul><li><b>Bẫy 1 (Bỏ sót 0.20 mol N₂ sinh ra ở phản ứng thứ hai giữa Na và KNO₃):</b> Chỉ tính <code>n₁(N₂) = 3.00 mol</code> từ <code>NaN₃</code> rồi lấy <code>3.00 × 24.5</code> (dẫn tới đáp số sai <code>73.5 L</code>).</li><li><b>Bẫy 2 (Dùng máy móc hằng số 22.4 L/mol hoặc 24.79 L/mol thay vì 24.5 L/mol của đề bài):</b> Lấy <code>3.20 × 22.4</code> ở điều kiện <code>0 °C, 1 atm</code> (dẫn tới đáp số sai <code>71.68 L</code>). Luôn đọc kỹ nhiệt độ – áp suất đề cho!</li><li><b>Bẫy 3 (Nhầm công thức natri azit NaN₃ với natri nitrua Na₃N):</b> Tính nhầm <code>M = 3 × 23 + 14 = 83 g/mol</code> làm sai lệch toàn bộ số mol đầu vào.</li></ul>`
-      },
-
-      exam3: {
-        title: 'Sự Giãn Nở Khí Quyển Của Bóng Thám Không Heli Trên Tầng Bình Lưu',
-        exam: 'ANCQ Hoàng Gia Úc (RACI — Australian National Chemistry Quiz)',
-        twistSummary: 'Kết hợp đồng thời Định luật Boyle (áp suất giảm 5 lần làm bóng nở) và Định luật Charles (nhiệt độ hạ từ 300 K xuống 225 K làm bóng co lại 1/4).',
-        answerUnit: 'm³',
-        answerTolerance: { value: 15, relTol: 0.005, absTol: 0.05 },
-        answerPlaceholder: 'Nhập thể tích V₂ của bóng ở tầng bình lưu (m³)...',
-        acceptedAnswers: ['15', '15.0'],
-        statementHtml: `
-          <p>Một quả bóng thám không khí tượng bằng cao su siêu đàn hồi được bơm một lượng khí heli <code>He</code> xác định, có thể tích ban đầu tại mặt đất là <code>V₁ = 4.00 m³</code> ở nơi có áp suất khí quyển <code>P₁ = 100 kPa</code> và nhiệt độ tuyệt đối <code>T₁ = 300 K</code>. Khi bóng bay cao lên tầng bình lưu của khí quyển, áp suất bên ngoài giảm mạnh xuống còn <code>P₂ = 20.0 kPa</code> đồng thời nhiệt độ không khí hạ lạnh xuống <code>T₂ = 225 K</code>. Coi khí heli là khí lý tưởng, vỏ bóng co giãn tự do sao cho áp suất khí trong bóng luôn bằng áp suất khí quyển xung quanh và không có sự rò rỉ khí.</p>
-          <p>Tính thể tích <code>V₂</code> (theo đơn vị <code>m³</code>) của bóng thám không khi lên tới tầng bình lưu.</p>
-        `,
-        hints: [
-          'Vì bóng được buộc kín không rò rỉ nên số mol khí heli <code>n</code> bên trong bóng là <b>không đổi</b> từ mặt đất lên tầng bình lưu.',
-          'Áp dụng phương trình trạng thái kết hợp Boyle – Charles cho một lượng khí xác định: <code>(P₁ × V₁) ÷ T₁ = (P₂ × V₂) ÷ T₂</code>.',
-          'Khi rút <code>V₂</code>, hãy kiểm tra trực giác vật lí: áp suất giảm <code>5</code> lần kéo thể tích tăng <code>× 5</code>, nhưng nhiệt độ hạ từ <code>300 K</code> xuống <code>225 K</code> kéo thể tích co lại theo tỉ số <code>225 ÷ 300 = 3/4</code>!'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao các kỹ sư khí tượng khi thả bóng thám không tại mặt đất bao giờ cũng chỉ bơm một lượng khí heli trông "nhăn nheo, lưng lửng" (<code>4.00 m³</code>) chứ tuyệt đối không bơm căng phồng tối đa? Bởi vì trên hành trình bay lên độ cao <code>12 – 20 km</code> ở tầng bình lưu, quả bóng chịu sự giằng co đồng thời của <b>hai quy luật nhiệt động học ngược chiều nhau</b>: áp suất khí quyển bên ngoài tụt dốc <code>5</code> lần (từ <code>100 kPa</code> xuống <code>20.0 kPa</code>) khiến các phân tử <code>He</code> bên trong đẩy vỏ cao su phồng to ra theo <b>Định luật Boyle</b> (<code>V ∝ 1/P</code>); ngược lại, cái lạnh âm sâu của tầng cao (<code>225 K = −48 °C</code> so với <code>300 K = 27 °C</code> ở mặt đất) làm động năng chuyển động nhiệt của nguyên tử <code>He</code> yếu bớt đi, kéo quả bóng co nhẹ lại theo <b>Định luật Charles</b> (<code>V ∝ T</code>). Lỗi chí mạng nhất của học sinh là chỉ nhớ một trong hai hiệu ứng, hoặc đặt ngược tỉ số nhiệt độ <code>T₁ ÷ T₂</code> thay vì <code>T₂ ÷ T₁</code>!</p>
-        <ol>
-          <li><b>Mở khóa 1 (Nhận diện bất biến n × R của khối khí kín):</b> Bóng không rò rỉ nên số mol <code>n</code> không đổi, do đó tỉ số <code>(P × V) ÷ T = n × R</code> ở mặt đất và ở tầng bình lưu phải bằng nhau tuyệt đối.</li>
-          <li><b>Mở khóa 2 (Rút biểu thức V₂ dưới dạng tích hai tỉ số không thứ nguyên):</b> Viết <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> để đơn vị <code>kPa</code> tự giản ước với <code>kPa</code>, <code>K</code> tự giản ước với <code>K</code> mà không cần đổi ra <code>Pa</code> hay <code>atm</code>!</li>
-          <li><b>Mở khóa 3 (Kiểm chứng chiều biến thiên từng thừa số):</b> Thừa số áp suất <code>100 ÷ 20.0 = 5 &gt; 1</code> (giãn nở do áp suất giảm), thừa số nhiệt độ <code>225 ÷ 300 = 0.75 &lt; 1</code> (co bớt do trời lạnh), tích hai hiệu ứng cho độ phồng thực tế <code>5 × 0.75 = 3.75</code> lần.</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt hai trạng thái khí tượng của bóng thám không &amp; Kiểm tra tính đồng nhất đơn vị):</b></p>
-          <ul>
-            <li><b>Trạng thái 1 (tại mặt đất):</b> áp suất <code>P₁ = 100 kPa</code>, thể tích <code>V₁ = 4.00 m³</code>, nhiệt độ tuyệt đối <code>T₁ = 300 K</code>.</li>
-            <li><b>Trạng thái 2 (tại tầng bình lưu):</b> áp suất <code>P₂ = 20.0 kPa</code>, nhiệt độ tuyệt đối <code>T₂ = 225 K</code>, thể tích cần tìm <code>V₂</code> (đơn vị: <code>m³</code>).</li>
-            <li>Điều kiện biên của hệ: khí <code>He</code> xem là khí lý tưởng, bóng kín không rò rỉ (<code>n₁ = n₂ = n = hằng số</code>), vỏ bóng đàn hồi tự do nên áp suất khí trong bóng cân bằng với áp suất khí quyển tại mọi độ cao.</li>
-            <li>Lưu ý đơn vị cực kỳ tiện lợi: cả <code>P₁, P₂</code> đều đã tính theo <code>kPa</code> và cả <code>T₁, T₂</code> đều đã ở thang nhiệt độ tuyệt đối Kelvin (<code>K</code>)!</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Xác lập cặp trạng thái <code>(100 kPa, 4.00 m³, 300 K) ⟶ (20.0 kPa, V₂, 225 K)</code> với lượng khí <code>n</code> bảo toàn.</p>
-
-          <p><b>Bước 2 (Áp dụng Phương trình trạng thái khí lý tưởng kết hợp Boyle – Charles):</b> Với một lượng khí lý tưởng xác định (<code>n</code> không đổi), từ <code>P × V = n × R × T</code> suy ra đại lượng <code>(P × V) ÷ T</code> luôn bằng hằng số bất biến <code>n × R</code> ở mọi trạng thái:</p>
-          <div class="math-block">${H.frac('P₁ × V₁', 'T₁')} = ${H.frac('P₂ × V₂', 'T₂')} &nbsp;(= n × R = const)</div>
-          <p>Nhân chéo để giải tường minh <code>V₂</code> theo <code>V₁</code> cùng hai tỉ số áp suất và nhiệt độ tuyệt đối:</p>
-          <div class="math-block">V₂ = V₁ × ${H.frac('P₁', 'P₂')} × ${H.frac('T₂', 'T₁')}</div>
-          <ul>
-            <li>Thừa số <code>P₁ ÷ P₂</code> biểu diễn sự giãn nở theo Định luật Boyle (tỉ lệ nghịch với áp suất).</li>
-            <li>Thừa số <code>T₂ ÷ T₁</code> biểu diễn sự co giãn theo Định luật Charles (tỉ lệ thuận với nhiệt độ tuyệt đối <code>K</code>).</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 2:</b> Thiết lập công thức chuẩn <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> tự triệt tiêu đơn vị ở các phân số.</p>
-
-          <p><b>Bước 3 (Thay số rút gọn phân số tuần tự không nhảy bước):</b> Thay các giá trị đã biết của Trạng thái 1 và Trạng thái 2 vào biểu thức vừa rút:</p>
-          <div class="math-block">V₂ = 4.00 m³ × ${H.frac('100 kPa', '20.0 kPa')} × ${H.frac('225 K', '300 K')}</div>
-          <p>Tính riêng từng tỉ số không thứ nguyên (chia cả tử và mẫu của <code>225 ÷ 300</code> cho <code>75</code>):</p>
-          <div class="math-block">${H.frac('100', '20.0')} = 5.00 &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('225', '300')} = ${H.frac('3', '4')} = 0.750</div>
-          <p>Nhân ba thừa số để thu được thể tích <code>V₂</code> của bóng thám không:</p>
-          <div class="math-block">V₂ = 4.00 m³ × 5.00 × ${H.frac('3', '4')} = 1.00 × 5.00 × 3 m³ = 15.0 m³ = 15 m³</div>
-          <p>✅ <b>Chốt Bước 3:</b> Khi bay lên tầng bình lưu, thể tích của bóng thám không giãn nở đạt chính xác <code>15 m³</code> (<code>15.0 m³</code>).</p>
-
-          <p><b>Bước 4 (Thử lại bất biến trạng thái PV/T ở cả hai độ cao &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm tra thương số <code>P × V ÷ T</code> tại mặt đất:</b> <code>(100 kPa × 4.00 m³) ÷ 300 K = 400 ÷ 300 = 4/3 kPa·m³/K</code> (<code>≈ 1.333 kJ/K</code>, tương ứng <code>n = 1333.3 ÷ 8.314 ≈ 160.4 mol</code> khí <code>He</code>).</li>
-            <li><b>Kiểm tra thương số <code>P × V ÷ T</code> tại tầng bình lưu:</b> <code>(20.0 kPa × 15.0 m³) ÷ 225 K = 300 ÷ 225 = 4/3 kPa·m³/K</code> (bằng khít tuyệt đối <code>4/3</code>!).</li>
-            <li><b>Kết luận:</b> Thể tích <code>V₂</code> của bóng thám không trên tầng bình lưu là <code>15 m³</code>.</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Chia quá trình thực tế thành hai quá trình cơ bản nối tiếp qua trạng thái trung gian ảo):</b> Vì thể tích <code>V(P, T)</code> là một hàm trạng thái (chỉ phụ thuộc điểm đầu và điểm cuối, không phụ thuộc đường đi), ta tách hành trình thành hai bước cực dễ kiểm chứng trực giác:<br>
-          • <b>Chặng A — Giãn nở đẳng nhiệt Boyle ở <code>T₁ = 300 K</code>:</b> Hạ áp suất từ <code>100 kPa</code> xuống <code>20.0 kPa</code> (giảm <code>5</code> lần) tại nhiệt độ không đổi <code>300 K</code>, thể tích bóng tăng gấp <code>5</code> lần lên mức trung gian <code>V* = 4.00 × 5 = 20.0 m³</code>.</p>
-          <p><b>Bước 2 (Chặng B — Làm lạnh đẳng áp Charles ở P₂ = 20.0 kPa):</b> Giữ nguyên áp suất <code>20.0 kPa</code>, hạ nhiệt độ tuyệt đối từ <code>300 K</code> xuống <code>225 K</code>, theo Định luật Charles thể tích co lại tỉ lệ thuận với <code>T</code>:</p>
-          <div class="math-block">V₂ = V* × ${H.frac('T₂', 'T₁')} = 20.0 m³ × ${H.frac('225 K', '300 K')} = 20.0 × ${H.frac('3', '4')} = 15.0 m³</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Tư duy tách chặng "Đẳng nhiệt Boyle trước ⟶ Đẳng áp Charles sau" ở <b>Cách 2</b> là phao cứu sinh chống nhầm công thức số 1 trong phòng thi ANCQ / IJSO: không một ai có thể đặt nhầm <code>T₁ ÷ T₂</code> khi tự hỏi ở Chặng B <i>"làm lạnh khí ở cùng áp suất thì bóng phải co nhỏ lại hơn <code>20.0 m³</code> hay phồng to hơn <code>20.0 m³</code>?"</i> — chắc chắn phải co nhỏ hơn <code>20.0 m³</code>, nên bắt buộc phải nhân với phân số nhỏ hơn 1 là <code>225 ÷ 300</code> để ra <code>15.0 m³</code>!</p>
-      `,
-        finalAnswerHtml: 'Thể tích của bóng thám không trên tầng bình lưu là <code>15 m³</code>.',
-        answerCalcHtml: `<code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁) = 4.00 × (100 ÷ 20.0) × (225 ÷ 300) = 4.00 × 5.00 × 0.750 = 15 m³</code>.`,
-        answerVerifyHtml: `Kiểm tra hằng số khí bất biến <code>P₁V₁ ÷ T₁ = (100 × 4.00) ÷ 300 = 4/3 kPa·m³/K</code> và <code>P₂V₂ ÷ T₂ = (20.0 × 15.0) ÷ 225 = 300 ÷ 225 = 4/3 kPa·m³/K</code> (khớp tuyệt đối 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy đảo tỉ số nhiệt động học ở Bài 3</div><ul><li><b>Bẫy 1 (Đặt ngược tỉ số nhiệt độ T₁ ÷ T₂ thay vì T₂ ÷ T₁):</b> Tưởng nhiệt độ cũng tỉ lệ nghịch như áp suất nên tính <code>4.00 × (100 ÷ 20.0) × (300 ÷ 225)</code> (dẫn tới đáp số sai <code>26.67 m³</code> — trời lạnh đi mà bóng lại nở thêm!).</li><li><b>Bẫy 2 (Chỉ dùng Định luật Boyle mà bỏ quên sự giảm nhiệt độ trên tầng cao):</b> Lấy <code>V₂ = P₁V₁ ÷ P₂ = 100 × 4.00 ÷ 20.0</code> (dẫn tới đáp số sai <code>20 m³</code>).</li><li><b>Bẫy 3 (Đổi thừa sang độ Celsius t₁ = 27 °C và t₂ = −48 °C rồi đem chia):</b> Mọi định luật khí bắt buộc tính trên thang Kelvin (<code>K</code>); nếu lấy độ <code>°C</code> âm <code>−48 ÷ 27</code> sẽ ra thể tích âm vô nghĩa!</li></ul>`
-      },
-
-      exam4: {
-        title: 'Trộn Đẳng Nhiệt Hai Bình Cầu Khí Trơ Qua Khóa K (Định Luật Dalton)',
-        exam: 'Chemie – die stimmt! Bundesrunde (Đức) & All-Russian Olympiad Lớp 8',
-        twistSummary: 'Mở khóa nối thông hai bình cứng khác thể tích ở cùng nhiệt độ T: mỗi khí giãn đẳng nhiệt ra tổng thể tích hai bình và áp suất cuối là trung bình trọng số theo thể tích.',
-        answerUnit: 'atm',
-        answerTolerance: { value: 2.5, relTol: 0.005, absTol: 0.02 },
-        answerPlaceholder: 'Nhập áp suất tổng cộng sau khi mở khóa (atm)...',
-        acceptedAnswers: ['2.5', '2.50'],
-        statementHtml: `
-          <p>Hai bình cầu thủy tinh cứng có thể tích cố định được nối với nhau qua một khóa <code>K</code> (thể tích phần ống nối nhỏ không đáng kể) và đặt chìm trong cùng một bể điều nhiệt giữ nhiệt độ tuyệt đối <code>T</code> luôn không đổi. Khi khóa <code>K</code> đóng: bình <code>A</code> có dung tích <code>V<sub>A</sub> = 3.0 L</code> chứa khí nitơ <code>N₂</code> ở áp suất <code>P<sub>A</sub> = 4.0 atm</code>; bình <code>B</code> có dung tích <code>V<sub>B</sub> = 5.0 L</code> chứa khí agon <code>Ar</code> ở áp suất <code>P<sub>B</sub> = 1.6 atm</code>. Người ta mở khóa <code>K</code> để hai khí tự khuếch tán trộn lẫn hoàn toàn vào nhau ở cùng nhiệt độ <code>T</code>.</p>
-          <p>Tính áp suất tổng cộng <code>P<sub>sau</sub></code> (theo đơn vị <code>atm</code>) trong hệ hai bình cầu sau khi mở khóa cân bằng hoàn toàn.</p>
-        `,
-        hints: [
-          'Khí <code>N₂</code> và khí hiếm <code>Ar</code> hoàn toàn không phản ứng hóa học với nhau! Khi mở khóa <code>K</code>, tổng thể tích không gian chung mà mỗi khí được tự do chiếm chỗ là <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub> = 3.0 + 5.0 = 8.0 L</code>.',
-          'Áp dụng Định luật đẳng nhiệt Boyle (<code>P₁V₁ = P₂V₂</code>) riêng cho khí <code>N₂</code> (giãn từ <code>3.0 L</code> ra <code>8.0 L</code>) và riêng cho khí <code>Ar</code> (giãn từ <code>5.0 L</code> ra <code>8.0 L</code>) để tìm áp suất riêng phần mới của từng khí.',
-          'Cộng hai áp suất riêng phần theo Định luật Dalton để ra <code>P<sub>sau</sub></code> (kiểm tra xem giá trị này có nằm giữa <code>1.6 atm</code> và <code>4.0 atm</code> không!).'
-        ],
-        thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Đây là bài toán bản lề nối Vật lí phân tử với Hóa lí trong mọi kỳ thi <i>Chemie – die stimmt!</i> của Đức và Olympic Toàn Nga lớp 8. Phản xạ sai lầm phổ biến nhất là thấy chữ "Định luật cộng áp suất Dalton" liền lấy ngay <code>4.0 + 1.6 = 5.6 atm</code>, hoặc khá hơn một chút thì lấy trung bình cộng <code>(4.0 + 1.6) ÷ 2 = 2.8 atm</code>! Cả hai đều sai bản chất vật lí: định luật Dalton chỉ cho phép cộng các áp suất riêng phần khi hai khí <b>cùng chiếm chung một thể tích xác định</b>. Trước khi mở khóa, <code>N₂</code> bị nhốt trong <code>3.0 L</code> còn <code>Ar</code> nằm trong <code>5.0 L</code>; ngay khi mở khóa <code>K</code> ở nhiệt độ <code>T</code> không đổi, cả hai khí không phản ứng với nhau nên mỗi khí tự do tràn sang bình bên kia để chiếm trọn <b>tổng thể tích mới <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code></b>, làm áp suất riêng của từng khí đều sụt giảm trước khi cộng gộp lại! Vì bình <code>B</code> (<code>5.0 L</code>, áp suất thấp <code>1.6 atm</code>) rộng hơn bình <code>A</code> (<code>3.0 L</code>, áp suất cao <code>4.0 atm</code>), áp suất cân bằng cuối cùng bắt buộc phải bị kéo lệch về gần mốc <code>1.6 atm</code> hơn mốc <code>4.0 atm</code> (tức <code>P<sub>sau</sub> &lt; 2.8 atm</code>).</p>
-        <ol>
-          <li><b>Mở khóa 1 (Xác định thể tích chung V<sub>tổng</sub> và tính trơ hóa học của cặp N₂ – Ar):</b> Không có phản ứng hóa học nên số mol mỗi khí bảo toàn độc lập; thể tích bình chứa mới của cả hai khí đều bằng <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code>.</li>
-          <li><b>Mở khóa 2 (Giãn đẳng nhiệt Boyle độc lập cho từng khí):</b> Khí <code>N₂</code> giãn từ <code>3.0 L</code> ra <code>8.0 L</code> cho áp suất riêng phần <code>p(N₂) = P<sub>A</sub>V<sub>A</sub> ÷ V<sub>tổng</sub></code>; khí <code>Ar</code> giãn từ <code>5.0 L</code> ra <code>8.0 L</code> cho <code>p(Ar) = P<sub>B</sub>V<sub>B</sub> ÷ V<sub>tổng</sub></code>.</li>
-          <li><b>Mở khóa 3 (Tổng hợp áp suất Dalton trên cùng không gian 8.0 L):</b> Cộng <code>P<sub>sau</sub> = p(N₂) + p(Ar)</code> và đối chiếu bất đẳng thức kẹp <code>1.6 atm &lt; P<sub>sau</sub> &lt; 2.8 atm</code>.</li>
-        </ol>
-      `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt thông số hệ hai bình cầu cứng nối thông đẳng nhiệt &amp; Điều kiện biên):</b></p>
-          <ul>
-            <li>Bình <code>A</code> (trước khi mở khóa <code>K</code>): thể tích <code>V<sub>A</sub> = 3.0 L</code>, chứa khí <code>N₂</code> ở áp suất <code>P<sub>A</sub> = 4.0 atm</code>, nhiệt độ <code>T</code>.</li>
-            <li>Bình <code>B</code> (trước khi mở khóa <code>K</code>): thể tích <code>V<sub>B</sub> = 5.0 L</code>, chứa khí hiếm <code>Ar</code> ở áp suất <code>P<sub>B</sub> = 1.6 atm</code>, cùng nhiệt độ <code>T</code>.</li>
-            <li>Sau khi mở khóa <code>K</code> (thể tích khóa và ống nối không đáng kể, bình cứng không biến dạng): tổng thể tích chung toàn hệ là <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub> = 3.0 L + 5.0 L = 8.0 L</code> ở cùng nhiệt độ <code>T</code>.</li>
-            <li>Bản chất hóa học: <code>N₂</code> và khí hiếm <code>Ar</code> hoàn toàn trơ với nhau, không xảy ra phản ứng làm thay đổi tổng số mol khí.</li>
-            <li>Đại lượng cần tìm: áp suất tổng cộng <code>P<sub>sau</sub></code> (đơn vị: <code>atm</code>) trong hệ ở trạng thái cân bằng.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Khóa tổng thể tích hệ sau khi mở khóa là <code>V<sub>tổng</sub> = 8.0 L</code> trong điều kiện đẳng nhiệt (<code>T = const</code>) và không phản ứng.</p>
-
-          <p><b>Bước 2 (Áp dụng Định luật Đẳng nhiệt Boyle cho từng khí &amp; Định luật Dalton cho hỗn hợp sau trộn):</b> Trong hỗn hợp khí lý tưởng không tương tác ở nhiệt độ <code>T</code> không đổi, mỗi cấu tử khí khuếch tán độc lập ra toàn bộ thể tích <code>V<sub>tổng</sub></code> như thể khí kia không có mặt. Áp dụng Định luật Boyle (<code>P<sub>đầu</sub> × V<sub>đầu</sub> = p<sub>sau</sub> × V<sub>tổng</sub></code>) riêng cho <code>N₂</code> và riêng cho <code>Ar</code>:</p>
-          <div class="math-block">p(N₂) = ${H.frac('P<sub>A</sub> × V<sub>A</sub>', 'V<sub>A</sub> + V<sub>B</sub>')} &nbsp;&nbsp;;&nbsp;&nbsp; p(Ar) = ${H.frac('P<sub>B</sub> × V<sub>B</sub>', 'V<sub>A</sub> + V<sub>B</sub>')}</div>
-          <p>Theo Định luật cộng áp suất riêng phần Dalton trên cùng thể tích <code>V<sub>tổng</sub> = V<sub>A</sub> + V<sub>B</sub></code>, áp suất tổng cộng của hệ là:</p>
-          <div class="math-block">P<sub>sau</sub> = p(N₂) + p(Ar) = ${H.frac('P<sub>A</sub> × V<sub>A</sub> + P<sub>B</sub> × V<sub>B</sub>', 'V<sub>A</sub> + V<sub>B</sub>')}</div>
-          <p>✅ <b>Chốt Bước 2:</b> Chứng minh được công thức trung bình cộng có trọng số thể tích <code>P<sub>sau</sub> = (P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub>) ÷ (V<sub>A</sub> + V<sub>B</sub>)</code>.</p>
-
-          <p><b>Bước 3 (Thay số tính từng áp suất riêng phần và áp suất tổng tuần tự không nhảy bước):</b> Tính riêng áp suất riêng phần của từng khí trong không gian chung <code>V<sub>tổng</sub> = 8.0 L</code> sau khi mở khóa:</p>
-          <div class="math-block">p(N₂) = ${H.frac('4.0 atm × 3.0 L', '8.0 L')} = ${H.frac('12.0', '8.0')} atm = 1.50 atm</div>
-          <div class="math-block">p(Ar) = ${H.frac('1.6 atm × 5.0 L', '8.0 L')} = ${H.frac('8.0', '8.0')} atm = 1.00 atm</div>
-          <p>Cộng hai áp suất riêng phần để tìm áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ hai bình cầu:</p>
-          <div class="math-block">P<sub>sau</sub> = 1.50 atm + 1.00 atm = 2.50 atm = 2.5 atm</div>
-          <p>✅ <b>Chốt Bước 3:</b> Áp suất tổng cộng trong hệ sau khi mở khóa cân bằng là <code>P<sub>sau</sub> = 2.5 atm</code> (trong đó <code>N₂</code> góp <code>1.5 atm</code> và <code>Ar</code> góp <code>1.0 atm</code>, tỉ lệ phần mol <code>N₂ : Ar = 3 : 2</code>).</p>
-
-          <p><b>Bước 4 (Thử lại bằng Bảo toàn Tổng số mol khí n = PV/RT, Kiểm tra ngưỡng vật lí &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm toán Bảo toàn Số mol:</b> Trước khi mở khóa, tổng số mol hai khí là <code>n<sub>đầu</sub> = n<sub>A</sub> + n<sub>B</sub> = (4.0 × 3.0) ÷ (RT) + (1.6 × 5.0) ÷ (RT) = 20.0 ÷ (RT)</code>; sau khi mở khóa với <code>P<sub>sau</sub> = 2.5 atm</code> và <code>V<sub>tổng</sub> = 8.0 L</code>, tổng số mol là <code>n<sub>sau</sub> = (2.5 × 8.0) ÷ (RT) = 20.0 ÷ (RT)</code> (bảo toàn 100%!).</li>
-            <li><b>Kiểm tra cảm nhận vật lí:</b> Giá trị <code>2.5 atm</code> nằm nghiêm ngặt giữa <code>1.6 atm</code> và <code>4.0 atm</code>, đồng thời thấp hơn trung bình cộng <code>2.8 atm</code> đúng như dự đoán do bình <code>1.6 atm</code> có thể tích lớn hơn!</li>
-            <li><b>Kết luận:</b> Áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ bằng <code>2.5 atm</code>.</li>
-          </ul>
-      `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Phương pháp Bảo toàn Tích năng lượng áp-thể tích PV từ tổng số mol bất biến):</b> Không cần tách từng áp suất riêng phần! Vì hệ đặt trong bể điều nhiệt giữ <code>T</code> không đổi và hai khí không phản ứng, bảo toàn tổng số mol phân tử khí toàn hệ cho ta <code>n<sub>sau</sub> = n<sub>A</sub> + n<sub>B</sub></code>. Nhân cả hai vế với thừa số không đổi <code>R × T</code> (nhớ rằng <code>n × R × T = P × V</code>):</p>
-          <div class="math-block">n<sub>sau</sub>RT = n<sub>A</sub>RT + n<sub>B</sub>RT &nbsp;&nbsp;⟺&nbsp;&nbsp; P<sub>sau</sub> × (V<sub>A</sub> + V<sub>B</sub>) = P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub></div>
-          <p><b>Bước 2 (Giải trực tiếp hoặc kiểm tra bằng Quy tắc đòn bẩy đường chéo áp suất – thể tích):</b> Thay số thẳng vào phương trình bảo toàn tích <code>PV</code>:</p>
-          <div class="math-block">P<sub>sau</sub> × (3.0 + 5.0) = 4.0 × 3.0 + 1.6 × 5.0 = 12.0 + 8.0 = 20.0 atm·L ⟹ P<sub>sau</sub> = ${H.frac('20.0', '8.0')} = 2.5 atm</div>
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Đẳng thức <code>P<sub>sau</sub> ∑Vᵢ = ∑(PᵢVᵢ)</code> ở <b>Cách 2</b> mở rộng cực nhanh cho hệ <code>3, 4, ..., k</code> bình cầu nối thông nhau ở cùng nhiệt độ <code>T</code> chỉ bằng một dòng cộng tích <code>PᵢVᵢ</code> duy nhất! Ngược lại, nếu câu hỏi phụ của đề thi Olympiad Đức / Nga yêu cầu tính tiếp <i>phần trăm thể tích của <code>N₂</code> trong hỗn hợp sau trộn</i> hoặc xét trường hợp <i>hai khí có phản ứng với nhau (như <code>NH₃</code> ở bình A gặp <code>HCl</code> ở bình B kết tủa <code>NH₄Cl</code> rắn!)</i>, việc tính riêng số mol hay áp suất riêng phần từng khí ở <b>Cách 1</b> giúp bạn trừ đi lượng phản ứng một cách mạch lạc và không bao giờ nhầm lẫn.</p>
-      `,
-        finalAnswerHtml: 'Áp suất tổng cộng <code>P<sub>sau</sub></code> trong hệ sau khi mở khóa cân bằng là <code>2.5 atm</code>.',
-        answerCalcHtml: `<code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L; p(N₂) = (4.0 × 3.0) ÷ 8.0 = 1.50 atm; p(Ar) = (1.6 × 5.0) ÷ 8.0 = 1.00 atm ⟹ P<sub>sau</sub> = 1.50 + 1.00 = 2.5 atm</code>.`,
-        answerVerifyHtml: `Kiểm chứng đòn bẩy thể tích quanh điểm tựa <code>P<sub>sau</sub> = 2.5 atm</code>: <code>(P<sub>A</sub> − P<sub>sau</sub>) : (P<sub>sau</sub> − P<sub>B</sub>) = (4.0 − 2.5) : (2.5 − 1.6) = 1.5 : 0.9 = 5 : 3 = V<sub>B</sub> : V<sub>A</sub></code> (khớp tuyệt đối 100%).`,
-        altMethodAndTrapHtml: `<div class="trap-title">⚠️ Các bẫy cộng áp suất sai quy chiếu thể tích ở Bài 4</div><ul><li><b>Bẫy 1 (Cộng trực tiếp hai áp suất ban đầu 4.0 + 1.6 = 5.6 atm):</b> Áp dụng máy móc Định luật Dalton mà quên rằng hai áp suất ban đầu đo trên hai bình tách biệt trước khi giãn nở ra <code>8.0 L</code> (dẫn tới đáp số sai <code>5.6 atm</code> — mở khóa thông sang bình áp suất thấp mà áp suất lại tăng vọt là vô lý!).</li><li><b>Bẫy 2 (Lấy trung bình cộng không trọng số (4.0 + 1.6) ÷ 2 = 2.8 atm):</b> Quên rằng hai bình có dung tích khác nhau (<code>3.0 L ≠ 5.0 L</code>); trung bình cộng đơn giản chỉ đúng khi hai bình có thể tích bằng nhau (<code>V<sub>A</sub> = V<sub>B</sub></code>).</li><li><b>Bẫy 3 (Chia nhầm tích PV cho thể tích một bình riêng lẻ thay vì 8.0 L):</b> Quên cộng thể tích hai bình ở mẫu số (dẫn tới đáp số sai <code>6.67 atm</code> hoặc <code>4.0 atm</code>).</li></ul>`
-      }
     }
   ];
 
   /* ========================================================================
-     BÁCH KHOA CÔNG THỨC & ĐỊNH LUẬT HÓA HỌC CẤP ĐỘ 1 (101..106)
+     BÁCH KHOA CÔNG THỨC & ĐỊNH LUẬT HÓA HỌC CẤP ĐỘ 1 (101, 102, 108, 104, 103, 107, 105, 106)
      ======================================================================== */
   window.ENCYCLOPEDIA_LEVEL_1 = {
     101: {
@@ -2526,25 +2526,25 @@
       }
     },
 
-    103: {
-      name: 'Quy Tắc Đường Chéo Pha Trộn Dung Dịch & Cân Bằng Kết Tinh Theo Độ Tan S(T)',
+    108: {
+      name: 'Phương Trình Trạng Thái Khí Lý Tưởng Boyle–Charles–Clapeyron & Định Luật Áp Suất Riêng Phần Dalton',
       formulaHtml: `
-        <div class="math-block">${H.frac('m₁', 'm₂')} = ${H.frac('|C₂ − C|', '|C − C₁|')} &nbsp;&nbsp;;&nbsp;&nbsp; S(T) = ${H.frac('m<sub>ct bão hòa</sub>', 'm<sub>H₂O</sub>')} × 100 &nbsp;&nbsp;;&nbsp;&nbsp; C%<sub>bh</sub> = ${H.frac('S', '100 + S')} × 100%</div>
+        <div class="math-block">P × V = n × R × T &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('P₁V₁', 'T₁')} = ${H.frac('P₂V₂', 'T₂')} &nbsp;&nbsp;;&nbsp;&nbsp; P<sub>tổng</sub> = ∑pᵢ = P<sub>khí khô</sub> + P(H₂O)</div>
       `,
       symbolsHtml: `
-        <code>m₁, m₂</code>: khối lượng hai dung dịch đem trộn (<code>g</code>); <code>C₁, C₂, C</code>: nồng độ phần trăm khối lượng của dung dịch 1, dung dịch 2 và dung dịch sau trộn (<code>%</code>); <code>S(T)</code>: độ tan ở nhiệt độ <code>T</code> (số gam chất tan khan tối đa trong <code>100 g</code> nước).
+        <code>P</code>: áp suất tuyệt đối của chất khí (<code>atm</code>, <code>kPa</code> hoặc <code>mmHg</code> với <code>1 atm = 760 mmHg = 101.325 kPa</code>); <code>V</code>: thể tích bình chứa (<code>L</code> hoặc <code>m³</code>); <code>T = t(°C) + 273</code>: nhiệt độ tuyệt đối Kelvin (<code>K</code>); <code>n</code>: số mol khí; <code>R = 0.0820 L·atm/(mol·K) = 8.314 J/(mol·K)</code>: hằng số khí phổ quát.
       `,
       operationHtml: `
-        Quy tắc đường chéo là hệ quả đại số trực tiếp của bảo toàn khối lượng chất tan <code>m₁C₁ + m₂C₂ = (m₁ + m₂)C</code>. Khi hạ nhiệt độ dung dịch bão hòa của chất rắn có độ tan tăng theo nhiệt độ, dung dịch rơi vào trạng thái quá bão hòa không bền và tách bớt tinh thể rắn cho tới khi tỉ lệ chất tan còn lại trên lượng nước còn lại quay về đúng mốc cân bằng <code>S(T<sub>thấp</sub>) ÷ 100</code>.
+        Ở áp suất vừa phải và nhiệt độ không quá thấp, kích thước riêng và lực hút giữa các phân tử khí không đáng kể nên thể tích <code>V</code> tỉ lệ nghịch với áp suất <code>P</code> (Định luật Boyle) và tỉ lệ thuận với nhiệt độ tuyệt đối <code>T</code> (Định luật Charles). Trong hỗn hợp các khí không phản ứng hóa học, mỗi khí gây ra một áp suất riêng phần <code>pᵢ</code> độc lập như khi một mình nó chiếm trọn cả bình chứa (Định luật Dalton).
       `,
       applicationsHtml: `
-        Pha chế dung dịch truyền tĩnh mạch chuẩn y khoa (<code>NaCl 0.9%</code>, <code>Glucose 5%</code>), tinh chế muối biển, sản xuất đường kính trắng từ mật mía và nuôi đơn tinh thể bán dẫn – dược phẩm độ tinh khiết siêu cao bằng phương pháp hạ nhiệt kết tinh phân đoạn.
+        Đo chính xác lượng khí sinh ra bằng ống <i>Eudiometer</i> đẩy nước trong phòng thí nghiệm, thiết kế kíp nổ <code>NaN₃ – KNO₃ – SiO₂</code> cho túi khí an toàn ô tô, dự báo độ giãn nở bóng thám không khí tượng tầng bình lưu và pha trộn khí trơ hàn công nghiệp.
       `,
       examFormulas: {
-        1: '<b>Bài 1:</b> Trộn hai dung dịch cùng chất tan: tỉ lệ khối lượng tỉ lệ nghịch với khoảng cách nồng độ tới mốc đích.',
-        2: '<b>Bài 2:</b> Thêm chất tan khan tinh khiết vào dung dịch: coi chất tan khan có <code>C% = 100%</code> hoặc bảo toàn khối lượng nước.',
-        3: '<b>Bài 3:</b> Kết tinh muối khan không ngậm nước: khối lượng dung môi nước giữ nguyên bất biến giữa hai nhiệt độ.',
-        4: '<b>Bài 4:</b> Kết tinh muối ngậm nước <code>M·kH₂O</code>: đặt số mol tinh thể là <code>x</code> để trừ đồng thời cả muối lẫn <code>18kx</code> gam nước.'
+        1: '<b>Bài 1:</b> Thu khí đẩy nước khi hai mực nước ngang nhau: <code>P<sub>khí khô</sub> = P<sub>khí quyển</sub> − P<sub>hơi nước bão hòa</sub></code> trước khi thay vào <code>PV = nRT</code>.',
+        2: '<b>Bài 2:</b> Dây chuyền túi khí <code>NaN₃ + KNO₃</code>: gộp hai phản ứng khử <code>Na</code> cho tỉ lệ tổng <code>10 NaN₃ ⟶ 16 N₂</code> (<code>n<sub>N₂</sub> = 1.6 × n<sub>NaN₃</sub></code>).',
+        3: '<b>Bài 3:</b> Khối khí kín chuyển trạng thái khí quyển: <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> với <code>T</code> bắt buộc ở đơn vị Kelvin.',
+        4: '<b>Bài 4:</b> Nối thông đẳng nhiệt hai bình cứng chứa khí trơ: <code>P<sub>sau</sub> = (P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub>) ÷ (V<sub>A</sub> + V<sub>B</sub>)</code>.'
       }
     },
 
@@ -2567,6 +2567,50 @@
         2: '<b>Bài 2:</b> Quá trình có <code>ΔH &gt; 0</code> rút nhiệt từ chính dung dịch làm nhiệt độ hạ <code>T<sub>cuối</sub> = T<sub>đầu</sub> − Q ÷ (m<sub>dd</sub> × c)</code>.',
         3: '<b>Bài 3:</b> Quy đổi số mol sản phẩm khí về số mol chất tham gia theo đúng hệ số phương trình trước khi chia cho <code>V × Δt</code>.',
         4: '<b>Bài 4:</b> Xúc tác hạ thấp cả <code>E<sub>a,thuận</sub></code> lẫn <code>E<sub>a,nghịch</sub></code> cùng một lượng <code>ΔE<sub>a</sub></code> và bảo toàn <code>ΔH</code>.'
+      }
+    },
+
+    103: {
+      name: 'Quy Tắc Đường Chéo Pha Trộn Dung Dịch & Cân Bằng Kết Tinh Theo Độ Tan S(T)',
+      formulaHtml: `
+        <div class="math-block">${H.frac('m₁', 'm₂')} = ${H.frac('|C₂ − C|', '|C − C₁|')} &nbsp;&nbsp;;&nbsp;&nbsp; S(T) = ${H.frac('m<sub>ct bão hòa</sub>', 'm<sub>H₂O</sub>')} × 100 &nbsp;&nbsp;;&nbsp;&nbsp; C%<sub>bh</sub> = ${H.frac('S', '100 + S')} × 100%</div>
+      `,
+      symbolsHtml: `
+        <code>m₁, m₂</code>: khối lượng hai dung dịch đem trộn (<code>g</code>); <code>C₁, C₂, C</code>: nồng độ phần trăm khối lượng của dung dịch 1, dung dịch 2 và dung dịch sau trộn (<code>%</code>); <code>S(T)</code>: độ tan ở nhiệt độ <code>T</code> (số gam chất tan khan tối đa trong <code>100 g</code> nước).
+      `,
+      operationHtml: `
+        Quy tắc đường chéo là hệ quả đại số trực tiếp của bảo toàn khối lượng chất tan <code>m₁C₁ + m₂C₂ = (m₁ + m₂)C</code>. Khi hạ nhiệt độ dung dịch bão hòa của chất rắn có độ tan tăng theo nhiệt độ, dung dịch rơi vào trạng thái quá bão hòa không bền và tách bớt tinh thể rắn cho tới khi tỉ lệ chất tan còn lại trên lượng nước còn lại quay về đúng mốc cân bằng <code>S(T<sub>thấp</sub>) ÷ 100</code>.
+      `,
+      applicationsHtml: `
+        Pha chế dung dịch truyền tĩnh mạch chuẩn y khoa (<code>NaCl 0.9%</code>, <code>Glucose 5%</code>), tinh chế muối biển, sản xuất đường kính trắng từ mật mía và nuôi đơn tinh thể bán dẫn – dược phẩm độ tinh khiết siêu cao bằng phương pháp hạ nhiệt kết tinh phân đoạn.
+      `,
+      examFormulas: {
+        1: '<b>Bài 1:</b> Trộn hai dung dịch cùng chất tan: tỉ lệ khối lượng tỉ lệ nghịch với khoảng cách nồng độ tới mốc đích.',
+        2: '<b>Bài 2:</b> Thêm chất tan khan tinh khiết vào dung dịch: coi chất tan khan có <code>C% = 100%</code> hoặc bảo toàn khối lượng nước.',
+        3: '<b>Bài 3:</b> Kết tinh muối khan không ngậm nước: khối lượng dung môi nước giữ nguyên bất biến giữa hai nhiệt độ.',
+        4: '<b>Bài 4:</b> Kết tinh muối ngậm nước <code>M·kH₂O</code>: đặt số mol tinh thể là <code>x</code> để trừ đồng thời cả muối lẫn <code>18kx</code> gam nước.'
+      }
+    },
+
+    107: {
+      name: 'Thang Đo Lôgarit pH Sørensen, Chỉ Thị Tự Nhiên Anthocyanin & Cân Bằng Trung Hòa Proton',
+      formulaHtml: `
+        <div class="math-block">[H⁺] = 10<sup>−pH</sup> &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('[H⁺]₂', '[H⁺]₁')} = 10<sup>(pH₁ − pH₂)</sup> &nbsp;&nbsp;;&nbsp;&nbsp; n(H⁺<sub>trung hòa</sub>) = n(OH⁻) + n(HCO₃⁻) + 2n(CO₃²⁻)</div>
+      `,
+      symbolsHtml: `
+        <code>[H⁺]</code>: nồng độ mol của ion hiđro trong dung dịch nước (<code>mol/L</code> hay <code>M</code>); <code>pH</code>: chỉ số độ axit không thứ nguyên (ở <code>25 °C</code>: <code>pH &lt; 7</code> axit, <code>pH = 7</code> trung tính, <code>pH &gt; 7</code> kiềm); <code>n(H⁺<sub>trung hòa</sub>)</code>: dung lượng kháng axit tính theo số mol hoặc milimol proton được trung hòa.
+      `,
+      operationHtml: `
+        Thang <code>pH</code> nén dải biến thiên nồng độ ion <code>H⁺</code> trải rộng hàng chục bậc độ lớn vào thước đo lôgarit cơ số <code>10</code>: mỗi đơn vị <code>pH</code> giảm xuống đồng nghĩa với nồng độ <code>[H⁺]</code> tăng gấp <code>10</code> lần. Các sắc tố <i>anthocyanin</i> trong bắp cải tím là những axit–bazơ liên hợp nhiều nấc tự nhiên nên đổi màu liên tục khắp thang đo (đỏ tươi ở <code>pH ≤ 3</code>, tím hồng ở <code>pH ≈ 5–6</code>, tím ở <code>pH = 7</code>, xanh lam ở <code>pH ≈ 8–9</code>, lục–vàng ở <code>pH ≥ 11</code>). Khi trung hòa axit bằng hỗn hợp bazơ và muối cacbonat, tổng số mol <code>H⁺</code> phản ứng bằng tổng đương lượng nhận proton của từng gốc kiềm.
+      `,
+      applicationsHtml: `
+        Kiểm định dung lượng kháng axit (ANC) của dược phẩm dạ dày <i>Antacid</i> theo Dược điển USP/BP, giám sát mưa axit công nghiệp (<code>pH &lt; 5.6</code>), chiến dịch rải bột đá vôi <code>CaCO₃</code> phục hồi hệ sinh thái hồ Bắc Âu và điều chỉnh pH đất nông nghiệp.
+      `,
+      examFormulas: {
+        1: '<b>Bài 1:</b> Phối hợp <code>Mg(OH)₂</code> (trung hòa <code>2 H⁺</code>) và <code>NaHCO₃</code> (trung hòa <code>1 H⁺</code>): <code>n(HCl) = 2n(Mg(OH)₂) + n(NaHCO₃)</code>.',
+        2: '<b>Bài 2:</b> Độ giảm <code>ΔpH = pH₁ − pH₂</code> kéo nồng độ <code>[H⁺]</code> tăng theo hàm mũ <code>10<sup>ΔpH</sup></code> lần (không phải nhân <code>10 × ΔpH</code>!).',
+        3: '<b>Bài 3:</b> Pha loãng axit mạnh gấp <code>10<sup>k</sup></code> lần trong bình định mức (khi <code>pH<sub>sau</sub> ≤ 6</code>) làm <code>pH</code> tăng thêm <code>+k</code> đơn vị.',
+        4: '<b>Bài 4:</b> Rải bột đá vôi <code>CaCO₃</code> khử axit hồ nước: <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code> nên <code>n(CaCO₃) = ([H⁺] × V) ÷ 2</code>.'
       }
     },
 
@@ -2612,55 +2656,11 @@
         3: '<b>Bài 3:</b> Lập tỉ số nồng độ (chia đúng cho thể tích từng pha) trong mỗi bậc chiết để chứng minh hiệu quả hàm mũ của chiết nhiều lần.',
         4: '<b>Bài 4:</b> Cân bằng vật chất tổng thể và từng cấu tử giữa bình cầu đun (chứa chất sôi cao) và bình hứng dịch cất (chứa phân đoạn sôi thấp).'
       }
-    },
-
-    107: {
-      name: 'Thang Đo Lôgarit pH Sørensen, Chỉ Thị Tự Nhiên Anthocyanin & Cân Bằng Trung Hòa Proton',
-      formulaHtml: `
-        <div class="math-block">[H⁺] = 10<sup>−pH</sup> &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('[H⁺]₂', '[H⁺]₁')} = 10<sup>(pH₁ − pH₂)</sup> &nbsp;&nbsp;;&nbsp;&nbsp; n(H⁺<sub>trung hòa</sub>) = n(OH⁻) + n(HCO₃⁻) + 2n(CO₃²⁻)</div>
-      `,
-      symbolsHtml: `
-        <code>[H⁺]</code>: nồng độ mol của ion hiđro trong dung dịch nước (<code>mol/L</code> hay <code>M</code>); <code>pH</code>: chỉ số độ axit không thứ nguyên (ở <code>25 °C</code>: <code>pH &lt; 7</code> axit, <code>pH = 7</code> trung tính, <code>pH &gt; 7</code> kiềm); <code>n(H⁺<sub>trung hòa</sub>)</code>: dung lượng kháng axit tính theo số mol hoặc milimol proton được trung hòa.
-      `,
-      operationHtml: `
-        Thang <code>pH</code> nén dải biến thiên nồng độ ion <code>H⁺</code> trải rộng hàng chục bậc độ lớn vào thước đo lôgarit cơ số <code>10</code>: mỗi đơn vị <code>pH</code> giảm xuống đồng nghĩa với nồng độ <code>[H⁺]</code> tăng gấp <code>10</code> lần. Các sắc tố <i>anthocyanin</i> trong bắp cải tím là những axit–bazơ liên hợp nhiều nấc tự nhiên nên đổi màu liên tục khắp thang đo (đỏ tươi ở <code>pH ≤ 3</code>, tím hồng ở <code>pH ≈ 5–6</code>, tím ở <code>pH = 7</code>, xanh lam ở <code>pH ≈ 8–9</code>, lục–vàng ở <code>pH ≥ 11</code>). Khi trung hòa axit bằng hỗn hợp bazơ và muối cacbonat, tổng số mol <code>H⁺</code> phản ứng bằng tổng đương lượng nhận proton của từng gốc kiềm.
-      `,
-      applicationsHtml: `
-        Kiểm định dung lượng kháng axit (ANC) của dược phẩm dạ dày <i>Antacid</i> theo Dược điển USP/BP, giám sát mưa axit công nghiệp (<code>pH &lt; 5.6</code>), chiến dịch rải bột đá vôi <code>CaCO₃</code> phục hồi hệ sinh thái hồ Bắc Âu và điều chỉnh pH đất nông nghiệp.
-      `,
-      examFormulas: {
-        1: '<b>Bài 1:</b> Phối hợp <code>Mg(OH)₂</code> (trung hòa <code>2 H⁺</code>) và <code>NaHCO₃</code> (trung hòa <code>1 H⁺</code>): <code>n(HCl) = 2n(Mg(OH)₂) + n(NaHCO₃)</code>.',
-        2: '<b>Bài 2:</b> Độ giảm <code>ΔpH = pH₁ − pH₂</code> kéo nồng độ <code>[H⁺]</code> tăng theo hàm mũ <code>10<sup>ΔpH</sup></code> lần (không phải nhân <code>10 × ΔpH</code>!).',
-        3: '<b>Bài 3:</b> Pha loãng axit mạnh gấp <code>10<sup>k</sup></code> lần trong bình định mức (khi <code>pH<sub>sau</sub> ≤ 6</code>) làm <code>pH</code> tăng thêm <code>+k</code> đơn vị.',
-        4: '<b>Bài 4:</b> Rải bột đá vôi <code>CaCO₃</code> khử axit hồ nước: <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code> nên <code>n(CaCO₃) = ([H⁺] × V) ÷ 2</code>.'
-      }
-    },
-
-    108: {
-      name: 'Phương Trình Trạng Thái Khí Lý Tưởng Boyle–Charles–Clapeyron & Định Luật Áp Suất Riêng Phần Dalton',
-      formulaHtml: `
-        <div class="math-block">P × V = n × R × T &nbsp;&nbsp;;&nbsp;&nbsp; ${H.frac('P₁V₁', 'T₁')} = ${H.frac('P₂V₂', 'T₂')} &nbsp;&nbsp;;&nbsp;&nbsp; P<sub>tổng</sub> = ∑pᵢ = P<sub>khí khô</sub> + P(H₂O)</div>
-      `,
-      symbolsHtml: `
-        <code>P</code>: áp suất tuyệt đối của chất khí (<code>atm</code>, <code>kPa</code> hoặc <code>mmHg</code> với <code>1 atm = 760 mmHg = 101.325 kPa</code>); <code>V</code>: thể tích bình chứa (<code>L</code> hoặc <code>m³</code>); <code>T = t(°C) + 273</code>: nhiệt độ tuyệt đối Kelvin (<code>K</code>); <code>n</code>: số mol khí; <code>R = 0.0820 L·atm/(mol·K) = 8.314 J/(mol·K)</code>: hằng số khí phổ quát.
-      `,
-      operationHtml: `
-        Ở áp suất vừa phải và nhiệt độ không quá thấp, kích thước riêng và lực hút giữa các phân tử khí không đáng kể nên thể tích <code>V</code> tỉ lệ nghịch với áp suất <code>P</code> (Định luật Boyle) và tỉ lệ thuận với nhiệt độ tuyệt đối <code>T</code> (Định luật Charles). Trong hỗn hợp các khí không phản ứng hóa học, mỗi khí gây ra một áp suất riêng phần <code>pᵢ</code> độc lập như khi một mình nó chiếm trọn cả bình chứa (Định luật Dalton).
-      `,
-      applicationsHtml: `
-        Đo chính xác lượng khí sinh ra bằng ống <i>Eudiometer</i> đẩy nước trong phòng thí nghiệm, thiết kế kíp nổ <code>NaN₃ – KNO₃ – SiO₂</code> cho túi khí an toàn ô tô, dự báo độ giãn nở bóng thám không khí tượng tầng bình lưu và pha trộn khí trơ hàn công nghiệp.
-      `,
-      examFormulas: {
-        1: '<b>Bài 1:</b> Thu khí đẩy nước khi hai mực nước ngang nhau: <code>P<sub>khí khô</sub> = P<sub>khí quyển</sub> − P<sub>hơi nước bão hòa</sub></code> trước khi thay vào <code>PV = nRT</code>.',
-        2: '<b>Bài 2:</b> Dây chuyền túi khí <code>NaN₃ + KNO₃</code>: gộp hai phản ứng khử <code>Na</code> cho tỉ lệ tổng <code>10 NaN₃ ⟶ 16 N₂</code> (<code>n<sub>N₂</sub> = 1.6 × n<sub>NaN₃</sub></code>).',
-        3: '<b>Bài 3:</b> Khối khí kín chuyển trạng thái khí quyển: <code>V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁)</code> với <code>T</code> bắt buộc ở đơn vị Kelvin.',
-        4: '<b>Bài 4:</b> Nối thông đẳng nhiệt hai bình cứng chứa khí trơ: <code>P<sub>sau</sub> = (P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub>) ÷ (V<sub>A</sub> + V<sub>B</sub>)</code>.'
-      }
     }
   };
 
   /* ========================================================================
-     SƯ PHẠM SÂU 6 TRỤC & MỞ RỘNG NGHIÊN CỨU CẤP ĐỘ 1 (101..106)
+     SƯ PHẠM SÂU 6 TRỤC & MỞ RỘNG NGHIÊN CỨU CẤP ĐỘ 1 (101, 102, 108, 104, 103, 107, 105, 106)
      ======================================================================== */
   window.DEEP_PEDAGOGY_LEVEL_1 = {
     101: {
@@ -2668,24 +2668,24 @@
       applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Phổ khối lượng tỷ số đồng vị (IRMS) hiện nay phân biệt được mật ong hoa tự nhiên với xi-rô đường pha giả chỉ nhờ sai khác vài phần nghìn tỷ lệ đồng vị bền <code>¹³C / ¹²C</code> do hai cơ chế quang hợp thực vật C3 và C4 tạo ra!',
       problems: {
         1: {
-          howToThinkHtml: 'Nhìn thấy nguyên tử khối lẻ <code>35.5</code> nằm giữa hai số nguyên <code>35</code> và <code>37</code> là dấu hiệu đặc trưng của bài toán trung bình trọng số hai đồng vị.',
-          theoryApplyHtml: 'Đặt tổng phần trăm bằng <code>100%</code> giúp giảm từ 2 ẩn về 1 ẩn duy nhất, hoặc nhẩm ngay tỉ lệ khoảng cách <code>1.5 : 0.5 = 3 : 1</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Brom tự nhiên có hai đồng vị bền <code>⁷⁹Br</code> và <code>⁸¹Br</code> với <code>M̄(Br) = 79.91</code>. Hãy nhẩm nhanh xem hai đồng vị này có tỉ lệ xấp xỉ bằng nhau (<code>~50% : 50%</code>) hay lệch hẳn như clo?'
+          howToThinkHtml: 'Nhìn thấy nguyên tử khối trung bình lẻ <code>M̄ = 35.5</code> nằm kẹp giữa hai số khối nguyên <code>35</code> và <code>37</code> là dấu hiệu đặc trưng của bài toán trung bình cộng có trọng số hai đồng vị; hãy bỏ ngay phản xạ chia đôi <code>50% : 50%</code> để đặt điểm tựa đòn bẩy tại <code>35.5</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn hạt:</b> Với giả thiết clo tự nhiên chỉ gồm hai đồng vị bền và xấp xỉ khối lượng nuclide bằng số khối (<code>Mᵢ ≈ Aᵢ</code>), bảo toàn tổng phần trăm nguyên tử <code>x + y = 100%</code> thu gọn công thức <code>M̄ = (35x + 37y) ÷ 100 = 35.5</code> về một ẩn duy nhất (hoặc cân bằng mô-men đòn bẩy <code>0.5x = 1.5(100 − x)</code>). <b>Kiểm tra biên vật lí:</b> Vì <code>35.5</code> nằm gần mốc <code>35</code> hơn mốc <code>37</code> nên nghiệm bắt buộc thỏa mãn <code>50% &lt; x &lt; 100%</code> (khớp <code>x = 75%</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Brom tự nhiên gồm hai đồng vị bền <code>⁷⁹Br</code> và <code>⁸¹Br</code> với nguyên tử khối trung bình <code>M̄(Br) = 79.91</code>. Hãy dùng quy tắc đòn bẩy nhẩm nhanh phần trăm số nguyên tử của từng đồng vị và giải thích vì sao hai đồng vị brom có tỉ lệ xấp xỉ bằng nhau (<code>~54.5% : 45.5%</code>) chứ không lệch hẳn <code>3 : 1</code> như clo!'
         },
         2: {
-          howToThinkHtml: 'Tách bạch ba hạt <code>(p, n, e)</code> về hai ẩn <code>(p, n)</code> ngay dòng đầu tiên nhờ tính trung hòa điện <code>e = p</code> của nguyên tử.',
-          theoryApplyHtml: 'Đọc thật kỹ phạm vi không gian "trong hạt nhân" để thiết lập <code>n − p = 1</code> thay vì <code>n − 2p</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nếu đề không cho hiệu số <code>n − p = 1</code> mà chỉ cho tổng số hạt của nguyên tử kim loại hóa trị III bằng <code>40</code>, hãy dùng bất đẳng thức <code>1 ≤ n ÷ p ≤ 1.5</code> để chứng minh vẫn tìm ra duy nhất Nhôm (<code>Z = 13</code>)!'
+          howToThinkHtml: 'Khi đề bài cho tổng ba loại hạt cơ bản <code>p + n + e = 40</code> kèm chênh lệch hạt mang điện và không mang điện, chìa khóa đầu tiên là khử ngay ẩn <code>e</code> nhờ tính trung hòa điện <code>e = p</code>, sau đó khoanh đỏ cụm từ chỉ phạm vi không gian là "trong hạt nhân" hay "trong toàn nguyên tử".',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn điện tích:</b> Vì nguyên tử kim loại <code>X</code> ở trạng thái trung hòa điện (không phải ion) nên bảo toàn điện tích khóa chặt <code>e = p</code>, đưa tổng hạt về <code>2p + n = 40</code>; xét riêng biên không gian <i>bên trong hạt nhân</i> (chỉ chứa nucleon <code>p, n</code>, tuyệt đối không chứa electron vỏ) ta lập được phương trình thứ hai <code>n − p = 1</code>. <b>Kiểm tra biên hạt nhân:</b> Nghiệm nguyên <code>(p = 13, n = 14)</code> thỏa mãn chặt dải bền Segrè <code>1 ≤ n ÷ p ≈ 1.077 ≤ 1.5</code>, chốt số khối <code>A = p + n = 27</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nếu đề bài giấu bớt hiệu số <code>n − p = 1</code> và chỉ cho duy nhất dữ kiện "tổng số hạt cơ bản của nguyên tử một kim loại hóa trị III bằng <code>40</code>", hãy dùng bất đẳng thức vùng bền hạt nhân <code>1 ≤ n ÷ p ≤ 1.5</code> (tức <code>S ÷ 3.5 ≤ p ≤ S ÷ 3</code>) để chứng minh vẫn khóa duy nhất được Nhôm (<code>Z = 13, A = 27</code>)!'
         },
         3: {
-          howToThinkHtml: 'Khi bài toán vừa cho khối lượng hợp chất tự nhiên vừa hỏi khối lượng riêng một đồng vị, hãy tách bài toán thành hai pha: pha vĩ mô (dùng <code>M̄</code> tìm tổng số mol) và pha đồng vị (nhân phần mol với số khối riêng).',
-          theoryApplyHtml: 'Tổng số mol nguyên tử <code>Cu</code> bằng số mol phân tử <code>CuSO₄</code>; sau đó tách <code>27%</code> số mol đó nhân với <code>65 g/mol</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Tính phần trăm khối lượng của đồng vị <code>³⁷Cl</code> trong hợp chất <code>KClO₃</code> tự nhiên (cho <code>K = 39, O = 16, M̄(Cl) = 35.5</code>).'
+          howToThinkHtml: 'Khi bài toán vừa cho khối lượng mẫu muối tự nhiên vừa hỏi khối lượng riêng của một đồng vị thành phần, hãy tách rạch ròi hai thang quy chiếu: ở thang vĩ mô dùng phân tử khối trung bình <code>M̄(CuSO₄)</code> để đếm tổng số mol <code>Cu</code>, còn ở thang đồng vị phải nhân phần mol riêng của <code>⁶⁵Cu</code> với số khối <code>65</code> của chính nó.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn nguyên tố:</b> Mẫu muối <code>CuSO₄</code> khan tinh khiết có tỉ lệ đồng vị tự nhiên đồng nhất nên phân tử khối trung bình là <code>M̄ = 63.54 + 32 + 64 = 159.54 g/mol</code>, bảo toàn nguyên tố đồng cho <code>n(Cu) = 319.08 ÷ 159.54 = 2.00 mol</code>; từ đòn bẩy khối phổ tách phần mol <code>y(⁶⁵Cu) = (63.54 − 63) ÷ (65 − 63) = 0.27</code> rồi nhân khối lượng mol riêng <code>65 g/mol</code>. <b>Kiểm tra biên khối lượng:</b> <code>m(⁶⁵Cu) = 35.10 g</code> phải nhỏ hơn một nửa tổng khối lượng đồng <code>2.00 × 63.54 = 127.08 g</code> vì đồng vị nặng chiếm thiểu số <code>27% &lt; 50%</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Cho kali tự nhiên coi như chỉ có <code>³⁹K</code>, oxi chỉ có <code>¹⁶O</code>, còn clo gồm hai đồng vị <code>³⁵Cl (75%)</code> và <code>³⁷Cl (25%)</code> với <code>M̄(Cl) = 35.5</code>. Hãy tính phần trăm khối lượng của riêng đồng vị nặng <code>³⁷Cl</code> trong hợp chất kali clorat <code>KClO₃</code> tinh khiết!'
         },
         4: {
-          howToThinkHtml: 'Một phân tử <code>Cl₂</code> giống như việc tung đồng xu không cân đối (<code>75% : 25%</code>) hai lần độc lập — luôn liệt kê đủ không gian mẫu 4 kết quả <code>(35,35), (35,37), (37,35), (37,37)</code>.',
-          theoryApplyHtml: 'Hai trạng thái <code>(35,37)</code> và <code>(37,35)</code> cho cùng một khối lượng phân tử <code>M = 72</code> nên xác suất cộng gộp thành <code>2pq</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Phân tử brom <code>Br₂</code> tạo từ hai đồng vị <code>⁷⁹Br (50%)</code> và <code>⁸¹Br (50%)</code> sẽ cho 3 đỉnh phổ khối lượng có tỉ lệ chiều cao như thế nào? (Gợi ý: tỉ lệ tam giác Pascal <code>1 : 2 : 1</code>!).'
+          howToThinkHtml: 'Sự hình thành một phân tử hai nguyên tử <code>Cl₂</code> giống hệt phép thử xác suất tung một đồng xu không cân đối (<code>75% : 25%</code>) hai lần độc lập liên tiếp: đừng chỉ đếm 3 mức khối lượng <code>{70, 72, 74}</code>, mà phải liệt kê đủ không gian mẫu 4 cặp có thứ tự <code>(35,35), (35,37), (37,35), (37,37)</code> để không bỏ sót hệ số hoán vị <code>2</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa xác suất thống kê:</b> Giả thiết sự ghép cặp hai nguyên tử clo xảy ra hoàn toàn ngẫu nhiên và độc lập (bỏ qua hiệu ứng đồng vị động học rất nhỏ) cho phép áp dụng khai triển nhị thức Newton <code>(p + q)<sup>2</sup> = p<sup>2</sup> + 2pq + q<sup>2</sup> = 1</code> với <code>p = 0.75</code> và <code>q = 0.25</code>; hai trạng thái hoán vị <code>³⁵Cl–³⁷Cl</code> và <code>³⁷Cl–³⁵Cl</code> suy biến về cùng đỉnh phổ <code>M = 72</code> nên xác suất cộng gộp thành <code>2pq = 37.5%</code>. <b>Kiểm tra biên chuẩn hóa:</b> Tổng ba đỉnh phổ <code>56.25% + 37.50% + 6.25% = 100.00%</code> và <code>M̄(Cl₂) = 71.00 g/mol = 2 × 35.5</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Phân tử hơi brom <code>Br₂</code> được tạo thành ngẫu nhiên từ hai đồng vị bền <code>⁷⁹Br (50%)</code> và <code>⁸¹Br (50%)</code> sẽ xuất hiện trên phổ khối lượng dưới dạng cụm 3 đỉnh phân tử ở các giá trị <code>m/z</code> nào và có tỉ lệ chiều cao cường độ bằng bao nhiêu? (Gợi ý: đối chiếu hàng thứ hai của tam giác Pascal <code>1 : 2 : 1</code>!).'
         }
       }
     },
@@ -2695,159 +2695,24 @@
       applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Phương pháp Phân tích Nhiệt Trọng lượng (TGA — Thermogravimetric Analysis) đặt mẫu vật liệu lên vi cân điện tử độ nhạy microgam bên trong lò nung lập trình nhiệt độ, ghi liên tục đường cong hụt khối lượng để giải mã chính xác từng nấc tách nước và tách khí <code>CO₂</code>!',
       problems: {
         1: {
-          howToThinkHtml: 'Đề cho "khối lượng rắn giảm <code>13.2 g</code>" chính là cách cho trực tiếp khối lượng khí <code>CO₂</code> thoát ra mà không cần biết khối lượng tạp chất trơ trước.',
-          theoryApplyHtml: 'Cộng ngược <code>m<sub>rắn còn</sub> + Δm<sub>giảm</sub></code> để khôi phục mẫu số khối lượng đá vôi ban đầu khi tính độ tinh khiết <code>%</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu nung mẫu đá vôi trên một thời gian thấy khối lượng chỉ mới giảm <code>9.9 g</code> rồi dừng nung, hiệu suất nhiệt phân <code>CaCO₃</code> đạt bao nhiêu phần trăm?'
+          howToThinkHtml: 'Trong hệ chén sứ mở nung đá vôi lẫn tạp chất trơ, câu chữ "khối lượng chất rắn giảm đi đúng <code>13.2 g</code>" chính là cách đề bài trao thẳng cho bạn khối lượng khí <code>CO₂↑</code> thoát ra ngoài không khí mà không cần biết trước khối lượng tạp chất trơ nằm lại.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn khối lượng hai pha:</b> Vì tạp chất trơ bền nhiệt không bay hơi và phản ứng nhiệt phân <code>CaCO₃</code> xảy ra hoàn toàn, Định luật Bảo toàn Khối lượng tách pha cho <code>m(CO₂↑) = Δm<sub>rắn giảm</sub> = 13.2 g</code> (tức <code>0.30 mol = n(CaCO₃)</code>) đồng thời khôi phục mẫu gốc <code>m<sub>đá vôi đầu</sub> = m<sub>rắn sau</sub> + m(CO₂) = 26.8 + 13.2 = 40.0 g</code>. <b>Kiểm tra biên thành phần:</b> Khối lượng <code>CaCO₃</code> nguyên chất <code>30.0 g &lt; 40.0 g</code> và khối lượng <code>CaO</code> sinh ra <code>0.30 × 56 = 16.8 g &lt; 26.8 g</code> (dư đúng <code>10.0 g</code> tạp chất trơ dương hợp lệ).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Vẫn đem nung <code>40.0 g</code> mẫu đá vôi chứa <code>75% CaCO₃</code> (và <code>25%</code> tạp chất trơ) ở Bài 1, nhưng nếu dừng lò nung sớm khi cân thấy khối lượng chất rắn trong chén chỉ mới giảm đi <code>9.9 g</code>, hãy tính hiệu suất nhiệt phân <code>CaCO₃</code> và phần trăm khối lượng <code>CaO</code> trong bã rắn thu được!'
         },
         2: {
-          howToThinkHtml: 'Hai kim loại chưa biết tỉ lệ nhưng cùng tác dụng với một axit giải phóng <code>H₂</code>: hãy bỏ qua từng kim loại riêng lẻ để nhìn vào luồng dịch chuyển của nguyên tử <code>H</code> và ion <code>Cl⁻</code>!',
-          theoryApplyHtml: 'Mỗi phân tử <code>H₂</code> thoát ra để lại đúng <code>2</code> ion <code>Cl⁻</code> gắn vào kim loại tạo muối khan: <code>m<sub>muối</sub> = m<sub>KL</sub> + 71 × n(H₂)</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Viết công thức tổng quát tính nhanh khối lượng muối sunfat khan khi hòa tan <code>m</code> gam hỗn hợp <code>Mg, Al, Zn, Fe</code> trong dung dịch <code>H₂SO₄</code> loãng dư thu được <code>a</code> mol khí <code>H₂</code>!'
+          howToThinkHtml: 'Hai kim loại chưa biết tỉ lệ trộn nhưng cùng hòa tan hết vào một axit mạnh giải phóng khí <code>H₂↑</code>: tuyệt đối đừng vội giải hệ tìm từng kim loại, hãy nhìn thẳng vào luồng bảo toàn của nguyên tử <code>H</code> chuyển thành <code>H₂</code> và lượng gốc <code>Cl⁻</code> để lại gắn vào khung kim loại.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn nguyên tố H – Cl:</b> Điều kiện kim loại tan hoàn toàn trong <code>HCl</code> dư và cô cạn trong khí trơ đảm bảo <code>HCl</code> dư bay hơi sạch, không có <code>O₂</code> oxi hóa <code>FeCl₂</code>; bảo toàn nguyên tố Hiđro khóa chặt <code>n(HCl<sub>pư</sub>) = 2n(H₂) = 0.60 mol = n(Cl⁻<sub>muối</sub>)</code>, suy ra công thức tổng quát <code>m<sub>muối khan</sub> = m<sub>KL</sub> + 35.5 × 2n(H₂) = 10.4 + 71 × 0.30 = 31.7 g</code>. <b>Kiểm tra biên hỗn hợp:</b> Khối lượng mol trung bình hai kim loại hóa trị II là <code>M̄ = 10.4 ÷ 0.30 ≈ 34.67 g/mol ∈ (24 ; 56)</code>, khẳng định số mol <code>Mg, Fe</code> đều dương.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Hãy chứng minh công thức tổng quát tính nhanh khối lượng muối sunfat khan <code>m<sub>muối</sub> = m<sub>KL</sub> + 96 × n(H₂)</code> khi hòa tan hoàn toàn <code>m<sub>KL</sub></code> gam hỗn hợp 4 kim loại bất kỳ <code>(Mg, Al, Zn, Fe)</code> trong dung dịch <code>H₂SO₄</code> loãng vừa đủ thu được <code>n(H₂)</code> mol khí hiđro!'
         },
         3: {
-          howToThinkHtml: 'Biết tổng số mol và tỉ khối của hỗn hợp 2 khí chính là biết tổng số hạt và khối lượng trung bình mỗi hạt.',
-          theoryApplyHtml: 'Đổi <code>d<sub>X/H₂</sub> = 20</code> thành <code>M̄ = 40</code> rồi giải hệ hai phương trình bậc nhất theo số mol hai khí.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Cần trộn thêm bao nhiêu mol khí <code>CO</code> vào <code>0.80 mol</code> hỗn hợp <code>X</code> ở Bài 3 để tỉ khối đối với <code>H₂</code> giảm từ <code>20</code> xuống <code>18</code>?'
+          howToThinkHtml: 'Biết tổng số mol và tỉ khối của hỗn hợp hai khí đối với <code>H₂</code> chính là biết tổng số phân tử và khối lượng mol trung bình của một phân tử hỗn hợp; bạn có thể lập hệ tuyến tính hai ẩn hoặc tách phần lõi chung <code>CO (28)</code> để tính thẳng phần nguyên tử <code>O (16)</code> dôi thêm trong <code>CO₂</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa định luật Avogadro:</b> Hai khí <code>CO</code> (<code>M = 28</code>) và <code>CO₂</code> (<code>M = 44</code>) không phản ứng với nhau và được đo tỉ khối ở cùng nhiệt độ, áp suất với phân tử hai nguyên tử <code>H₂</code> (<code>M = 2 g/mol</code>), cho <code>M̄<sub>X</sub> = 20 × 2 = 40 g/mol</code> và tổng khối lượng <code>m<sub>X</sub> = 0.80 × 40 = 32.0 g</code>; cân bằng đòn bẩy <code>n(CO₂) : n(CO) = (40 − 28) : (44 − 40) = 3 : 1</code> chốt <code>n(CO₂) = 0.60 mol</code>. <b>Kiểm tra biên:</b> Vì <code>M̄<sub>X</sub> = 40 ∈ (28 ; 44)</code> nằm gần <code>44</code> gấp ba lần <code>28</code> nên <code>m(CO₂) = 26.4 g</code> chiếm phần lớn tổng <code>32.0 g</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Cần bơm trộn thêm bao nhiêu mol khí cacbon monoxit <code>CO</code> (hoặc hỗn hợp bất kỳ của <code>CO</code> và <code>N₂</code>) vào bình chứa sẵn <code>0.80 mol</code> hỗn hợp khí <code>X</code> ở Bài 3 để tỉ khối của hỗn hợp khí mới đối với <code>H₂</code> giảm từ <code>20</code> xuống đúng bằng <code>18</code>?'
         },
         4: {
-          howToThinkHtml: 'Khi gặp hỗn hợp 3–4 oxit của cùng một kim loại mà chỉ có 2 dữ kiện khối lượng, chắc chắn kết quả không phụ thuộc vào tỉ lệ từng oxit — hãy quy đổi hỗn hợp về hai nguyên tố gốc <code>(Fe, O)</code>!',
-          theoryApplyHtml: 'Lấy <code>22.4 − 16.8 = 5.6 g</code> tìm số mol nguyên tử <code>O</code>, rồi dùng bản chất trung hòa oxit <code>n(H⁺) = 2 × n(O)</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Cũng từ dung dịch thu được sau khi hòa tan vừa đủ ở Bài 4, nếu cô cạn không có không khí thì thu được bao nhiêu gam hỗn hợp muối sắt(II) và sắt(III) clorua khan?'
-        }
-      }
-    },
-
-    103: {
-      theoryConditionsHtml: 'Sơ đồ đường chéo cho nồng độ phần trăm <code>C%</code> luôn cho ra <b>tỉ số khối lượng</b> của hai pha trộn (<code>m₁ ÷ m₂</code>), và chỉ áp dụng trực tiếp khi hai dung dịch chứa <b>cùng một chất tan</b> (hoặc sau phản ứng quy đổi được về cùng một chất tan biểu kiến). Với bài toán độ tan <code>S(T)</code>, luôn kiểm tra xem tinh thể tách ra ở nhiệt độ thấp là muối khan hay muối hidrat ngậm nước!',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Trong công nghiệp khai thác lithium cho pin xe điện từ hồ muối Nam Mỹ, các kỹ sư điều khiển chuỗi bể bay hơi và làm lạnh phân đoạn dựa trên giản đồ độ tan đa cấu tử để tách sạch <code>NaCl, KCl, MgCl₂</code> trước khi thu hồi <code>Li₂CO₃</code> độ tinh khiết <code>99.5%</code>!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Hai nồng độ nguồn (<code>10%</code>, <code>25%</code>) kẹp hai bên nồng độ đích (<code>15%</code>) là mô hình chuẩn mực nhất của quy tắc đòn bẩy đường chéo.',
-          theoryApplyHtml: 'Dung dịch đích <code>15%</code> gần <code>10%</code> gấp đôi khoảng cách tới <code>25%</code> nên khối lượng dung dịch <code>10%</code> phải gấp đôi khối lượng dung dịch <code>25%</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu có sẵn <code>300 g</code> dung dịch <code>NaCl 25%</code>, cần pha thêm bao nhiêu gam <b>nước cất</b> (<code>0%</code>) để hạ nồng độ về đúng nước muối sinh lý <code>0.9%</code>?'
-        },
-        2: {
-          howToThinkHtml: 'Khi chỉ thêm chất tan rắn vào dung dịch, hãy tìm ngay "mỏ neo không đổi" của quá trình — đó là khối lượng dung môi nước!',
-          theoryApplyHtml: 'Khối lượng nước <code>272 g</code> ban đầu chiếm <code>85%</code> nhưng lúc sau chỉ còn chiếm <code>80%</code>, chia <code>272 ÷ 0.80</code> ra ngay khối lượng dung dịch mới.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Ngược lại, muốn cô đặc <code>320 g</code> dung dịch <code>KNO₃ 15%</code> lên <code>20%</code> bằng cách đun bay hơi bớt nước (không thêm muối) thì phải làm bay hơi bao nhiêu gam nước?'
-        },
-        3: {
-          howToThinkHtml: 'Đừng nhầm mẫu chuẩn của độ tan với <code>100 g</code> dung dịch: luôn mở đầu bằng câu "Ở <code>80 °C</code>, <code>100 + S₈₀</code> gam dung dịch bão hòa chứa <code>100 g</code> nước và <code>S₈₀</code> gam muối".',
-          theoryApplyHtml: 'Tính lượng nước trong <code>540 g</code> dung dịch rồi nhân với độ tan mới ở <code>20 °C</code> để tìm lượng muối còn ở lại pha lỏng.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Tính nồng độ phần trăm <code>C%</code> của dung dịch <code>KNO₃</code> bão hòa ở <code>80 °C</code> và ở <code>20 °C</code>.'
-        },
-        4: {
-          howToThinkHtml: 'Thấy công thức tinh thể tách ra có đuôi <code>·5H₂O</code> là phải bật đèn cảnh báo đỏ: cả tử số (chất tan) lẫn mẫu số (nước) trong biểu thức độ tan ở nhiệt độ thấp đều bị giảm đi!',
-          theoryApplyHtml: 'Đặt ẩn <code>x</code> là số mol tinh thể hidrat giúp biểu diễn gọn cả hai lượng giảm: <code>−160x</code> gam muối khan và <code>−90x</code> gam nước.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Hòa tan thêm <code>25 g</code> tinh thể <code>CuSO₄·5H₂O</code> vào <code>175 g</code> nước ở <code>30 °C</code> thì dung dịch thu được đã bão hòa chưa (biết <code>S₃₀ = 25 g</code>), và có nồng độ <code>C%</code> bằng bao nhiêu?'
-        }
-      }
-    },
-
-    104: {
-      theoryConditionsHtml: 'Công thức nhiệt lượng kế <code>Q = m·c·ΔT</code> giả thiết hệ cách nhiệt hoàn toàn với môi trường ngoài (đoạn nhiệt) và dung dịch được khuấy đều để đạt cân bằng nhiệt tức thời. Công thức tốc độ <code>v̄ = |ΔC| ÷ Δt</code> cho giá trị <i>tốc độ trung bình</i> trên khoảng thời gian <code>Δt</code> (thực tế tốc độ tức thời giảm dần theo thời gian khi nồng độ chất tham gia vơi đi).',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Các enzyme sinh học trong cơ thể người là những chất xúc tác siêu việt nhất tự nhiên: enzyme <i>catalase</i> trong gan và hồng cầu hạ thấp năng lượng hoạt hóa phân hủy <code>H₂O₂</code> độc hại mạnh đến mức một phân tử enzyme xử lý tới <code>40 triệu</code> phân tử <code>H₂O₂</code> mỗi giây ở thân nhiệt <code>37 °C</code>!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Xác định chiều dòng chảy nhiệt năng đầu tiên: <code>ΔH &lt; 0</code> nghĩa là hóa năng biến thành nhiệt năng đẩy vào nước trong cốc xốp.',
-          theoryApplyHtml: 'Nhân số mol chất phản ứng hết với <code>|ΔH|</code> ra tổng <code>kJ</code> tỏa ra, rồi chia cho nhiệt dung <code>C</code> của nhiệt lượng kế.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu dùng <code>5.6 g</code> bột <code>Ca(OH)₂</code> đã tôi sẵn thay cho <code>CaO</code> bỏ vào cốc nước thì nhiệt độ có tăng thêm <code>13 °C</code> như trên không? Vì sao?'
-        },
-        2: {
-          howToThinkHtml: 'Kiểm tra sự tương thích đơn vị giữa <code>ΔH</code> (thường cho theo <code>kJ/mol</code>) và nhiệt dung riêng <code>c</code> (thường cho theo <code>J/(g·°C)</code>) ngay trước khi đặt bút chia!',
-          theoryApplyHtml: 'Đổi <code>5.0 kJ = 5000 J</code> rồi trừ độ giảm nhiệt độ <code>5.0 °C</code> khỏi nhiệt độ phòng <code>24.0 °C</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Muốn túi chườm chứa <code>250 g</code> dung dịch hạ nhiệt độ từ <code>24 °C</code> xuống sâu tới <code>9 °C</code> thì cần thiết kế ngăn muối chứa bao nhiêu gam <code>NH₄NO₃</code>?'
-        },
-        3: {
-          howToThinkHtml: 'Khi đo tốc độ qua một chất nhưng đề hỏi tốc độ theo một chất khác, cầu nối duy nhất là tỉ số hệ số tỉ lượng trên phương trình đã cân bằng.',
-          theoryApplyHtml: 'Nhân đôi số mol <code>O₂</code> để ra số mol <code>H₂O₂</code> tiêu thụ, sau đó chia cho tích thể tích <code>0.10 L</code> và thời gian <code>40 s</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu theo dõi tiếp khoảng <code>40 giây</code> tiếp theo (từ giây 40 đến giây 80), lượng khí <code>O₂</code> thoát thêm sẽ lớn hơn, bằng hay nhỏ hơn <code>0.030 mol</code>? Giải thích theo sự biến thiên nồng độ!'
-        },
-        4: {
-          howToThinkHtml: 'Vẽ nhanh 3 vạch ngang trên giấy nháp (mức Chất đầu, mức Sản phẩm thấp hơn <code>40</code>, và mức Đỉnh đèo cao hơn chất đầu <code>85</code>) — mọi mối quan hệ cộng trừ chiều cao sẽ hiện ra trực quan không thể nhầm dấu!',
-          theoryApplyHtml: 'Hạ đỉnh đèo xuống <code>30</code> đơn vị rồi đo khoảng cách thẳng đứng từ đáy Sản phẩm lên đỉnh đèo mới: <code>40 + (85 − 30) = 95 kJ/mol</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu xét một phản ứng <b>thu nhiệt</b> có <code>ΔH = +40 kJ/mol</code> và <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>, khi xúc tác hạ đỉnh rào thế <code>30 kJ/mol</code> thì <code>E\'<sub>a,nghịch</sub></code> bằng bao nhiêu?'
-        }
-      }
-    },
-
-    105: {
-      theoryConditionsHtml: 'Phép phân tích đốt cháy đòi hỏi quá trình cháy phải <b>hoàn toàn</b> (dư <code>O₂</code>, không tạo muội than <code>C</code> hay khí <code>CO</code>) và các bình hấp thụ phải đặt đúng thứ tự: <b>hấp thụ <code>H₂O</code> trước</b> (bằng <code>H₂SO₄</code> đặc, <code>P₂O₅</code> hoặc <code>CaCl₂</code> khan), <b>hấp thụ <code>CO₂</code> sau</b> (bằng dung dịch <code>KOH, NaOH, Ca(OH)₂</code> đặc dư).',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Chính bộ thiết bị đốt cháy 5 bóng thủy tinh <i>Kaliapparat</i> do nhà hóa học Đức Justus von Liebig phát minh năm 1831 đã khai sinh ra ngành Hóa học Hữu cơ định lượng hiện đại, cho phép nhân loại lần đầu tiên xác định chính xác công thức của đường, axit amin, cafein và các dược chất tự nhiên!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Ghép cặp chính xác từng bình với sản phẩm bị giữ lại: axit sunfuric đặc háo nước giữ <code>H₂O</code>, kiềm mạnh giữ oxit axit <code>CO₂</code>.',
-          theoryApplyHtml: 'Vì chất đốt chỉ gồm C và H nên không cần tính qua <code>O₂</code> mà cộng thẳng <code>m<sub>C</sub> + m<sub>H</sub> = 12n(CO₂) + 2n(H₂O)</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu dẫn toàn bộ sản phẩm cháy của Bài 1 vào một bình duy nhất đựng dung dịch <code>Ca(OH)₂</code> dư thì khối lượng dung dịch trong bình tăng hay giảm bao nhiêu gam? (Gợi ý: so sánh tổng <code>m(CO₂) + m(H₂O)</code> đi vào với <code>m(CaCO₃↓)</code> tách ra!).'
-        },
-        2: {
-          howToThinkHtml: 'Thấy <code>n(CO₂) = n(H₂O)</code> ở một hiđrocacbon là biết ngay tỉ lệ <code>C : H = 1 : 2</code> (công thức chung <code>C<sub>n</sub>H<sub>2n</sub></code> — anken hoặc xicloankan đơn vòng).',
-          theoryApplyHtml: 'Giải <code>14n = M(Y) = 56</code> tìm <code>n = 4</code> rồi cộng cả số nguyên tử C và H trong <code>C₄H₈</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Viết các công thức cấu tạo mạch hở và mạch vòng khác nhau có cùng công thức phân tử <code>C₄H₈</code>!'
-        },
-        3: {
-          howToThinkHtml: 'Trước khi đặt ẩn giải hệ cho hỗn hợp hữu cơ, hãy luôn nhìn xem các chất trong hỗn hợp có thuộc <b>cùng một dãy đồng đẳng</b> hay không!',
-          theoryApplyHtml: 'Vì <code>CH₄</code> và <code>C₃H₈</code> đều là ankan <code>C<sub>n</sub>H<sub>2n+2</sub></code> nên <code>n(H₂O) = n(CO₂) + n<sub>ankan</sub></code> giúp rút ngắn một nửa lời giải.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Tính chỉ số cacbon trung bình <code>n̄ = n(CO₂) ÷ n(G)</code> của hỗn hợp khí ở Bài 3 và suy ra phần trăm thể tích từng khí trong hỗn hợp!'
-        },
-        4: {
-          howToThinkHtml: 'Với hợp chất hữu cơ tổng quát, bước kiểm tra bắt buộc đầu tiên luôn là phép trừ kiểm toán oxi: <code>m<sub>O</sub> = m<sub>mẫu</sub> − (m<sub>C</sub> + m<sub>H</sub>)</code>.',
-          theoryApplyHtml: 'Tìm ra <code>C₄H₈O₂</code> (hoặc lập tỉ lệ mol trực tiếp <code>n<sub>Z</sub> : n<sub>O₂</sub> : n<sub>CO₂</sub> : n<sub>H₂O</sub></code>) để cân bằng hệ số nguyên tối giản.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu đốt cháy một hợp chất <code>C<sub>x</sub>H<sub>y</sub>O<sub>z</sub></code> mà thấy khối lượng <code>O₂</code> phản ứng bằng đúng tổng khối lượng <code>CO₂</code> sinh ra, hãy tìm mối liên hệ giữa <code>y</code> và <code>z</code>!'
-        }
-      }
-    },
-
-    106: {
-      theoryConditionsHtml: 'Hệ số lưu giữ sắc ký <code>R<sub>f</sub></code> chỉ hằng định khi giữ nguyên đồng thời 3 điều kiện: bản chất pha tĩnh (loại giấy/silica), thành phần pha động (hệ dung môi bão hòa hơi trong bình đậy kín) và nhiệt độ. Định luật phân bố chiết Nernst <code>K<sub>D</sub> = C<sub>hc</sub> ÷ C<sub>nước</sub></code> áp dụng chính xác khi chất tan không bị phân ly ion hay trùng hợp khác nhau giữa hai pha ở nồng độ loãng.',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Giải Nobel Hóa học năm 1952 trao cho Archer Martin và Richard Synge nhờ phát minh sắc ký phân bố — nền tảng dẫn tới sắc ký lỏng hiệu năng cao (HPLC) và sắc ký khí ghép khối phổ (GC-MS) dùng trong mọi xét nghiệm doping Olympic và kiểm nghiệm an toàn thực phẩm ngày nay!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Vẽ sơ đồ tờ giấy thẳng đứng với 3 vạch ngang (mép giấy <code>0</code>, vạch chì <code>1.5</code>, vết chất <code>5.1</code>, mức dung môi <code>9.5</code>) để không bao giờ quên trừ gốc <code>1.5 cm</code>.',
-          theoryApplyHtml: 'Lấy hiệu số <code>(5.1 − 1.5) ÷ (9.5 − 1.5) = 0.45</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Trên cùng tờ giấy sắc ký ở Bài 1, vết sắc tố vàng cam <i>β-caroten</i> ít phân cực chạy rất sát tiền tuyến dung môi với <code>R<sub>f</sub> = 0.95</code>. Hỏi tâm vết <i>β-caroten</i> cách <b>mép dưới tờ giấy</b> bao nhiêu xentimét?'
-        },
-        2: {
-          howToThinkHtml: 'Kiểm tra kỹ xem quãng đường <code>12.0 cm</code> đề cho đã tính từ vạch xuất phát hay tính từ mép giấy; ở đây đề nêu rõ "tính từ vạch xuất phát" nên nhân trực tiếp với <code>R<sub>f</sub></code>.',
-          theoryApplyHtml: 'Khoảng cách giữa hai vết tỉ lệ thuận với hiệu số <code>ΔR<sub>f</sub></code> và chiều dài đường chạy dung môi.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nếu mỗi vết sắc tố loang tròn có đường kính <code>0.8 cm</code>, cần cho tiền tuyến dung môi chạy tối thiểu bao nhiêu <code>cm</code> để hai vết <code>A (0.35)</code> và <code>B (0.75)</code> tách rời hẳn nhau không còn chồng lấn mép?'
-        },
-        3: {
-          howToThinkHtml: 'Ở mỗi bước chiết trong phễu chiết, luôn đổi khối lượng trong từng lớp ra <b>nồng độ</b> (<code>m ÷ V</code>) trước khi đặt vào tỉ số <code>K<sub>D</sub></code>!',
-          theoryApplyHtml: 'Xác định tỉ số hao giảm cố định <code>q = 0.20</code> sau một lần chiết <code>50 mL</code>, rồi bình phương <code>q² = 0.04</code> cho hai lần chiết.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu chia <code>100 mL</code> dung môi thành <b>4 lần chiết</b> (mỗi lần <code>25 mL</code>), lượng <code>I₂</code> còn sót lại trong <code>100 mL</code> nước giảm xuống chỉ còn bao nhiêu miligam?'
-        },
-        4: {
-          howToThinkHtml: 'Lập bảng cân bằng khối lượng 2 dòng (Dịch cất bay sang bình hứng vs Phần bã nằm lại bình cầu) × 3 cột (Etanol, Nước, Glixerol) giúp bài toán chưng cất nhiều thành phần trở nên trong suốt.',
-          theoryApplyHtml: 'Chất có nhiệt độ sôi <code>290 °C</code> không bay hơi ở <code>80 °C</code> nên toàn bộ khối lượng của nó bằng tổng bã cất trừ đi phần etanol và nước còn sót.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Trong phòng thí nghiệm, làm thế nào để thu được cồn tuyệt đối (<code>etanol 99.8%</code>) từ hỗn hợp đẳng phí <code>95%</code> etanol – <code>5%</code> nước mà chưng cất thường không tách tiếp được? (Gợi ý: chưng cất với vôi sống <code>CaO</code> mới nung hoặc rây phân tử 3Å hút nước chọn lọc!).'
-        }
-      }
-    },
-
-    107: {
-      theoryConditionsHtml: 'Công thức gần đúng <code>pH = −log₁₀[H⁺]</code> theo nồng độ mol áp dụng tốt cho dung dịch loãng (<code>C ≤ 0.1 M</code>; ở dung dịch đặc phải thay bằng hoạt độ <code>a<sub>H⁺</sub></code>). Quy tắc pha loãng axit mạnh gấp <code>10<sup>k</sup></code> lần làm <code>pH</code> tăng <code>+k</code> đơn vị chỉ áp dụng khi nồng độ sau pha loãng vẫn thỏa mãn <code>[H⁺] ≥ 10⁻⁶ M</code> (<code>pH ≤ 6</code>); khi loãng hơn phải cộng thêm cân bằng tự phân ly của nước <code>K<sub>w</sub> = [H⁺][OH⁻] = 10⁻¹⁴</code> ở <code>25 °C</code> để <code>pH</code> không bao giờ vượt quá <code>7.0</code>.',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Màng bao bì thực phẩm thông minh thế hệ mới được tẩm trực tiếp sắc tố <i>anthocyanin</i> chiết từ bắp cải tím hoặc vỏ nho lên màng polime sinh học: khi thịt cá bên trong bắt đầu ôi thiu giải phóng các amin bay hơi có tính kiềm (<code>NH₃</code>, trimetylamin), nhãn <i>anthocyanin</i> tự động đổi màu từ tím hồng sang xanh lục cảnh báo người tiêu dùng mà không cần mở hộp!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Khi gặp hỗn hợp nhiều chất kháng axit tính theo <code>mg</code> và hỏi lượng <code>HCl</code> theo <code>mmol</code>, hãy giữ nguyên cặp đơn vị đồng bộ <code>mg ÷ (mg/mmol) = mmol</code> và đếm số proton <code>H⁺</code> mà mỗi phân tử nhận được.',
-          theoryApplyHtml: '<code>Mg(OH)₂</code> có 2 nhóm <code>OH⁻</code> nên nhân hệ số <code>2</code>; <code>NaHCO₃</code> chỉ có 1 gốc <code>HCO₃⁻</code> nên nhân hệ số <code>1</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu thay <code>420 mg NaHCO₃</code> bằng <code>390 mg</code> nhôm hiđroxit <code>Al(OH)₃</code> (<code>M = 78.0 g/mol</code>) giữ nguyên <code>290 mg Mg(OH)₂</code>, tổng số milimol <code>HCl</code> tối đa bị trung hòa bởi 1 viên thuốc mới bằng bao nhiêu?'
-        },
-        2: {
-          howToThinkHtml: 'Mỗi khi đề bài so sánh độ axit của hai dung dịch cho trước giá trị <code>pH</code>, hãy chuyển ngay hiệu số <code>ΔpH = pH₁ − pH₂</code> lên vị trí <b>số mũ của cơ số 10</b>!',
-          theoryApplyHtml: 'Giảm từ <code>5.6</code> xuống <code>3.6</code> là giảm <code>2.0</code> bậc đơn vị, tương ứng hai lần nhân 10 liên tiếp: <code>10 × 10 = 100 lần</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nước chanh tươi có <code>pH = 2.6</code> trong khi nước mưa sạch có <code>pH = 5.6</code>. Hỏi nồng độ ion <code>H⁺</code> trong nước chanh cao gấp bao nhiêu lần trong nước mưa sạch?'
-        },
-        3: {
-          howToThinkHtml: 'Đọc thật kỹ cụm từ "thêm nước đến đúng vạch <code>1000 mL</code>" để khóa thể tích cuối <code>V₂ = 1000 mL</code> (hệ số pha loãng <code>F = 100 = 10²</code>).',
-          theoryApplyHtml: 'Axit mạnh loãng đi <code>10²</code> lần ở miền <code>pH ≤ 6</code> thì <code>[H⁺]</code> giảm xuống <code>10⁻³ M</code> và <code>pH</code> tăng từ <code>1.0</code> lên <code>3.0</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu trộn <code>10.0 mL</code> dung dịch <code>HCl</code> có <code>pH = 1.0</code> với <code>90.0 mL</code> dung dịch <code>NaOH 0.010 M</code> (coi thể tích cộng tính được <code>100 mL</code>), dung dịch thu được có <code>pH</code> bằng bao nhiêu?'
-        },
-        4: {
-          howToThinkHtml: 'Với thể tích hồ lớn cỡ <code>10⁷ L</code>, luôn viết nồng độ dưới dạng lũy thừa <code>10⁻⁴ mol/L</code> rồi cộng số mũ trước khi chia cho hệ số tỉ lượng <code>2</code> của phản ứng đá vôi.',
-          theoryApplyHtml: '<code>2000 mol H⁺</code> chỉ cần <code>1000 mol CaCO₃</code> (do <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂ + H₂O</code>), tương ứng <code>100 000 g = 100 kg</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu nguồn đá vôi tự nhiên dùng cho trực thăng rải hồ chỉ chứa <code>80% CaCO₃</code> theo khối lượng (còn lại <code>20%</code> là cát <code>SiO₂</code> trơ), cần rải tối thiểu bao nhiêu kilôgam bột đá vôi tự nhiên?'
+          howToThinkHtml: 'Khi gặp hỗn hợp gồm tới 3 oxit sắt <code>(FeO, Fe₃O₄, Fe₂O₃)</code> mà đề bài chỉ cho đúng 2 con số khối lượng, chắc chắn đáp số phải là một bất biến độc lập với tỉ lệ từng oxit — hãy quy đổi ngay toàn bộ hỗn hợp oxit về hai nguyên tố cấu tạo gốc là <code>Fe</code> và <code>O</code>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa quy đổi nguyên tố:</b> Vì hỗn hợp <code>Y (22.4 g)</code> chỉ chứa các oxit sắt (không còn <code>Fe</code> kim loại dư sinh <code>H₂</code>) và tan vừa đủ trong <code>HCl</code> tạo muối clorua cùng <code>H₂O</code> (không sinh khí), bảo toàn khối lượng tách riêng <code>m(O) = 22.4 − 16.8 = 5.6 g</code> (<code>0.35 mol O</code>), còn bảo toàn nguyên tố O và H trong <code>O<sub>(oxit)</sub> + 2H⁺ ⟶ H₂O</code> khóa chặt <code>n(HCl) = 2n(O) = 0.70 mol ⟹ V = 350 mL</code>. <b>Kiểm tra biên hóa trị sắt:</b> Tỉ số <code>n(O) ÷ n(Fe) = 0.35 ÷ 0.30 ≈ 1.167 ∈ [1.0 ; 1.5]</code> nằm trọn giữa <code>FeO</code> và <code>Fe₂O₃</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Cũng từ dung dịch thu được sau khi hòa tan vừa đủ <code>22.4 g</code> hỗn hợp oxit <code>Y</code> bằng <code>350 mL</code> dung dịch <code>HCl 2.0 M</code> ở Bài 4, nếu đem cô cạn hoàn toàn trong môi trường không có không khí thì thu được bao nhiêu gam hỗn hợp hai muối <code>FeCl₂</code> và <code>FeCl₃</code> khan?'
         }
       }
     },
@@ -2857,24 +2722,159 @@
       applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Các thế hệ túi khí ô tô hiện đại đang chuyển dần từ <code>NaN₃</code> sang các nhiên liệu sinh khí giàu nitơ không độc thế hệ mới như <i>guanidin nitrat</i> <code>C(NH₂)₃NO₃</code> phối hợp với đồng(II) nitrat bazơ — sinh ra gần như 100% khí <code>N₂, H₂O, CO₂</code> sạch ở nhiệt độ thấp hơn mà không hề tạo ra trung gian kim loại kiềm <code>Na</code> nguy hiểm!',
       problems: {
         1: {
-          howToThinkHtml: 'Thấy cụm từ "thu khí đẩy nước" là lập tức gạch chân giá trị <code>P(H₂O)</code> để thực hiện phép trừ Dalton <code>P<sub>khí khô</sub> = P<sub>tổng</sub> − P(H₂O)</code> ngay bước đầu tiên.',
-          theoryApplyHtml: 'Trừ <code>786.7 − 26.7 = 760.0 mmHg = 1.000 atm</code>, sau đó chia <code>0.615 L</code> cho thể tích mol <code>R·T = 24.6 L/mol</code> để ra <code>0.0250 mol = 25 mmol</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu lượng khí <code>O₂</code> khô trong Bài 1 được điều chế từ phản ứng nhiệt phân hoàn toàn <code>KMnO₄</code> (<code>2KMnO₄ ⟶ K₂MnO₄ + MnO₂ + O₂↑</code>), học sinh đã phải đem nhiệt phân bao nhiêu gam <code>KMnO₄</code> tinh khiết (cho <code>M = 158 g/mol</code>)?'
+          howToThinkHtml: 'Thấy cụm từ thực nghiệm "thu khí bằng phương pháp đẩy nước" trong ống Eudiometer đã san bằng mực nước là lập tức gạch chân giá trị áp suất hơi nước bão hòa <code>P(H₂O)</code> để thực hiện phép trừ Dalton tìm áp suất khí khô trước khi chạm vào phương trình <code>PV = nRT</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa Dalton – Clapeyron:</b> San bằng mực nước trong ống đo với mặt thoáng chậu đảm bảo cân bằng thủy tĩnh <code>P<sub>tổng</sub> = P<sub>kq</sub> = 786.7 mmHg</code>; vì khí thu trên mặt nước luôn bão hòa hơi nước ở <code>27 °C (300 K)</code>, Định luật Dalton tách riêng áp suất oxi khô <code>P(O₂) = 786.7 − 26.7 = 760.0 mmHg = 1.000 atm</code>, thay vào <code>n = PV ÷ (RT) = 0.615 ÷ (0.0820 × 300) = 0.0250 mol = 25 mmol</code>. <b>Kiểm tra biên:</b> Nếu quên trừ hơi nước sẽ tính dư <code>26.7 ÷ 760 ≈ 3.5%</code> số mol khí thực tế.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu lượng khí <code>O₂</code> khô thu được trong ống Eudiometer ở Bài 1 (<code>25.0 mmol</code>) được điều chế từ phản ứng nhiệt phân thuốc tím <code>2KMnO₄ ⟶ K₂MnO₄ + MnO₂ + O₂↑</code> với hiệu suất thực tế đạt <code>80%</code>, học sinh đã phải cân bao nhiêu gam <code>KMnO₄</code> tinh khiết ban đầu (cho <code>K = 39, Mn = 55, O = 16</code>)?'
         },
         2: {
-          howToThinkHtml: 'Trong bài toán chuỗi phản ứng nối tiếp, luôn kiểm tra xem sản phẩm phụ của bước 1 có sinh thêm cùng loại khí mục tiêu ở bước 2 hay không!',
-          theoryApplyHtml: 'Nhân phương trình (1) với <code>5</code> cộng phương trình (2) thu được tỉ lệ gộp <code>10 NaN₃ ⟶ 16 N₂</code>, nhân số mol <code>2.00 × 1.6 = 3.20 mol</code> với <code>24.5 L/mol</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Trong phản ứng túi khí ở Bài 2 với <code>130 g NaN₃</code>, cần trộn tối thiểu bao nhiêu gam <code>KNO₃</code> (<code>M = 101 g/mol</code>) để khử vừa hết toàn bộ kim loại <code>Na</code> sinh ra?'
+          howToThinkHtml: 'Trong bài toán dây chuyền phản ứng nối tiếp có chất trung gian hoạt động mạnh như kim loại <code>Na</code> nóng chảy, tuyệt đối không dừng lại ở phản ứng sơ cấp mà phải kiểm tra xem phản ứng tiêu hủy chất trung gian ở bước 2 có giải phóng thêm cùng loại khí mục tiêu <code>N₂↑</code> hay không!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa tỉ lượng chuỗi nối tiếp:</b> Vì cả hai phản ứng nổ rắn đều xảy ra hoàn toàn và chất oxi hóa <code>KNO₃</code> lấy dư nên toàn bộ <code>2.00 mol Na</code> trung gian từ <code>2.00 mol NaN₃ (130 g)</code> chuyển hóa hết ở phản ứng thứ hai; tổ hợp khử <code>Na</code> theo <code>5 × (1) + (2)</code> cho phương trình gộp <code>10NaN₃ + 2KNO₃ ⟶ K₂O + 5Na₂O + 16N₂↑</code>, suy ra <code>n<sub>tổng</sub>(N₂) = 1.6 × 2.00 = 3.20 mol</code> và <code>V = 3.20 × 24.5 = 78.4 L</code>. <b>Kiểm tra biên bảo toàn N:</b> <code>3.20 mol N₂</code> ứng với <code>6.40 mol N</code> (gồm <code>6.00 mol</code> từ azit và <code>0.40 mol</code> từ nitrat, lớn hơn <code>73.5 L</code> khi quên bậc 2).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Trong bộ tạo khí túi khí ô tô nạp <code>130 g NaN₃</code> ở Bài 2, các kỹ sư cần trộn tối thiểu bao nhiêu gam <code>KNO₃</code> (<code>K = 39, N = 14, O = 16</code>) để khử vừa hết toàn bộ kim loại <code>Na</code> sinh ra, và tiếp theo cần tối thiểu bao nhiêu gam bột thạch anh <code>SiO₂</code> nếu mọi oxit kim loại kiềm đều được khóa về muối <code>M₂SiO₃</code>?'
         },
         3: {
-          howToThinkHtml: 'Viết <code>V₂</code> dưới dạng <code>V₁</code> nhân với hai tỉ số không thứ nguyên <code>(P₁ ÷ P₂) × (T₂ ÷ T₁)</code> rồi tự hỏi riêng từng nhân tố làm bóng phồng lên (<code>&gt; 1</code>) hay co lại (<code>&lt; 1</code>) để chống đảo lộn tử – mẫu.',
-          theoryApplyHtml: 'Áp suất giảm 5 lần (<code>× 5</code>), nhiệt độ Kelvin còn <code>3/4</code> (<code>× 0.75</code>), cho <code>V₂ = 4.00 × 5 × 0.75 = 15 m³</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu vỏ cao su của quả bóng thám không ở Bài 3 sẽ bị nổ tung khi thể tích chạm ngưỡng <code>24.0 m³</code>, ở độ cao rất lớn có nhiệt độ <code>T₃ = 216 K</code> thì quả bóng sẽ phát nổ tại mức áp suất khí quyển <code>P₃</code> bằng bao nhiêu <code>kPa</code>?'
+          howToThinkHtml: 'Khi khối khí kín chuyển trạng thái đồng thời cả áp suất lẫn nhiệt độ từ mặt đất lên tầng bình lưu, hãy viết <code>V₂</code> thành <code>V₁</code> nhân với hai tỉ số không thứ nguyên <code>(P₁ ÷ P₂) × (T₂ ÷ T₁)</code> rồi tự hỏi riêng từng nhân tố làm bóng phình ra (<code>&gt; 1</code>) hay co bớt lại (<code>&lt; 1</code>) để chống đảo lộn tử – mẫu.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa phương trình Boyle – Charles:</b> Vỏ bóng đàn hồi tự do không rò rỉ giữ lượng khí heli <code>n</code> không đổi và cân bằng áp suất trong – ngoài tại mọi độ cao, nên thương số trạng thái <code>PV ÷ T = nR</code> là bất biến trên thang nhiệt độ tuyệt đối Kelvin: <code>V₂ = 4.00 × (100 ÷ 20.0) × (225 ÷ 300) = 4.00 × 5.00 × 0.750 = 15.0 m³</code>. <b>Kiểm tra biên nhiệt động:</b> Thể tích thực <code>15.0 m³</code> bắt buộc lớn hơn <code>4.00 m³</code> (do áp suất giảm mạnh 5 lần) nhưng nhỏ hơn mức giãn đẳng nhiệt <code>20.0 m³</code> (do tầng bình lưu lạnh hơn mặt đất).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu màng cao su siêu đàn hồi của quả bóng thám không ở Bài 3 sẽ bị căng đứt và phát nổ khi thể tích giãn chạm ngưỡng cực đại <code>V₃ = 24.0 m³</code>, hỏi khi bóng bay tiếp lên tầng cao có nhiệt độ <code>T₃ = 216 K</code> thì bóng sẽ nổ tại độ cao có áp suất khí quyển <code>P₃</code> bằng bao nhiêu <code>kPa</code>?'
         },
         4: {
-          howToThinkHtml: 'Nhận ra ngay hai khí trơ trộn đẳng nhiệt trong các bình cứng tuân theo định luật bảo toàn tổng tích <code>P × V</code> (vì <code>PV = nRT</code> với <code>T = const</code>).',
-          theoryApplyHtml: 'Lấy <code>(4.0 × 3.0 + 1.6 × 5.0) ÷ (3.0 + 5.0) = 20.0 ÷ 8.0 = 2.5 atm</code>.',
-          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Cũng hai bình cầu <code>A (3.0 L, 4.0 atm)</code> và <code>B (5.0 L, 1.6 atm)</code> ở nhiệt độ <code>T</code>, nhưng nếu bình <code>A</code> chứa khí <code>NH₃</code> còn bình <code>B</code> chứa khí <code>HCl</code> (phản ứng hoàn toàn tạo bụi rắn <code>NH₄Cl</code> có thể tích không đáng kể), áp suất khí còn lại trong hệ ở nhiệt độ <code>T</code> bằng bao nhiêu <code>atm</code>?'
+          howToThinkHtml: 'Khi mở khóa nối thông hai bình cầu thủy tinh cứng chứa hai khí trơ đặt trong cùng bể điều nhiệt, đừng bao giờ cộng thẳng hai áp suất ban đầu (vì chúng đo trên hai thể tích riêng biệt!), mà hãy giãn đẳng nhiệt từng khí ra toàn bộ thể tích chung <code>V<sub>A</sub> + V<sub>B</sub></code> hoặc bảo toàn tổng tích số <code>P × V</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn mol khí đẳng nhiệt:</b> Hai khí <code>N₂</code> và <code>Ar</code> hoàn toàn trơ hóa học với nhau, bình cầu cứng giữ tổng thể tích sau mở khóa cố định <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code> và bể điều nhiệt giữ <code>T = const</code>; bảo toàn tổng số mol <code>n<sub>sau</sub> = n<sub>A</sub> + n<sub>B</sub></code> nhân với <code>RT</code> biến thành bảo toàn tích áp-thể tích <code>P<sub>sau</sub>(V<sub>A</sub> + V<sub>B</sub>) = P<sub>A</sub>V<sub>A</sub> + P<sub>B</sub>V<sub>B</sub> = 12.0 + 8.0 = 20.0 atm·L ⟹ P<sub>sau</sub> = 2.50 atm</code>. <b>Kiểm tra biên trọng số:</b> Vì bình <code>B (5.0 L, 1.6 atm)</code> lớn hơn bình <code>A (3.0 L, 4.0 atm)</code> nên <code>P<sub>sau</sub> = 2.50 atm</code> bắt buộc nằm kẹp trong khoảng <code>1.6 atm &lt; P<sub>sau</sub> &lt; 2.80 atm</code> (thấp hơn trung bình cộng <code>2.80 atm</code>!).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Cũng hai bình cầu cứng <code>A (3.0 L, 4.0 atm)</code> và <code>B (5.0 L, 1.6 atm)</code> nhúng trong bể điều nhiệt ở nhiệt độ <code>T</code>, nhưng nếu bình <code>A</code> chứa khí <code>NH₃</code> còn bình <code>B</code> chứa khí <code>HCl</code> (khi mở khóa phản ứng hoàn toàn <code>NH₃(k) + HCl(k) ⟶ NH₄Cl(r)</code> có thể tích bụi rắn không đáng kể), áp suất khí còn lại trong hệ bằng bao nhiêu <code>atm</code>?'
+        }
+      }
+    },
+
+    104: {
+      theoryConditionsHtml: 'Công thức nhiệt lượng kế <code>Q = m·c·ΔT</code> giả thiết hệ cách nhiệt hoàn toàn với môi trường ngoài (đoạn nhiệt) và dung dịch được khuấy đều để đạt cân bằng nhiệt tức thời. Công thức tốc độ <code>v̄ = |ΔC| ÷ Δt</code> cho giá trị <i>tốc độ trung bình</i> trên khoảng thời gian <code>Δt</code> (thực tế tốc độ tức thời giảm dần theo thời gian khi nồng độ chất tham gia vơi đi).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Các enzyme sinh học trong cơ thể người là những chất xúc tác siêu việt nhất tự nhiên: enzyme <i>catalase</i> trong gan và hồng cầu hạ thấp năng lượng hoạt hóa phân hủy <code>H₂O₂</code> độc hại mạnh đến mức một phân tử enzyme xử lý tới <code>40 triệu</code> phân tử <code>H₂O₂</code> mỗi giây ở thân nhiệt <code>37 °C</code>!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Trước mọi bài toán nhiệt lượng kế, thao tác đầu tiên là phân biệt hệ quy chiếu dấu: <code>ΔH = −65 kJ/mol &lt; 0</code> nghĩa là hóa năng nội tại của chất giảm đi để phóng thích nhiệt năng ra nước xung quanh, khiến nước trong cốc xốp bắt buộc nóng lên (<code>ΔT &gt; 0</code>).',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn năng lượng đoạn nhiệt:</b> Nước lấy dư đảm bảo <code>5.6 g CaO</code> (<code>0.10 mol</code>) là chất giới hạn phản ứng hết 100%, và cốc xốp cách nhiệt lý tưởng giữ toàn bộ nhiệt tỏa ra ở lại trong hệ (<code>ΔH<sub>hóa</sub> + C·ΔT = 0</code>); với đơn vị năng lượng đã đồng bộ sẵn ở <code>kJ</code>, ta có <code>Q<sub>tỏa</sub> = 0.10 × 65 = 6.5 kJ</code> và <code>ΔT = 6.5 ÷ 0.50 = 13 °C</code>. <b>Kiểm tra biên thứ nguyên:</b> Tích <code>C × ΔT = 0.50 kJ/°C × 13 °C = +6.5 kJ</code> triệt tiêu chính xác với biến thiên hóa năng <code>−6.5 kJ</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu thay <code>5.6 g</code> bột vôi sống <code>CaO</code> bằng <code>7.4 g</code> bột vôi tôi <code>Ca(OH)₂</code> (cùng chứa <code>0.10 mol</code> nguyên tố Ca) bỏ vào nhiệt lượng kế cốc xốp ở Bài 1 thì nhiệt độ của hệ có tăng thêm <code>13 °C</code> như trên không? Hãy giải thích dựa trên bản chất liên kết hóa học đã chuyển hóa!'
+        },
+        2: {
+          howToThinkHtml: 'Ngay khi nhìn thấy <code>ΔH = +25.0 kJ/mol</code> đi kèm nhiệt dung riêng <code>c = 4.0 J/(g·°C)</code>, hãy bật ngay hai chốt an toàn: một là nhân <code>1000</code> để đồng bộ <code>kJ</code> về <code>J</code> trước khi chia, hai là dấu dương <code>ΔH &gt; 0</code> biểu thị quá trình thu nhiệt rút năng lượng từ nước làm túi chườm lạnh đi so với <code>24.0 °C</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa cân bằng enthalpy hòa tan:</b> Túi chườm coi như hệ đoạn nhiệt kín có tổng khối lượng dung dịch sau hòa tan đã cho sẵn là <code>m<sub>dd</sub> = 250 g</code> (không cộng lặp <code>16.0 g</code> muối!); với <code>n(NH₄NO₃) = 16.0 ÷ 80 = 0.20 mol</code>, lượng nhiệt mạng tinh thể hấp thụ là <code>Q<sub>thu</sub> = 0.20 × 25 000 = 5000 J</code>, chia cho tổng nhiệt dung <code>m<sub>dd</sub>c = 250 × 4.0 = 1000 J/°C</code> cho độ hạ nhiệt <code>ΔT = 5.0 °C</code> và <code>T<sub>cuối</sub> = 24.0 − 5.0 = 19.0 °C</code>. <b>Kiểm tra biên vật lí:</b> Nhiệt độ túi chườm lạnh bắt buộc thấp hơn nhiệt độ phòng (<code>19.0 °C &lt; 24.0 °C</code>) và trên điểm đóng băng của dung dịch.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Để chế tạo một túi chườm lạnh chấn thương thể thao chứa tổng cộng <code>250 g</code> dung dịch sau hòa tan (<code>c = 4.0 J/(g·°C)</code>) có khả năng hạ sâu nhiệt độ từ nhiệt độ phòng <code>24.0 °C</code> xuống mức mát lạnh điều trị chuẩn <code>9.0 °C</code>, nhà sản xuất cần đóng gói bao nhiêu gam muối <code>NH₄NO₃</code> khan vào ngăn trong?'
+        },
+        3: {
+          howToThinkHtml: 'Trong thực nghiệm động học đo thể tích hoặc số mol sản phẩm khí <code>O₂↑</code> thoát ra để suy ra tốc độ tiêu thụ chất tham gia <code>H₂O₂</code> trong dung dịch, chiếc cầu nối bắt buộc là tỉ lệ hệ số hợp thức <code>2 : 1</code> trên phương trình cân bằng kết hợp chia chuẩn cho thể tích dung dịch tính bằng Lít.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa định nghĩa tốc độ trung bình:</b> Coi thể tích dung dịch không đổi ở <code>V = 100 mL = 0.10 L</code> trong suốt <code>Δt = 40 s</code> đầu; từ phương trình xúc tác <code>2H₂O₂ ⟶ 2H₂O + O₂↑</code>, lượng chất tham gia đã tiêu thụ gấp đôi lượng khí thoát ra <code>n(H₂O₂) = 2 × 0.030 = 0.060 mol</code>, suy ra độ giảm nồng độ <code>|ΔC| = 0.060 ÷ 0.10 = 0.60 mol/L</code> và tốc độ trung bình <code>v̄(H₂O₂) = 0.60 ÷ 40 = 0.015 mol/(L·s)</code>. <b>Kiểm tra biên tỉ lượng:</b> Tốc độ chung của phản ứng là <code>v̄ = v̄(O₂) ÷ 1 = 0.0075 mol/(L·s) = v̄(H₂O₂) ÷ 2</code> (nhất quán 100%).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu giữ nguyên nhiệt độ và theo dõi tiếp bình phản ứng ở Bài 3 trong khoảng <code>40 giây</code> kế tiếp (từ giây thứ 40 đến giây thứ 80), số mol khí <code>O₂</code> thoát thêm ra sẽ lớn hơn, bằng hay nhỏ hơn <code>0.030 mol</code>? Hãy giải thích dựa trên định luật tác dụng khối lượng theo nồng độ <code>H₂O₂</code> còn lại!'
+        },
+        4: {
+          howToThinkHtml: 'Đừng cố nhớ máy móc công thức cộng trừ rào thế dễ nhầm dấu âm dương: hãy vẽ ngay 3 vạch ngang trên giấy nháp gồm thềm Chất đầu, thềm Sản phẩm (thấp hơn <code>40 kJ/mol</code> vì <code>ΔH = −40</code>) và Đỉnh đèo chuyển tiếp để nhìn bằng mắt thường chiều dài đoạn thẳng từ đáy sản phẩm lên đỉnh đèo mới!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bất biến nhiệt động của chất xúc tác:</b> Xúc tác <code>Pt</code> chỉ mở đường phản ứng mới làm hạ đỉnh trạng thái chuyển tiếp đi <code>30 kJ/mol</code> (nên <code>E′<sub>a,thuận</sub> = 85 − 30 = 55 kJ/mol</code>) nhưng hoàn toàn không làm thay đổi enthalpy của chất đầu và sản phẩm, giữ <code>ΔH = E′<sub>a,thuận</sub> − E′<sub>a,nghịch</sub> = −40 kJ/mol</code> bất biến; giải ra <code>E′<sub>a,nghịch</sub> = 55 − (−40) = 95 kJ/mol</code>. <b>Kiểm tra biên đối xứng:</b> Xúc tác hạ rào thế chiều thuận <code>30 kJ/mol</code> thì cũng hạ rào thế chiều nghịch đúng <code>30 kJ/mol</code> (từ <code>85 + 40 = 125</code> xuống <code>125 − 30 = 95 kJ/mol</code>!).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu xét một phản ứng thuận nghịch <b>thu nhiệt</b> <code>X + Y ⇌ Z</code> có <code>ΔH<sub>thuận</sub> = +40 kJ/mol</code> và năng lượng hoạt hóa thuận chưa xúc tác <code>E<sub>a,thuận</sub> = 85 kJ/mol</code>, khi đưa xúc tác vào làm hạ đỉnh rào thế đi <code>30 kJ/mol</code> thì năng lượng hoạt hóa của phản ứng nghịch <code>E′<sub>a,nghịch</sub></code> bằng bao nhiêu <code>kJ/mol</code>?'
+        }
+      }
+    },
+
+    103: {
+      theoryConditionsHtml: 'Sơ đồ đường chéo cho nồng độ phần trăm <code>C%</code> luôn cho ra <b>tỉ số khối lượng</b> của hai pha trộn (<code>m₁ ÷ m₂</code>), và chỉ áp dụng trực tiếp khi hai dung dịch chứa <b>cùng một chất tan</b> (hoặc sau phản ứng quy đổi được về cùng một chất tan biểu kiến). Với bài toán độ tan <code>S(T)</code>, luôn kiểm tra xem tinh thể tách ra ở nhiệt độ thấp là muối khan hay muối hidrat ngậm nước!',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Trong công nghiệp khai thác lithium cho pin xe điện từ hồ muối Nam Mỹ, các kỹ sư điều khiển chuỗi bể bay hơi và làm lạnh phân đoạn dựa trên giản đồ độ tan đa cấu tử để tách sạch <code>NaCl, KCl, MgCl₂</code> trước khi thu hồi <code>Li₂CO₃</code> độ tinh khiết <code>99.5%</code>!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Hai dung dịch cùng chất tan <code>NaCl</code> có nồng độ nguồn (<code>10%</code> và <code>25%</code>) kẹp hai bên nồng độ đích (<code>15%</code>) là mô hình kinh điển nhất của cân đòn bẩy đường chéo: nồng độ đích nằm gần dung dịch nào hơn thì khối lượng dung dịch đó phải chiếm tỷ trọng lớn hơn.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn chất tan pha trộn:</b> Hai dung dịch <code>NaCl</code> trộn lẫn không có phản ứng hóa học và không bay hơi dung môi nên cả tổng khối lượng dung dịch <code>m<sub>A</sub> + m<sub>B</sub> = 600 g</code> lẫn tổng khối lượng muối <code>0.10m<sub>A</sub> + 0.25m<sub>B</sub> = 0.15 × 600</code> đều bảo toàn tuyệt đối, rút gọn thành tỉ số tay đòn <code>m<sub>A</sub> ÷ m<sub>B</sub> = (25 − 15) ÷ (15 − 10) = 2 ÷ 1</code> và <code>m<sub>A</sub> = (2/3) × 600 = 400 g</code>. <b>Kiểm tra biên:</b> Vì <code>15%</code> gần <code>10%</code> gấp đôi <code>25%</code> nên bắt buộc <code>m<sub>A</sub> &gt; 300 g &gt; m<sub>B</sub></code> (khớp <code>400 g &gt; 200 g</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Trong tủ hóa chất phòng y tế chỉ có sẵn lọ đựng <code>300 g</code> dung dịch muối ăn <code>NaCl</code> đặc nồng độ <code>25%</code>. Hỏi cần phải cân thêm chính xác bao nhiêu gam <b>nước cất tinh khiết</b> (coi là dung dịch <code>NaCl 0%</code> trên sơ đồ đường chéo) để pha loãng một phần hoặc toàn bộ lọ đó thành nước muối sinh lý chuẩn <code>0.9%</code>?'
+        },
+        2: {
+          howToThinkHtml: 'Khi chỉ hòa tan thêm tinh thể chất tan khan nguyên chất vào một dung dịch có sẵn mà không đun bay hơi, cả khối lượng chất tan lẫn khối lượng tổng dung dịch đều tăng lên cùng một lượng <code>+m</code> — vì vậy hãy bám ngay vào "mỏ neo bất biến" duy nhất của cốc là khối lượng dung môi nước!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn dung môi nước:</b> Đề bài xác nhận lượng muối thêm vào tan hết (chưa chạm ngưỡng bão hòa) và không có hơi nước thất thoát, nên khối lượng nước <code>m(H₂O) = 320 × (100% − 15%) = 272 g</code> giữ nguyên không đổi trước và sau khi thêm muối; trong dung dịch mới nồng độ <code>20%</code>, lượng nước này chiếm <code>80%</code> tổng khối lượng nên <code>m<sub>dd2</sub> = 272 ÷ 0.80 = 340 g</code> và <code>m = 340 − 320 = 20 g</code> (hoặc đường chéo giữa <code>15%</code> và muối khan <code>100%</code> cho tỉ lệ <code>80 : 5 = 16 : 1</code>). <b>Kiểm tra biên:</b> <code>(48 + 20) ÷ (320 + 20) = 68 ÷ 340 = 20.0%</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Ngược lại với Bài 2, nếu không thêm bất kỳ gam muối <code>KNO₃</code> nào mà muốn cô đặc <code>320 g</code> dung dịch <code>KNO₃ 15%</code> lên đúng nồng độ <code>20%</code> bằng cách đun nhẹ làm bay hơi bớt nước (chưa có muối kết tinh), học sinh cần làm bay hơi chính xác bao nhiêu gam nước?'
+        },
+        3: {
+          howToThinkHtml: 'Tuyệt đối không đánh đồng độ tan <code>S</code> (số gam chất tan trong <code>100 g</code> nước) với nồng độ phần trăm <code>C%</code> (trong <code>100 g</code> dung dịch): hãy luôn mở đầu bài toán kết tinh bằng bước quy chuẩn mẫu bão hòa gốc <code>(100 + S₈₀) = 270 g</code> dung dịch chứa <code>100 g H₂O</code> và <code>170 g KNO₃</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa cân bằng kết tinh muối khan:</b> Vì hệ không bay hơi nước và tinh thể tách ra là muối khan <code>KNO₃</code> không ngậm nước, toàn bộ lượng dung môi nước <code>m(H₂O) = 540 × 100 ÷ (100 + 170) = 200 g</code> vẫn nằm lại 100% trong pha dung dịch nước cái ở <code>20 °C</code>; tại cân bằng bão hòa <code>S₂₀ = 32 g / 100 g H₂O</code>, lượng muối tối đa còn giữ được trong <code>200 g</code> nước là <code>2 × 32 = 64 g</code>, buộc phần dôi ra <code>340 − 64 = 276 g</code> phải tách thành tinh thể rắn. <b>Kiểm tra biên:</b> Nồng độ nước cái giảm từ <code>62.96%</code> ở <code>80 °C</code> xuống <code>64 ÷ 264 = 24.24%</code> ở <code>20 °C</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Từ số liệu độ tan <code>S₈₀ = 170 g</code> và <code>S₂₀ = 32 g</code> của <code>KNO₃</code> ở Bài 3, hãy tính nồng độ phần trăm <code>C%</code> của dung dịch <code>KNO₃</code> bão hòa ở hai nhiệt độ trên và chứng minh rằng nếu áp dụng nhầm công thức <code>540 × (C%₈₀ − C%₂₀)</code> sẽ dẫn tới sai số nghiêm trọng vì khối lượng dung dịch ở hai đầu không bằng nhau!'
+        },
+        4: {
+          howToThinkHtml: 'Hễ thấy công thức tinh thể tách ra có đuôi ngậm nước <code>·5H₂O</code> là phải bật đèn cảnh báo đỏ: mỗi phân tử tinh thể lắng xuống đáy cốc rút đi đồng thời cả muối khan lẫn dung môi nước, nên cả tử số lẫn mẫu số trong phân số độ tan ở <code>30 °C</code> đều bị hụt giảm!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa cân bằng pha hidrat:</b> Phân tách <code>316 g</code> dung dịch bão hòa ở <code>85 °C (S₈₅ = 58)</code> thành <code>116 g CuSO₄</code> và <code>200 g H₂O</code>; gọi <code>x</code> là số mol <code>CuSO₄·5H₂O (M = 160 + 90 = 250 g/mol)</code> kết tinh thì nước cái bão hòa ở <code>30 °C (S₃₀ = 25)</code> còn chứa <code>(116 − 160x)</code> gam <code>CuSO₄</code> trong <code>(200 − 90x)</code> gam <code>H₂O</code>, lập tỉ số <code>(116 − 160x) ÷ (200 − 90x) = 25 ÷ 100 = 1 ÷ 4</code> giải được <code>x = 0.48 mol</code> và <code>m = 120 g</code>. <b>Kiểm tra biên hiệu ứng kéo nước:</b> Khối lượng muối tách ra <code>120 g</code> lớn hơn hẳn mức <code>(116 − 50) × 250 ÷ 160 = 103.125 g</code> khi quên trừ <code>90x</code> gam nước ở mẫu số!',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu đem hòa tan <code>25.0 g</code> tinh thể phèn xanh <code>CuSO₄·5H₂O</code> vào <code>175.0 g</code> nước cất ở <code>30 °C</code> (biết độ tan của <code>CuSO₄</code> khan ở <code>30 °C</code> là <code>S₃₀ = 25.0 g / 100 g H₂O</code>), hỏi dung dịch thu được đã chạm trạng thái bão hòa chưa, có nồng độ phần trăm <code>C%(CuSO₄)</code> bằng bao nhiêu và cần thêm tối đa bao nhiêu gam <code>CuSO₄·5H₂O</code> nữa để dung dịch vừa bão hòa?'
+        }
+      }
+    },
+
+    107: {
+      theoryConditionsHtml: 'Công thức gần đúng <code>pH = −log₁₀[H⁺]</code> theo nồng độ mol áp dụng tốt cho dung dịch loãng (<code>C ≤ 0.1 M</code>; ở dung dịch đặc phải thay bằng hoạt độ <code>a<sub>H⁺</sub></code>). Quy tắc pha loãng axit mạnh gấp <code>10<sup>k</sup></code> lần làm <code>pH</code> tăng <code>+k</code> đơn vị chỉ áp dụng khi nồng độ sau pha loãng vẫn thỏa mãn <code>[H⁺] ≥ 10⁻⁶ M</code> (<code>pH ≤ 6</code>); khi loãng hơn phải cộng thêm cân bằng tự phân ly của nước <code>K<sub>w</sub> = [H⁺][OH⁻] = 10⁻¹⁴</code> ở <code>25 °C</code> để <code>pH</code> không bao giờ vượt quá <code>7.0</code>.',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Màng bao bì thực phẩm thông minh thế hệ mới được tẩm trực tiếp sắc tố <i>anthocyanin</i> chiết từ bắp cải tím hoặc vỏ nho lên màng polime sinh học: khi thịt cá bên trong bắt đầu ôi thiu giải phóng các amin bay hơi có tính kiềm (<code>NH₃</code>, trimetylamin), nhãn <i>anthocyanin</i> tự động đổi màu từ tím hồng sang xanh lục cảnh báo người tiêu dùng mà không cần mở hộp!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Khi gặp viên thuốc kháng axit hỗn hợp cho khối lượng theo <code>mg</code> và hỏi lượng axit dịch vị <code>HCl</code> theo <code>mmol</code>, hãy giữ nguyên hệ đơn vị đồng bộ <code>mg ÷ (mg/mmol) = mmol</code> (khỏi đổi ra gam!) và đếm chính xác số proton <code>H⁺</code> mà mỗi phân tử hoạt chất thu nhận được.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn proton trung hòa:</b> Phần tá dược trơ không phản ứng với axit, còn cả hai hoạt chất phản ứng định lượng hoàn toàn với <code>HCl</code> tạo muối clorua trung hòa; vì <code>Mg(OH)₂ (M = 58.0 mg/mmol, 5.00 mmol)</code> là bazơ hai nấc chứa <code>2 OH⁻</code> trong khi <code>NaHCO₃ (M = 84.0 mg/mmol, 5.00 mmol)</code> chỉ nhận <code>1 H⁺</code> tạo <code>CO₂↑ + H₂O</code>, dung lượng trung hòa tổng cộng là <code>n(HCl) = 2n(Mg(OH)₂) + 1n(NaHCO₃) = 2(5.00) + 1(5.00) = 15.0 mmol</code>. <b>Kiểm tra biên điện tích:</b> Tổng điện tích dương <code>2n(Mg²⁺) + n(Na⁺) = 15.0 mmol</code> khớp tuyệt đối với <code>n(Cl⁻)</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Một công thức viên nhai kháng axit thế hệ mới giữ nguyên <code>290 mg Mg(OH)₂</code> (<code>M = 58.0 g/mol</code>) nhưng thay <code>420 mg NaHCO₃</code> bằng <code>390 mg</code> nhôm hiđroxit <code>Al(OH)₃</code> (<code>M = 78.0 g/mol</code>) để tránh sinh khí <code>CO₂</code> gây căng dạ dày. Hỏi 1 viên thuốc mới trung hòa tối đa bao nhiêu milimol <code>HCl</code>?'
+        },
+        2: {
+          howToThinkHtml: 'Mỗi khi đề bài yêu cầu so sánh nồng độ ion <code>[H⁺]</code> giữa hai mẫu nước cho trước giá trị <code>pH</code>, tuyệt đối cấm làm phép chia <code>pH₁ ÷ pH₂</code> hay nhân tuyến tính với <code>10</code> — hãy đưa ngay độ chênh lệch <code>ΔpH = pH₁ − pH₂</code> lên vị trí <b>số mũ của lũy thừa cơ số 10</b>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa thang lôgarit Sørensen:</b> Cả hai mẫu nước mưa (<code>pH₁ = 5.6</code> và <code>pH₂ = 3.6</code>) đều là dung dịch điện ly rất loãng ở cùng nhiệt độ nên <code>[H⁺] = 10<sup>−pH</sup> mol/L</code> nghiệm đúng chính xác; lập tỉ số hai lũy thừa cùng cơ số 10 cho <code>[H⁺]₂ ÷ [H⁺]₁ = 10<sup>−3.6</sup> ÷ 10<sup>−5.6</sup> = 10<sup>(5.6 − 3.6)</sup> = 10<sup>2.0</sup> = 100</code> lần. <b>Kiểm tra biên cảm quan chỉ thị:</b> Nồng độ proton tăng vọt <code>100</code> lần (từ <code>2.51 × 10⁻⁶ M</code> lên <code>2.51 × 10⁻⁴ M</code>) giải thích vì sao sắc tố anthocyanin bắp cải tím đổi hẳn từ tím hồng sang đỏ tươi.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Nước cốt chanh tươi có <code>pH = 2.6</code>, nước mưa tự nhiên sạch có <code>pH = 5.6</code>, còn dịch mật kiềm nhẹ trong cơ thể có <code>pH = 7.6</code>. Hỏi nồng độ ion <code>H⁺</code> trong nước cốt chanh cao gấp bao nhiêu lần trong nước mưa sạch và cao gấp bao nhiêu lần trong dịch mật?'
+        },
+        3: {
+          howToThinkHtml: 'Đọc thật kỹ thao tác dụng cụ "châm thêm nước cất đến đúng vạch khắc <code>1000 mL</code> của bình định mức": điều đó khóa chặt tổng thể tích sau pha loãng là <code>V₂ = 1000 mL</code> (hệ số pha loãng tròn <code>F = 100 = 10²</code>), chứ không phải cộng <code>10 + 1000 = 1010 mL</code>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn mol khi pha loãng axit mạnh:</b> <code>HCl</code> điện ly hoàn toàn 100% nên bảo toàn số mol proton cho <code>[H⁺]₂ = [H⁺]₁ × (V₁ ÷ V₂) = 0.10 × (10.0 ÷ 1000) = 1.0 × 10⁻³ mol/L</code>; vì nồng độ này lớn gấp <code>10 000</code> lần lượng <code>H⁺</code> tự điện ly của nước (<code>10⁻⁷ M</code>), điều kiện bỏ qua sự phân ly của nước hoàn toàn thỏa mãn và cho <code>pH₂ = −log₁₀(10⁻³) = 3.0</code>. <b>Kiểm tra biên axit:</b> Pha loãng axit làm <code>pH</code> tăng từ <code>1.0</code> lên <code>3.0</code>, nằm nghiêm ngặt trong miền axit <code>1.0 &lt; pH₂ &lt; 7.0</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu không pha loãng bằng nước cất mà trộn <code>10.0 mL</code> dung dịch <code>HCl</code> có <code>pH = 1.0</code> ở Bài 3 với <code>90.0 mL</code> dung dịch kiềm mạnh <code>NaOH 0.010 M</code> (coi thể tích sau trộn bằng <code>100.0 mL</code>), hãy xác định chất nào còn dư sau phản ứng trung hòa và tính giá trị <code>pH</code> của dung dịch thu được!'
+        },
+        4: {
+          howToThinkHtml: 'Khi xử lý bài toán môi trường quy mô hồ tự nhiên có thể tích lớn cỡ <code>10⁷ L</code> và nồng độ nhỏ cỡ <code>10⁻⁴ mol/L</code>, hãy viết mọi con số dưới dạng ký hiệu khoa học <code>a × 10<sup>n</sup></code> để cộng trừ số mũ gọn sạch trước khi chia cho hệ số tỉ lượng <code>2</code> của phản ứng đá vôi.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa tỉ lượng trung hòa môi trường:</b> Tại <code>pH = 4.0</code> (<code>[H⁺] = 1.0 × 10⁻⁴ mol/L ≫ 10⁻⁷ M</code>), tổng lượng proton axit tự do trong hồ thể tích <code>V = 2.0 × 10⁷ L</code> là <code>n(H⁺) = 2.0 × 10³ = 2000 mol</code>; theo phương trình ion <code>CaCO₃(r) + 2H⁺(dd) ⟶ Ca²⁺(dd) + CO₂↑ + H₂O</code>, mỗi mol đá vôi tiêu thụ <code>2 mol H⁺</code> nên cần tối thiểu <code>n(CaCO₃) = 2000 ÷ 2 = 1000 mol</code>, ứng với <code>1000 × 0.100 kg/mol = 100 kg</code>. <b>Kiểm tra biên thực địa:</b> Liều lượng <code>100 kg</code> trên <code>20 000 m³</code> nước chỉ tương đương <code>5.0 g/m³</code> — hoàn toàn khả thi cho một chuyến bay rải bột bằng trực thăng!',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu nguồn bột đá vôi tự nhiên dùng cho trực thăng rải phục hồi hồ ở Bài 4 chỉ chứa <code>80% CaCO₃</code> theo khối lượng (còn lại <code>20%</code> là cát thạch anh <code>SiO₂</code> trơ) và hiệu suất hòa tan thực tế của hạt bột trước khi lắng xuống bùn đáy hồ đạt <code>80%</code>, đội cứu hộ môi trường cần rải tổng cộng bao nhiêu kilôgam bột đá vôi tự nhiên?'
+        }
+      }
+    },
+
+    105: {
+      theoryConditionsHtml: 'Phép phân tích đốt cháy đòi hỏi quá trình cháy phải <b>hoàn toàn</b> (dư <code>O₂</code>, không tạo muội than <code>C</code> hay khí <code>CO</code>) và các bình hấp thụ phải đặt đúng thứ tự: <b>hấp thụ <code>H₂O</code> trước</b> (bằng <code>H₂SO₄</code> đặc, <code>P₂O₅</code> hoặc <code>CaCl₂</code> khan), <b>hấp thụ <code>CO₂</code> sau</b> (bằng dung dịch <code>KOH, NaOH, Ca(OH)₂</code> đặc dư).',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Chính bộ thiết bị đốt cháy 5 bóng thủy tinh <i>Kaliapparat</i> do nhà hóa học Đức Justus von Liebig phát minh năm 1831 đã khai sinh ra ngành Hóa học Hữu cơ định lượng hiện đại, cho phép nhân loại lần đầu tiên xác định chính xác công thức của đường, axit amin, cafein và các dược chất tự nhiên!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Trong dây chuyền phân tích nguyên tố Liebig, việc bình <code>H₂SO₄</code> đặc đặt trước bình dung dịch <code>KOH</code> đặc đảm bảo tách sạch hai sản phẩm cháy vào hai ngăn độc lập: độ tăng bình (1) chỉ là khối lượng <code>H₂O</code>, còn độ tăng bình (2) chỉ là khối lượng <code>CO₂</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bảo toàn nguyên tố C, H:</b> Quá trình cháy hoàn toàn trong <code>O₂</code> dư của một <i>hiđrocacbon</i> tinh khiết <code>X (C, H)</code> chuyển 100% cacbon vào <code>CO₂</code> (<code>13.2 ÷ 44 = 0.30 mol</code>) và 100% hiđro vào <code>H₂O</code> (<code>7.2 ÷ 18 = 0.40 mol</code>); vì <code>X</code> không chứa oxi nên không cần tính qua lượng <code>O₂</code> đã đốt mà cộng thẳng <code>m(X) = m(C) + m(H) = 12n(CO₂) + 2n(H₂O) = 3.60 + 0.80 = 4.40 g</code>. <b>Kiểm tra biên hóa trị:</b> Tỉ lệ <code>n(C) : n(H) = 0.30 : 0.80 = 3 : 8</code> thỏa mãn trần bão hòa <code>H ≤ 2C + 2</code> (chính là propan <code>C₃H₈</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Nếu dẫn trực tiếp toàn bộ hỗn hợp sản phẩm cháy của Bài 1 (<code>7.2 g H₂O</code> và <code>13.2 g CO₂</code>) sục vào một bình duy nhất đựng dung dịch nước vôi trong <code>Ca(OH)₂</code> lấy dư rồi lọc tách kết tủa, hỏi khối lượng <b>bình</b> tăng thêm bao nhiêu gam và khối lượng phần <b>dung dịch</b> trong bình tăng hay giảm bao nhiêu gam?'
+        },
+        2: {
+          howToThinkHtml: 'Nhìn thấy sản phẩm đốt cháy hiđrocacbon có số mol <code>CO₂</code> bằng đúng số mol <code>H₂O</code> (<code>0.40 mol = 0.40 mol</code>) là nhận diện ngay tỉ lệ nguyên tử <code>C : H = 1 : 2</code> (công thức thực nghiệm <code>(CH₂)<sub>n</sub></code>), sau đó dùng tỉ khối hơi để khóa hệ số nguyên <code>n</code> và nhớ cộng tổng số nguyên tử <code>C + H</code>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa tổ hợp bảo toàn nguyên tố – tỉ khối Avogadro:</b> Bảo toàn C và H từ phép đốt cháy hoàn toàn cho <code>n(C) = 17.6 ÷ 44 = 0.40 mol</code> và <code>n(H) = 2 × (7.2 ÷ 18) = 0.80 mol</code>, khóa công thức phân tử dạng <code>(CH₂)<sub>n</sub></code> (<code>M = 14n g/mol</code>); đo tỉ khối ở cùng <code>(T, P)</code> đối với khí metan <code>CH₄ (M = 16 g/mol)</code> cho <code>M(Y) = 3.5 × 16 = 56 g/mol ⟹ 14n = 56 ⟹ n = 4 (C₄H₈)</code>, tổng số nguyên tử bằng <code>4 + 8 = 12</code>. <b>Kiểm tra biên trạng thái:</b> Hợp chất <code>C₄H₈</code> có 4 cacbon (<code>C ≤ 4</code>) nên tồn tại đúng ở thể khí ở điều kiện thường như đề bài mô tả.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Ứng với công thức phân tử <code>C₄H₈</code> vừa tìm được ở Bài 2, hãy viết tất cả các công thức cấu tạo mạch hở (anken có nối đôi <code>C=C</code>) và mạch vòng no (xicloankan) khác nhau, đồng thời chỉ ra chất nào làm mất màu dung dịch nước brom ngay ở nhiệt độ phòng!'
+        },
+        3: {
+          howToThinkHtml: 'Trước khi đặt ẩn giải hệ cho bài toán đốt cháy hỗn hợp nhiều chất hữu cơ, hãy dừng 3 giây kiểm tra xem các chất trong hỗn hợp có cùng thuộc một dãy đồng đẳng hay không — vì mọi ankan <code>C<sub>n</sub>H<sub>2n+2</sub></code> đều tuân theo hằng đẳng thức chênh lệch <code>n(H₂O) − n(CO₂) = n<sub>ankan</sub></code>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa bất biến đồng đẳng ankan &amp; bảo toàn O:</b> Vì cả <code>CH₄</code> và <code>C₃H₈</code> trong <code>0.30 mol</code> hỗn hợp <code>G</code> đều là ankan no mạch hở không chứa oxi và cháy hoàn toàn tạo <code>n(CO₂) = 22.0 ÷ 44 = 0.50 mol</code>, hằng đẳng thức đồng đẳng cho thẳng <code>n(H₂O) = n(CO₂) + n(G) = 0.50 + 0.30 = 0.80 mol</code>; tiếp theo Bảo toàn Nguyên tố Oxi khóa chặt <code>n(O₂) = n(CO₂) + 0.5n(H₂O) = 0.50 + 0.40 = 0.90 mol</code>. <b>Kiểm tra biên cacbon trung bình:</b> <code>n̄ = 0.50 ÷ 0.30 = 1.67 ∈ (1 ; 3)</code> đảm bảo hỗn hợp <code>CH₄ – C₃H₈</code> có nghiệm số mol dương duy nhất (<code>0.20 mol</code> và <code>0.10 mol</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Nếu thay hỗn hợp hai ankan ở Bài 3 bằng <code>0.30 mol</code> hỗn hợp gồm một ankan (<code>C<sub>n</sub>H<sub>2n+2</sub></code>) và một anken (<code>C<sub>m</sub>H<sub>2m</sub></code>), khi đốt cháy hoàn toàn thu được <code>0.50 mol CO₂</code> và <code>0.70 mol H₂O</code>, hãy tính ngay số mol của riêng ankan trong hỗn hợp và số mol khí <code>O₂</code> đã phản ứng!'
+        },
+        4: {
+          howToThinkHtml: 'Với hợp chất hữu cơ chứa cả ba nguyên tố <code>(C, H, O)</code>, tuyệt đối không tính lượng oxi của mẫu từ sản phẩm cháy một cách trực tiếp vì bị trộn lẫn với khí <code>O₂</code> bơm vào; thao tác bắt buộc số 1 luôn là phép trừ kiểm toán <code>m(O<sub>trong Z</sub>) = m(Z) − [m(C) + m(H)]</code>!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa kiểm toán nguyên tố &amp; hệ số tối giản:</b> Bảo toàn C, H trên <code>4.40 g Z (M = 88 g/mol, 0.050 mol)</code> cho <code>m(C) = 2.40 g (0.20 mol)</code> và <code>m(H) = 0.40 g (0.40 mol)</code>, nên phép trừ bảo toàn khối lượng tách riêng oxi nội phân tử <code>m(O<sub>trong Z</sub>) = 4.40 − 2.80 = 1.60 g (0.10 mol)</code>, khóa công thức <code>C₄H₈O₂</code>; khi cân bằng <code>1 C₄H₈O₂ + b O₂ ⟶ 4 CO₂ + 4 H₂O</code>, bảo toàn O hai vế <code>2 + 2b = 12</code> cho <code>b = 5</code>. <b>Kiểm tra biên tối giản:</b> Bộ hệ số nguyên dương <code>(1, 5, 4, 4)</code> có <code>ƯCLN = 1</code> với tổng <code>1 + 5 + 4 + 4 = 14</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Nếu đốt cháy hoàn toàn một hợp chất hữu cơ <code>C<sub>x</sub>H<sub>y</sub>O<sub>z</sub></code> bất kỳ mà quan sát thấy khối lượng khí <code>O₂</code> cần dùng vừa đúng bằng khối lượng khí <code>CO₂</code> sinh ra (tức <code>32b = 44c</code> hay <code>n(O₂) : n(CO₂) = 11 : 8</code>), hãy tìm tỉ lệ giữa <code>y</code> và <code>z</code> khi biết <code>x = 4, z = 2</code>!'
+        }
+      }
+    },
+
+    106: {
+      theoryConditionsHtml: 'Hệ số lưu giữ sắc ký <code>R<sub>f</sub></code> chỉ hằng định khi giữ nguyên đồng thời 3 điều kiện: bản chất pha tĩnh (loại giấy/silica), thành phần pha động (hệ dung môi bão hòa hơi trong bình đậy kín) và nhiệt độ. Định luật phân bố chiết Nernst <code>K<sub>D</sub> = C<sub>hc</sub> ÷ C<sub>nước</sub></code> áp dụng chính xác khi chất tan không bị phân ly ion hay trùng hợp khác nhau giữa hai pha ở nồng độ loãng.',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Giải Nobel Hóa học năm 1952 trao cho Archer Martin và Richard Synge nhờ phát minh sắc ký phân bố — nền tảng dẫn tới sắc ký lỏng hiệu năng cao (HPLC) và sắc ký khí ghép khối phổ (GC-MS) dùng trong mọi xét nghiệm doping Olympic và kiểm nghiệm an toàn thực phẩm ngày nay!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Trước mọi bài đọc bản sắc ký giấy hoặc TLC, hãy vẽ ngay trục tọa độ thẳng đứng gồm 4 vạch (mép dưới tờ giấy <code>y = 0</code>, vạch xuất phát bút chì <code>y₀ = 1.5 cm</code>, tâm vết sắc tố <code>5.1 cm</code>, tiền tuyến dung môi <code>9.5 cm</code>) để không bao giờ quên tịnh tiến gốc tọa độ về đúng vạch xuất phát!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa định nghĩa hệ số lưu giữ R<sub>f</sub>:</b> Chấm mẫu trên vạch bút chì than trơ cao hơn mặt thoáng dung môi và lấy bản sắc ký ra trước khi dung môi chạm mép trên đảm bảo dòng mao dẫn đi qua vết chất đồng đều; quy chiếu quãng đường thực chạy từ gốc <code>y₀ = 1.5 cm</code> cho <code>d<sub>chất</sub> = 5.1 − 1.5 = 3.6 cm</code> và <code>d<sub>dm</sub> = 9.5 − 1.5 = 8.0 cm</code>, suy ra tỉ số không thứ nguyên <code>R<sub>f</sub> = 3.6 ÷ 8.0 = 0.45</code>. <b>Kiểm tra biên vật lí:</b> Mọi hệ số lưu giữ thực nghiệm bắt buộc không đơn vị và nằm nghiêm ngặt trong đoạn <code>0 ≤ R<sub>f</sub> ≤ 1</code> (khớp <code>0.45 ∈ [0 ; 1]</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 1:</b> Trên cùng tờ giấy sắc ký chiết lá rau bina ở Bài 1 (vạch chì cách mép dưới <code>1.5 cm</code>, tiền tuyến dung môi đạt độ cao <code>9.5 cm</code> tính từ mép dưới), sắc tố vàng cam <i>β-caroten</i> rất ít phân cực chạy sát tiền tuyến dung môi với <code>R<sub>f</sub> = 0.95</code>. Hỏi tâm vết <i>β-caroten</i> nằm cách <b>mép dưới cùng của tờ giấy</b> bao nhiêu xentimét?'
+        },
+        2: {
+          howToThinkHtml: 'Hãy đọc thật kỹ gốc quy chiếu của con số <code>12.0 cm</code> trong đề bài: ở Bài 2 đề đã nêu rõ tiền tuyến dung môi đi được <code>12.0 cm</code> "tính từ vạch xuất phát" (tức đã cho sẵn <code>d<sub>dm</sub> = 12.0 cm</code>!), nên ta nhân trực tiếp với hiệu hệ số lưu giữ <code>ΔR<sub>f</sub></code> mà không trừ thêm khoảng mép giấy nào.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa độ phân giải dịch chuyển TLC:</b> Hai hoạt chất <code>A (R<sub>f</sub> = 0.35)</code> và <code>B (R<sub>f</sub> = 0.75)</code> được chấm tại cùng một điểm xuất phát và triển khai đồng thời trong bình bão hòa hơi dung môi etyl axetat – hexan nên chịu cùng quãng đường pha động <code>d<sub>dm</sub> = 12.0 cm</code>; độ tách tâm hai vết dọc hướng chạy tỉ lệ thuận tuyến tính theo <code>Δd = [R<sub>f</sub>(B) − R<sub>f</sub>(A)] × d<sub>dm</sub> = (0.75 − 0.35) × 12.0 = 4.80 cm</code>. <b>Kiểm tra biên hình học:</b> Cả hai tọa độ <code>4.20 cm</code> và <code>9.00 cm</code> cùng khoảng cách <code>4.80 cm</code> đều nhỏ hơn quãng đường dung môi <code>12.0 cm</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 2:</b> Do hiện tượng khuếch tán ngang khi chạy sắc ký, giả sử mỗi vết hoạt chất <code>A (R<sub>f</sub> = 0.35)</code> và <code>B (R<sub>f</sub> = 0.75)</code> loang thành hình tròn có đường kính <code>0.80 cm</code>. Hỏi phải triển khai cho tiền tuyến dung môi đi tối thiểu bao nhiêu xentimét (tính từ vạch xuất phát) để mép ngoài của hai vết vừa tách rời hẳn nhau không còn chồng lấn?'
+        },
+        3: {
+          howToThinkHtml: 'Sai lầm phổ biến nhất trong bài toán phễu chiết là gán thẳng tỉ số khối lượng bằng <code>K<sub>D</sub> = 8.0</code>: hãy nhớ <code>K<sub>D</sub></code> là tỉ số giữa hai <b>nồng độ (<code>g/mL</code>)</b>, nên bắt buộc phải chia khối lượng chất tan trong mỗi lớp cho thể tích riêng của lớp đó (<code>50 mL</code> hữu cơ và <code>100 mL</code> nước)!',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa định luật phân bố Nernst đa bậc:</b> Hai dung môi không trộn lẫn vào nhau và iot tồn tại cùng dạng phân tử <code>I₂</code> không phân ly ở cả hai pha nên <code>K<sub>D</sub> = [(m<sub>trước</sub> − m<sub>sau</sub>) ÷ 50] ÷ [m<sub>sau</sub> ÷ 100] = 8.0</code> giữ hằng định qua mỗi lần lắc cân bằng; rút ra tỉ số hao giảm cố định sau mỗi bậc chiết <code>50 mL</code> là <code>q = 100 ÷ (100 + 8.0 × 50) = 0.20</code>, nên sau <code>n = 2</code> bậc chiết liên tiếp lượng iot còn sót trong nước là <code>m₂ = 0.60 × (0.20)<sup>2</sup> = 0.024 g</code>. <b>Kiểm tra biên hiệu năng:</b> Kết quả <code>0.024 g</code> nhỏ hơn hẳn mức chiết gộp 1 lần <code>100 mL</code> (<code>0.60 ÷ 9 ≈ 0.0667 g</code>).',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 3:</b> Vẫn với <code>100 mL</code> dung dịch nước chứa <code>0.60 g I₂</code> và tổng cộng đúng <code>100 mL</code> dung môi hữu cơ sạch (<code>K<sub>D</sub> = 8.0</code>) ở Bài 3, nếu học sinh kiên nhẫn chia nhỏ thành <b>4 lần chiết liên tiếp</b> (mỗi lần dùng <code>25 mL</code> dung môi mới), khối lượng <code>I₂</code> còn sót lại trong nước giảm xuống chỉ còn bao nhiêu miligam?'
+        },
+        4: {
+          howToThinkHtml: 'Đối diện với bài toán chưng cất phân đoạn hỗn hợp 3 chất lỏng có nhiều con số phần trăm dễ gây nhiễu, hãy lập ngay sơ đồ hộp đen Bảo toàn Khối lượng giữa 1 đầu vào (<code>250 g</code> rượu thô) với 2 đầu ra (<code>100 g</code> dịch cất ở bình hứng + <code>150 g</code> bã lỏng ở bình cầu đun) và khóa chặt chất sôi rất cao <code>290 °C</code>.',
+          theoryApplyHtml: '<b>Điều kiện &amp; Chuyên biệt hóa cân bằng vật chất chưng cất kín:</b> Hệ ngưng tụ sinh hàn kín không thất thoát hơi ra môi trường và nhiệt độ đỉnh cột khống chế <code>≤ 80 °C</code> thấp hơn gần <code>210 °C</code> so với điểm sôi của glixerol (<code>290.0 °C</code>), nên 100% glixerol không bay hơi mà nằm trọn trong phần bã bình cầu <code>m<sub>bã</sub> = 250 − 100 = 150 g</code>; trừ phần etanol sót (<code>5.0 g</code>) và nước còn lại (<code>130.0 g</code>) được <code>m(glixerol) = 15.0 g</code>, chia cho mẫu gốc <code>250 g</code> ra <code>6.0%</code>. <b>Kiểm tra biên khép kín:</b> Tổng 3 cấu tử <code>100.0 g etanol (40%) + 135.0 g nước (54%) + 15.0 g glixerol (6%) = 250.0 g (100%)</code>.',
+          extensionHtml: '<b>Bài toán mở rộng từ Bài 4:</b> Phân đoạn dịch cất thu được ở Bài 4 dừng ở <code>95.0%</code> etanol – <code>5.0%</code> nước vì etanol và nước tạo hỗn hợp đẳng phí sôi ở <code>78.15 °C</code> (thấp hơn cả etanol nguyên chất <code>78.3 °C</code>!) nên chưng cất thường không thể tách nước thêm nữa. Hãy giải thích vì sao đun hồi lưu dịch cất này với vôi sống <code>CaO</code> mới nung rồi chưng cất lại sẽ thu được cồn tuyệt đối <code>≥ 99.5%</code>!'
         }
       }
     }

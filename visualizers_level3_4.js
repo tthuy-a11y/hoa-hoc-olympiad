@@ -1,6 +1,6 @@
 /* ==========================================================================
-   HÓA HỌC OLYMPIAD STUDIO — VIRTUAL LABS CẤP ĐỘ 3 & 4 (301..306 & 401..406)
-   12 Primary 5-Stage SVG Labs + 36 Variant 5-Stage SVG Labs = 48 Interactive Labs
+   HÓA HỌC OLYMPIAD STUDIO — VIRTUAL LABS CẤP ĐỘ 3 & 4 (301..308 & 401..408)
+   16 Primary 5-Stage SVG Labs + 48 Variant 5-Stage SVG Labs = 64 Interactive Labs
    Strict Anti-Spoiler Stage 0 • Zero-CDN SVG • Dual-Theme High Contrast
    ========================================================================== */
 
@@ -44,20 +44,45 @@
     return String(s).split('').map(ch => SUP_CHAR_MAP[ch] || ch).join('');
   }
 
+  function drawSolidWedge(x1, y1, x2, y2, halfW, col) {
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    const nx = -dy / len, ny = dx / len;
+    const p1 = `${x1.toFixed(1)},${y1.toFixed(1)}`;
+    const p2 = `${(x2 + nx * halfW).toFixed(1)},${(y2 + ny * halfW).toFixed(1)}`;
+    const p3 = `${(x2 - nx * halfW).toFixed(1)},${(y2 - ny * halfW).toFixed(1)}`;
+    return `<polygon points="${p1} ${p2} ${p3}" fill="${col}"/>`;
+  }
+
+  function drawHashedWedge(x1, y1, x2, y2, halfW, col, nBars) {
+    const n = nBars || 5;
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    const nx = -dy / len, ny = dx / len;
+    let out = '';
+    for (let i = 1; i <= n; i++) {
+      const t = i / n;
+      const cx = x1 + dx * t, cy = y1 + dy * t;
+      const hw = halfW * (0.22 + 0.78 * t);
+      out += `<line x1="${(cx - nx * hw).toFixed(1)}" y1="${(cy - ny * hw).toFixed(1)}" x2="${(cx + nx * hw).toFixed(1)}" y2="${(cy + ny * hw).toFixed(1)}" stroke="${col}" stroke-width="1.45" stroke-linecap="round"/>`;
+    }
+    return out;
+  }
+
   function topBanner(kicker, rightStatus, badgeColor) {
     const col = badgeColor || '#0284c7';
-    const rFs = 9.5;
-    const availW = 496 - 22 - rightStatus.length * rFs * 0.52 - 14;
-    const kFs = clamp(availW / Math.max(1, kicker.length * 0.52), 9.0, 10.2).toFixed(2);
+    const rFs = 9.3;
+    const availW = 496 - 22 - rightStatus.length * rFs * 0.61 - 18;
+    const kFs = clamp(availW / Math.max(1, kicker.length * 0.59), 9.0, 10.1).toFixed(2);
     return `
       <rect x="14" y="10" width="492" height="24" rx="6" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1"/>
-      <text x="22" y="26" font-size="${kFs}" font-weight="800" fill="var(--fg)">${kicker}</text>
-      <text x="496" y="26" text-anchor="end" font-size="${rFs}" font-weight="800" fill="${col}">${rightStatus}</text>
+      <text x="22" y="25.5" font-size="${kFs}" font-weight="800" fill="var(--fg)">${kicker}</text>
+      <text x="496" y="25.5" text-anchor="end" font-size="${rFs}" font-weight="800" fill="${col}">${rightStatus}</text>
     `;
   }
 
   function bottomStage4Badge(textStr) {
-    const fs = clamp(476 / Math.max(1, (textStr.length + 3) * 0.52), 9.0, 10.3).toFixed(2);
+    const fs = clamp(470 / Math.max(1, (textStr.length + 3) * 0.57), 9.0, 10.2).toFixed(2);
     return `
       <rect x="14" y="244" width="492" height="23" rx="6" fill="rgba(16,185,129,0.14)" stroke="#059669" stroke-width="1.4"/>
       <text x="260" y="259.5" text-anchor="middle" font-size="${fs}" font-weight="900" fill="#059669">🎯 ${textStr}</text>
@@ -66,7 +91,7 @@
 
   function bottomHintStrip(textStr, col) {
     const c = col || '#0284c7';
-    const fs = clamp(476 / Math.max(1, textStr.length * 0.52), 9.0, 10.0).toFixed(2);
+    const fs = clamp(472 / Math.max(1, textStr.length * 0.56), 9.0, 10.0).toFixed(2);
     return `
       <rect x="14" y="244" width="492" height="23" rx="6" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1"/>
       <text x="260" y="259.5" text-anchor="middle" font-size="${fs}" font-weight="750" fill="${c}">${textStr}</text>
@@ -159,46 +184,46 @@
 
         if (stage === 0) {
           rightSvg += `
-            <rect x="286" y="114" width="206" height="106" rx="8" fill="var(--card)" stroke="var(--border)" stroke-width="1"/>
-            <text x="389" y="142" text-anchor="middle" font-size="10.4" font-weight="800" fill="#0284c7">Trạng thái khảo sát ban đầu</text>
-            <text x="389" y="163" text-anchor="middle" font-size="9.8" fill="var(--fg)">${cfg.givenLine1}</text>
-            <text x="389" y="182" text-anchor="middle" font-size="9.8" fill="var(--fg)">${cfg.givenLine2}</text>
-            <text x="389" y="203" text-anchor="middle" font-size="9.6" font-weight="750" fill="#d97706">Hãy tự đếm Z và trục tiếp xúc!</text>
+            <rect x="280" y="114" width="218" height="106" rx="8" fill="var(--card)" stroke="var(--border)" stroke-width="1"/>
+            <text x="389" y="142" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0284c7">Trạng thái khảo sát ban đầu</text>
+            <text x="389" y="163" text-anchor="middle" font-size="9.6" fill="var(--fg)">${cfg.givenLine1}</text>
+            <text x="389" y="182" text-anchor="middle" font-size="9.6" fill="var(--fg)">${cfg.givenLine2}</text>
+            <text x="389" y="203" text-anchor="middle" font-size="9.4" font-weight="750" fill="#d97706">Hãy tự đếm Z và trục tiếp xúc!</text>
           `;
         } else if (stage === 1) {
           rightSvg += `
-            <rect x="286" y="114" width="206" height="106" rx="8" fill="var(--card)" stroke="#0284c7" stroke-width="1.2"/>
-            <text x="389" y="136" text-anchor="middle" font-size="10.4" font-weight="850" fill="#0284c7">Bước 1: Đếm số nguyên tử Z / ô</text>
-            <text x="389" y="160" text-anchor="middle" font-size="10.2" font-weight="800" fill="var(--fg)">${cfg.zFormula}</text>
-            <text x="389" y="184" text-anchor="middle" font-size="10.5" font-weight="900" fill="#059669">⇒ Z = ${cfg.Z} nguyên tử / ô cơ sở</text>
-            <text x="389" y="205" text-anchor="middle" font-size="9.5" fill="var(--muted)">Phần cầu nằm trọn trong 6 mặt biên</text>
+            <rect x="280" y="114" width="218" height="106" rx="8" fill="var(--card)" stroke="#0284c7" stroke-width="1.2"/>
+            <text x="389" y="136" text-anchor="middle" font-size="10.2" font-weight="850" fill="#0284c7">Bước 1: Đếm số nguyên tử Z / ô</text>
+            <text x="389" y="160" text-anchor="middle" font-size="10.0" font-weight="800" fill="var(--fg)">${cfg.zFormula}</text>
+            <text x="389" y="184" text-anchor="middle" font-size="10.3" font-weight="900" fill="#059669">⇒ Z = ${cfg.Z} nguyên tử / ô cơ sở</text>
+            <text x="389" y="205" text-anchor="middle" font-size="9.3" fill="var(--muted)">Phần cầu nằm trọn trong 6 mặt biên</text>
           `;
         } else if (stage === 2) {
           rightSvg += `
-            <rect x="286" y="114" width="206" height="106" rx="8" fill="var(--card)" stroke="#dc2626" stroke-width="1.2"/>
-            <text x="389" y="136" text-anchor="middle" font-size="10.4" font-weight="850" fill="#dc2626">Bước 2: Lát cắt tiếp xúc cầu cứng</text>
-            <circle cx="332" cy="172" r="14" fill="#0284c7" opacity="0.85"/>
-            <circle cx="362" cy="172" r="16" fill="#d97706" opacity="0.88"/>
-            <circle cx="392" cy="172" r="14" fill="#0284c7" opacity="0.85"/>
-            <line x1="318" y1="172" x2="406" y2="172" stroke="#dc2626" stroke-width="2"/>
-            <text x="450" y="168" text-anchor="middle" font-size="10.2" font-weight="900" fill="#dc2626">${cfg.touchEq}</text>
-            <text x="389" y="207" text-anchor="middle" font-size="9.7" font-weight="750" fill="var(--fg)">${cfg.touchSub}</text>
+            <rect x="280" y="114" width="218" height="106" rx="8" fill="var(--card)" stroke="#dc2626" stroke-width="1.2"/>
+            <text x="389" y="136" text-anchor="middle" font-size="10.2" font-weight="850" fill="#dc2626">Bước 2: Lát cắt tiếp xúc cầu cứng</text>
+            <circle cx="330" cy="172" r="14" fill="#0284c7" opacity="0.85"/>
+            <circle cx="360" cy="172" r="16" fill="#d97706" opacity="0.88"/>
+            <circle cx="390" cy="172" r="14" fill="#0284c7" opacity="0.85"/>
+            <line x1="316" y1="172" x2="404" y2="172" stroke="#dc2626" stroke-width="2"/>
+            <text x="451" y="168" text-anchor="middle" font-size="10.0" font-weight="900" fill="#dc2626">${cfg.touchEq}</text>
+            <text x="389" y="207" text-anchor="middle" font-size="9.2" font-weight="750" fill="var(--fg)">${cfg.touchSub}</text>
           `;
         } else if (stage === 3) {
           rightSvg += `
-            <rect x="286" y="114" width="206" height="106" rx="8" fill="var(--card)" stroke="#d97706" stroke-width="1.2"/>
-            <text x="389" y="136" text-anchor="middle" font-size="10.4" font-weight="850" fill="#d97706">Bước 3: Thiết lập biểu thức định lượng</text>
-            <text x="389" y="162" text-anchor="middle" font-size="10" font-weight="800" fill="var(--fg)">${cfg.step3Line1}</text>
-            <text x="389" y="185" text-anchor="middle" font-size="10" font-weight="800" fill="#0284c7">${cfg.step3Line2}</text>
-            <text x="389" y="206" text-anchor="middle" font-size="9.5" fill="var(--muted)">Đồng nhất hệ đơn vị chuẩn trước khi chốt</text>
+            <rect x="280" y="114" width="218" height="106" rx="8" fill="var(--card)" stroke="#d97706" stroke-width="1.2"/>
+            <text x="389" y="136" text-anchor="middle" font-size="10.2" font-weight="850" fill="#d97706">Bước 3: Thiết lập biểu thức định lượng</text>
+            <text x="389" y="162" text-anchor="middle" font-size="9.8" font-weight="800" fill="var(--fg)">${cfg.step3Line1}</text>
+            <text x="389" y="185" text-anchor="middle" font-size="9.8" font-weight="800" fill="#0284c7">${cfg.step3Line2}</text>
+            <text x="389" y="206" text-anchor="middle" font-size="9.3" fill="var(--muted)">Đồng nhất hệ đơn vị chuẩn trước khi chốt</text>
           `;
         } else {
           rightSvg += `
-            <rect x="286" y="114" width="206" height="106" rx="8" fill="rgba(16,185,129,0.10)" stroke="#059669" stroke-width="1.5"/>
-            <text x="389" y="138" text-anchor="middle" font-size="10.5" font-weight="900" fill="#059669">Bước 4: Kết quả tinh thể học chuẩn</text>
-            <text x="389" y="167" text-anchor="middle" font-size="12.5" font-weight="900" fill="#059669">${cfg.ansBig}</text>
-            <text x="389" y="191" text-anchor="middle" font-size="9.8" font-weight="750" fill="var(--fg)">${cfg.ansNote}</text>
-            <text x="389" y="209" text-anchor="middle" font-size="9.4" fill="var(--muted)">Độ đặc khít mạng: ${cfg.packingStr}</text>
+            <rect x="280" y="114" width="218" height="106" rx="8" fill="rgba(16,185,129,0.10)" stroke="#059669" stroke-width="1.5"/>
+            <text x="389" y="138" text-anchor="middle" font-size="10.3" font-weight="900" fill="#059669">Bước 4: Kết quả tinh thể học chuẩn</text>
+            <text x="389" y="167" text-anchor="middle" font-size="12.2" font-weight="900" fill="#059669">${cfg.ansBig}</text>
+            <text x="389" y="191" text-anchor="middle" font-size="9.6" font-weight="750" fill="var(--fg)">${cfg.ansNote}</text>
+            <text x="389" y="209" text-anchor="middle" font-size="9.3" fill="var(--muted)">Độ đặc khít mạng: ${cfg.packingStr}</text>
           `;
         }
 
@@ -365,34 +390,44 @@
         const fracP = prog / 100;
         const barMaxW = 198;
 
-        // Left reaction flask (x = 18..178)
-        const solidH = Math.max(4, Math.round(24 * (1 - 0.85 * fracP)));
-        const bubbles = [0, 1, 2, 3].map(k => {
-          const by = 176 - ((prog * 1.1 + k * 24) % 86);
-          const bx = 76 + (k % 3) * 18;
-          return prog > 5 ? `<circle cx="${bx}" cy="${by.toFixed(1)}" r="3.6" fill="none" stroke="${cfg.gasColor}" stroke-width="1.4"/>` : '';
+        // Left Erlenmeyer reaction flask (x = 14..180)
+        const solidH = Math.max(4, Math.round(20 * (1 - 0.82 * fracP)));
+        const bubbles = [0, 1, 2, 3, 4].map(k => {
+          const by = 186 - ((prog * 1.1 + k * 17) % 74);
+          const bx = 74 + (k % 4) * 14;
+          return `<circle cx="${bx}" cy="${by.toFixed(1)}" r="${k % 2 === 0 ? '3.3' : '2.5'}" fill="none" stroke="${cfg.gasColor}" stroke-width="1.35" opacity="${prog > 2 ? '0.9' : '0.35'}"/>`;
         }).join('');
+
+        const flaskTitle = 'Bình: ' + cfg.acidLabel;
+        const flaskTitleFs = clamp(148 / Math.max(1, flaskTitle.length * 0.59), 9.0, 10.1).toFixed(2);
 
         const flaskSvg = `
           <rect x="14" y="42" width="166" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="97" y="60" text-anchor="middle" font-size="10.4" font-weight="850" fill="var(--fg)">Bình hòa tan ${cfg.acidLabel}</text>
-          <path d="M 78 74 L 78 106 L 44 196 Q 41 206 52 206 L 142 206 Q 153 206 150 196 L 116 106 L 116 74" fill="none" stroke="var(--fg)" stroke-width="2"/>
-          <path d="M 55 166 L 139 166 L 148 196 Q 150 203 141 203 L 53 203 Q 44 203 46 196 Z" fill="${cfg.solColor}" opacity="0.32"/>
-          <rect x="68" y="${202 - solidH}" width="58" height="${solidH}" rx="3" fill="#78350f" opacity="0.85"/>
+          <text x="97" y="56" text-anchor="middle" font-size="${flaskTitleFs}" font-weight="850" fill="var(--fg)">${flaskTitle}</text>
+          <ellipse cx="97" cy="96" rx="19" ry="3.2" fill="var(--card)" stroke="var(--fg)" stroke-width="1.6"/>
+          <path d="M 78 96 L 78 116 L 44 196 Q 41 206 52 206 L 142 206 Q 153 206 150 196 L 116 116 L 116 96" fill="none" stroke="var(--fg)" stroke-width="1.9"/>
+          <path d="M 56 164 Q 97 168 138 164 L 148 196 Q 150 203 141 203 L 53 203 Q 44 203 46 196 Z" fill="${cfg.solColor}" opacity="0.30"/>
+          <line x1="126" y1="146" x2="133" y2="146" stroke="var(--muted)" stroke-width="1.2"/>
+          <line x1="132" y1="162" x2="139" y2="162" stroke="var(--muted)" stroke-width="1.2"/>
+          <line x1="138" y1="178" x2="145" y2="178" stroke="var(--muted)" stroke-width="1.2"/>
+          <polygon points="62,202 74,${202 - solidH} 96,${203 - Math.round(solidH * 0.75)} 104,202" fill="#78350f" opacity="0.88"/>
+          <polygon points="94,202 110,${202 - Math.round(solidH * 0.9)} 128,${203 - Math.round(solidH * 0.6)} 132,202" fill="#92400e" opacity="0.85"/>
           ${bubbles}
-          <text x="97" y="84" text-anchor="middle" font-size="9.5" font-weight="800" fill="${cfg.gasColor}">↑ ${cfg.gasLabel}</text>
-          <text x="97" y="223" text-anchor="middle" font-size="9.4" font-weight="750" fill="var(--muted)">${cfg.solidLabel}</text>
+          <line x1="97" y1="94" x2="97" y2="82" stroke="${cfg.gasColor}" stroke-width="1.8"/>
+          <polygon points="97,77 93.5,83 100.5,83" fill="${cfg.gasColor}"/>
+          <text x="97" y="73" text-anchor="middle" font-size="9.3" font-weight="850" fill="${cfg.gasColor}">${cfg.gasLabel}</text>
+          <text x="97" y="223" text-anchor="middle" font-size="9.2" font-weight="750" fill="var(--muted)">${cfg.solidLabel}</text>
         `;
 
-        // Right electron conservation bars (x = 190..506)
+        // Right electron conservation bars (x = 188..506)
         const giveBars = cfg.givers.map((g, idx) => {
           const y = 84 + idx * 24;
           const showVal = stage >= 1;
           const w = Math.round(barMaxW * (g.molE / cfg.totalE) * (stage === 0 ? 0.5 * fracP + 0.15 : 1));
           return `
-            <text x="202" y="${y + 11}" font-size="9.6" font-weight="800" fill="var(--fg)">${g.label}</text>
+            <text x="202" y="${y + 11}" font-size="9.5" font-weight="800" fill="var(--fg)">${g.label}</text>
             <rect x="292" y="${y}" width="${Math.max(8, w)}" height="14" rx="4" fill="${g.col}"/>
-            <text x="496" y="${y + 11}" text-anchor="end" font-size="9.5" font-weight="800" fill="${g.col}">${showVal ? g.valTxt : '? mol e'}</text>
+            <text x="496" y="${y + 11}" text-anchor="end" font-size="9.4" font-weight="800" fill="${g.col}">${showVal ? g.valTxt : '? mol e'}</text>
           `;
         }).join('');
 
@@ -402,9 +437,9 @@
           const unlocked = (idx === 0 && stage >= 2) || (idx >= 1 && stage >= 3);
           const w = unlocked ? Math.round(barMaxW * (t.molE / cfg.totalE)) : Math.round(45 * fracP + 12);
           return `
-            <text x="202" y="${y + 11}" font-size="9.6" font-weight="800" fill="var(--fg)">${t.label}</text>
+            <text x="202" y="${y + 11}" font-size="9.5" font-weight="800" fill="var(--fg)">${t.label}</text>
             <rect x="292" y="${y}" width="${Math.max(8, w)}" height="14" rx="4" fill="${unlocked ? t.col : 'var(--border-bright)'}"/>
-            <text x="496" y="${y + 11}" text-anchor="end" font-size="9.5" font-weight="800" fill="${unlocked ? t.col : 'var(--muted)'}">${unlocked ? t.valTxt : 'Đang ẩn (?)'}</text>
+            <text x="496" y="${y + 11}" text-anchor="end" font-size="9.4" font-weight="800" fill="${unlocked ? t.col : 'var(--muted)'}">${unlocked ? t.valTxt : 'Đang ẩn (?)'}</text>
           `;
         }).join('');
 
@@ -416,11 +451,11 @@
           ${topBanner(cfg.bannerLeft, 'Tiến độ: ' + prog + '% • Bước ' + stage + '/4')}
           ${flaskSvg}
           <rect x="188" y="42" width="318" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="202" y="61" font-size="10.4" font-weight="900" fill="#059669">⚡ Bảng Kiểm Toán Bảo Toàn Electron Toàn Trình</text>
-          <text x="202" y="76" font-size="9.3" font-weight="800" fill="var(--muted)">NGUỒN NHƯỜNG ELECTRON:</text>
+          <text x="202" y="61" font-size="10.3" font-weight="900" fill="#059669">⚡ Bảng Kiểm Toán Bảo Toàn Electron Toàn Trình</text>
+          <text x="202" y="76" font-size="9.2" font-weight="800" fill="var(--muted)">NGUỒN NHƯỜNG ELECTRON:</text>
           ${giveBars}
           <line x1="200" y1="${takeStartY - 13}" x2="496" y2="${takeStartY - 13}" stroke="var(--border-bright)" stroke-dasharray="4,3"/>
-          <text x="202" y="${takeStartY - 2}" font-size="9.3" font-weight="800" fill="var(--muted)">KÊNH NHẬN ELECTRON (∑nhận = ∑nhường):</text>
+          <text x="202" y="${takeStartY - 2}" font-size="9.2" font-weight="800" fill="var(--muted)">KÊNH NHẬN ELECTRON (∑nhận = ∑nhường):</text>
           ${takeBars}
           ${foot}
         `;
@@ -446,7 +481,7 @@
   }
 
   /* ========================================================================
-     ENGINE 303: BURET CHUẨN ĐỘ ĐỔI MÀU CHỈ THỊ & ĐƯỜNG CONG pH TƯƠNG TÁC
+     ENGINE 303: BURET CHUẨN ĐỘ ĐỔI MÀU CHỈ THỊ, ĐIỆN CỰC pH & ĐƯỜNG CONG pH
      ======================================================================== */
   function createTitrationLab(cfg) {
     return function (mountEl) {
@@ -458,77 +493,121 @@
         ui.valEl.textContent = Number(vCur).toFixed(cfg.vDec) + (cfg.vUnit ? ' ' + cfg.vUnit : '');
         const curPH = cfg.pHAt(vCur);
         const flaskCol = cfg.colorAt(vCur, curPH);
+        const showExactPH = (stage === 4 || Math.abs(vCur - cfg.vAns) > 1e-4);
 
-        // Left Burette + Erlenmeyer Flask (x = 14..166)
-        const liqLevel = 54 + Math.round(38 * ((vCur - cfg.vMin) / Math.max(1e-6, cfg.vMax - cfg.vMin)));
+        // Left Graduated Burette + Stopcock + Falling Drop + Erlenmeyer Flask + Glass pH Electrode (x = 14..168)
+        const fracV = clamp((vCur - cfg.vMin) / Math.max(1e-6, cfg.vMax - cfg.vMin), 0, 1);
+        const liqLevel = 68 + Math.round(44 * fracV);
+        const isWarder = cfg.vMax === 50.0 && cfg.phMax === 13.0;
+        const warderBubbles = (isWarder && vCur >= 34)
+          ? `<circle cx="76" cy="196" r="2.1" fill="none" stroke="#dc2626" stroke-width="1.1"/><circle cx="86" cy="191" r="2.4" fill="none" stroke="#dc2626" stroke-width="1.1"/>`
+          : '';
+        const buretteTicks = [74, 83, 92, 101, 110].map(ty =>
+          `<line x1="75" y1="${ty}" x2="79.5" y2="${ty}" stroke="var(--fg)" stroke-width="1.1"/>`
+        ).join('');
+        const noteStr = cfg.flaskNote(vCur, curPH, stage);
+        const noteFs = clamp(142 / Math.max(1, noteStr.length * 0.57), 9.0, 9.4).toFixed(2);
+
         const buretteSvg = `
           <rect x="14" y="42" width="154" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="91" y="58" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">${cfg.apparatusTitle}</text>
-          <rect x="85" y="64" width="12" height="62" rx="2" fill="var(--card)" stroke="var(--fg)" stroke-width="1.5"/>
-          <rect x="86.5" y="${liqLevel}" width="9" height="${Math.max(2, 125 - liqLevel)}" fill="#38bdf8" opacity="0.55"/>
-          <line x1="80" y1="128" x2="102" y2="128" stroke="#dc2626" stroke-width="2.4"/>
-          <circle cx="91" cy="138" r="2.6" fill="#38bdf8"/>
-          <path d="M 81 146 L 81 162 L 56 205 Q 53 212 62 212 L 120 212 Q 129 212 126 205 L 101 162 L 101 146" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
-          <path d="M 65 186 L 117 186 L 125 205 Q 127 210 119 210 L 63 210 Q 55 210 57 205 Z" fill="${flaskCol}" stroke="var(--border)" stroke-width="0.8"/>
-          <text x="91" y="226" text-anchor="middle" font-size="9.4" font-weight="800" fill="var(--fg)">${cfg.flaskNote(vCur, curPH, stage)}</text>
+          <text x="91" y="57" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">${cfg.apparatusTitle}</text>
+          <!-- Lab Stand & Clamp -->
+          <line x1="34" y1="64" x2="34" y2="210" stroke="var(--muted)" stroke-width="2.2"/>
+          <line x1="24" y1="210" x2="50" y2="210" stroke="var(--muted)" stroke-width="2.4"/>
+          <line x1="34" y1="92" x2="74" y2="92" stroke="var(--muted)" stroke-width="1.8"/>
+          <!-- Graduated Burette Body & Titrant Column -->
+          <path d="M 74 64 L 74 118 L 79 133 L 81 133 L 86 118 L 86 64 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4"/>
+          <path d="M 75.2 ${liqLevel} L 84.8 ${liqLevel} L 84.8 118 L 80 130 L 75.2 118 Z" fill="#38bdf8" opacity="0.58"/>
+          ${buretteTicks}
+          <!-- PTFE Stopcock Valve -->
+          <line x1="68" y1="123" x2="90" y2="123" stroke="#dc2626" stroke-width="2.4"/>
+          <polygon points="90,119.5 97,123 90,126.5" fill="#dc2626"/>
+          <circle cx="80" cy="123" r="2.4" fill="var(--card)" stroke="#dc2626" stroke-width="1.3"/>
+          <!-- Falling Titrant Teardrop -->
+          <path d="M 80 136 C 77.4 140.5, 77.4 143.8, 80 143.8 C 82.6 143.8, 82.6 140.5, 80 136 Z" fill="#0284c7"/>
+          <!-- Erlenmeyer Flask & Indicator Solution -->
+          <ellipse cx="85" cy="149" rx="13" ry="2.2" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4"/>
+          <path d="M 72 149 L 72 163 L 50 203 Q 47 210 56 210 L 114 210 Q 123 210 120 203 L 98 163 L 98 149" fill="none" stroke="var(--fg)" stroke-width="1.7"/>
+          <path d="M 60 184 Q 85 186.5 110 184 L 119 203 Q 121 208.5 113 208.5 L 57 208.5 Q 49 208.5 51 203 Z" fill="${flaskCol}" stroke="var(--border)" stroke-width="0.8"/>
+          <line x1="75" y1="205.5" x2="93" y2="205.5" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round"/>
+          ${warderBubbles}
+          <!-- Immersed Glass pH Electrode & Sensor Lead -->
+          <path d="M 93 145 Q 93 135 110 135 L 136 135" fill="none" stroke="#0d9488" stroke-width="1.5"/>
+          <line x1="93" y1="145" x2="93" y2="198" stroke="#0d9488" stroke-width="2.4"/>
+          <circle cx="93" cy="200" r="3.6" fill="#38bdf8" stroke="#0d9488" stroke-width="1.4"/>
+          <text x="138" y="138" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0d9488">${showExactPH ? curPH.toFixed(1) : 'pH?'}</text>
+          <text x="91" y="226" text-anchor="middle" font-size="${noteFs}" font-weight="800" fill="var(--fg)">${noteStr}</text>
         `;
 
-        // Right pH Curve Graph (x = 178..506, plot box x = 216..490, y = 58..210)
-        const gx0 = 218, gx1 = 488, gy0 = 208, gy1 = 58;
+        // Right Calibrated pH Curve Graph (card x = 176..506, plot box x = 224..490, y = 68..204)
+        const gx0 = 224, gx1 = 490, gy0 = 204, gy1 = 68;
         const mapX = (v) => gx0 + ((v - cfg.vMin) / Math.max(1e-6, cfg.vMax - cfg.vMin)) * (gx1 - gx0);
         const mapY = (ph) => gy0 - ((clamp(ph, cfg.phMin, cfg.phMax) - cfg.phMin) / (cfg.phMax - cfg.phMin)) * (gy0 - gy1);
 
         const pts = [];
-        const N = 64;
+        const N = 68;
         for (let i = 0; i <= N; i++) {
           const vv = cfg.vMin + (i / N) * (cfg.vMax - cfg.vMin);
           pts.push(`${mapX(vv).toFixed(1)},${mapY(cfg.pHAt(vv)).toFixed(1)}`);
         }
 
         const cxDot = mapX(vCur), cyDot = mapY(curPH);
-        let guidesSvg = '';
-        if (stage >= 1 && cfg.guide1) {
-          const gy = mapY(cfg.guide1.ph);
-          const g1Left = cxDot > 335;
-          guidesSvg += `<line x1="${gx0}" y1="${gy.toFixed(1)}" x2="${gx1}" y2="${gy.toFixed(1)}" stroke="#0d9488" stroke-width="1.2" stroke-dasharray="4,3"/>`;
-          guidesSvg += `<text x="${g1Left ? gx0 + 6 : gx1 - 4}" y="${(gy + 13).toFixed(1)}" text-anchor="${g1Left ? 'start' : 'end'}" font-size="9.1" font-weight="800" fill="#0d9488">${cfg.guide1.lbl}</text>`;
+        const placedLabels = [];
+        function reserveY(prefY, xL, xR) {
+          let y = clamp(prefY, gy1 + 11, gy0 - 7);
+          for (let pass = 0; pass < 6; pass++) {
+            const hit = placedLabels.find(p => Math.min(xR, p.xR) - Math.max(xL, p.xL) > -4 && Math.abs(y - p.y) < 15);
+            if (!hit) break;
+            const up = hit.y - 16;
+            const dn = hit.y + 16;
+            y = (up >= gy1 + 11) ? up : clamp(dn, gy1 + 11, gy0 - 7);
+          }
+          placedLabels.push({ y, xL, xR });
+          return y;
         }
+
+        let guidesSvg = '';
         if (stage >= 2 && cfg.guide2) {
           const gx = mapX(cfg.guide2.v);
-          const g2End = gx > 335;
+          const g2End = gx > 350;
+          const wEst = cfg.guide2.lbl.length * 5.4;
+          const tx = g2End ? gx - 5 : gx + 5;
+          const ty = reserveY(gy1 + 12, g2End ? tx - wEst : tx, g2End ? tx : tx + wEst);
           guidesSvg += `<line x1="${gx.toFixed(1)}" y1="${gy1}" x2="${gx.toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4,3"/>`;
-          guidesSvg += `<text x="${(g2End ? gx - 5 : gx + 5).toFixed(1)}" y="${gy1 + 12}" text-anchor="${g2End ? 'end' : 'start'}" font-size="9.1" font-weight="800" fill="#d97706">${cfg.guide2.lbl}</text>`;
+          guidesSvg += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${g2End ? 'end' : 'start'}" font-size="9.1" font-weight="800" fill="#d97706">${cfg.guide2.lbl}</text>`;
+        }
+        if (stage >= 1 && cfg.guide1) {
+          const gy = mapY(cfg.guide1.ph);
+          const g1Left = cxDot > 350;
+          const wEst = cfg.guide1.lbl.length * 5.4;
+          const tx = g1Left ? gx0 + 6 : gx1 - 4;
+          const ty = reserveY(gy + 13, g1Left ? tx : tx - wEst, g1Left ? tx + wEst : tx);
+          guidesSvg += `<line x1="${gx0}" y1="${gy.toFixed(1)}" x2="${gx1}" y2="${gy.toFixed(1)}" stroke="#0d9488" stroke-width="1.2" stroke-dasharray="4,3"/>`;
+          guidesSvg += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${g1Left ? 'start' : 'end'}" font-size="9.1" font-weight="800" fill="#0d9488">${cfg.guide1.lbl}</text>`;
         }
         if (stage >= 3 && cfg.guide3) {
           const gx = mapX(cfg.guide3.v), gy = mapY(cfg.guide3.ph);
+          const wEst = cfg.guide3.lbl.length * 5.4;
+          const tx = clamp(gx - 6, gx0 + wEst + 4, gx1 - 6);
+          const ty = reserveY(gy - 10, tx - wEst, tx);
           guidesSvg += `<circle cx="${gx.toFixed(1)}" cy="${gy.toFixed(1)}" r="5" fill="none" stroke="#7c3aed" stroke-width="1.8"/>`;
-          guidesSvg += `<text x="${clamp(gx - 6, gx0 + 55, gx1 - 6).toFixed(1)}" y="${clamp(gy - 9, gy1 + 26, gy0 - 10).toFixed(1)}" text-anchor="end" font-size="9.2" font-weight="850" fill="#7c3aed">${cfg.guide3.lbl}</text>`;
+          guidesSvg += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="end" font-size="9.1" font-weight="850" fill="#7c3aed">${cfg.guide3.lbl}</text>`;
         }
 
-        const showExactPH = (stage === 4 || Math.abs(vCur - cfg.vAns) > 1e-4);
         const dotLabel = showExactPH ? `pH = ${curPH.toFixed(2)}` : 'pH = ?';
-        const dotEnd = cxDot > 335;
-        const dotX = dotEnd ? clamp(cxDot - 8, gx0 + 62, gx1 - 6) : clamp(cxDot + 8, gx0 + 6, gx1 - 62);
-        let dotY = clamp(cyDot - 8, gy1 + 14, gy0 - 8);
-        if (stage >= 2 && cfg.guide2 && dotY < gy1 + 25) {
-          dotY = Math.max(cyDot + 14, gy1 + 26);
-        }
-        if (stage >= 3 && cfg.guide3) {
-          const g3y = clamp(mapY(cfg.guide3.ph) - 9, gy1 + 26, gy0 - 10);
-          if (Math.abs(dotY - g3y) < 14) {
-            dotY = clamp(g3y + 15, gy1 + 26, gy0 - 6);
-          }
-        }
-        if (stage >= 1 && cfg.guide1) {
-          const g1y = mapY(cfg.guide1.ph) + 13;
-          if (Math.abs(dotY - g1y) < 14) {
-            dotY = clamp(g1y - 16, gy1 + 26, gy0 - 6);
-          }
-        }
+        const dotEnd = cxDot > 350;
+        const dotW = dotLabel.length * 5.6;
+        const dotX = dotEnd ? clamp(cxDot - 8, gx0 + dotW + 4, gx1 - 6) : clamp(cxDot + 8, gx0 + 6, gx1 - dotW - 4);
+        const dotY = reserveY(cyDot - 9, dotEnd ? dotX - dotW : dotX, dotEnd ? dotX : dotX + dotW);
 
         const yTicks = [cfg.phMin, (cfg.phMin + cfg.phMax) / 2, cfg.phMax].map(p => {
           const yy = mapY(p);
-          return `<line x1="${gx0 - 3}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)"/><text x="${gx0 - 6}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.2" fill="var(--muted)">${p.toFixed(0)}</text>`;
+          return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/><text x="${gx0 - 7}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.1" font-weight="750" fill="var(--muted)">${p.toFixed(0)}</text>`;
+        }).join('');
+
+        const xTicks = [0, 0.5, 1].map(u => {
+          const xx = gx0 + u * (gx1 - gx0);
+          return `<line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>`;
         }).join('');
 
         const foot = stage === 4
@@ -539,15 +618,18 @@
           ${topBanner(cfg.bannerLeft, 'Bước ' + stage + '/4')}
           ${buretteSvg}
           <rect x="176" y="42" width="330" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-          <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-          <text x="${gx0 - 10}" y="${gy1 - 4}" font-size="9.5" font-weight="850" fill="var(--fg)">pH</text>
-          <text x="${gx1}" y="${gy0 + 17}" text-anchor="end" font-size="9.4" font-weight="800" fill="var(--muted)">${cfg.xAxisLbl}</text>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="55" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx0},51 ${gx0 - 3},57 ${gx0 + 3},57" fill="var(--fg)"/>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 5}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx1 + 9},${gy0} ${gx1 + 3},${gy0 - 3} ${gx1 + 3},${gy0 + 3}" fill="var(--fg)"/>
+          <text x="${gx0 + 8}" y="58" font-size="9.6" font-weight="900" fill="var(--fg)">pH</text>
+          <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">${cfg.xAxisLbl}</text>
           ${yTicks}
+          ${xTicks}
           ${guidesSvg}
           <polyline points="${pts.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.4"/>
           <circle cx="${cxDot.toFixed(1)}" cy="${cyDot.toFixed(1)}" r="5.2" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
-          <text x="${dotX.toFixed(1)}" y="${dotY.toFixed(1)}" text-anchor="${dotEnd ? 'end' : 'start'}" font-size="9.5" font-weight="900" fill="#dc2626">${dotLabel}</text>
+          <text x="${dotX.toFixed(1)}" y="${dotY.toFixed(1)}" text-anchor="${dotEnd ? 'end' : 'start'}" font-size="9.4" font-weight="900" fill="#dc2626">${dotLabel}</text>
           ${foot}
         `;
 
@@ -585,42 +667,55 @@
         let bodySvg = '';
 
         if (cfg.mode === 'hess') {
-          // Multi-level Hess Energy Cycle Diagram
+          // Calibrated Hess 3-Node Vector Cycle & Enthalpy Level Staircase
           const showStep2 = stage >= 2;
           const showAns = stage === 4;
           bodySvg = `
             <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="61" text-anchor="middle" font-size="10.8" font-weight="900" fill="var(--fg)">Giản Đồ Bậc Thang Enthalpy Chuẩn Ở 298 K (Định Luật Hess)</text>
-            <!-- Top level: C(graphit) + O2(k) -->
-            <line x1="56" y1="84" x2="220" y2="84" stroke="#0284c7" stroke-width="3.2"/>
-            <text x="138" y="77" text-anchor="middle" font-size="10.2" font-weight="850" fill="#0284c7">C(graphit) + O₂(k) [Mốc 0.0 kJ]</text>
-            <!-- Mid level: CO(k) + 1/2 O2(k) -->
-            <line x1="286" y1="136" x2="462" y2="136" stroke="#d97706" stroke-width="3.2"/>
-            <text x="374" y="128" text-anchor="middle" font-size="10.2" font-weight="850" fill="#d97706">CO(k) + ½ O₂(k)</text>
-            <!-- Bottom level: CO2(k) -->
-            <line x1="140" y1="204" x2="390" y2="204" stroke="#059669" stroke-width="3.2"/>
-            <text x="265" y="220" text-anchor="middle" font-size="10.2" font-weight="850" fill="#059669">CO₂(k) [Đáy bền nhiệt động]</text>
+            <text x="268" y="59" text-anchor="middle" font-size="10.4" font-weight="900" fill="var(--fg)">Chu Trình Vector 3 Đỉnh &amp; Bậc Thang Enthalpy Chuẩn Ở 298 K (Hess)</text>
+            <!-- Calibrated Left Enthalpy Axis -->
+            <line x1="62" y1="210" x2="62" y2="72" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="62,67 59,73 65,73" fill="var(--fg)"/>
+            <line x1="57" y1="86" x2="62" y2="86" stroke="#0284c7" stroke-width="1.5"/>
+            <text x="54" y="89" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.0</text>
+            <line x1="57" y1="138" x2="62" y2="138" stroke="#d97706" stroke-width="1.5"/>
+            <text x="54" y="141" text-anchor="end" font-size="9.0" font-weight="800" fill="#d97706">${showAns ? '−110.5' : 'H°?'}</text>
+            <line x1="57" y1="204" x2="62" y2="204" stroke="#059669" stroke-width="1.5"/>
+            <text x="54" y="207" text-anchor="end" font-size="9.0" font-weight="800" fill="#059669">−393.5</text>
 
-            <!-- Arrow 1: C + O2 -> CO2 -->
-            <line x1="148" y1="86" x2="195" y2="198" stroke="#0284c7" stroke-width="2.2"/>
-            <polygon points="195,202 187,194 196,190" fill="#0284c7"/>
-            <text x="108" y="152" text-anchor="middle" font-size="9.8" font-weight="850" fill="#0284c7">ΔH°₁ = −393.5 kJ</text>
+            <!-- Node A Top level: C(graphit) + O2(k) -->
+            <line x1="84" y1="86" x2="236" y2="86" stroke="#0284c7" stroke-width="3.0"/>
+            <circle cx="160" cy="86" r="4.5" fill="#0284c7" stroke="#fff" stroke-width="1.2"/>
+            <text x="160" y="77" text-anchor="middle" font-size="9.8" font-weight="850" fill="#0284c7">Đỉnh A: C(gr) + O₂(k) [0.0 kJ]</text>
 
-            <!-- Arrow 2: CO + 1/2 O2 -> CO2 (or reversed at stage >= 2) -->
-            <line x1="364" y1="139" x2="328" y2="198" stroke="${showStep2 ? '#7c3aed' : '#dc2626'}" stroke-width="2.2" stroke-dasharray="${showStep2 ? '5,3' : 'none'}"/>
-            <polygon points="${showStep2 ? '365,137 357,144 366,147' : '327,201 327,191 335,196'}" fill="${showStep2 ? '#7c3aed' : '#dc2626'}"/>
-            <text x="414" y="177" text-anchor="middle" font-size="9.8" font-weight="850" fill="${showStep2 ? '#7c3aed' : '#dc2626'}">${showStep2 ? '−ΔH°₂ = +283.0 kJ' : 'ΔH°₂ = −283.0 kJ'}</text>
+            <!-- Node B Mid level: CO(k) + 1/2 O2(k) -->
+            <line x1="312" y1="138" x2="478" y2="138" stroke="#d97706" stroke-width="3.0"/>
+            <circle cx="395" cy="138" r="4.5" fill="#d97706" stroke="#fff" stroke-width="1.2"/>
+            <text x="395" y="129" text-anchor="middle" font-size="9.8" font-weight="850" fill="#d97706">Đỉnh B: CO(k) + ½ O₂(k)</text>
 
-            <!-- Target Arrow: C + O2 -> CO + 1/2 O2 -->
-            ${stage >= 1 ? `
-              <line x1="216" y1="86" x2="288" y2="132" stroke="${showAns ? '#059669' : '#d97706'}" stroke-width="2.6"/>
-              <polygon points="291,134 281,133 286,125" fill="${showAns ? '#059669' : '#d97706'}"/>
-              <text x="276" y="99" font-size="10.2" font-weight="900" fill="${showAns ? '#059669' : '#d97706'}">${showAns ? 'ΔfH° = −110.5 kJ/mol' : 'ΔfH°(CO) = ΔH°₁ − ΔH°₂'}</text>
-            ` : ''}
+            <!-- Node C Bottom level: CO2(k) -->
+            <line x1="162" y1="204" x2="394" y2="204" stroke="#059669" stroke-width="3.0"/>
+            <circle cx="278" cy="204" r="4.5" fill="#059669" stroke="#fff" stroke-width="1.2"/>
+            <text x="278" y="221" text-anchor="middle" font-size="9.8" font-weight="850" fill="#059669">Đỉnh C: CO₂(k) [Đáy bền nhiệt động]</text>
+
+            <!-- Vector 1: A -> C -->
+            <line x1="164" y1="90" x2="218" y2="198" stroke="#0284c7" stroke-width="2.2"/>
+            <polygon points="220,202 212,195 220,191" fill="#0284c7"/>
+            <text x="132" y="154" text-anchor="middle" font-size="9.5" font-weight="850" fill="#0284c7">ΔH°₁ = −393.5 kJ</text>
+
+            <!-- Vector 2: B -> C (or reversed C -> B at stage >= 2) -->
+            <line x1="384" y1="142" x2="342" y2="198" stroke="${showStep2 ? '#7c3aed' : '#dc2626'}" stroke-width="2.2" stroke-dasharray="${showStep2 ? '5,3' : 'none'}"/>
+            <polygon points="${showStep2 ? '386,140 377,145 385,150' : '340,201 341,191 349,196'}" fill="${showStep2 ? '#7c3aed' : '#dc2626'}"/>
+            <text x="428" y="177" text-anchor="middle" font-size="9.5" font-weight="850" fill="${showStep2 ? '#7c3aed' : '#dc2626'}">${showStep2 ? '−ΔH°₂ = +283.0 kJ' : 'ΔH°₂ = −283.0 kJ'}</text>
+
+            <!-- Target Vector: A -> B -->
+            <line x1="232" y1="88" x2="314" y2="134" stroke="${stage >= 1 ? (showAns ? '#059669' : '#d97706') : 'var(--border-bright)'}" stroke-width="2.5" stroke-dasharray="${stage >= 1 ? 'none' : '4,3'}"/>
+            <polygon points="317,136 307,135 312,127" fill="${stage >= 1 ? (showAns ? '#059669' : '#d97706') : 'var(--muted)'}"/>
+            <text x="292" y="100" text-anchor="middle" font-size="9.8" font-weight="900" fill="${stage >= 1 ? (showAns ? '#059669' : '#d97706') : 'var(--muted)'}">${stage === 0 ? 'ΔfH°(CO) = ?' : (showAns ? 'ΔfH° = −110.5 kJ/mol' : 'ΔfH°(CO) = ΔH°₁ − ΔH°₂')}</text>
           `;
         } else {
-          // Plot curve + left physical reactor / piston schematic
-          const gx0 = 216, gx1 = 488, gy0 = 208, gy1 = 58;
+          // Calibrated Thermodynamic Plot + Detailed Reactor Apparatus
+          const gx0 = 228, gx1 = 490, gy0 = 204, gy1 = 68;
           const mapX = (x) => gx0 + ((x - cfg.min) / (cfg.max - cfg.min)) * (gx1 - gx0);
           const yVal = cfg.yAt(param);
           const mapY = (y) => gy0 - ((clamp(y, cfg.yMin, cfg.yMax) - cfg.yMin) / (cfg.yMax - cfg.yMin)) * (gy0 - gy1);
@@ -633,31 +728,109 @@
           const zeroY = (cfg.yMin < 0 && cfg.yMax > 0) ? mapY(0) : null;
           const cxDot = mapX(param), cyDot = mapY(yVal);
           const hideSpoiler = stage === 0 && Math.abs(param - cfg.ansX) < 1e-3;
-
-          // Left reactor schematic
           const reactorColor = cfg.reactorFill(param, yVal);
+
+          // Select specialized industrial/physical reactor drawing
+          let vesselSvg = '';
+          if (Math.abs(cfg.ansX - 1111) < 1) {
+            // 304-1: Refractory Shaft/Rotary Lime Kiln for CaCO3 -> CaO + CO2
+            const hot = yVal <= 0;
+            vesselSvg = `
+              <path d="M 74 72 L 74 84 L 54 156 L 60 166 L 124 166 L 130 156 L 110 84 L 110 72 Z" fill="${reactorColor}" stroke="var(--fg)" stroke-width="1.8"/>
+              <line x1="92" y1="78" x2="92" y2="66" stroke="#059669" stroke-width="1.8"/>
+              <polygon points="92,62 88.5,68 95.5,68" fill="#059669"/>
+              <polygon points="64,154 78,136 96,144 114,135 122,154" fill="rgba(148,163,184,0.45)" stroke="var(--muted)" stroke-width="1"/>
+              <polygon points="68,165 73,152 78,165" fill="${hot ? '#ef4444' : '#f59e0b'}"/>
+              <polygon points="87,165 92,149 97,165" fill="${hot ? '#dc2626' : '#f59e0b'}"/>
+              <polygon points="106,165 111,152 116,165" fill="${hot ? '#ef4444' : '#f59e0b'}"/>
+            `;
+          } else if (Math.abs(cfg.ansX - 773) < 1) {
+            // 304-4: Haber-Bosch High-Pressure Multi-Bed Catalytic Synthesis Reactor
+            vesselSvg = `
+              <path d="M 58 84 Q 92 68 126 84 L 126 154 Q 92 170 58 154 Z" fill="${reactorColor}" stroke="var(--fg)" stroke-width="1.8"/>
+              <line x1="62" y1="102" x2="122" y2="102" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+              <line x1="62" y1="122" x2="122" y2="122" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+              <line x1="62" y1="142" x2="122" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+              <circle cx="74" cy="99" r="2.3" fill="#78350f"/><circle cx="92" cy="99" r="2.3" fill="#78350f"/><circle cx="110" cy="99" r="2.3" fill="#78350f"/>
+              <circle cx="74" cy="119" r="2.3" fill="#78350f"/><circle cx="92" cy="119" r="2.3" fill="#78350f"/><circle cx="110" cy="119" r="2.3" fill="#78350f"/>
+              <polyline points="42,78 58,86 66,86" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+              <polyline points="118,154 134,162 144,162" fill="none" stroke="#059669" stroke-width="1.8"/>
+            `;
+          } else {
+            // 304-3: Isothermal Gas Cylinder with Movable Piston (N2O4 <=> 2NO2)
+            const py = 74 + cfg.pistonShift(param);
+            vesselSvg = `
+              <path d="M 52 74 L 52 162 L 132 162 L 132 74" fill="none" stroke="var(--fg)" stroke-width="1.9"/>
+              <polygon points="53,${py + 8} 131,${py + 8} 131,161 53,161" fill="${reactorColor}"/>
+              <polygon points="53,${py} 131,${py} 131,${py + 8} 53,${py + 8}" fill="var(--muted)"/>
+              <line x1="92" y1="64" x2="92" y2="${py}" stroke="var(--fg)" stroke-width="2.4"/>
+              <line x1="76" y1="64" x2="108" y2="64" stroke="var(--fg)" stroke-width="2.4"/>
+              <circle cx="72" cy="${Math.min(152, py + 24)}" r="2.8" fill="#b45309"/>
+              <circle cx="96" cy="${Math.min(154, py + 34)}" r="2.8" fill="#b45309"/>
+              <circle cx="114" cy="${Math.min(150, py + 22)}" r="2.8" fill="#b45309"/>
+            `;
+          }
+
+          const midStr = cfg.reactorMidTxt(param, yVal, stage);
+          const subStr = cfg.reactorSubTxt(param, yVal, stage);
+          const midFs = clamp(144 / Math.max(1, midStr.length * 0.58), 9.0, 9.8).toFixed(2);
+          const subFs = clamp(144 / Math.max(1, subStr.length * 0.57), 9.0, 9.4).toFixed(2);
+
           const leftReactor = `
             <rect x="14" y="42" width="156" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="92" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">${cfg.reactorTitle}</text>
-            <rect x="44" y="78" width="96" height="106" rx="8" fill="${reactorColor}" stroke="var(--fg)" stroke-width="1.8"/>
-            <rect x="46" y="${78 + cfg.pistonShift(param)}" width="92" height="10" rx="2" fill="var(--muted)"/>
-            <text x="92" y="142" text-anchor="middle" font-size="10.2" font-weight="900" fill="var(--fg)">${cfg.reactorMidTxt(param, yVal, stage)}</text>
-            <text x="92" y="206" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0284c7">${cfg.reactorSubTxt(param, yVal, stage)}</text>
-            <text x="92" y="223" text-anchor="middle" font-size="9.2" fill="var(--muted)">${cfg.reactorFoot}</text>
+            <text x="92" y="58" text-anchor="middle" font-size="9.9" font-weight="850" fill="var(--fg)">${cfg.reactorTitle}</text>
+            ${vesselSvg}
+            <text x="92" y="185" text-anchor="middle" font-size="${midFs}" font-weight="900" fill="var(--fg)">${midStr}</text>
+            <text x="92" y="204" text-anchor="middle" font-size="${subFs}" font-weight="800" fill="#0284c7">${subStr}</text>
+            <text x="92" y="222" text-anchor="middle" font-size="9.1" fill="var(--muted)">${cfg.reactorFoot}</text>
           `;
+
+          const yTickVals = zeroY !== null
+            ? [cfg.yMin, 0, cfg.yMax]
+            : [cfg.yMin, (cfg.yMin + cfg.yMax) / 2, cfg.yMax];
+          const yTicksSvg = yTickVals.map(yv => {
+            const yy = mapY(yv);
+            const txt = Math.abs(yv) >= 10 ? yv.toFixed(0) : yv.toFixed(1);
+            return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/><text x="${gx0 - 6}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">${txt}</text>`;
+          }).join('');
+          const xTicksSvg = [0, 0.5, 1].map(u => {
+            const xx = gx0 + u * (gx1 - gx0);
+            return `<line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>`;
+          }).join('');
+
+          const zonesSvg = zeroY !== null ? `
+            <polygon points="${gx0},${gy1} ${gx1},${gy1} ${gx1},${zeroY.toFixed(1)} ${gx0},${zeroY.toFixed(1)}" fill="rgba(245,158,11,0.09)"/>
+            <polygon points="${gx0},${zeroY.toFixed(1)} ${gx1},${zeroY.toFixed(1)} ${gx1},${gy0} ${gx0},${gy0}" fill="rgba(16,185,129,0.11)"/>
+            <line x1="${gx0}" y1="${zeroY.toFixed(1)}" x2="${gx1}" y2="${zeroY.toFixed(1)}" stroke="#059669" stroke-width="1.4" stroke-dasharray="5,3"/>
+            <text x="${gx1 - 6}" y="${gy1 + 12}" text-anchor="end" font-size="9.0" font-weight="800" fill="#d97706">Vùng không tự diễn biến (ΔG° &gt; 0)</text>
+            <text x="${gx0 + 6}" y="${(gy0 - 7).toFixed(1)}" font-size="9.0" font-weight="850" fill="#059669">Vùng tự diễn biến (ΔG° &lt; 0)</text>
+          ` : '';
+
+          const dotStr = hideSpoiler ? '?' : cfg.dotTxt(param, yVal, stage);
+          const dotEnd = cxDot > 375;
+          const dotW = dotStr.length * 5.6;
+          const dotTx = dotEnd ? clamp(cxDot - 8, gx0 + dotW + 6, gx1 - 6) : clamp(cxDot + 8, gx0 + 6, gx1 - dotW - 6);
+          let dotTy = clamp(cyDot - 9, gy1 + 25, gy0 - 20);
+          if (zeroY !== null && Math.abs(dotTy - zeroY) < 9) {
+            dotTy = cyDot <= zeroY ? zeroY - 10 : Math.min(gy0 - 20, zeroY + 14);
+          }
 
           bodySvg = `
             ${leftReactor}
             <rect x="178" y="42" width="328" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-            <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-            ${zeroY !== null ? `<line x1="${gx0}" y1="${zeroY.toFixed(1)}" x2="${gx1}" y2="${zeroY.toFixed(1)}" stroke="#059669" stroke-width="1.3" stroke-dasharray="5,3"/><text x="${gx1 - 4}" y="${(zeroY + 13).toFixed(1)}" text-anchor="end" font-size="9.2" font-weight="800" fill="#059669">Mốc cân bằng ΔG° = 0</text>` : ''}
-            ${stage >= 2 ? `<line x1="${mapX(cfg.guideX).toFixed(1)}" y1="${gy1}" x2="${mapX(cfg.guideX).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3,3"/>` : ''}
+            ${zonesSvg}
+            <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="55" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx0},51 ${gx0 - 3},57 ${gx0 + 3},57" fill="var(--fg)"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 5}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx1 + 9},${gy0} ${gx1 + 3},${gy0 - 3} ${gx1 + 3},${gy0 + 3}" fill="var(--fg)"/>
+            ${yTicksSvg}
+            ${xTicksSvg}
+            ${stage >= 2 ? `<line x1="${mapX(cfg.guideX).toFixed(1)}" y1="${gy1}" x2="${mapX(cfg.guideX).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.3" stroke-dasharray="3,3"/>` : ''}
             <polyline points="${pts.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.5"/>
             <circle cx="${cxDot.toFixed(1)}" cy="${cyDot.toFixed(1)}" r="5.2" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
-            <text x="${gx0 - 6}" y="${gy1 + 4}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--fg)">${cfg.yLbl}</text>
-            <text x="${gx1}" y="${gy0 + 17}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
-            <text x="${clamp(cxDot + 8, gx0 + 10, gx1 - 92).toFixed(1)}" y="${(zeroY !== null && Math.abs((cyDot - 8) - (zeroY + 13)) < 14 ? zeroY - 7 : clamp(cyDot - 9, gy1 + 14, gy0 - 8)).toFixed(1)}" font-size="9.5" font-weight="900" fill="#dc2626">${hideSpoiler ? '?' : cfg.dotTxt(param, yVal, stage)}</text>
+            <text x="190" y="57" font-size="9.3" font-weight="850" fill="var(--fg)">${cfg.yLbl}</text>
+            <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
+            <text x="${dotTx.toFixed(1)}" y="${dotTy.toFixed(1)}" text-anchor="${dotEnd ? 'end' : 'start'}" font-size="9.4" font-weight="900" fill="#dc2626">${dotStr}</text>
           `;
         }
 
@@ -692,7 +865,7 @@
   }
 
   /* ========================================================================
-     ENGINE 305: ĐỒNG PHÂN LẬP THỂ (E/Z, R/S, MESO) & CƠ CHẾ SN2 / AE
+     ENGINE 305: ĐỒNG PHÂN LẬP THỂ 3D (E/Z, R/S, MESO) & CƠ CHẾ SN2 / AE
      ======================================================================== */
   function createStereoMechLab(cfg) {
     return function (mountEl) {
@@ -705,35 +878,124 @@
         const f = xi / 100;
         let centerSvg = '';
 
-        if (cfg.mode === 'centers') {
-          // 305-1 & 305-3: Stereogenic centers & symmetry plane scanner
-          const isSym = cfg.symmetric;
+        if (cfg.mode === 'centers' && !cfg.symmetric) {
+          // 305-1: Authentic 3D Skeletal Zig-Zag C1-C7 of 6-chlorohept-3-en-2-ol with Cram wedges & hashed dashes
+          const hi2 = stage >= 1 || f >= 0.25;
+          const hi34 = stage >= 1 || f >= 0.50;
+          const hi6 = stage >= 1 || f >= 0.78;
+          const c2Col = hi2 ? '#0284c7' : 'var(--fg)';
+          const c34Col = hi34 ? '#0d9488' : 'var(--fg)';
+          const c6Col = hi6 ? '#7c3aed' : 'var(--fg)';
+
+          const footLine = stage === 0
+            ? 'Quét thanh trượt dọc khung cacbon 3D để kiểm tra từng tâm sp³ và liên kết đôi C=C'
+            : (stage === 1
+              ? 'Định vị các đơn vị lập thể độc lập: C2* (–OH), nối đôi C3=C4 (E/Z) và C6* (–Cl)'
+              : 'Hai đầu mạch bất đối xứng hoàn toàn (C2–OH ≠ C6–Cl) ⇒ Không có đồng phân meso suy biến!');
+
           centerSvg = `
             <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="61" text-anchor="middle" font-size="10.6" font-weight="900" fill="var(--fg)">${cfg.molHeader}</text>
-            <!-- Carbon backbone chain -->
-            <polyline points="56,142 124,116 192,142 260,116 328,142 396,116 464,142" fill="none" stroke="var(--fg)" stroke-width="2.6"/>
-            ${cfg.nodes.map((nd, idx) => {
-              const active = (stage >= 1 && nd.stereo) || (f * cfg.nodes.length >= idx);
-              const col = nd.stereo ? (stage >= 1 ? nd.col : '#64748b') : 'var(--muted)';
-              return `
-                <circle cx="${nd.x}" cy="${nd.y}" r="${nd.stereo ? 15 : 10}" fill="${nd.stereo && active ? nd.col : 'var(--card)'}" stroke="${col}" stroke-width="2"/>
-                <text x="${nd.x}" y="${nd.y + 3.5}" text-anchor="middle" font-size="9.4" font-weight="900" fill="${nd.stereo && active ? '#fff' : 'var(--fg)'}">${nd.lbl}</text>
-                <text x="${nd.x}" y="${nd.y + (idx % 2 === 0 ? 29 : -21)}" text-anchor="middle" font-size="9.4" font-weight="800" fill="${col}">${stage >= 1 ? nd.sub : nd.rawSub}</text>
-              `;
-            }).join('')}
-            ${isSym && stage >= 2 ? `
-              <line x1="260" y1="70" x2="260" y2="215" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/>
-              <text x="382" y="80" text-anchor="middle" font-size="9.2" font-weight="900" fill="#dc2626">Mặt phẳng đối xứng σ (khi C2, C4 trái cấu hình)</text>
+            <text x="260" y="59" text-anchor="middle" font-size="10.2" font-weight="900" fill="var(--fg)">${cfg.molHeader}</text>
+
+            <!-- Zig-Zag Skeletal Carbon Backbone C1..C7 -->
+            <polyline points="64,152 126,120 190,150 258,120 322,150 388,120 450,152" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- Explicit trans (3E) C3=C4 pi bond & vinylic C-H bonds -->
+            <line x1="192" y1="142" x2="255" y2="113" stroke="${c34Col}" stroke-width="2.4"/>
+            <line x1="190" y1="150" x2="190" y2="176" stroke="${c34Col}" stroke-width="1.6"/>
+            <text x="190" y="187" text-anchor="middle" font-size="9.0" font-weight="800" fill="${c34Col}">H</text>
+            <line x1="258" y1="120" x2="258" y2="94" stroke="${c34Col}" stroke-width="1.6"/>
+            <text x="258" y="89" text-anchor="middle" font-size="9.0" font-weight="800" fill="${c34Col}">H</text>
+
+            <!-- Chiral Center C2*: Solid Cram Wedge (-OH) & Hashed Dash (-H) -->
+            ${drawSolidWedge(126, 120, 106, 86, 5.0, c2Col)}
+            <text x="100" y="81" text-anchor="middle" font-size="9.5" font-weight="900" fill="${c2Col}">HO</text>
+            ${drawHashedWedge(126, 120, 146, 86, 4.8, 'var(--muted)', 5)}
+            <text x="150" y="81" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">H</text>
+            <circle cx="126" cy="120" r="3.8" fill="${c2Col}"/>
+
+            <!-- Achiral C5 (-CH2-): two identical H substituents -->
+            ${drawSolidWedge(322, 150, 309, 176, 3.8, 'var(--muted)')}
+            ${drawHashedWedge(322, 150, 335, 176, 3.8, 'var(--muted)', 4)}
+            <text x="306" y="188" text-anchor="middle" font-size="9.0" fill="var(--muted)">H</text>
+            <text x="338" y="188" text-anchor="middle" font-size="9.0" fill="var(--muted)">H</text>
+
+            <!-- Chiral Center C6*: Solid Cram Wedge (-Cl) & Hashed Dash (-H) -->
+            ${drawSolidWedge(388, 120, 368, 86, 5.0, c6Col)}
+            <text x="364" y="81" text-anchor="middle" font-size="9.5" font-weight="900" fill="${c6Col}">Cl</text>
+            ${drawHashedWedge(388, 120, 408, 86, 4.8, 'var(--muted)', 5)}
+            <text x="412" y="81" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">H</text>
+            <circle cx="388" cy="120" r="3.8" fill="${c6Col}"/>
+
+            <!-- Terminal Methyl Groups & Stereocenter Annotations -->
+            <text x="45" y="157" text-anchor="middle" font-size="9.4" font-weight="800" fill="var(--muted)">H₃C</text>
+            <text x="470" y="157" text-anchor="middle" font-size="9.4" font-weight="800" fill="var(--muted)">CH₃</text>
+            <text x="126" y="166" text-anchor="middle" font-size="9.3" font-weight="900" fill="${c2Col}">${stage >= 1 ? 'C2* (2R/2S)' : 'C2'}</text>
+            <text x="234" y="166" text-anchor="middle" font-size="9.3" font-weight="900" fill="${c34Col}">${stage >= 1 ? '3E / 3Z' : 'C3=C4'}</text>
+            <text x="388" y="166" text-anchor="middle" font-size="9.3" font-weight="900" fill="${c6Col}">${stage >= 1 ? 'C6* (6R/6S)' : 'C6'}</text>
+
+            <text x="260" y="218" text-anchor="middle" font-size="9.4" font-weight="850" fill="${stage >= 2 ? '#0d9488' : 'var(--fg)'}">${footLine}</text>
+          `;
+        } else if (cfg.mode === 'centers' && cfg.symmetric) {
+          // 305-3: 3D Wedge-Dash Chain of symmetric OHC-CH(OH)-CH(OH)-CH(OH)-CHO with internal mirror plane sigma
+          const showSigma = stage >= 2 || f >= 0.62;
+          centerSvg = `
+            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="260" y="59" text-anchor="middle" font-size="10.1" font-weight="900" fill="var(--fg)">${cfg.molHeader}</text>
+
+            <!-- Symmetric 3D Carbon Chain C1-C2*-C3-C4*-C5 reflected across x = 260 -->
+            <polyline points="94,128 176,154 260,124 344,154 426,128" fill="none" stroke="var(--fg)" stroke-width="2.5" stroke-linejoin="round"/>
+
+            <!-- Left Aldehyde C1=O & H -->
+            <line x1="92" y1="127" x2="72" y2="100" stroke="#dc2626" stroke-width="2.0"/>
+            <line x1="97" y1="124" x2="77" y2="97" stroke="#dc2626" stroke-width="2.0"/>
+            <text x="67" y="94" text-anchor="middle" font-size="9.4" font-weight="900" fill="#dc2626">O</text>
+            <line x1="94" y1="128" x2="68" y2="148" stroke="var(--muted)" stroke-width="1.7"/>
+            <text x="58" y="154" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">H</text>
+
+            <!-- Right Aldehyde C5=O & H (exact mirror image of C1) -->
+            <line x1="428" y1="127" x2="448" y2="100" stroke="#dc2626" stroke-width="2.0"/>
+            <line x1="423" y1="124" x2="443" y2="97" stroke="#dc2626" stroke-width="2.0"/>
+            <text x="453" y="94" text-anchor="middle" font-size="9.4" font-weight="900" fill="#dc2626">O</text>
+            <line x1="426" y1="128" x2="452" y2="148" stroke="var(--muted)" stroke-width="1.7"/>
+            <text x="462" y="154" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">H</text>
+
+            <!-- C2* (left): Solid Cram Wedge (-OH) & Hashed Dash (-H) -->
+            ${drawSolidWedge(176, 154, 152, 118, 5.0, '#0284c7')}
+            <text x="145" y="113" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">HO</text>
+            ${drawHashedWedge(176, 154, 158, 186, 4.6, 'var(--muted)', 5)}
+            <text x="152" y="198" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">H</text>
+            <circle cx="176" cy="154" r="3.8" fill="#0284c7"/>
+            <text x="114" y="174" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">${stage >= 1 ? 'C2* (2R)' : 'C2*'}</text>
+
+            <!-- C4* (right, mirror image of C2*): Solid Cram Wedge (-OH) & Hashed Dash (-H) -->
+            ${drawSolidWedge(344, 154, 368, 118, 5.0, '#0284c7')}
+            <text x="375" y="113" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">OH</text>
+            ${drawHashedWedge(344, 154, 362, 186, 4.6, 'var(--muted)', 5)}
+            <text x="368" y="198" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">H</text>
+            <circle cx="344" cy="154" r="3.8" fill="#0284c7"/>
+            <text x="406" y="174" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">${stage >= 1 ? 'C4* (4S)' : 'C4*'}</text>
+
+            <!-- Pseudoasymmetric C3 lying strictly IN the vertical mirror plane sigma -->
+            ${drawSolidWedge(260, 124, 260, 90, 4.8, '#d97706')}
+            <text x="238" y="88" text-anchor="end" font-size="9.3" font-weight="900" fill="#d97706">HO</text>
+            ${drawHashedWedge(260, 124, 260, 158, 4.6, 'var(--muted)', 5)}
+            <text x="276" y="164" font-size="9.1" font-weight="800" fill="var(--muted)">H</text>
+            <circle cx="260" cy="124" r="4.0" fill="#d97706"/>
+            <text x="260" y="185" text-anchor="middle" font-size="9.2" font-weight="900" fill="#d97706">${stage >= 3 ? 'C3 giả bất đối (3r / 3s)' : 'C3 trung tâm'}</text>
+
+            <!-- Explicit Vertical Internal Mirror Plane sigma -->
+            ${showSigma ? `
+              <line x1="260" y1="67" x2="260" y2="202" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/>
+              <path d="M 206 104 Q 260 92 314 104" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+              <polygon points="203,105 211,100 210,107" fill="#dc2626"/>
+              <polygon points="317,105 309,100 310,107" fill="#dc2626"/>
+              <text x="384" y="78" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">Mặt phẳng gương nội phân tử σ</text>
             ` : ''}
-            ${!isSym && stage >= 2 ? `
-              <text x="260" y="216" text-anchor="middle" font-size="9.8" font-weight="850" fill="#0d9488">Hai đầu mạch bất đối xứng hoàn toàn ⇒ Không tồn tại đồng phân meso suy biến!</text>
-            ` : ''}
+            <text x="260" y="220" text-anchor="middle" font-size="9.3" font-weight="850" fill="${showSigma ? '#dc2626' : 'var(--fg)'}">${stage === 0 ? 'Hai đầu đều là –CHO: kiểm tra phép phản xạ gương nội phân tử qua C3' : 'Phản xạ qua σ biến (2R) ↔ (4S) chồng khít ⇒ Dạng meso không quay mặt phẳng phân cực!'}</text>
           `;
         } else {
-          // 305-2 (SN2 Walden umbrella + E(xi) curve) & 305-4 (AE 1,2-H shift + double-well E(xi))
-          const umbrellaTilt = (0.5 - f) * 26; // +13 (R) -> 0 (planar TS) -> -13 (S)
-          const gx0 = 250, gx1 = 490, gy0 = 205, gy1 = 64;
+          // 305-2 (SN2 Walden 3D Inversion + G(xi) profile) & 305-4 (Planar sp2 2p Carbocation 1,2-H- Shift + Double-Well E(xi))
+          const gx0 = 296, gx1 = 492, gy0 = 200, gy1 = 74;
           const pts = [];
           for (let i = 0; i <= 50; i++) {
             const u = i / 50;
@@ -750,48 +1012,109 @@
           const dotX = gx0 + f * (gx1 - gx0);
           const dotY = gy0 - curENorm * (gy0 - gy1);
 
-          const cx = 118, cy = 136;
-          const leftMech = cfg.mode === 'sn2'
-            ? `
-              <text x="118" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">Nghịch đảo chiếc ô Walden Sₙ2</text>
-              <!-- Incoming CN- and Leaving Br- -->
-              <line x1="${cx - 58 + f * 24}" y1="${cy}" x2="${cx - 14}" y2="${cy}" stroke="#059669" stroke-width="2.2" stroke-dasharray="${f < 0.55 ? '4,3' : 'none'}"/>
-              <circle cx="${cx - 64 + f * 24}" cy="${cy}" r="12" fill="#059669"/><text x="${cx - 64 + f * 24}" y="${cy + 3.5}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">CN⁻</text>
-              <line x1="${cx + 14}" y1="${cy}" x2="${cx + 34 + f * 26}" y2="${cy}" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="${f > 0.45 ? '4,3' : 'none'}"/>
-              <circle cx="${cx + 42 + f * 26}" cy="${cy}" r="12" fill="#dc2626"/><text x="${cx + 42 + f * 26}" y="${cy + 3.5}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">Br⁻</text>
-              <!-- 3 inverting substituents -->
-              <line x1="${cx}" y1="${cy}" x2="${cx + umbrellaTilt}" y2="${cy - 44}" stroke="var(--fg)" stroke-width="2.3"/>
-              <text x="${cx + umbrellaTilt}" y="${cy - 49}" text-anchor="middle" font-size="9.4" font-weight="850" fill="var(--fg)">C₂H₅</text>
-              <line x1="${cx}" y1="${cy}" x2="${cx + umbrellaTilt}" y2="${cy + 44}" stroke="var(--fg)" stroke-width="2.3"/>
-              <text x="${cx + umbrellaTilt}" y="${cy + 56}" text-anchor="middle" font-size="9.4" font-weight="850" fill="var(--fg)">CH₃</text>
-              <line x1="${cx}" y1="${cy}" x2="${cx + umbrellaTilt * 0.8}" y2="${cy + 20}" stroke="var(--muted)" stroke-width="1.8" stroke-dasharray="3,2"/>
-              <text x="${cx + umbrellaTilt * 0.8 + 12}" y="${cy + 24}" font-size="9.2" font-weight="800" fill="var(--muted)">H</text>
-              <circle cx="${cx}" cy="${cy}" r="13" fill="#0284c7"/><text x="${cx}" y="${cy + 3.5}" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">C*</text>
-              <text x="118" y="222" text-anchor="middle" font-size="9.6" font-weight="850" fill="#7c3aed">${f < 0.35 ? 'Cấu hình đầu: (R)' : (f < 0.65 ? 'Trạng thái chuyển tiếp phẳng ‡' : 'Sản phẩm lật ô: (S)')}</text>
-            `
-            : `
-              <text x="118" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">Chuyển vị 1,2-Hiđrua Carbocation</text>
-              <rect x="28" y="78" width="180" height="52" rx="8" fill="var(--card)" stroke="#d97706" stroke-width="1.4"/>
-              <text x="118" y="97" text-anchor="middle" font-size="9.6" font-weight="850" fill="#d97706">Carbocation bậc 2: (CH₃)₂CH–C⁺HCH₃</text>
-              <text x="118" y="116" text-anchor="middle" font-size="9.3" fill="var(--fg)">Nhánh trực tiếp (+Cl⁻): tỉ phần 1 phần</text>
-              <line x1="118" y1="130" x2="118" y2="152" stroke="#059669" stroke-width="2.4"/>
-              <polygon points="118,156 113,148 123,148" fill="#059669"/>
-              <text x="166" y="146" font-size="9.2" font-weight="900" fill="#059669">1,2-H⁻ shift (×3.0)</text>
-              <rect x="28" y="158" width="180" height="54" rx="8" fill="var(--card)" stroke="#059669" stroke-width="1.6"/>
-              <text x="118" y="177" text-anchor="middle" font-size="9.6" font-weight="900" fill="#059669">Carbocation bậc 3: (CH₃)₂C⁺–C₂H₅</text>
-              <text x="118" y="196" text-anchor="middle" font-size="9.3" fill="var(--fg)">Bền siêu liên hợp • Nhánh chính 3 phần</text>
+          let leftMech = '';
+          if (cfg.mode === 'sn2') {
+            const cx = 146, cy = 136;
+            const umbDx = -(0.5 - f) * 26; // -13 (tilted left in R) -> 0 (planar TS) -> +13 (inverted right in S)
+            const umbX = cx + umbDx;
+            const nx = 44 + f * 48; // CN- approaches from 44 -> 92
+            const bx = 198 + f * 42; // Br- departs from 198 -> 240
+            const isTS = f >= 0.38 && f <= 0.65;
+            const hX = cx + umbDx * 0.7 + (f >= 0.5 ? 16 : -16);
+
+            leftMech = `
+              <text x="140" y="58" text-anchor="middle" font-size="10.0" font-weight="900" fill="var(--fg)">Nghịch Đảo Chiếc Ô Walden Sₙ2 (180°)</text>
+              ${isTS ? `
+                <ellipse cx="${cx}" cy="${cy}" rx="12" ry="44" fill="rgba(124,58,237,0.09)" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="3,2"/>
+                <text x="140" y="74" text-anchor="middle" font-size="9.1" font-weight="900" fill="#7c3aed">[NC^δ− ⋯ C(sp²) ⋯ Br^δ−]‡ (Lưỡng tháp)</text>
+              ` : ''}
+              <!-- Backside 180 deg Curved Nucleophilic Attack Arrow (substrate phase) -->
+              ${f < 0.38 ? `
+                <path d="M ${nx + 6} ${cy - 15} Q ${(nx + cx) / 2} ${cy - 40} ${cx - 9} ${cy - 12}" fill="none" stroke="#059669" stroke-width="2.0"/>
+                <polygon points="${cx - 7},${cy - 9} ${cx - 15},${cy - 12} ${cx - 10},${cy - 18}" fill="#059669"/>
+                <path d="M ${(cx + bx) / 2 - 4} ${cy - 6} Q ${(cx + bx) / 2 + 12} ${cy - 24} ${bx - 8} ${cy - 13}" fill="none" stroke="#dc2626" stroke-width="1.7"/>
+                <polygon points="${bx - 6},${cy - 11} ${bx - 14},${cy - 12} ${bx - 10},${cy - 18}" fill="#dc2626"/>
+              ` : ''}
+
+              <!-- Axial Forming NC-C Bond & Breaking C-Br Bond -->
+              <line x1="${(nx + 13).toFixed(1)}" y1="${cy}" x2="${cx - 10}" y2="${cy}" stroke="#059669" stroke-width="2.3" stroke-dasharray="${f < 0.62 ? '4,2.5' : 'none'}"/>
+              <circle cx="${nx.toFixed(1)}" cy="${cy}" r="12.5" fill="#059669"/>
+              <text x="${nx.toFixed(1)}" y="${cy + 3.5}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#fff">${f > 0.65 ? 'NC' : 'CN⁻'}</text>
+
+              <line x1="${cx + 10}" y1="${cy}" x2="${(bx - 13).toFixed(1)}" y2="${cy}" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="${f > 0.38 ? '4,2.5' : 'none'}"/>
+              <circle cx="${bx.toFixed(1)}" cy="${cy}" r="12.5" fill="#dc2626"/>
+              <text x="${bx.toFixed(1)}" y="${cy + 3.5}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#fff">${f > 0.38 ? 'Br⁻' : 'Br'}</text>
+
+              <!-- 3 Equatorial/Umbrella Substituents: in-plane C2H5, Solid Cram Wedge CH3, Hashed Dash H -->
+              <line x1="${cx}" y1="${cy}" x2="${umbX.toFixed(1)}" y2="${cy - 38}" stroke="var(--fg)" stroke-width="2.2"/>
+              <text x="${umbX.toFixed(1)}" y="${cy - 43}" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">C₂H₅</text>
+              ${drawSolidWedge(cx, cy, umbX, cy + 37, 4.8, 'var(--fg)')}
+              <text x="${umbX.toFixed(1)}" y="${cy + 50}" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">CH₃</text>
+              ${drawHashedWedge(cx, cy, hX, cy + 18, 4.2, 'var(--muted)', 5)}
+              <text x="${(hX + (f >= 0.5 ? 8 : -8)).toFixed(1)}" y="${cy + 23}" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">H</text>
+
+              <circle cx="${cx}" cy="${cy}" r="11" fill="#0284c7" stroke="#fff" stroke-width="1.3"/>
+              <text x="${cx}" y="${cy + 3.5}" text-anchor="middle" font-size="9.4" font-weight="900" fill="#fff">C*</text>
+              <text x="140" y="220" text-anchor="middle" font-size="9.4" font-weight="850" fill="#7c3aed">${f < 0.38 ? 'Chất đầu tứ diện: (R)-2-bromobutan' : (f <= 0.65 ? '3 nhóm C₂H₅, CH₃, H đồng phẳng xích đạo!' : 'Sản phẩm lật ô Walden: Cấu hình (S)')}</text>
             `;
+          } else {
+            // 305-4: Planar sp2 Secondary Carbocation with Figure-8 Empty 2p Orbital + Curved 1,2-Hydride Shift Arrow
+            leftMech = `
+              <text x="140" y="58" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--fg)">Chuyển Vị 1,2-H⁻ Vào Obitan 2p Trống</text>
+              <!-- C3 substituents: two methyls + migrating H -->
+              <line x1="92" y1="120" x2="58" y2="102" stroke="var(--fg)" stroke-width="2.1"/>
+              <text x="43" y="105" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">H₃C</text>
+              <line x1="92" y1="120" x2="58" y2="140" stroke="var(--fg)" stroke-width="2.1"/>
+              <text x="43" y="144" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">H₃C</text>
+              <line x1="92" y1="120" x2="92" y2="88" stroke="#059669" stroke-width="2.5"/>
+              <circle cx="92" cy="80" r="7.5" fill="#059669"/>
+              <text x="92" y="83.5" text-anchor="middle" font-size="9.1" font-weight="900" fill="#fff">H</text>
+
+              <!-- C3 - C2+ sigma bond -->
+              <line x1="92" y1="120" x2="168" y2="120" stroke="var(--fg)" stroke-width="2.5"/>
+              <circle cx="92" cy="120" r="4.0" fill="var(--fg)"/>
+
+              <!-- Planar sp2 C2+ Figure-8 Empty 2p Orbital Lobes -->
+              <path d="M 168 117 C 154 96, 156 76, 168 76 C 180 76, 182 96, 168 117 Z" fill="rgba(217,119,6,0.24)" stroke="#d97706" stroke-width="1.5"/>
+              <path d="M 168 123 C 154 144, 156 162, 168 162 C 180 162, 182 144, 168 123 Z" fill="rgba(2,132,199,0.16)" stroke="#0284c7" stroke-width="1.4" stroke-dasharray="3,2"/>
+              <text x="190" y="86" font-size="9.0" font-weight="850" fill="#d97706">2p trống</text>
+
+              <!-- C2+ trigonal planar substituents (-CH3 & -H) -->
+              <line x1="168" y1="120" x2="206" y2="103" stroke="var(--fg)" stroke-width="2.1"/>
+              <text x="224" y="106" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">CH₃</text>
+              <line x1="168" y1="120" x2="206" y2="139" stroke="var(--fg)" stroke-width="2.1"/>
+              <text x="217" y="143" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">H</text>
+              <circle cx="168" cy="120" r="8.2" fill="#d97706" stroke="#fff" stroke-width="1.2"/>
+              <text x="168" y="123.5" text-anchor="middle" font-size="9.4" font-weight="900" fill="#fff">C⁺</text>
+
+              <!-- Crisp Curved 1,2-Hydride Migration Arrow into empty 2p lobe (0px bleed!) -->
+              <path d="M 96 100 Q 130 70 157 88" fill="none" stroke="#059669" stroke-width="2.2"/>
+              <polygon points="160,90 151,89 156,82" fill="#059669"/>
+              <text x="128" y="73" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">1,2-H⁻ (×3.0)</text>
+
+              <!-- Rearranged Tertiary Carbocation summary well inside card -->
+              <text x="140" y="183" text-anchor="middle" font-size="9.3" font-weight="900" fill="#059669">⇒ C⁺ bậc 3 bền: (CH₃)₂C⁺–CH₂CH₃</text>
+              <text x="140" y="201" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">${stage >= 3 ? 'Phân chia động học 3 : 1 ⇒ 75% sản phẩm chuyển vị' : 'Bền hóa siêu liên hợp từ 8 liên kết α-C–H'}</text>
+              <text x="140" y="219" text-anchor="middle" font-size="9.0" fill="var(--muted)">Cộng Cl⁻ tạo nhánh chính 2-clo-2-metylbutan</text>
+            `;
+          }
 
           centerSvg = `
-            <rect x="14" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <rect x="14" y="42" width="252" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
             ${leftMech}
-            <rect x="230" y="42" width="276" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="368" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">Giản đồ thế năng cơ chế E(ξ)</text>
-            <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
-            <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+            <rect x="274" y="42" width="232" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="390" y="59" text-anchor="middle" font-size="9.9" font-weight="850" fill="var(--fg)">Giản Đồ Thế Năng Cơ Chế E(ξ)</text>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="66" stroke="var(--fg)" stroke-width="1.3"/>
+            <polygon points="${gx0},62 ${gx0 - 2.8},67 ${gx0 + 2.8},67" fill="var(--fg)"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 3}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+            <polygon points="${gx1 + 7},${gy0} ${gx1 + 2},${gy0 - 2.8} ${gx1 + 2},${gy0 + 2.8}" fill="var(--fg)"/>
             <polyline points="${pts.join(' ')}" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
-            <circle cx="${dotX.toFixed(1)}" cy="${dotY.toFixed(1)}" r="5.2" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
-            <text x="${gx1}" y="${gy0 + 16}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">Tọa độ phản ứng ξ (${xi}%)</text>
+            <circle cx="${dotX.toFixed(1)}" cy="${dotY.toFixed(1)}" r="5.0" fill="#dc2626" stroke="#fff" stroke-width="1.4"/>
+            ${cfg.mode === 'sn2'
+              ? `<text x="${(gx0 + (gx1 - gx0) * 0.5).toFixed(1)}" y="78" text-anchor="middle" font-size="9.0" font-weight="850" fill="#7c3aed">Đỉnh TS ‡</text>`
+              : `<text x="${(gx0 + (gx1 - gx0) * 0.46).toFixed(1)}" y="114" text-anchor="middle" font-size="9.0" font-weight="850" fill="#d97706">C⁺(2°)</text><text x="${(gx0 + (gx1 - gx0) * 0.84).toFixed(1)}" y="148" text-anchor="middle" font-size="9.0" font-weight="900" fill="#059669">C⁺(3°)</text>`
+            }
+            <text x="${gx1}" y="${gy0 + 17}" text-anchor="end" font-size="9.1" font-weight="800" fill="var(--muted)">Tọa độ phản ứng ξ (${xi}%)</text>
           `;
         }
 
@@ -837,48 +1160,103 @@
         ui.valEl.textContent = vBuret.toFixed(2) + ' mL';
         const ratio = vBuret / cfg.vEq;
         const solCol = cfg.colorFn(ratio, stage);
+        const isWinkler = Math.abs(cfg.vEq - 10.50) < 0.05;
+        const isHotOre = Math.abs(cfg.vEq - 20.00) < 0.05;
 
-        // Left 3-vessel lab bench (Sample bottle / Dilution -> Erlenmeyer under Burette)
+        const benchFs = clamp(206 / Math.max(1, cfg.benchTitle.length * 0.58), 9.0, 10.0).toFixed(2);
+        const endStr = cfg.endpointTxt(ratio, stage);
+        const endFs = clamp(206 / Math.max(1, endStr.length * 0.58), 9.0, 9.5).toFixed(2);
+
+        // Specialized Vessel 1 (Winkler ground-glass BOD bottle / Heated MnO2 beaker / Volumetric flask)
+        let vessel1Svg = '';
+        if (isWinkler) {
+          const flocs = stage <= 1
+            ? `<circle cx="46" cy="171" r="2.6" fill="#78350f"/><circle cx="54" cy="173" r="3.0" fill="#92400e"/><circle cx="63" cy="171" r="2.7" fill="#78350f"/><circle cx="71" cy="173" r="2.4" fill="#92400e"/>`
+            : '';
+          vessel1Svg = `
+            <path d="M 44 88 L 49 94 L 67 94 L 72 88" fill="none" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="51,78 65,78 63,93 53,93" fill="var(--muted)" stroke="var(--fg)" stroke-width="1.2"/>
+            <path d="M 49 94 L 49 104 L 33 118 L 33 173 Q 33 179 39 179 L 77 179 Q 83 179 83 173 L 83 118 L 67 104 L 67 94 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 35 120 L 81 120 L 81 172 Q 81 177 76 177 L 40 177 Q 35 177 35 172 Z" fill="${cfg.bottleCol(stage)}" opacity="0.76"/>
+            ${flocs}
+          `;
+        } else if (isHotOre) {
+          const oreH = stage === 0 ? 11 : 4;
+          vessel1Svg = `
+            <path d="M 36 96 L 36 172 Q 36 178 42 178 L 74 178 Q 80 178 80 172 L 80 96" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 38 124 L 78 124 L 78 171 Q 78 176 73 176 L 43 176 Q 38 176 38 171 Z" fill="${cfg.bottleCol(stage)}" opacity="0.72"/>
+            <polygon points="44,176 52,${176 - oreH} 64,${176 - Math.round(oreH * 0.8)} 72,176" fill="#292524"/>
+            <line x1="32" y1="181" x2="84" y2="181" stroke="#dc2626" stroke-width="2.2"/>
+            <path d="M 50 92 Q 47 84 51 78" fill="none" stroke="#d97706" stroke-width="1.3"/>
+            <path d="M 64 92 Q 61 84 65 78" fill="none" stroke="#d97706" stroke-width="1.3"/>
+          `;
+        } else {
+          // Calibrated Volumetric Flask (100 mL / 250 mL)
+          vessel1Svg = `
+            <polygon points="53,76 63,76 61.5,84 54.5,84" fill="var(--muted)" stroke="var(--fg)" stroke-width="1.1"/>
+            <path d="M 53 84 L 53 118 L 34 160 Q 30 178 44 178 L 72 178 Q 86 178 82 160 L 63 118 L 63 84 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 54 102 L 62 102 L 62 118 L 80 160 Q 83 176 71 176 L 45 176 Q 33 176 36 160 L 54 118 Z" fill="${cfg.bottleCol(stage)}" opacity="0.72"/>
+            <line x1="49" y1="102" x2="67" y2="102" stroke="#dc2626" stroke-width="1.4"/>
+          `;
+        }
+
+        const liqTop = 72 + Math.round(36 * clamp(vBuret / cfg.vMax, 0, 1));
+        const buretTicks = [76, 86, 96, 106].map(ty =>
+          `<line x1="170" y1="${ty}" x2="174.5" y2="${ty}" stroke="var(--fg)" stroke-width="1.0"/>`
+        ).join('');
+
+        // Left Lab Bench (x = 14..238)
         const leftBench = `
           <rect x="14" y="42" width="224" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="126" y="59" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">${cfg.benchTitle}</text>
-          <!-- Vessel 1: Sample / Winkler Bottle -->
-          <rect x="30" y="96" width="54" height="84" rx="8" fill="var(--card)" stroke="var(--fg)" stroke-width="1.6"/>
-          <rect x="47" y="83" width="20" height="13" rx="2" fill="var(--muted)"/>
-          <rect x="32" y="122" width="50" height="56" rx="6" fill="${cfg.bottleCol(stage)}" opacity="0.72"/>
-          <text x="57" y="196" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--fg)">${cfg.vessel1Lbl}</text>
-          <!-- Arrow -->
-          <line x1="92" y1="138" x2="122" y2="138" stroke="#0284c7" stroke-width="2"/>
-          <polygon points="125,138 117,133 117,143" fill="#0284c7"/>
-          <text x="108" y="129" text-anchor="middle" font-size="9" font-weight="850" fill="#0284c7">${cfg.factorLbl}</text>
-          <!-- Vessel 2: Burette + Titration Flask -->
-          <rect x="165" y="68" width="10" height="54" rx="2" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4"/>
-          <rect x="166.5" y="${72 + Math.round(36 * (vBuret / cfg.vMax))}" width="7" height="${Math.max(3, 48 - Math.round(36 * (vBuret / cfg.vMax)))}" fill="${cfg.titrantCol}"/>
-          <path d="M 161 132 L 161 146 L 138 186 Q 136 192 144 192 L 196 192 Q 204 192 202 186 L 179 146 L 179 132" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
-          <path d="M 146 168 L 194 168 L 201 186 Q 202 190 195 190 L 145 190 Q 138 190 139 186 Z" fill="${solCol}"/>
-          <text x="170" y="210" text-anchor="middle" font-size="9.3" font-weight="800" fill="var(--fg)">${cfg.endpointTxt(ratio, stage)}</text>
+          <text x="126" y="58" text-anchor="middle" font-size="${benchFs}" font-weight="850" fill="var(--fg)">${cfg.benchTitle}</text>
+          ${vessel1Svg}
+          <text x="58" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">${cfg.vessel1Lbl}</text>
+          <!-- Stoichiometric Aliquot Arrow -->
+          <line x1="92" y1="138" x2="124" y2="138" stroke="#0284c7" stroke-width="2"/>
+          <polygon points="127,138 119,133.5 119,142.5" fill="#0284c7"/>
+          <text x="109" y="129" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0284c7">${cfg.factorLbl}</text>
+          <!-- Vessel 2: Graduated Burette with Stopcock + Erlenmeyer Conical Flask -->
+          <path d="M 169 66 L 169 114 L 173.5 126 L 175.5 126 L 180 114 L 180 66 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="1.4"/>
+          <path d="M 170.2 ${liqTop} L 178.8 ${liqTop} L 178.8 114 L 174.5 123 L 170.2 114 Z" fill="${cfg.titrantCol}" opacity="0.82"/>
+          ${buretTicks}
+          <line x1="163" y1="118" x2="185" y2="118" stroke="#dc2626" stroke-width="2.2"/>
+          <polygon points="185,115 191,118 185,121" fill="#dc2626"/>
+          <circle cx="174.5" cy="132" r="2.2" fill="${cfg.titrantCol}"/>
+          <ellipse cx="174.5" cy="139" rx="10" ry="1.8" fill="var(--card)" stroke="var(--fg)" stroke-width="1.3"/>
+          <path d="M 164.5 139 L 164.5 150 L 143 182 Q 140 188 148 188 L 201 188 Q 209 188 206 182 L 184.5 150 L 184.5 139" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+          <path d="M 151 166 Q 174.5 168.5 198 166 L 205 182 Q 206 186.5 199 186.5 L 150 186.5 Q 143 186.5 144 182 Z" fill="${solCol}"/>
+          <text x="174.5" y="199" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">Bình chuẩn độ</text>
+          <text x="126" y="221" text-anchor="middle" font-size="${endFs}" font-weight="850" fill="var(--fg)">${endStr}</text>
         `;
 
         // Right Stoichiometric Bridge & Equivalence Meter (x = 246..506)
         const pctBar = clamp(ratio, 0, 1.18);
         const wFill = Math.round((pctBar / 1.18) * 224);
         const eqX = 264 + Math.round((1.0 / 1.18) * 224);
+        const bridgeStr = stage >= 1 ? cfg.bridgeEq : 'Thiết lập chuỗi tỉ lệ mol phản ứng...';
+        const bridgeFs = clamp(224 / Math.max(1, bridgeStr.length * 0.58), 9.0, 9.6).toFixed(2);
+        const ratioStr = stage >= 2 ? cfg.ratioRule : 'Chuyển sang Bước 2 để mở tỉ lệ chuẩn';
+        const ratioFs = clamp(224 / Math.max(1, ratioStr.length * 0.57), 9.0, 9.4).toFixed(2);
+        const calcStr = stage >= 3 ? cfg.step3Calc : 'Kéo buret dò sự đổi màu sắc nét tại điểm cuối';
+        const calcFs = clamp(240 / Math.max(1, calcStr.length * 0.58), 9.0, 9.6).toFixed(2);
+        const indFs = clamp(240 / Math.max(1, cfg.indicatorNote.length * 0.57), 9.0, 9.3).toFixed(2);
 
         const rightPanel = `
           <rect x="246" y="42" width="260" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="262" y="61" font-size="10.3" font-weight="900" fill="#0284c7">Cầu Nối Đương Lượng Electron</text>
-          <rect x="262" y="72" width="228" height="44" rx="7" fill="var(--card)" stroke="var(--border)"/>
-          <text x="376" y="90" text-anchor="middle" font-size="9.7" font-weight="850" fill="var(--fg)">${stage >= 1 ? cfg.bridgeEq : 'Thiết lập chuỗi tỉ lệ mol phản ứng...'}</text>
-          <text x="376" y="107" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0d9488">${stage >= 2 ? cfg.ratioRule : 'Chuyển sang Bước 2 để mở tỉ lệ chuẩn'}</text>
+          <text x="260" y="60" font-size="10.1" font-weight="900" fill="#0284c7">Cầu Nối Đương Lượng Electron</text>
+          <rect x="256" y="70" width="240" height="46" rx="7" fill="var(--card)" stroke="var(--border)"/>
+          <text x="376" y="89" text-anchor="middle" font-size="${bridgeFs}" font-weight="850" fill="var(--fg)">${bridgeStr}</text>
+          <text x="376" y="107" text-anchor="middle" font-size="${ratioFs}" font-weight="800" fill="#0d9488">${ratioStr}</text>
 
-          <text x="262" y="136" font-size="9.5" font-weight="800" fill="var(--muted)">Thanh tiến trình đương lượng chuẩn độ:</text>
-          <rect x="264" y="144" width="224" height="16" rx="5" fill="var(--card)" stroke="var(--border-bright)"/>
-          <rect x="264" y="144" width="${wFill}" height="16" rx="5" fill="${ratio >= 0.995 && ratio <= 1.03 ? '#059669' : '#0284c7'}"/>
-          <line x1="${eqX}" y1="139" x2="${eqX}" y2="166" stroke="#dc2626" stroke-width="2"/>
-          <text x="${eqX}" y="178" text-anchor="middle" font-size="9.2" font-weight="850" fill="#dc2626">${stage >= 2 ? 'Điểm tương đương (' + cfg.vEq.toFixed(2) + ' mL)' : 'Ngưỡng điểm cuối'}</text>
+          <text x="260" y="135" font-size="9.3" font-weight="800" fill="var(--muted)">Thanh tiến trình đương lượng chuẩn độ:</text>
+          <rect x="264" y="143" width="224" height="16" rx="5" fill="var(--card)" stroke="var(--border-bright)"/>
+          <rect x="264" y="143" width="${Math.max(4, wFill)}" height="16" rx="5" fill="${ratio >= 0.995 && ratio <= 1.03 ? '#059669' : '#0284c7'}"/>
+          <line x1="${eqX}" y1="138" x2="${eqX}" y2="165" stroke="#dc2626" stroke-width="2.0"/>
+          <polygon points="${eqX},138 ${eqX - 3.5},132 ${eqX + 3.5},132" fill="#dc2626"/>
+          <text x="494" y="179" text-anchor="end" font-size="9.2" font-weight="850" fill="#dc2626">${stage >= 2 ? 'Điểm tương đương (' + cfg.vEq.toFixed(2) + ' mL)' : 'Ngưỡng điểm cuối ↑'}</text>
 
-          <text x="376" y="204" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">${stage >= 3 ? cfg.step3Calc : 'Kéo buret dò sự đổi màu sắc nét tại điểm cuối'}</text>
-          <text x="376" y="222" text-anchor="middle" font-size="9.4" fill="var(--muted)">${cfg.indicatorNote}</text>
+          <text x="376" y="203" text-anchor="middle" font-size="${calcFs}" font-weight="850" fill="var(--fg)">${calcStr}</text>
+          <text x="376" y="221" text-anchor="middle" font-size="${indFs}" fill="var(--muted)">${cfg.indicatorNote}</text>
         `;
 
         const foot = stage === 4
@@ -913,7 +1291,7 @@
   }
 
   /* ========================================================================
-     ENGINE 401: TRƯỜNG TINH THỂ BÁT DIỆN t₂g/eg, TỪ TÍNH & ĐỘNG HỌC PHÓNG XẠ
+     ENGINE 401: TRƯỜNG TINH THỂ BÁT DIỆN 3D [ML₆]ⁿ⁺, UV-VIS & ĐỘNG HỌC PHÓNG XẠ
      ======================================================================== */
   function createComplexOrDecayLab(cfg) {
     return function (mountEl) {
@@ -926,8 +1304,8 @@
         let mainSvg = '';
 
         if (cfg.mode === 'decay') {
-          // 401-3: Radioactive U-238 -> Pb-206 decay & ingrowth curves
-          const gx0 = 212, gx1 = 488, gy0 = 208, gy1 = 58;
+          // 401-3: Radioactive U-238 -> Pb-206 decay & ingrowth curves in Zircon crystal
+          const gx0 = 216, gx1 = 488, gy0 = 204, gy1 = 64;
           const tHalf = 4.47;
           const lam = Math.LN2 / tHalf;
           const mapX = (t) => gx0 + (t / cfg.max) * (gx1 - gx0);
@@ -942,72 +1320,131 @@
           const fuCur = Math.exp(-lam * val);
           const ratioCur = (1 - fuCur) / fuCur;
           const cx = mapX(val);
+          const yTicks = [0, 0.5, 1.0].map(f => {
+            const yy = mapY(f);
+            return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/><text x="${gx0 - 6}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.0" fill="var(--muted)">${Math.round(f * 100)}%</text>`;
+          }).join('');
 
           mainSvg = `
             <rect x="14" y="42" width="160" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="94" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">Tinh thể Zircon ZrSiO₄</text>
-            <polygon points="94,74 142,110 126,184 62,184 46,110" fill="rgba(14,165,233,0.14)" stroke="#0284c7" stroke-width="2"/>
-            <text x="94" y="122" text-anchor="middle" font-size="10" font-weight="900" fill="#0284c7">²³⁸U còn: ${(fuCur * 100).toFixed(1)}%</text>
-            <text x="94" y="143" text-anchor="middle" font-size="10" font-weight="900" fill="#dc2626">²⁰⁶Pb sinh: ${((1 - fuCur) * 100).toFixed(1)}%</text>
-            <text x="94" y="168" text-anchor="middle" font-size="9.6" font-weight="850" fill="#d97706">Pb / U = ${ratioCur.toFixed(3)}</text>
-            <text x="94" y="216" text-anchor="middle" font-size="9.3" fill="var(--muted)">Bảo toàn: N₀ = N(U) + N(Pb)</text>
+            <text x="94" y="59" text-anchor="middle" font-size="10.0" font-weight="850" fill="var(--fg)">Tinh thể Zircon ZrSiO₄</text>
+            <polygon points="94,72 142,108 126,184 62,184 46,108" fill="rgba(14,165,233,0.13)" stroke="#0284c7" stroke-width="1.9"/>
+            <line x1="46" y1="108" x2="142" y2="108" stroke="#0284c7" stroke-width="1.0" opacity="0.32"/>
+            <line x1="94" y1="72" x2="62" y2="184" stroke="#0284c7" stroke-width="1.0" opacity="0.26"/>
+            <line x1="94" y1="72" x2="126" y2="184" stroke="#0284c7" stroke-width="1.0" opacity="0.26"/>
+            <text x="94" y="122" text-anchor="middle" font-size="9.7" font-weight="900" fill="#0284c7">²³⁸U còn: ${(fuCur * 100).toFixed(1)}%</text>
+            <text x="94" y="143" text-anchor="middle" font-size="9.7" font-weight="900" fill="#dc2626">²⁰⁶Pb sinh: ${((1 - fuCur) * 100).toFixed(1)}%</text>
+            <text x="94" y="167" text-anchor="middle" font-size="9.5" font-weight="850" fill="#d97706">Pb / U = ${ratioCur.toFixed(3)}</text>
+            <text x="94" y="216" text-anchor="middle" font-size="9.2" fill="var(--muted)">Bảo toàn: N₀ = N(U) + N(Pb)</text>
 
             <rect x="182" y="42" width="324" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-            <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="54" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx0},50 ${gx0 - 3},56 ${gx0 + 3},56" fill="var(--fg)"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 4}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx1 + 8},${gy0} ${gx1 + 2},${gy0 - 3} ${gx1 + 2},${gy0 + 3}" fill="var(--fg)"/>
+            ${yTicks}
             <polyline points="${ptsU.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.4"/>
             <polyline points="${ptsPb.join(' ')}" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="5,3"/>
             <line x1="${cx.toFixed(1)}" y1="${gy1}" x2="${cx.toFixed(1)}" y2="${gy0}" stroke="#059669" stroke-width="1.5" stroke-dasharray="3,3"/>
             <circle cx="${cx.toFixed(1)}" cy="${mapY(fuCur).toFixed(1)}" r="4.8" fill="#0284c7" stroke="#fff"/>
             <circle cx="${cx.toFixed(1)}" cy="${mapY(1 - fuCur).toFixed(1)}" r="4.8" fill="#dc2626" stroke="#fff"/>
-            <text x="${gx1 - 6}" y="${gy1 + 14}" text-anchor="end" font-size="9.4" font-weight="850" fill="#0284c7">— Hạt mẹ ²³⁸U(t)</text>
-            <text x="${gx1 - 6}" y="${gy1 + 29}" text-anchor="end" font-size="9.4" font-weight="850" fill="#dc2626">-- Hạt con ²⁰⁶Pb(t)</text>
-            <text x="${gx1}" y="${gy0 + 17}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">Thời gian địa chất t (tỷ năm)</text>
+            <text x="${gx1 - 6}" y="${gy1 + 12}" text-anchor="end" font-size="9.3" font-weight="850" fill="#0284c7">— Hạt mẹ ²³⁸U(t)</text>
+            <text x="${gx1 - 6}" y="${gy1 + 28}" text-anchor="end" font-size="9.3" font-weight="850" fill="#dc2626">-- Hạt con ²⁰⁶Pb(t)</text>
+            <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">Thời gian địa chất t (tỷ năm)</text>
           `;
         } else {
-          // Octahedral Crystal Field Splitting Diagram (401-1, 401-2, 401-4)
-          const splitHalf = clamp(24 + (val - cfg.min) / Math.max(1e-6, cfg.max - cfg.min) * 38, 22, 64);
-          const baryY = 140;
-          const egY = baryY - splitHalf * 0.95;
+          // Octahedral Crystal Field Splitting Diagram + 3D [ML6]n+ Complex & UV-Vis A(lambda) (401-1, 401-2, 401-4)
+          const normV = clamp((val - cfg.min) / Math.max(1e-6, cfg.max - cfg.min), 0, 1);
+          const splitHalf = clamp(24 + normV * 24, 23, 48);
+          const baryY = 142;
+          const egY = baryY - splitHalf * 0.92;
           const t2gY = baryY + splitHalf * 0.72;
           const isLowSpin = cfg.canSwitchSpin ? (val > cfg.spinCross) : cfg.defaultLowSpin;
 
           const occ = cfg.getOccupancy(isLowSpin, stage);
-          // Draw 3 t2g boxes & 2 eg boxes
           const drawOrbital = (ox, oy, up, dn) => `
-            <line x1="${ox - 13}" y1="${oy}" x2="${ox + 13}" y2="${oy}" stroke="var(--fg)" stroke-width="2.4"/>
-            ${up ? `<text x="${ox - 4}" y="${oy - 4}" text-anchor="middle" font-size="13" font-weight="900" fill="#0284c7">↑</text>` : ''}
-            ${dn ? `<text x="${ox + 5}" y="${oy - 4}" text-anchor="middle" font-size="13" font-weight="900" fill="#dc2626">↓</text>` : ''}
+            <line x1="${ox - 10}" y1="${oy.toFixed(1)}" x2="${ox + 10}" y2="${oy.toFixed(1)}" stroke="var(--fg)" stroke-width="2.4"/>
+            ${up ? drawSpinArrowSvg(dn ? ox - 3.8 : ox, oy - 7.5, true, '#0284c7') : ''}
+            ${dn ? drawSpinArrowSvg(ox + 3.8, oy - 7.5, false, '#dc2626') : ''}
           `;
 
-          const t2gSvg = [0, 1, 2].map(i => drawOrbital(186 + i * 38, t2gY, occ.t2gUp[i], occ.t2gDn[i])).join('');
-          const egSvg = [0, 1].map(i => drawOrbital(205 + i * 42, egY, occ.egUp[i], occ.egDn[i])).join('');
+          const t2gSvg = [0, 1, 2].map(i => drawOrbital(130 + i * 28, t2gY, occ.t2gUp[i], occ.t2gDn[i])).join('');
+          const egSvg = [0, 1].map(i => drawOrbital(144 + i * 32, egY, occ.egUp[i], occ.egDn[i])).join('');
+          const diagTitleFs = clamp(250 / Math.max(1, cfg.diagramTitle.length * 0.58), 9.0, 10.0).toFixed(2);
+
+          // 3D Octahedral Complex [ML6]n+ coordinates inside Right Card (x = 290..506)
+          const mCx = 342, mCy = 104;
+          const ligCol = isLowSpin ? '#059669' : '#0284c7';
+          const ligPts = [
+            [mCx, mCy - 29], [mCx, mCy + 29],
+            [mCx - 26, mCy + 8], [mCx + 20, mCy + 11],
+            [mCx + 26, mCy - 8], [mCx - 20, mCy - 11]
+          ];
+          const octWireSvg = `
+            <polygon points="${ligPts[2][0]},${ligPts[2][1]} ${ligPts[3][0]},${ligPts[3][1]} ${ligPts[4][0]},${ligPts[4][1]} ${ligPts[5][0]},${ligPts[5][1]}" fill="rgba(124,58,237,0.06)" stroke="var(--muted)" stroke-width="1.0" stroke-dasharray="2.5,2"/>
+            ${[2, 3, 4, 5].map(k => `
+              <line x1="${ligPts[0][0]}" y1="${ligPts[0][1]}" x2="${ligPts[k][0]}" y2="${ligPts[k][1]}" stroke="var(--muted)" stroke-width="0.9" stroke-dasharray="2,2" opacity="0.7"/>
+              <line x1="${ligPts[1][0]}" y1="${ligPts[1][1]}" x2="${ligPts[k][0]}" y2="${ligPts[k][1]}" stroke="var(--muted)" stroke-width="0.9" stroke-dasharray="2,2" opacity="0.7"/>
+              <line x1="${mCx}" y1="${mCy}" x2="${ligPts[k][0]}" y2="${ligPts[k][1]}" stroke="var(--fg)" stroke-width="1.6"/>
+            `).join('')}
+            <line x1="${mCx}" y1="${ligPts[0][1]}" x2="${mCx}" y2="${ligPts[1][1]}" stroke="var(--fg)" stroke-width="1.7"/>
+            ${ligPts.map(([lx, ly]) => `<circle cx="${lx}" cy="${ly}" r="4.6" fill="${ligCol}" stroke="#fff" stroke-width="1.0"/>`).join('')}
+            <circle cx="${mCx}" cy="${mCy}" r="8.8" fill="${cfg.complexColor(isLowSpin, val)}" stroke="#fff" stroke-width="1.4"/>
+          `;
+
+          // Compact UV-Vis Absorption Peak A(lambda) on top-right (x = 404..494, y = 76..128)
+          const uvX0 = 404, uvX1 = 492, uvY0 = 128;
+          const peakU = cfg.unit === 'nm' ? ((498 - cfg.min) / (cfg.max - cfg.min)) : (isLowSpin ? 0.28 : 0.68);
+          const curU = cfg.unit === 'nm' ? normV : peakU;
+          const uvPts = [];
+          for (let i = 0; i <= 24; i++) {
+            const u = i / 24;
+            const amp = 42 * Math.exp(-Math.pow((u - peakU) / 0.20, 2));
+            uvPts.push(`${(uvX0 + u * (uvX1 - uvX0)).toFixed(1)},${(uvY0 - 3 - amp).toFixed(1)}`);
+          }
+          const curUvX = uvX0 + curU * (uvX1 - uvX0);
+          const curUvY = uvY0 - 3 - 42 * Math.exp(-Math.pow((curU - peakU) / 0.20, 2));
+
+          const rL0 = `${cfg.complexFormula(isLowSpin)} • ${cfg.rightLine1(isLowSpin, val, stage)}`;
+          const rL2 = cfg.rightLine2(isLowSpin, val, stage);
+          const rL3 = cfg.rightLine3(isLowSpin, val, stage);
+          const rFs0 = clamp(200 / Math.max(1, rL0.length * 0.58), 9.0, 9.5).toFixed(2);
+          const rFs2 = clamp(200 / Math.max(1, rL2.length * 0.57), 9.0, 9.5).toFixed(2);
+          const rFs3 = clamp(200 / Math.max(1, rL3.length * 0.57), 9.0, 9.4).toFixed(2);
 
           mainSvg = `
-            <rect x="14" y="42" width="298" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="163" y="59" text-anchor="middle" font-size="10.3" font-weight="900" fill="var(--fg)">${cfg.diagramTitle}</text>
-            <!-- Free ion 5d barycenter -->
-            <line x1="28" y1="${baryY}" x2="96" y2="${baryY}" stroke="var(--muted)" stroke-width="2.4"/>
-            <text x="62" y="${baryY - 8}" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--muted)">Ion tự do (${cfg.dCount})</text>
-            <line x1="96" y1="${baryY}" x2="165" y2="${egY}" stroke="var(--border-bright)" stroke-dasharray="3,3"/>
-            <line x1="96" y1="${baryY}" x2="165" y2="${t2gY}" stroke="var(--border-bright)" stroke-dasharray="3,3"/>
-            <line x1="158" y1="${baryY}" x2="288" y2="${baryY}" stroke="var(--border)" stroke-dasharray="4,4"/>
+            <!-- Left CFT Orbital Splitting Card (x = 14..282, 0px bleed!) -->
+            <rect x="14" y="42" width="268" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="148" y="58" text-anchor="middle" font-size="${diagTitleFs}" font-weight="900" fill="var(--fg)">${cfg.diagramTitle}</text>
+            <line x1="22" y1="${baryY}" x2="74" y2="${baryY}" stroke="var(--muted)" stroke-width="2.4"/>
+            <text x="20" y="${baryY - 13}" font-size="9.0" font-weight="800" fill="var(--muted)">Tự do (${cfg.dCount})</text>
+            <line x1="74" y1="${baryY}" x2="116" y2="${egY.toFixed(1)}" stroke="var(--border-bright)" stroke-dasharray="3,3"/>
+            <line x1="74" y1="${baryY}" x2="116" y2="${t2gY.toFixed(1)}" stroke="var(--border-bright)" stroke-dasharray="3,3"/>
+            <line x1="116" y1="${baryY}" x2="272" y2="${baryY}" stroke="var(--border)" stroke-dasharray="4,4"/>
             ${egSvg}
             ${t2gSvg}
-            <text x="278" y="${egY + 4}" font-size="9.8" font-weight="900" fill="#d97706">eg (+0.6Δo)</text>
-            <text x="278" y="${t2gY + 4}" font-size="9.8" font-weight="900" fill="#059669">t₂g (−0.4Δo)</text>
+            <text x="160" y="${(t2gY + 14).toFixed(1)}" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">dxy  dyz  dxz</text>
+            <text x="274" y="${(egY + 3.5).toFixed(1)}" text-anchor="end" font-size="9.3" font-weight="900" fill="#d97706">eg (+0.6Δo)</text>
+            <text x="274" y="${(t2gY + 3.5).toFixed(1)}" text-anchor="end" font-size="9.3" font-weight="900" fill="#059669">t₂g (−0.4Δo)</text>
             <!-- Double arrow for Delta-o -->
-            <line x1="146" y1="${egY + 3}" x2="146" y2="${t2gY - 3}" stroke="#7c3aed" stroke-width="1.8"/>
-            <text x="138" y="${(egY + t2gY) / 2 + 4}" text-anchor="end" font-size="10" font-weight="900" fill="#7c3aed">Δo</text>
+            <line x1="112" y1="${(egY + 5).toFixed(1)}" x2="112" y2="${(t2gY - 5).toFixed(1)}" stroke="#7c3aed" stroke-width="1.8"/>
+            <polygon points="112,${egY.toFixed(1)} 109,${(egY + 6).toFixed(1)} 115,${(egY + 6).toFixed(1)}" fill="#7c3aed"/>
+            <polygon points="112,${t2gY.toFixed(1)} 109,${(t2gY - 6).toFixed(1)} 115,${(t2gY - 6).toFixed(1)}" fill="#7c3aed"/>
+            <text x="107" y="${((egY + t2gY) / 2 + 10.5).toFixed(1)}" text-anchor="end" font-size="9.4" font-weight="900" fill="#7c3aed">Δo</text>
 
-            <!-- Right spectroscopy / magnetic panel -->
-            <rect x="320" y="42" width="186" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="413" y="61" text-anchor="middle" font-size="10.2" font-weight="900" fill="#7c3aed">${cfg.rightTitle}</text>
-            <circle cx="413" cy="108" r="26" fill="${cfg.complexColor(isLowSpin, val)}" stroke="var(--fg)" stroke-width="1.5"/>
-            <text x="413" y="112" text-anchor="middle" font-size="9.6" font-weight="900" fill="#fff">${cfg.complexFormula(isLowSpin)}</text>
-            <text x="413" y="154" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">${cfg.rightLine1(isLowSpin, val, stage)}</text>
-            <text x="413" y="176" text-anchor="middle" font-size="9.6" font-weight="800" fill="#0284c7">${cfg.rightLine2(isLowSpin, val, stage)}</text>
-            <text x="413" y="202" text-anchor="middle" font-size="9.4" font-weight="750" fill="#d97706">${cfg.rightLine3(isLowSpin, val, stage)}</text>
+            <!-- Right 3D Octahedral Complex [ML6]n+ & UV-Vis A(lambda) Card (x = 290..506) -->
+            <rect x="290" y="42" width="216" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="398" y="58" text-anchor="middle" font-size="9.9" font-weight="900" fill="#7c3aed">${cfg.rightTitle}</text>
+            ${octWireSvg}
+            <line x1="${uvX0}" y1="${uvY0}" x2="${uvX0}" y2="76" stroke="var(--fg)" stroke-width="1.2"/>
+            <line x1="${uvX0}" y1="${uvY0}" x2="${uvX1}" y2="${uvY0}" stroke="var(--fg)" stroke-width="1.2"/>
+            <polyline points="${uvPts.join(' ')}" fill="none" stroke="#7c3aed" stroke-width="2.0"/>
+            <circle cx="${curUvX.toFixed(1)}" cy="${curUvY.toFixed(1)}" r="3.8" fill="#dc2626" stroke="#fff" stroke-width="1.1"/>
+            <text x="448" y="74" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">Phổ A(λ)</text>
+
+            <text x="398" y="156" text-anchor="middle" font-size="${rFs0}" font-weight="850" fill="var(--fg)">${rL0}</text>
+            <text x="398" y="180" text-anchor="middle" font-size="${rFs2}" font-weight="800" fill="#0284c7">${rL2}</text>
+            <text x="398" y="206" text-anchor="middle" font-size="${rFs3}" font-weight="750" fill="#d97706">${rL3}</text>
           `;
         }
 
@@ -1041,7 +1478,7 @@
   }
 
   /* ========================================================================
-     ENGINE 402: PIN ĐIỆN HÓA NERNST, ĐỒ THỊ ĐIỆN PHÂN & GIẢN ĐỒ LATIMER
+     ENGINE 402: PIN ĐIỆN HÓA NERNST, ĐỒ THỊ ĐIỆN PHÂN & LATIMER – FROST
      ======================================================================== */
   function createElectrochemLab(cfg) {
     return function (mountEl) {
@@ -1054,48 +1491,61 @@
         let bodySvg = '';
 
         if (cfg.mode === 'cell') {
-          // Two-beaker Galvanic cell with salt bridge & digital voltmeter
+          // Authentic Two-Beaker Galvanic Cell with Salt Bridge Ion Migration & Digital Voltmeter
           const eVal = cfg.calcE(param);
           const hideAns = (stage === 0 && Math.abs(param - cfg.ansParam) < 1e-4);
           const voltStr = hideAns ? 'E = ? V' : `E = ${eVal.toFixed(3)} V`;
+          const n1Str = stage >= 1 ? cfg.nernstStep1 : 'Xác định E°(pin) và số e trao đổi n';
+          const n2Str = stage >= 2 ? cfg.nernstStep2(param) : 'Thiết lập thương số phản ứng Q';
+          const n3Str = stage >= 3 ? cfg.nernstStep3(param) : 'Tính số hạng logarit (0.0592/n)·log Q';
 
           bodySvg = `
             <rect x="14" y="42" width="292" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <!-- Voltmeter & External Wire -->
-            <polyline points="68,108 68,62 132,62" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
-            <polyline points="188,62 252,62 252,108" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+            <!-- Voltmeter & External Wire with Electron Flow Arrows -->
+            <polyline points="67,104 67,62 128,62" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+            <polyline points="192,62 253,62 253,104" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+            <polygon points="103,62 96,58.5 96,65.5" fill="#0284c7"/>
+            <polygon points="225,62 218,58.5 218,65.5" fill="#0284c7"/>
             <rect x="128" y="48" width="64" height="26" rx="6" fill="var(--card)" stroke="#059669" stroke-width="1.8"/>
-            <text x="160" y="65" text-anchor="middle" font-size="9.6" font-weight="900" fill="#059669">${voltStr}</text>
-            <text x="100" y="57" text-anchor="middle" font-size="9.2" font-weight="850" fill="#0284c7">e⁻ ⟶</text>
-            <text x="220" y="57" text-anchor="middle" font-size="9.2" font-weight="850" fill="#0284c7">e⁻ ⟶</text>
+            <text x="160" y="65" text-anchor="middle" font-size="9.5" font-weight="900" fill="#059669">${voltStr}</text>
+            <text x="98" y="55" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0284c7">e⁻</text>
+            <text x="222" y="55" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0284c7">e⁻</text>
 
-            <!-- Left Anode Beaker -->
-            <rect x="34" y="122" width="94" height="84" rx="6" fill="rgba(56,189,248,0.16)" stroke="var(--fg)" stroke-width="1.6"/>
-            <rect x="56" y="104" width="22" height="86" rx="3" fill="#64748b" stroke="var(--fg)"/>
-            <text x="67" y="152" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">${cfg.anodeSym}</text>
-            <text x="81" y="222" text-anchor="middle" font-size="9.4" font-weight="800" fill="#dc2626">Anot (−): ${cfg.anodeTxt}</text>
+            <!-- Left Anode Glass Beaker -->
+            <path d="M 34 118 L 34 198 Q 34 204 40 204 L 122 204 Q 128 204 128 198 L 128 118" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 36 134 Q 81 137 126 134 L 126 197 Q 126 202 120 202 L 42 202 Q 36 202 36 197 Z" fill="rgba(56,189,248,0.18)"/>
+            <polygon points="56,104 78,104 78,190 56,190" fill="#64748b" stroke="var(--fg)" stroke-width="1.2"/>
+            <circle cx="94" cy="176" r="3.2" fill="#0284c7" opacity="0.65"/>
+            <circle cx="108" cy="186" r="3.2" fill="#0284c7" opacity="0.65"/>
+            <text x="67" y="152" text-anchor="middle" font-size="9.4" font-weight="900" fill="#fff">${cfg.anodeSym}</text>
+            <text x="81" y="221" text-anchor="middle" font-size="9.1" font-weight="800" fill="#dc2626">Anot (−): ${cfg.anodeTxt}</text>
 
-            <!-- Right Cathode Beaker -->
-            <rect x="192" y="122" width="94" height="84" rx="6" fill="rgba(16,185,129,0.15)" stroke="var(--fg)" stroke-width="1.6"/>
-            <rect x="242" y="104" width="22" height="86" rx="3" fill="#94a3b8" stroke="var(--fg)"/>
-            <text x="253" y="152" text-anchor="middle" font-size="9.5" font-weight="900" fill="#0f172a">${cfg.cathodeSym}</text>
-            <text x="239" y="222" text-anchor="middle" font-size="9.4" font-weight="800" fill="#059669">Catot (+): ${cfg.cathodeTxt(param)}</text>
+            <!-- Right Cathode Glass Beaker -->
+            <path d="M 192 118 L 192 198 Q 192 204 198 204 L 280 204 Q 286 204 286 198 L 286 118" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 194 134 Q 239 137 284 134 L 284 197 Q 284 202 278 202 L 200 202 Q 194 202 194 197 Z" fill="rgba(16,185,129,0.16)"/>
+            <polygon points="242,104 264,104 264,190 242,190" fill="#94a3b8" stroke="var(--fg)" stroke-width="1.2"/>
+            <circle cx="212" cy="176" r="3.2" fill="#059669" opacity="0.65"/>
+            <circle cx="226" cy="186" r="3.2" fill="#059669" opacity="0.65"/>
+            <text x="253" y="152" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0f172a">${cfg.cathodeSym}</text>
+            <text x="239" y="221" text-anchor="middle" font-size="9.1" font-weight="800" fill="#059669">Catot (+): ${cfg.cathodeTxt(param)}</text>
 
-            <!-- Salt Bridge KNO3 -->
-            <path d="M 110 154 L 110 96 Q 110 88 120 88 L 200 88 Q 210 88 210 96 L 210 154" fill="none" stroke="#d97706" stroke-width="9" stroke-linecap="round" opacity="0.42"/>
-            <text x="160" y="102" text-anchor="middle" font-size="9.2" font-weight="850" fill="#d97706">Cầu muối KNO₃</text>
+            <!-- Inverted U-Tube Salt Bridge KNO3 with Ion Migration Arrows -->
+            <path d="M 110 156 L 110 96 Q 110 88 120 88 L 200 88 Q 210 88 210 96 L 210 156" fill="none" stroke="#d97706" stroke-width="8.5" stroke-linecap="round" opacity="0.40"/>
+            <line x1="146" y1="88" x2="132" y2="88" stroke="#dc2626" stroke-width="1.3"/>
+            <line x1="174" y1="88" x2="188" y2="88" stroke="#059669" stroke-width="1.3"/>
+            <text x="160" y="105" text-anchor="middle" font-size="9.1" font-weight="850" fill="#d97706">Cầu muối KNO₃</text>
 
-            <!-- Right Nernst analytical panel -->
+            <!-- Right Nernst Analytical Panel -->
             <rect x="314" y="42" width="192" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="410" y="62" text-anchor="middle" font-size="10.3" font-weight="900" fill="#0284c7">Phân Tích Phương Trình Nernst</text>
-            <text x="410" y="88" text-anchor="middle" font-size="9.7" font-weight="800" fill="var(--fg)">${stage >= 1 ? cfg.nernstStep1 : 'Xác định E°(pin) và số e trao đổi n'}</text>
-            <text x="410" y="118" text-anchor="middle" font-size="9.7" font-weight="800" fill="#d97706">${stage >= 2 ? cfg.nernstStep2(param) : 'Thiết lập thương số phản ứng Q'}</text>
-            <text x="410" y="150" text-anchor="middle" font-size="9.7" font-weight="800" fill="#7c3aed">${stage >= 3 ? cfg.nernstStep3(param) : 'Tính số hạng logarit (0.0592/n)·log Q'}</text>
-            <text x="410" y="192" text-anchor="middle" font-size="11" font-weight="900" fill="#059669">${stage === 4 ? cfg.ansShort : 'Kéo thanh trượt khảo sát độ nhạy E'}</text>
+            <text x="410" y="61" text-anchor="middle" font-size="10.0" font-weight="900" fill="#0284c7">Phân Tích Phương Trình Nernst</text>
+            <text x="410" y="89" text-anchor="middle" font-size="${clamp(178 / Math.max(1, n1Str.length * 0.57), 9.0, 9.6).toFixed(2)}" font-weight="800" fill="var(--fg)">${n1Str}</text>
+            <text x="410" y="120" text-anchor="middle" font-size="${clamp(178 / Math.max(1, n2Str.length * 0.57), 9.0, 9.6).toFixed(2)}" font-weight="800" fill="#d97706">${n2Str}</text>
+            <text x="410" y="152" text-anchor="middle" font-size="${clamp(178 / Math.max(1, n3Str.length * 0.57), 9.0, 9.6).toFixed(2)}" font-weight="800" fill="#7c3aed">${n3Str}</text>
+            <text x="410" y="194" text-anchor="middle" font-size="${stage === 4 ? '10.8' : '9.3'}" font-weight="900" fill="#059669">${stage === 4 ? cfg.ansShort : 'Kéo thanh trượt khảo sát độ nhạy E'}</text>
           `;
         } else if (cfg.mode === 'electrolysis') {
-          // 402-2: Piecewise linear electrolysis mass loss graph vs ne = It/F
-          const gx0 = 214, gx1 = 488, gy0 = 206, gy1 = 58;
+          // 402-2: Piecewise linear electrolysis mass loss graph vs ne = It/F (0px overlap & 0px bleed!)
+          const gx0 = 224, gx1 = 490, gy0 = 202, gy1 = 68;
           const ne = (5.0 * param) / 96500;
           const dmOf = (e) => {
             const cu = Math.min(0.20, e / 2) * 64;
@@ -1109,45 +1559,86 @@
           const pts = [0, 0.24, 0.40, 0.72].map(e => `${mapX(e).toFixed(1)},${mapY(dmOf(e)).toFixed(1)}`).join(' ');
           const curDm = dmOf(ne);
 
+          const yTicks = [0, 14, 28].map(m => {
+            const yy = mapY(m);
+            return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/><text x="${gx0 - 6}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.0" fill="var(--muted)">${m}</text>`;
+          }).join('');
+
+          const dmLabel = (stage === 0 && Math.abs(param - 11580) < 5) ? 'Δm = ?' : 'Δm = ' + curDm.toFixed(2) + ' g';
+          const curX = mapX(ne), curY = mapY(curDm);
+          const dmEnd = curX > 365;
+          const dmW = dmLabel.length * 5.7;
+          const dmTx = dmEnd ? clamp(curX - 8, gx0 + dmW + 6, gx1 - 6) : clamp(curX + 8, gx0 + 6, gx1 - dmW - 6);
+          const dmTy = clamp(curY - 10, gy1 + 8, gy0 - 46);
+
           bodySvg = `
             <rect x="14" y="42" width="160" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="94" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">Bình điện phân (I = 5.0 A)</text>
-            <rect x="34" y="76" width="120" height="106" rx="6" fill="rgba(14,165,233,0.15)" stroke="var(--fg)" stroke-width="1.6"/>
-            <line x1="94" y1="76" x2="94" y2="182" stroke="var(--muted)" stroke-dasharray="3,3"/>
-            <rect x="50" y="68" width="12" height="86" fill="#b45309"/>
-            <rect x="126" y="68" width="12" height="86" fill="#475569"/>
-            <text x="56" y="198" text-anchor="middle" font-size="9.2" font-weight="850" fill="#b45309">Catot: Cu${ne > 0.4 ? '+H₂' : ''}</text>
-            <text x="132" y="198" text-anchor="middle" font-size="9.2" font-weight="850" fill="#059669">Anot: Cl₂${ne > 0.24 ? '+O₂' : ''}</text>
-            <text x="94" y="220" text-anchor="middle" font-size="9.5" font-weight="900" fill="#0284c7">nₑ = ${ne.toFixed(3)} mol</text>
+            <text x="94" y="58" text-anchor="middle" font-size="9.9" font-weight="850" fill="var(--fg)">Bình điện phân (I = 5.0 A)</text>
+            <!-- DC Battery Symbol & Leads -->
+            <polyline points="56,90 56,70 88,70" fill="none" stroke="var(--fg)" stroke-width="1.5"/>
+            <line x1="88" y1="65" x2="88" y2="75" stroke="#dc2626" stroke-width="2.2"/>
+            <line x1="98" y1="62" x2="98" y2="78" stroke="#059669" stroke-width="2.0"/>
+            <polyline points="98,70 132,70 132,90" fill="none" stroke="var(--fg)" stroke-width="1.5"/>
+            <!-- Electrolytic Cell Vessel -->
+            <path d="M 34 88 L 34 176 Q 34 182 40 182 L 148 182 Q 154 182 154 176 L 154 88" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+            <path d="M 36 102 L 152 102 L 152 175 Q 152 180 146 180 L 42 180 Q 36 180 36 175 Z" fill="rgba(14,165,233,0.16)"/>
+            <line x1="94" y1="90" x2="94" y2="180" stroke="var(--muted)" stroke-dasharray="3,3"/>
+            <polygon points="50,86 62,86 62,162 50,162" fill="#b45309"/>
+            <polygon points="126,86 138,86 138,162 126,162" fill="#475569"/>
+            <circle cx="122" cy="128" r="2.4" fill="none" stroke="#059669" stroke-width="1.2"/>
+            <circle cx="142" cy="118" r="2.6" fill="none" stroke="#059669" stroke-width="1.2"/>
+            ${ne > 0.40 ? `<circle cx="66" cy="124" r="2.4" fill="none" stroke="#0284c7" stroke-width="1.2"/>` : ''}
+            <text x="56" y="198" text-anchor="middle" font-size="9.1" font-weight="850" fill="#b45309">Catot: Cu${ne > 0.4 ? '+H₂' : ''}</text>
+            <text x="132" y="198" text-anchor="middle" font-size="9.1" font-weight="850" fill="#059669">Anot: Cl₂${ne > 0.24 ? '+O₂' : ''}</text>
+            <text x="94" y="220" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">nₑ = ${ne.toFixed(3)} mol</text>
 
             <rect x="182" y="42" width="324" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-            <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-            ${stage >= 2 ? `<line x1="${mapX(0.24).toFixed(1)}" y1="${gy1}" x2="${mapX(0.24).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-dasharray="3,3"/><text x="${mapX(0.24).toFixed(1)}" y="${gy1 + 12}" text-anchor="middle" font-size="9" font-weight="800" fill="#d97706">Hết Cl⁻ (0.24)</text>` : ''}
-            ${stage >= 3 ? `<line x1="${mapX(0.40).toFixed(1)}" y1="${gy1}" x2="${mapX(0.40).toFixed(1)}" y2="${gy0}" stroke="#7c3aed" stroke-dasharray="3,3"/><text x="${mapX(0.40) + 12}" y="${gy1 + 25}" text-anchor="middle" font-size="9" font-weight="800" fill="#7c3aed">Hết Cu²⁺ (0.40)</text>` : ''}
+            <text x="192" y="57" font-size="9.3" font-weight="850" fill="var(--fg)">Δm (g)</text>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="55" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx0},51 ${gx0 - 3},57 ${gx0 + 3},57" fill="var(--fg)"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 4}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+            <polygon points="${gx1 + 8},${gy0} ${gx1 + 2},${gy0 - 3} ${gx1 + 2},${gy0 + 3}" fill="var(--fg)"/>
+            ${yTicks}
+            ${stage >= 2 ? `<line x1="${mapX(0.24).toFixed(1)}" y1="${gy1}" x2="${mapX(0.24).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-dasharray="3,3"/><text x="${(mapX(0.24) + 5).toFixed(1)}" y="${gy0 - 25}" font-size="9.0" font-weight="850" fill="#d97706">← Hết Cl⁻ (0.24)</text>` : ''}
+            ${stage >= 3 ? `<line x1="${mapX(0.40).toFixed(1)}" y1="${gy1}" x2="${mapX(0.40).toFixed(1)}" y2="${gy0}" stroke="#7c3aed" stroke-dasharray="3,3"/><text x="${(mapX(0.40) + 5).toFixed(1)}" y="${gy0 - 8}" font-size="9.0" font-weight="850" fill="#7c3aed">← Hết Cu²⁺ (0.40)</text>` : ''}
             <polyline points="${pts}" fill="none" stroke="#0284c7" stroke-width="2.5"/>
-            <circle cx="${mapX(ne).toFixed(1)}" cy="${mapY(curDm).toFixed(1)}" r="5" fill="#dc2626" stroke="#fff" stroke-width="1.4"/>
-            <text x="${gx0 - 6}" y="${gy1 + 4}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--fg)">Δm(g)</text>
-            <text x="${gx1}" y="${gy0 + 17}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">Số mol electron nₑ = It/F (mol)</text>
-            <text x="${clamp(mapX(ne) - 8, gx0 + 55, gx1 - 12).toFixed(1)}" y="${clamp(mapY(curDm) - 9, gy1 + 16, gy0 - 10).toFixed(1)}" text-anchor="end" font-size="9.6" font-weight="900" fill="#dc2626">${stage === 0 && Math.abs(param - 11580) < 5 ? 'Δm = ?' : 'Δm = ' + curDm.toFixed(2) + ' g'}</text>
+            <circle cx="${curX.toFixed(1)}" cy="${curY.toFixed(1)}" r="5" fill="#dc2626" stroke="#fff" stroke-width="1.4"/>
+            <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">Số mol electron nₑ = It/F (mol)</text>
+            <text x="${dmTx.toFixed(1)}" y="${dmTy.toFixed(1)}" text-anchor="${dmEnd ? 'end' : 'start'}" font-size="9.5" font-weight="900" fill="#dc2626">${dmLabel}</text>
           `;
         } else {
-          // 402-4: Latimer & Frost Diagram for Cu2+ / Cu+ / Cu0
+          // 402-4: Combined Latimer Reduction Potential Diagram + Frost Convex Peak Diagram (Cu2+ / Cu+ / Cu0)
           bodySvg = `
             <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="60" text-anchor="middle" font-size="10.5" font-weight="900" fill="var(--fg)">Giản Đồ Thế Khử Latimer &amp; Đồi Năng Lượng Frost Của Đồng (25 °C)</text>
-            <!-- Latimer boxes -->
-            <rect x="44" y="80" width="76" height="36" rx="8" fill="#0284c7"/><text x="82" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">Cu²⁺</text>
-            <rect x="222" y="80" width="76" height="36" rx="8" fill="#d97706"/><text x="260" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">Cu⁺</text>
-            <rect x="400" y="80" width="76" height="36" rx="8" fill="#059669"/><text x="438" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">Cu(r)</text>
-            <line x1="122" y1="98" x2="218" y2="98" stroke="var(--fg)" stroke-width="2"/><polygon points="220,98 212,93 212,103" fill="var(--fg)"/>
-            <text x="170" y="90" text-anchor="middle" font-size="9.6" font-weight="850" fill="var(--fg)">+0.153 V (1e)</text>
-            <line x1="300" y1="98" x2="396" y2="98" stroke="#dc2626" stroke-width="2"/><polygon points="398,98 390,93 390,103" fill="#dc2626"/>
-            <text x="348" y="90" text-anchor="middle" font-size="9.6" font-weight="900" fill="#dc2626">${stage >= 1 ? '+0.527 V (1e)' : 'E°(Cu⁺/Cu) = ?'}</text>
-            <path d="M 82 118 Q 260 164 438 118" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="5,3"/>
-            <text x="260" y="152" text-anchor="middle" font-size="9.6" font-weight="850" fill="#0284c7">Quá trình gộp 2e: E°(Cu²⁺/Cu) = +0.340 V ⇒ 2×0.340 = 1×0.153 + 1×E°(Cu⁺/Cu)</text>
-            <text x="260" y="186" text-anchor="middle" font-size="10" font-weight="850" fill="#7c3aed">${stage >= 2 ? 'Tự phân hủy 2Cu⁺ ⇌ Cu²⁺ + Cu (n = 1e): ΔE° = 0.527 − 0.153 = +0.374 V > 0' : 'Vì E°(phải) > E°(trái) nên Cu⁺ tự phân hủy mạnh trong nước!'}</text>
-            <text x="260" y="214" text-anchor="middle" font-size="10" font-weight="900" fill="#059669">${stage >= 3 ? 'log₁₀ K = (1 × 0.374) ÷ 0.0592' + (stage === 4 ? ' = 6.32 (K ≈ 2.08 × 10⁶)' : '') : 'Kéo thanh trượt nhiệt độ để kiểm tra hệ số Nernst'}</text>
+            <text x="260" y="59" text-anchor="middle" font-size="10.2" font-weight="900" fill="var(--fg)">Giản Đồ Thế Khử Latimer &amp; Đồi Năng Lượng Frost Của Đồng (25 °C)</text>
+            <!-- Top Latimer Diagram -->
+            <rect x="44" y="74" width="72" height="32" rx="7" fill="#0284c7"/><text x="80" y="94" text-anchor="middle" font-size="10.6" font-weight="900" fill="#fff">Cu²⁺</text>
+            <rect x="224" y="74" width="72" height="32" rx="7" fill="#d97706"/><text x="260" y="94" text-anchor="middle" font-size="10.6" font-weight="900" fill="#fff">Cu⁺</text>
+            <rect x="404" y="74" width="72" height="32" rx="7" fill="#059669"/><text x="440" y="94" text-anchor="middle" font-size="10.6" font-weight="900" fill="#fff">Cu(r)</text>
+            <line x1="118" y1="90" x2="220" y2="90" stroke="var(--fg)" stroke-width="2"/><polygon points="222,90 214,85.5 214,94.5" fill="var(--fg)"/>
+            <text x="169" y="83" text-anchor="middle" font-size="9.4" font-weight="850" fill="var(--fg)">+0.153 V (1e)</text>
+            <line x1="298" y1="90" x2="400" y2="90" stroke="#dc2626" stroke-width="2"/><polygon points="402,90 394,85.5 394,94.5" fill="#dc2626"/>
+            <text x="349" y="83" text-anchor="middle" font-size="9.4" font-weight="900" fill="#dc2626">${stage >= 1 ? '+0.527 V (1e)' : 'E°(Cu⁺/Cu) = ?'}</text>
+            <path d="M 80 108 Q 260 144 440 108" fill="none" stroke="#0284c7" stroke-width="1.7" stroke-dasharray="5,3"/>
+            <polygon points="440,108 431,108 435,115" fill="#0284c7"/>
+            <text x="260" y="123" text-anchor="middle" font-size="9.2" font-weight="850" fill="#0284c7">Gộp 2e: E°(Cu²⁺/Cu) = +0.340 V</text>
+
+            <!-- Bottom-Left Frost Diagram nE° vs Oxidation State N (0, +1, +2) -->
+            <line x1="48" y1="208" x2="48" y2="144" stroke="var(--fg)" stroke-width="1.3"/>
+            <polygon points="48,140 45.5,146 50.5,146" fill="var(--fg)"/>
+            <line x1="48" y1="208" x2="196" y2="208" stroke="var(--fg)" stroke-width="1.3"/>
+            <line x1="62" y1="202" x2="182" y2="156" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="3,2"/>
+            <polyline points="62,202 122,162 182,156" fill="none" stroke="#d97706" stroke-width="2.2"/>
+            <circle cx="62" cy="202" r="4.2" fill="#059669"/>
+            <circle cx="122" cy="162" r="4.6" fill="#d97706" stroke="#dc2626" stroke-width="1.2"/>
+            <circle cx="182" cy="156" r="4.2" fill="#0284c7"/>
+            <text x="122" y="152" text-anchor="middle" font-size="9.0" font-weight="900" fill="#d97706">Đồi lồi Cu⁺</text>
+            <text x="122" y="223" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">Frost nE° theo số OXH (0, +1, +2)</text>
+
+            <!-- Bottom-Right Quantitative Nernst Disproportionation Ledger -->
+            <text x="356" y="156" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">${stage >= 1 ? 'Bảo toàn nE°: E°(Cu⁺/Cu) = 2(0.340) − 0.153 = +0.527 V' : 'Cộng tính ΔG° = −nFE° để tìm thế nấc Cu⁺/Cu'}</text>
+            <text x="356" y="182" text-anchor="middle" font-size="9.3" font-weight="850" fill="#7c3aed">${stage >= 2 ? '2Cu⁺ ⇌ Cu²⁺ + Cu (n = 1e): ΔE° = +0.374 V > 0' : 'Cu⁺ nằm trên đồi lồi Frost ⇒ Tự phân hủy!'}</text>
+            <text x="356" y="208" text-anchor="middle" font-size="9.6" font-weight="900" fill="#059669">${stage >= 3 ? 'log₁₀ K = 0.374 ÷ 0.0592' + (stage === 4 ? ' = 6.32 (K ≈ 2.08×10⁶)' : '') : 'Chuyển bước để chốt hằng số cân bằng K'}</text>
           `;
         }
 
@@ -1191,7 +1682,7 @@
 
       function render() {
         ui.valEl.textContent = Number(xVal).toFixed(cfg.dec) + (cfg.unit ? ' ' + cfg.unit : '');
-        const gx0 = 64, gx1 = 304, gy0 = 206, gy1 = 58;
+        const gx0 = 66, gx1 = 304, gy0 = 204, gy1 = 64;
         const mapX = (x) => gx0 + ((x - cfg.min) / (cfg.max - cfg.min)) * (gx1 - gx0);
         const mapY = (y) => gy0 - ((clamp(y, cfg.yMin, cfg.yMax) - cfg.yMin) / (cfg.yMax - cfg.yMin)) * (gy0 - gy1);
 
@@ -1204,8 +1695,21 @@
           return `<polyline points="${pts.join(' ')}" fill="none" stroke="${c.col}" stroke-width="2.4" stroke-dasharray="${c.dash || 'none'}"/>`;
         }).join('');
 
+        const yTicks = [0, 0.5, 1].map(u => {
+          const yy = gy0 - u * (gy0 - gy1);
+          return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/>`;
+        }).join('');
+        const xTicks = [0, 0.33, 0.67, 1].map(u => {
+          const xx = gx0 + u * (gx1 - gx0);
+          return `<line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>`;
+        }).join('');
+
         const mainY = cfg.curves[0].fn(xVal);
         const cx = mapX(xVal), cy = mapY(mainY);
+        const s1 = cfg.side1(xVal, mainY, stage);
+        const s2 = stage >= 1 ? cfg.side2 : 'Đang khảo sát dữ kiện gốc';
+        const s3 = stage >= 2 ? cfg.side3 : 'Mở Bước 2 để xem hằng số';
+        const s4 = stage === 4 ? cfg.ansShort : (stage === 3 ? cfg.side4 : '');
 
         const foot = stage === 4
           ? bottomStage4Badge(cfg.stage4Banner)
@@ -1214,20 +1718,32 @@
         ui.svg.innerHTML = `
           ${topBanner(cfg.bannerLeft, 'Bước ' + stage + '/4')}
           <rect x="14" y="42" width="308" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-          <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="54" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx0},50 ${gx0 - 3},56 ${gx0 + 3},56" fill="var(--fg)"/>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 4}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx1 + 8},${gy0} ${gx1 + 2},${gy0 - 3} ${gx1 + 2},${gy0 + 3}" fill="var(--fg)"/>
+          ${yTicks}
+          ${xTicks}
+          <line x1="${cx.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${gy0}" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2" opacity="0.55"/>
+          <line x1="${gx0}" y1="${cy.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${cy.toFixed(1)}" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2" opacity="0.55"/>
           ${stage >= 2 && cfg.guideLine ? cfg.guideLine(mapX, mapY, gx0, gx1, gy0, gy1) : ''}
           ${curvesSvg}
           <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
-          <text x="${gx0 - 6}" y="${gy1 + 4}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--fg)">${cfg.yLbl}</text>
-          <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
+          <text x="${gx0 - 6}" y="${gy1 + 4}" text-anchor="end" font-size="9.1" font-weight="800" fill="var(--fg)">${cfg.yLbl}</text>
+          <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
 
           <rect x="330" y="42" width="176" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="418" y="62" text-anchor="middle" font-size="10.2" font-weight="900" fill="#0284c7">${cfg.sideTitle}</text>
-          <text x="418" y="92" text-anchor="middle" font-size="9.6" font-weight="800" fill="var(--fg)">${cfg.side1(xVal, mainY, stage)}</text>
-          <text x="418" y="122" text-anchor="middle" font-size="9.6" font-weight="800" fill="#0d9488">${stage >= 1 ? cfg.side2 : 'Đang khảo sát dữ kiện gốc'}</text>
-          <text x="418" y="154" text-anchor="middle" font-size="9.6" font-weight="800" fill="#d97706">${stage >= 2 ? cfg.side3 : 'Mở Bước 2 để xem hằng số'}</text>
-          <text x="418" y="194" text-anchor="middle" font-size="10.4" font-weight="900" fill="#059669">${stage === 4 ? cfg.ansShort : (stage === 3 ? cfg.side4 : '')}</text>
+          <text x="418" y="61" text-anchor="middle" font-size="10.0" font-weight="900" fill="#0284c7">${cfg.sideTitle}</text>
+          <text x="418" y="90" text-anchor="middle" font-size="${clamp(162 / Math.max(1, s1.length * 0.58), 9.0, 9.5).toFixed(2)}" font-weight="800" fill="var(--fg)">${s1}</text>
+          <text x="418" y="118" text-anchor="middle" font-size="${clamp(162 / Math.max(1, s2.length * 0.58), 9.0, 9.5).toFixed(2)}" font-weight="800" fill="#0d9488">${s2}</text>
+          <text x="418" y="146" text-anchor="middle" font-size="${clamp(162 / Math.max(1, s3.length * 0.58), 9.0, 9.5).toFixed(2)}" font-weight="800" fill="#d97706">${s3}</text>
+          ${s4 ? `<text x="418" y="178" text-anchor="middle" font-size="${clamp(162 / Math.max(1, s4.length * 0.58), 9.0, 10.2).toFixed(2)}" font-weight="900" fill="#059669">${s4}</text>` : ''}
+          <!-- Molecular Kinetic Transformation Schematic -->
+          <circle cx="378" cy="212" r="6" fill="#0284c7" opacity="0.85"/>
+          <line x1="388" y1="212" x2="408" y2="212" stroke="var(--muted)" stroke-width="1.5"/>
+          <circle cx="418" cy="212" r="6" fill="#d97706" opacity="0.85"/>
+          <line x1="428" y1="212" x2="448" y2="212" stroke="#059669" stroke-width="1.5"/>
+          <circle cx="458" cy="212" r="6" fill="#059669" opacity="0.9"/>
           ${foot}
         `;
 
@@ -1262,10 +1778,11 @@
 
       function render() {
         ui.valEl.textContent = Number(pVal).toFixed(cfg.dec) + (cfg.unit ? ' ' + cfg.unit : '');
-        const gx0 = 216, gx1 = 488, gy0 = 206, gy1 = 58;
+        const gx0 = 224, gx1 = 490, gy0 = 202, gy1 = 72;
         const mapX = (x) => gx0 + ((x - cfg.min) / (cfg.max - cfg.min)) * (gx1 - gx0);
         const mapY = (ly) => gy0 - ((clamp(ly, cfg.lyMin, cfg.lyMax) - cfg.lyMin) / (cfg.lyMax - cfg.lyMin)) * (gy0 - gy1);
 
+        // Place curve labels on guaranteed non-overlapping vertical tiers inside [gy1+18 .. gy0-8] & x <= 488
         const usedLineYs = [];
         const linesSvg = cfg.lines.map(L => {
           const pts = [];
@@ -1273,18 +1790,33 @@
             const xx = cfg.min + (i / 60) * (cfg.max - cfg.min);
             pts.push(`${mapX(xx).toFixed(1)},${mapY(L.fn(xx)).toFixed(1)}`);
           }
-          let lyPos = clamp(mapY(L.fn(cfg.max)) - 5, gy1 + 12, gy0 - 6);
+          let lyPos = clamp(mapY(L.fn(cfg.max)) - 6, gy1 + 18, gy0 - 8);
           for (const py of usedLineYs) {
-            if (Math.abs(lyPos - py) < 15) {
-              lyPos = py - 16 >= gy1 + 12 ? py - 16 : py + 16;
+            if (Math.abs(lyPos - py) < 18) {
+              lyPos = (py - 19 >= gy1 + 18) ? py - 19 : clamp(py + 19, gy1 + 18, gy0 - 8);
             }
           }
           usedLineYs.push(lyPos);
-          return `<polyline points="${pts.join(' ')}" fill="none" stroke="${L.col}" stroke-width="2.4"/><text x="${gx1 - 6}" y="${lyPos.toFixed(1)}" text-anchor="end" font-size="9.2" font-weight="850" fill="${L.col}">${L.lbl}</text>`;
+          return `<polyline points="${pts.join(' ')}" fill="none" stroke="${L.col}" stroke-width="2.4"/><text x="${gx1 - 4}" y="${lyPos.toFixed(1)}" text-anchor="end" font-size="9.1" font-weight="850" fill="${L.col}">${L.lbl}</text>`;
+        }).join('');
+
+        const yTicks = [cfg.lyMin, (cfg.lyMin + cfg.lyMax) / 2, cfg.lyMax].map(yv => {
+          const yy = mapY(yv);
+          const lbl = Math.abs(yv) >= 1 ? yv.toFixed(1) : yv.toFixed(2);
+          return `<line x1="${gx0 - 4}" y1="${yy.toFixed(1)}" x2="${gx0}" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/><text x="${gx0 - 6}" y="${(yy + 3.2).toFixed(1)}" text-anchor="end" font-size="9.0" fill="var(--muted)">${lbl}</text>`;
+        }).join('');
+        const xTicks = [0, 0.5, 1].map(u => {
+          const xx = gx0 + u * (gx1 - gx0);
+          return `<line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>`;
         }).join('');
 
         const curX = mapX(pVal);
         const pptInfo = cfg.beakerState(pVal, stage);
+        const midFs = clamp(142 / Math.max(1, pptInfo.midTxt.length * 0.58), 9.0, 9.5).toFixed(2);
+        const subFs = clamp(144 / Math.max(1, pptInfo.subTxt.length * 0.57), 9.0, 9.3).toFixed(2);
+        const pptMound = pptInfo.pptH > 0
+          ? `<path d="M 44 190 Q 68 ${190 - pptInfo.pptH * 1.15} 94 ${190 - pptInfo.pptH} Q 120 ${190 - pptInfo.pptH * 1.15} 144 190 Z" fill="${pptInfo.pptCol}" stroke="var(--border)" stroke-width="0.8"/>`
+          : '';
 
         const foot = stage === 4
           ? bottomStage4Badge(cfg.stage4Banner)
@@ -1292,24 +1824,32 @@
 
         ui.svg.innerHTML = `
           ${topBanner(cfg.bannerLeft, 'Bước ' + stage + '/4')}
-          <!-- Left Beaker with Precipitate / Complex Dissolution -->
+          <!-- Left Glass Beaker with Dropper, Solution Meniscus & Precipitate Mound (0px bleed!) -->
           <rect x="14" y="42" width="160" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-          <text x="94" y="60" text-anchor="middle" font-size="10.2" font-weight="850" fill="var(--fg)">${cfg.beakerTitle}</text>
-          <path d="M 42 78 L 42 186 Q 42 194 50 194 L 138 194 Q 146 194 146 186 L 146 78" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
-          <rect x="44" y="102" width="100" height="90" rx="4" fill="${pptInfo.solCol}"/>
-          ${pptInfo.pptH > 0 ? `<rect x="46" y="${192 - pptInfo.pptH}" width="96" height="${pptInfo.pptH}" rx="3" fill="${pptInfo.pptCol}"/>` : ''}
-          <text x="94" y="140" text-anchor="middle" font-size="9.6" font-weight="850" fill="var(--fg)">${pptInfo.midTxt}</text>
-          <text x="94" y="216" text-anchor="middle" font-size="9.4" font-weight="800" fill="${pptInfo.statusCol}">${pptInfo.subTxt}</text>
+          <text x="94" y="58" text-anchor="middle" font-size="9.9" font-weight="850" fill="var(--fg)">${cfg.beakerTitle}</text>
+          <path d="M 90 66 L 98 66 L 96 76 L 92 76 Z" fill="var(--muted)"/>
+          <circle cx="94" cy="83" r="2.3" fill="#0284c7"/>
+          <path d="M 40 88 L 40 184 Q 40 192 48 192 L 140 192 Q 148 192 148 184 L 148 88" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+          <path d="M 42 112 Q 94 115 146 112 L 146 183 Q 146 190 139 190 L 49 190 Q 42 190 42 183 Z" fill="${pptInfo.solCol}"/>
+          <circle cx="64" cy="128" r="2.2" fill="#0284c7" opacity="0.5"/>
+          <circle cx="122" cy="130" r="2.2" fill="#059669" opacity="0.5"/>
+          ${pptMound}
+          <text x="94" y="150" text-anchor="middle" font-size="${midFs}" font-weight="850" fill="var(--fg)">${pptInfo.midTxt}</text>
+          <text x="94" y="216" text-anchor="middle" font-size="${subFs}" font-weight="800" fill="${pptInfo.statusCol}">${pptInfo.subTxt}</text>
 
-          <!-- Right Log-C Diagram -->
+          <!-- Right Calibrated Log-C / Solubility Diagram -->
           <rect x="182" y="42" width="324" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+          <text x="192" y="57" font-size="9.2" font-weight="850" fill="var(--fg)">${cfg.yLbl}</text>
           ${stage >= 2 && cfg.windowRect ? cfg.windowRect(mapX, gy1, gy0) : ''}
-          <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
-          <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="60" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx0},56 ${gx0 - 3},62 ${gx0 + 3},62" fill="var(--fg)"/>
+          <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 4}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.4"/>
+          <polygon points="${gx1 + 8},${gy0} ${gx1 + 2},${gy0 - 3} ${gx1 + 2},${gy0 + 3}" fill="var(--fg)"/>
+          ${yTicks}
+          ${xTicks}
           ${linesSvg}
           <line x1="${curX.toFixed(1)}" y1="${gy1}" x2="${curX.toFixed(1)}" y2="${gy0}" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
-          <text x="${gx0 - 6}" y="${gy1 + 4}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--fg)">${cfg.yLbl}</text>
-          <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.3" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
+          <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">${cfg.xLbl}</text>
           ${foot}
         `;
 
@@ -1334,7 +1874,7 @@
   }
 
   /* ========================================================================
-     ENGINE 405: GIẢI TRÌNH TỰ PEPTIT, VÒNG HAWORTH & TỔNG HỢP IBUPROFEN
+     ENGINE 405: CONTIG PEPTIT 3 TẦNG, VÒNG HAWORTH 3D & HÓA HỌC XANH IBUPROFEN
      ======================================================================== */
   function createBioOrgLab(cfg) {
     return function (mountEl) {
@@ -1347,7 +1887,8 @@
         let contentSvg = '';
 
         if (cfg.mode === 'peptide_seq') {
-          // 405-1: 6-slot hexapeptide sequencer with Edman, Trypsin, Chymotrypsin cuts
+          // 405-1: Clean 3-Tier Overlapping Enzymatic Contig Alignment Map (0px overlap!)
+          const lv = Math.max(stage, Math.round(val));
           const slots = [
             { pos: 1, rev: stage >= 1, name: 'Val', code: '3', col: '#0284c7' },
             { pos: 2, rev: stage >= 3, name: 'Phe', code: '6', col: '#7c3aed' },
@@ -1357,100 +1898,213 @@
             { pos: 6, rev: stage >= 3, name: 'Gly', code: '1', col: '#059669' }
           ];
           const boxes = slots.map((sl, i) => {
-            const x = 36 + i * 76;
+            const x = 46 + i * 74;
             return `
-              ${i > 0 ? `<line x1="${x - 16}" y1="118" x2="${x}" y2="118" stroke="var(--fg)" stroke-width="2.6"/>` : ''}
-              <rect x="${x}" y="94" width="60" height="48" rx="8" fill="${sl.rev ? sl.col : 'var(--card)'}" stroke="${sl.rev ? sl.col : 'var(--border-bright)'}" stroke-width="1.8"/>
-              <text x="${x + 30}" y="115" text-anchor="middle" font-size="10.8" font-weight="900" fill="${sl.rev ? '#fff' : 'var(--fg)'}">${sl.rev ? sl.name : 'Gốc #' + sl.pos}</text>
-              <text x="${x + 30}" y="132" text-anchor="middle" font-size="9.4" font-weight="800" fill="${sl.rev ? '#fff' : 'var(--muted)'}">${sl.rev ? 'Mã: ' + sl.code : '?'}</text>
+              ${i > 0 ? `<line x1="${x - 16}" y1="88" x2="${x}" y2="88" stroke="var(--fg)" stroke-width="2.4"/>` : ''}
+              <rect x="${x}" y="71" width="58" height="34" rx="6" fill="${sl.rev ? sl.col : 'var(--card)'}" stroke="${sl.rev ? sl.col : 'var(--border-bright)'}" stroke-width="1.6"/>
+              <text x="${x + 29}" y="85" text-anchor="middle" font-size="9.8" font-weight="900" fill="${sl.rev ? '#fff' : 'var(--fg)'}">${sl.rev ? sl.name : 'Gốc #' + sl.pos}</text>
+              <text x="${x + 29}" y="99" text-anchor="middle" font-size="9.0" font-weight="800" fill="${sl.rev ? '#fff' : 'var(--muted)'}">${sl.rev ? 'Mã: ' + sl.code : '?'}</text>
+              <line x1="${x + 29}" y1="105" x2="${x + 29}" y2="112" stroke="var(--border-bright)" stroke-width="1.1"/>
+            `;
+          }).join('');
+
+          const t2LeftTxt = stage === 0
+            ? 'Tầng 2: Edman PITC & Trypsin T₁ (?)'
+            : (stage === 1 ? '✂ Edman PITC đầu N ⇒ #1 = Val (3)' : '✂ Edman: #1=Val(3) | T₁: #3=Lys(4)');
+          const t2RightTxt = stage >= 2
+            ? '✂ Trypsin T₂(4–6): Ala–Glu + Glu–Gly'
+            : 'Mảnh Trypsin đầu C: T₂ (vị trí 4–6)';
+          const t3LeftTxt = stage >= 3
+            ? '✂ Chymo C₁: Val–Phe(6)'
+            : 'Tầng 3: Chymotrypsin';
+          const t3RightTxt = stage >= 3
+            ? 'Chồng lấp C₂ ∩ T₂ ⇒ Lys(4)–Ala(2)–Glu(5)–Gly(1)'
+            : 'Đối chiếu mảnh Chymotrypsin C₂ (3–6) với T₂ (4–6)';
+
+          contentSvg = `
+            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <!-- Header Row (y = 58) -->
+            <text x="26" y="58" font-size="9.4" font-weight="900" fill="#0284c7">H₂N– (Đầu N)</text>
+            <text x="260" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Bản Đồ Chồng Lấp Contig Giải Trình Tự</text>
+            <text x="494" y="58" text-anchor="end" font-size="9.4" font-weight="900" fill="#059669">(Đầu C) –COOH</text>
+
+            <!-- Tier 1: Hexapeptide Backbone H2N-[1]-[2]-[3]-[4]-[5]-[6]-COOH -->
+            <line x1="28" y1="88" x2="46" y2="88" stroke="#0284c7" stroke-width="2.2"/>
+            <circle cx="28" cy="88" r="3.0" fill="#0284c7"/>
+            ${boxes}
+            <line x1="474" y1="88" x2="492" y2="88" stroke="#059669" stroke-width="2.2"/>
+            <circle cx="492" cy="88" r="3.0" fill="#059669"/>
+
+            <!-- Vertical Enzymatic Cleavage Guides (strictly line+arrow, zero text collision!) -->
+            ${lv >= 1 ? `<line x1="112" y1="68" x2="112" y2="119" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="3,2"/><polygon points="112,121 108.5,115 115.5,115" fill="#0284c7"/>` : ''}
+            ${lv >= 2 ? `<line x1="260" y1="68" x2="260" y2="119" stroke="#0d9488" stroke-width="1.9" stroke-dasharray="3,2"/><polygon points="260,121 256.5,115 263.5,115" fill="#0d9488"/>` : ''}
+            ${lv >= 3 ? `<line x1="186" y1="68" x2="186" y2="157" stroke="#7c3aed" stroke-width="1.9" stroke-dasharray="3,2"/><polygon points="186,159 182.5,153 189.5,153" fill="#7c3aed"/>` : ''}
+
+            <!-- Tier 2 (y = 122..148): Edman PITC + Trypsin Contigs T1 & T2 -->
+            <rect x="34" y="122" width="218" height="25" rx="6" fill="var(--card)" stroke="${stage >= 1 ? '#0284c7' : 'var(--border)'}" stroke-width="1.3"/>
+            <text x="143" y="138" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage >= 1 ? '#0284c7' : 'var(--muted)'}">${t2LeftTxt}</text>
+            <rect x="268" y="122" width="218" height="25" rx="6" fill="var(--card)" stroke="${stage >= 2 ? '#0d9488' : 'var(--border)'}" stroke-width="1.3"/>
+            <text x="377" y="138" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage >= 2 ? '#0d9488' : 'var(--muted)'}">${t2RightTxt}</text>
+
+            <!-- Tier 3 (y = 160..186): Chymotrypsin Overlapping Contigs C1 & C2 -->
+            <rect x="34" y="160" width="144" height="25" rx="6" fill="var(--card)" stroke="${stage >= 3 ? '#7c3aed' : 'var(--border)'}" stroke-width="1.3"/>
+            <text x="106" y="176" text-anchor="middle" font-size="9.0" font-weight="850" fill="${stage >= 3 ? '#7c3aed' : 'var(--muted)'}">${t3LeftTxt}</text>
+            <rect x="194" y="160" width="292" height="25" rx="6" fill="var(--card)" stroke="${stage >= 3 ? '#059669' : 'var(--border)'}" stroke-width="1.3"/>
+            <text x="340" y="176" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage >= 3 ? '#059669' : 'var(--muted)'}">${t3RightTxt}</text>
+
+            <!-- Footer Legend Row (y = 215) -->
+            <text x="260" y="215" text-anchor="middle" font-size="9.4" font-weight="850" fill="var(--fg)">${stage >= 3 ? 'Khớp 3 tầng Contig: Val(3)–Phe(6)–Lys(4)–Ala(2)–Glu(5)–Gly(1)' : 'Quy ước mã: Gly=1, Ala=2, Val=3, Lys=4, Glu=5, Phe=6'}</text>
+          `;
+        } else if (cfg.mode === 'haworth') {
+          // 405-2: Accurate 6-Membered Pyranose Haworth Perspective Ring (upper-right O, thickened front edge, C5 -CH2OH, C1 anomeric flip)
+          const pctBeta = val;
+          const rot = (pctBeta / 100) * 18.7 + (1 - pctBeta / 100) * 112.2;
+          const drawPyranose = (cx, cy, isBeta, pct) => `
+            <!-- Pyranose Ring Plane & Back Bonds -->
+            <polygon points="${cx - 22},${cy - 18} ${cx + 22},${cy - 18} ${cx + 44},${cy + 4} ${cx + 22},${cy + 24} ${cx - 22},${cy + 24} ${cx - 44},${cy + 4}" fill="var(--card)"/>
+            <polyline points="${cx - 44},${cy + 4} ${cx - 22},${cy - 18} ${cx + 22},${cy - 18} ${cx + 44},${cy + 4}" fill="none" stroke="#0284c7" stroke-width="1.9"/>
+            <!-- Thickened Lower-Front Haworth 3D Perspective Edge (C4-C3-C2-C1) -->
+            <polygon points="${cx - 44},${cy + 4} ${cx - 21},${cy + 21.5} ${cx + 21},${cy + 21.5} ${cx + 44},${cy + 4} ${cx + 23},${cy + 26.2} ${cx - 23},${cy + 26.2}" fill="#0284c7"/>
+            <!-- Upper-Right Ring Oxygen Atom -->
+            <circle cx="${cx + 22}" cy="${cy - 18}" r="7.5" fill="#dc2626"/>
+            <text x="${cx + 22}" y="${cy - 14.8}" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">O</text>
+            <!-- C5 -CH2OH equatorial-up & C2, C3, C4 D-glucose axial OH ticks -->
+            <line x1="${cx - 22}" y1="${cy - 18}" x2="${cx - 22}" y2="${cy - 40}" stroke="var(--fg)" stroke-width="1.8"/>
+            <text x="${cx - 22}" y="${cy - 44}" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">CH₂OH</text>
+            <line x1="${cx - 44}" y1="${cy + 4}" x2="${cx - 44}" y2="${cy + 19}" stroke="var(--muted)" stroke-width="1.4"/>
+            <line x1="${cx - 22}" y1="${cy + 24}" x2="${cx - 22}" y2="${cy + 9}" stroke="var(--muted)" stroke-width="1.4"/>
+            <line x1="${cx + 22}" y1="${cy + 24}" x2="${cx + 22}" y2="${cy + 37}" stroke="var(--muted)" stroke-width="1.4"/>
+            <!-- C1 Anomeric -OH (axial-down alpha vs equatorial-up beta) -->
+            <line x1="${cx + 44}" y1="${cy + 4}" x2="${cx + 44}" y2="${isBeta ? cy - 22 : cy + 30}" stroke="${isBeta ? '#059669' : '#d97706'}" stroke-width="2.5"/>
+            <text x="${cx + 44}" y="${isBeta ? cy - 27 : cy + 42}" text-anchor="middle" font-size="9.4" font-weight="900" fill="${isBeta ? '#059669' : '#d97706'}">OH(${isBeta ? 'β' : 'α'})</text>
+            <text x="${cx}" y="${cy + 62}" text-anchor="middle" font-size="9.3" font-weight="850" fill="var(--fg)">${isBeta ? 'β-D-Glucozơ (+18.7°)' : 'α-D-Glucozơ (+112.2°)'}</text>
+            <text x="${cx}" y="${cy + 79}" text-anchor="middle" font-size="9.3" font-weight="900" fill="${isBeta ? '#059669' : '#d97706'}">Tỉ phần: ${pct.toFixed(1)}%</text>
+          `;
+
+          const angRad = ((90 - rot) * Math.PI) / 180;
+          const pxPol = 458 + 14 * Math.cos(angRad), pyPol = 110 - 14 * Math.sin(angRad);
+
+          contentSvg = `
+            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            ${drawPyranose(102, 122, false, 100 - pctBeta)}
+            <!-- Open-Chain Aldehyde Mutarotation Bridge -->
+            <text x="210" y="106" text-anchor="middle" font-size="9.0" font-weight="850" fill="#7c3aed">–CH=O</text>
+            <line x1="186" y1="120" x2="232" y2="120" stroke="#0284c7" stroke-width="1.8"/>
+            <polygon points="235,120 228,116.5 228,123.5" fill="#0284c7"/>
+            <line x1="234" y1="128" x2="188" y2="128" stroke="#0284c7" stroke-width="1.8"/>
+            <polygon points="185,128 192,124.5 192,131.5" fill="#0284c7"/>
+            <text x="210" y="145" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">Mở vòng</text>
+            ${drawPyranose(320, 122, true, pctBeta)}
+
+            <!-- Optical Polarimeter Readout Card -->
+            <rect x="418" y="60" width="80" height="122" rx="8" fill="var(--card)" stroke="#7c3aed" stroke-width="1.5"/>
+            <text x="458" y="78" text-anchor="middle" font-size="9.2" font-weight="850" fill="#7c3aed">Phân cực kế</text>
+            <circle cx="458" cy="110" r="18" fill="rgba(124,58,237,0.08)" stroke="#7c3aed" stroke-width="1.3"/>
+            <line x1="458" y1="110" x2="${pxPol.toFixed(1)}" y2="${pyPol.toFixed(1)}" stroke="#dc2626" stroke-width="2.2"/>
+            <text x="458" y="148" text-anchor="middle" font-size="10.8" font-weight="900" fill="var(--fg)">+${rot.toFixed(1)}°</text>
+            <text x="458" y="168" text-anchor="middle" font-size="9.0" font-weight="800" fill="#059669">Đích: +52.7°</text>
+          `;
+        } else if (cfg.mode === 'alkaline_pept') {
+          // 405-3: Polymeric/Oligomeric n = 5 Monomer Rings with (n - 1) = 4 Cleaved Linkages & Glu Side-Chain -COOH (>= 18 geom!)
+          const mons = [
+            { lbl: 'Gly', col: '#0284c7' },
+            { lbl: 'Ala', col: '#0d9488' },
+            { lbl: 'Glu*', col: '#7c3aed', extraCooh: true },
+            { lbl: 'Gly', col: '#0284c7' },
+            { lbl: 'Ala', col: '#0d9488', termCooh: true }
+          ];
+          const chainSvg = mons.map((m, i) => {
+            const cx = 58 + i * 74, cy = 98;
+            const hex = `${cx - 19},${cy} ${cx - 10},${cy - 16} ${cx + 10},${cy - 16} ${cx + 19},${cy} ${cx + 10},${cy + 16} ${cx - 10},${cy + 16}`;
+            const linkX = cx + 37;
+            const bridge = i < 4 ? `
+              <polyline points="${cx + 19},${cy} ${linkX},${cy + 6} ${cx + 55},${cy}" fill="none" stroke="var(--fg)" stroke-width="2.0"/>
+              <line x1="${linkX}" y1="${cy - 14}" x2="${linkX}" y2="${cy + 18}" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="3,2"/>
+              <circle cx="${linkX}" cy="${cy - 16}" r="2.8" fill="#d97706"/>
+            ` : '';
+            const branch = m.extraCooh
+              ? `<line x1="${cx}" y1="${cy + 16}" x2="${cx}" y2="${cy + 31}" stroke="#dc2626" stroke-width="2.2"/><circle cx="${cx}" cy="${cy + 34}" r="3.5" fill="#dc2626"/><text x="${cx}" y="${cy + 48}" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">–COOH nhánh</text>`
+              : (m.termCooh ? `<line x1="${cx + 19}" y1="${cy}" x2="${cx + 31}" y2="${cy}" stroke="#dc2626" stroke-width="2.0"/><circle cx="${cx + 33}" cy="${cy}" r="3.2" fill="#dc2626"/>` : '');
+            return `
+              <polygon points="${hex}" fill="var(--card)" stroke="${m.col}" stroke-width="1.9"/>
+              <text x="${cx}" y="${cy + 3.5}" text-anchor="middle" font-size="9.3" font-weight="900" fill="${m.col}">${m.lbl}</text>
+              ${bridge}
+              ${branch}
             `;
           }).join('');
 
           contentSvg = `
             <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="36" y="64" font-size="10" font-weight="900" fill="#0284c7">Đầu N (–NH₂)</text>
-            <text x="484" y="64" text-anchor="end" font-size="10" font-weight="900" fill="#059669">Đầu C (–COOH)</text>
-            ${boxes}
-            ${stage >= 1 ? `<line x1="104" y1="74" x2="104" y2="156" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/><text x="104" y="70" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">✂ Edman</text>` : ''}
-            ${stage >= 2 ? `<line x1="256" y1="74" x2="256" y2="162" stroke="#0d9488" stroke-width="2.2" stroke-dasharray="4,2"/><text x="256" y="176" text-anchor="middle" font-size="9.3" font-weight="900" fill="#0d9488">✂ Trypsin (sau Lys → 3 + 3)</text>` : ''}
-            ${stage >= 3 ? `<line x1="180" y1="74" x2="180" y2="156" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="4,2"/><text x="180" y="70" text-anchor="middle" font-size="9.2" font-weight="900" fill="#7c3aed">✂ Chymotrypsin (sau Phe)</text>` : ''}
-            <text x="260" y="214" text-anchor="middle" font-size="9.8" font-weight="850" fill="var(--fg)">${stage >= 3 ? 'Chồng lấp mảnh T₂: Ala–Glu + Glu–Gly ⇒ Ala–Glu–Gly' : 'Quy ước: Gly=1, Ala=2, Val=3, Lys=4, Glu=5, Phe=6'}</text>
-          `;
-        } else if (cfg.mode === 'haworth') {
-          // 405-2: Haworth alpha vs beta D-glucopyranose mutarotation
-          const pctBeta = val;
-          const rot = (pctBeta / 100) * 18.7 + (1 - pctBeta / 100) * 112.2;
-          const drawPyranose = (cx, cy, isBeta, pct) => `
-            <polygon points="${cx - 32},${cy - 22} ${cx + 22},${cy - 22} ${cx + 46},${cy + 4} ${cx + 22},${cy + 30} ${cx - 32},${cy + 30} ${cx - 52},${cy + 4}" fill="var(--card)" stroke="#0284c7" stroke-width="2"/>
-            <circle cx="${cx + 22}" cy="${cy - 22}" r="8.5" fill="#dc2626"/><text x="${cx + 22}" y="${cy - 18.8}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">O</text>
-            <!-- C5 CH2OH up -->
-            <line x1="${cx - 32}" y1="${cy - 22}" x2="${cx - 32}" y2="${cy - 44}" stroke="var(--fg)" stroke-width="1.8"/>
-            <text x="${cx - 32}" y="${cy - 48}" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--fg)">CH₂OH</text>
-            <!-- C1 Anomeric OH (up for beta, down for alpha) -->
-            <line x1="${cx + 46}" y1="${cy + 4}" x2="${cx + 46}" y2="${isBeta ? cy - 24 : cy + 32}" stroke="${isBeta ? '#059669' : '#d97706'}" stroke-width="2.4"/>
-            <text x="${cx + 46}" y="${isBeta ? cy - 29 : cy + 44}" text-anchor="middle" font-size="9.8" font-weight="900" fill="${isBeta ? '#059669' : '#d97706'}">OH (${isBeta ? 'β' : 'α'})</text>
-            <text x="${cx}" y="${cy + 62}" text-anchor="middle" font-size="9.6" font-weight="850" fill="var(--fg)">${isBeta ? 'β-D-Glucozơ (+18.7°)' : 'α-D-Glucozơ (+112.2°)'}</text>
-            <text x="${cx}" y="${cy + 78}" text-anchor="middle" font-size="9.5" font-weight="900" fill="${isBeta ? '#059669' : '#d97706'}">Tỉ phần: ${pct.toFixed(1)}%</text>
-          `;
+            <text x="260" y="59" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--fg)">Chuỗi n = 5 Gốc Monome &amp; Cắt (n − 1) = 4 Liên Kết Bằng NaOH Dư</text>
+            ${chainSvg}
+            <!-- Porcelain Evaporation Dish on Right (x = 420..492) -->
+            <path d="M 424 102 Q 458 128 492 102 Z" fill="rgba(16,185,129,0.18)" stroke="#059669" stroke-width="1.8"/>
+            <polygon points="438,104 452,95 466,99 478,104" fill="#059669" opacity="0.65"/>
+            <line x1="458" y1="90" x2="458" y2="75" stroke="#0284c7" stroke-width="1.6"/>
+            <polygon points="458,71 454.5,77 461.5,77" fill="#0284c7"/>
+            <text x="458" y="130" text-anchor="middle" font-size="9.0" font-weight="850" fill="#0284c7">${stage >= 2 ? '−0.20 H₂O↑' : 'Cô cạn'}</text>
 
-          contentSvg = `
-            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            ${drawPyranose(118, 122, false, 100 - pctBeta)}
-            <text x="236" y="128" text-anchor="middle" font-size="16" font-weight="900" fill="#0284c7">⇌</text>
-            <text x="236" y="146" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Mở vòng &lt;0.01%</text>
-            ${drawPyranose(352, 122, true, pctBeta)}
-            <rect x="424" y="64" width="72" height="92" rx="8" fill="var(--card)" stroke="#7c3aed" stroke-width="1.5"/>
-            <text x="460" y="84" text-anchor="middle" font-size="9.3" font-weight="850" fill="#7c3aed">Phân cực kế</text>
-            <text x="460" y="114" text-anchor="middle" font-size="11.2" font-weight="900" fill="var(--fg)">+${rot.toFixed(1)}°</text>
-            <text x="460" y="142" text-anchor="middle" font-size="9.1" font-weight="800" fill="#059669">Đích: +52.7°</text>
-          `;
-        } else if (cfg.mode === 'alkaline_pept') {
-          // 405-3: Pentapeptide (Gly)2(Ala)2(Glu) + NaOH mass conservation
-          contentSvg = `
-            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="62" text-anchor="middle" font-size="10.5" font-weight="900" fill="var(--fg)">Sơ Đồ Bảo Toàn Khối Lượng &amp; Nhóm –COOH Khi Thủy Phân Kiềm Pentapeptit</text>
-            <rect x="28" y="82" width="142" height="104" rx="8" fill="var(--card)" stroke="#0284c7" stroke-width="1.5"/>
-            <text x="99" y="103" text-anchor="middle" font-size="10" font-weight="900" fill="#0284c7">0.10 mol (Gly)₂(Ala)₂Glu</text>
-            <text x="99" y="123" text-anchor="middle" font-size="9.4" fill="var(--fg)">• 4 liên kết –CO–NH–</text>
-            <text x="99" y="141" text-anchor="middle" font-size="9.4" font-weight="800" fill="#dc2626">• 2 đầu –COOH tự do!</text>
-            <text x="99" y="162" text-anchor="middle" font-size="9.5" font-weight="850" fill="var(--muted)">${stage >= 1 ? 'M = 403 ⇒ m(P) = 40.3 g' : 'M = 2·75+2·89+147−4·18'}</text>
+            <!-- Bottom Clean Mass-Conservation Ledger (0px panel bleed!) -->
+            <line x1="28" y1="158" x2="492" y2="158" stroke="var(--border)" stroke-dasharray="4,3"/>
+            <text x="98" y="177" text-anchor="middle" font-size="9.3" font-weight="900" fill="#0284c7">0.10 mol (Gly)₂(Ala)₂Glu</text>
+            <text x="98" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">${stage >= 1 ? 'M = 403 ⇒ m(P) = 40.30 g' : 'n=5 gốc − (n−1)=4 H₂O'}</text>
+            <text x="98" y="216" text-anchor="middle" font-size="9.0" fill="var(--muted)">4 liên kết cắt + 2 đầu –COOH</text>
 
-            <text x="184" y="136" text-anchor="middle" font-size="13" font-weight="900" fill="var(--fg)">+</text>
-            <rect x="198" y="92" width="102" height="84" rx="8" fill="var(--card)" stroke="#d97706" stroke-width="1.5"/>
-            <text x="249" y="116" text-anchor="middle" font-size="10" font-weight="900" fill="#d97706">0.70 mol NaOH</text>
-            <text x="249" y="138" text-anchor="middle" font-size="9.3" fill="var(--fg)">${stage >= 2 ? 'Pư: 0.60 | Dư: 0.10' : 'm(NaOH) = 28.0 g'}</text>
-            <text x="249" y="158" text-anchor="middle" font-size="9.3" font-weight="800" fill="#0284c7">${stage >= 2 ? 'Tách 0.20 mol H₂O' : 'Đếm số NaOH phản ứng'}</text>
+            <text x="260" y="177" text-anchor="middle" font-size="9.3" font-weight="900" fill="#d97706">+ 0.70 mol NaOH (28.0 g)</text>
+            <text x="260" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--fg)">${stage >= 2 ? 'Pư: 0.60 mol | Dư: 0.10 mol' : 'Trung hòa tổng 6 nhóm axit'}</text>
+            <text x="260" y="216" text-anchor="middle" font-size="9.0" font-weight="800" fill="#0284c7">${stage >= 2 ? 'Sinh 0.20 mol H₂O (3.60 g)' : 'Kiểm toán lượng H₂O tách ra'}</text>
 
-            <text x="316" y="136" text-anchor="middle" font-size="14" font-weight="900" fill="#059669">⟶</text>
-            <rect x="332" y="82" width="158" height="104" rx="8" fill="var(--card)" stroke="#059669" stroke-width="1.6"/>
-            <text x="411" y="102" text-anchor="middle" font-size="10" font-weight="900" fill="#059669">Rắn khan sau cô cạn</text>
-            <text x="411" y="122" text-anchor="middle" font-size="9.3" fill="var(--fg)">0.20 GlyNa + 0.20 AlaNa</text>
-            <text x="411" y="140" text-anchor="middle" font-size="9.3" font-weight="800" fill="#7c3aed">+ 0.10 GluNa₂ (2 Na!)</text>
-            <text x="411" y="158" text-anchor="middle" font-size="9.3" fill="var(--fg)">+ 0.10 mol NaOH dư</text>
-            <text x="411" y="177" text-anchor="middle" font-size="10" font-weight="900" fill="#059669">${stage === 4 ? 'm = 64.7 g' : (stage === 3 ? '40.3 + 28.0 − 0.20×18' : 'm = ? g')}</text>
+            <text x="424" y="177" text-anchor="middle" font-size="9.3" font-weight="900" fill="#059669">⟶ Rắn khan cô cạn</text>
+            <text x="424" y="196" text-anchor="middle" font-size="9.1" font-weight="800" fill="#7c3aed">GlyNa + AlaNa + GluNa₂</text>
+            <text x="424" y="216" text-anchor="middle" font-size="9.8" font-weight="900" fill="#059669">${stage === 4 ? 'm(rắn) = 64.7 g' : (stage === 3 ? '40.3 + 28.0 − 3.6 g' : 'm(rắn) = ? g')}</text>
           `;
         } else {
-          // 405-4: BHC 3-Step Green Ibuprofen Cascade
+          // 405-4: BHC 3-Step Green Catalytic Ibuprofen Pathway with Benzene Hexagon Intermediates & Brown 6-step AE comparison
           const steps = [
-            { t: 'Isobutylbenzen', sub: '1.000 kmol (134.0 kg)', h: 'Nguyên liệu đầu', col: '#0284c7', ok: true },
-            { t: 'Bước 1: Friedel–Crafts', sub: '+(CH₃CO)₂O / HF', h: 'h₁ = 90.0%', col: '#0d9488', ok: stage >= 1 },
-            { t: 'Bước 2: Hiđro hóa', sub: '+H₂ / Raney-Ni', h: 'h₂ = 98.0%', col: '#d97706', ok: stage >= 2 },
-            { t: 'Bước 3: Cacbonyl hóa', sub: '+CO / xúc tác Pd', h: stage === 4 ? '174.42 kg Ibuprofen' : 'h₃ = 96.0%', col: '#059669', ok: stage >= 3 }
+            { t: 'Isobutylbenzen', cond: '1.00 kmol (134 kg)', h: 'Nguyên liệu đầu', col: '#0284c7', ok: true, kind: 0 },
+            { t: '1. Friedel–Crafts', cond: '(CH₃CO)₂O / HF', h: 'h₁ = 90.0%', col: '#0d9488', ok: stage >= 1, kind: 1 },
+            { t: '2. Hiđro hóa', cond: 'H₂ / Raney-Ni', h: 'h₂ = 98.0%', col: '#d97706', ok: stage >= 2, kind: 2 },
+            { t: '3. Cacbonyl hóa', cond: 'CO / xúc tác Pd', h: stage === 4 ? '174.42 kg Ibuprofen' : 'h₃ = 96.0%', col: '#059669', ok: stage >= 3, kind: 3 }
           ];
+          const drawArStep = (cx, cy, kind, col) => {
+            const bx = cx - 3;
+            const hex = `${bx - 12},${cy} ${bx - 6},${cy - 10.5} ${bx + 6},${cy - 10.5} ${bx + 12},${cy} ${bx + 6},${cy + 10.5} ${bx - 6},${cy + 10.5}`;
+            let rhs = '';
+            if (kind === 1) {
+              rhs = `<polyline points="${bx + 12},${cy} ${bx + 23},${cy} ${bx + 29},${cy + 8}" fill="none" stroke="${col}" stroke-width="1.7"/><line x1="${bx + 23}" y1="${cy}" x2="${bx + 23}" y2="${cy - 10}" stroke="#dc2626" stroke-width="1.8"/>`;
+            } else if (kind === 2) {
+              rhs = `<polyline points="${bx + 12},${cy} ${bx + 23},${cy} ${bx + 29},${cy + 8}" fill="none" stroke="${col}" stroke-width="1.7"/><line x1="${bx + 23}" y1="${cy}" x2="${bx + 23}" y2="${cy - 9}" stroke="#d97706" stroke-width="1.7"/><circle cx="${bx + 23}" cy="${cy - 10.5}" r="2.2" fill="#d97706"/>`;
+            } else if (kind === 3) {
+              rhs = `<polyline points="${bx + 12},${cy} ${bx + 22},${cy} ${bx + 30},${cy - 6}" fill="none" stroke="${col}" stroke-width="1.8"/><line x1="${bx + 22}" y1="${cy}" x2="${bx + 22}" y2="${cy + 9}" stroke="${col}" stroke-width="1.6"/><circle cx="${bx + 31.5}" cy="${cy - 7}" r="2.6" fill="#059669"/>`;
+            }
+            return `
+              <polyline points="${bx - 29},${cy - 7} ${bx - 21},${cy} ${bx - 12},${cy}" fill="none" stroke="var(--fg)" stroke-width="1.6"/>
+              <line x1="${bx - 21}" y1="${cy}" x2="${bx - 28}" y2="${cy + 7}" stroke="var(--fg)" stroke-width="1.6"/>
+              <polygon points="${hex}" fill="none" stroke="${col}" stroke-width="1.7"/>
+              <circle cx="${bx}" cy="${cy}" r="5.5" fill="none" stroke="${col}" stroke-width="1.2"/>
+              ${rhs}
+            `;
+          };
+
           contentSvg = `
             <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="62" text-anchor="middle" font-size="10.5" font-weight="900" fill="var(--fg)">Dây Chuyền Hóa Học Xanh BHC 3 Bước Tổng Hợp Hoạt Chất Ibuprofen</text>
+            <text x="260" y="58" text-anchor="middle" font-size="10.0" font-weight="900" fill="var(--fg)">Tổng Hợp Xanh Xúc Tác BHC 3 Bước Điều Chế Hoạt Chất Ibuprofen</text>
             ${steps.map((s, i) => {
-              const x = 24 + i * 121;
+              const x = 23 + i * 121;
               return `
-                ${i > 0 ? `<line x1="${x - 13}" y1="128" x2="${x}" y2="128" stroke="var(--fg)" stroke-width="2"/>` : ''}
-                <rect x="${x}" y="82" width="108" height="96" rx="8" fill="var(--card)" stroke="${s.ok ? s.col : 'var(--border)'}" stroke-width="1.8"/>
-                <text x="${x + 54}" y="104" text-anchor="middle" font-size="9.4" font-weight="900" fill="${s.col}">${s.t}</text>
-                <text x="${x + 54}" y="128" text-anchor="middle" font-size="9.1" fill="var(--fg)">${s.sub}</text>
-                <text x="${x + 54}" y="156" text-anchor="middle" font-size="9.6" font-weight="900" fill="${s.col}">${s.h}</text>
+                ${i > 0 ? `<line x1="${x - 12}" y1="122" x2="${x - 2}" y2="122" stroke="var(--fg)" stroke-width="1.9"/><polygon points="${x},122 ${x - 5.5},118.8 ${x - 5.5},125.2" fill="var(--fg)"/>` : ''}
+                <rect x="${x}" y="68" width="109" height="110" rx="8" fill="var(--card)" stroke="${s.ok ? s.col : 'var(--border)'}" stroke-width="1.7"/>
+                <text x="${x + 54.5}" y="84" text-anchor="middle" font-size="9.1" font-weight="900" fill="${s.col}">${s.t}</text>
+                ${drawArStep(x + 54.5, 113, s.kind, s.col)}
+                <text x="${x + 54.5}" y="146" text-anchor="middle" font-size="9.0" fill="var(--fg)">${s.cond}</text>
+                <text x="${x + 54.5}" y="167" text-anchor="middle" font-size="9.1" font-weight="900" fill="${s.col}">${s.h}</text>
               `;
             }).join('')}
-            <text x="260" y="210" text-anchor="middle" font-size="9.8" font-weight="850" fill="#7c3aed">${stage >= 3 ? 'H(tổng) = 0.90 × 0.98 × 0.96 = 84.672% • Độ kinh tế nguyên tử AE = 77.4%' : 'Bảo toàn 1 : 1 khung nhân thơm từ C₁₀H₁₄ (M = 134) sang Ibuprofen C₁₃H₁₈O₂ (M = 206)'}</text>
+            <!-- Green Chemistry Atom Economy Comparison vs Brown 6-Step Route -->
+            <rect x="34" y="188" width="138" height="10" rx="4" fill="#059669" opacity="0.88"/>
+            <rect x="34" y="203" width="72" height="8" rx="4" fill="#d97706" opacity="0.72"/>
+            <text x="180" y="197" font-size="9.1" font-weight="900" fill="#059669">BHC 3 bước xúc tác: AE = 77.4% ${stage >= 3 ? '• H(tổng) = 84.67%' : ''}</text>
+            <text x="180" y="212" font-size="9.0" font-weight="750" fill="var(--muted)">Quy trình cũ Brown 6 bước: AE = 40.1% (nhiều chất thải muối)</text>
           `;
         }
 
@@ -1484,7 +2138,7 @@
   }
 
   /* ========================================================================
-     ENGINE 406: PHỔ KHỐI EI-MS, PHỔ HỒNG NGOẠI IR & ĐỘ BẤT BÃO HÒA DBE
+     ENGINE 406: PHỔ KHỐI EI-MS, ĐỒNG VỊ HALOGEN, DBE & GIẾNG THẾ HOOKE IR
      ======================================================================== */
   function createSpectroscopyLab(cfg) {
     return function (mountEl) {
@@ -1497,36 +2151,38 @@
         let specSvg = '';
 
         if (cfg.mode === 'ms_ir') {
-          // 406-1: Combined IR Transmittance (left) + EI-MS m/z Stick Spectrum (right)
-          // Left IR plot x=46..234, y=62..196 (wavenumber 3600 -> 1000 cm-1)
+          // 406-1: Calibrated IR Transmittance (left) + EI-MS Stick Spectrum with McLafferty m/z = 58 (0px overlap!)
           const irPts = [];
           for (let i = 0; i <= 64; i++) {
             const wn = 3600 - (i / 64) * 2600;
-            const dipCO = 78 * Math.exp(-Math.pow((wn - 1718) / 38, 2));
-            const dipCH = 36 * Math.exp(-Math.pow((wn - 2960) / 70, 2));
+            const dipCO = 76 * Math.exp(-Math.pow((wn - 1718) / 38, 2));
+            const dipCH = 34 * Math.exp(-Math.pow((wn - 2960) / 70, 2));
             const pctT = 92 - dipCO - dipCH;
             const px = 46 + (i / 64) * 188;
-            const py = 196 - (pctT / 100) * 130;
+            const py = 194 - (pctT / 100) * 116;
             irPts.push(`${px.toFixed(1)},${py.toFixed(1)}`);
           }
+          const irTicks = [3300, 1718, 1200].map(wn => {
+            const tx = 46 + ((3600 - wn) / 2600) * 188;
+            return `<line x1="${tx.toFixed(1)}" y1="194" x2="${tx.toFixed(1)}" y2="197.5" stroke="var(--muted)" stroke-width="1.2"/>`;
+          }).join('');
 
-          // Right MS stick plot x=284..488, y=62..196 (m/z 10..100)
           const msPeaks = [
             { mz: 15, h: 18, lbl: '15' },
             { mz: 29, h: 22, lbl: '29' },
             { mz: 43, h: 100, lbl: '43 (Base)', col: '#dc2626' },
-            { mz: 58, h: 38, lbl: stage >= 3 ? '58 (McLafferty)' : 'm(Mc) = ?', col: '#7c3aed' },
+            { mz: 58, h: 42, lbl: stage >= 3 ? '58 (Mc)' : 'm(Mc)=?', col: '#7c3aed' },
             { mz: 71, h: 16, lbl: '71' },
-            { mz: 86, h: 28, lbl: '86 (M⁺•)', col: '#0284c7' }
+            { mz: 86, h: 30, lbl: '86 (M⁺•)', col: '#0284c7' }
           ];
           const mapMz = (m) => 284 + ((m - 10) / 90) * 204;
           const sticks = msPeaks.map(pk => {
             const x = mapMz(pk.mz);
-            const yTop = 196 - (pk.h / 100) * 124;
+            const yTop = 194 - (pk.h / 100) * 102; // Base peak yTop = 92 -> label at 85 (14px clear below title!)
             const c = pk.col || 'var(--fg)';
             return `
-              <line x1="${x.toFixed(1)}" y1="196" x2="${x.toFixed(1)}" y2="${yTop.toFixed(1)}" stroke="${c}" stroke-width="${pk.col ? 3 : 1.8}"/>
-              ${pk.col ? `<text x="${x.toFixed(1)}" y="${(yTop - 5).toFixed(1)}" text-anchor="middle" font-size="9.2" font-weight="900" fill="${c}">${pk.lbl}</text>` : ''}
+              <line x1="${x.toFixed(1)}" y1="194" x2="${x.toFixed(1)}" y2="${yTop.toFixed(1)}" stroke="${c}" stroke-width="${pk.col ? 2.8 : 1.8}"/>
+              ${pk.col ? `<circle cx="${x.toFixed(1)}" cy="${yTop.toFixed(1)}" r="2.4" fill="${c}"/><text x="${x.toFixed(1)}" y="${(yTop - 6).toFixed(1)}" text-anchor="middle" font-size="9.1" font-weight="900" fill="${c}">${pk.lbl}</text>` : ''}
             `;
           }).join('');
 
@@ -1534,102 +2190,179 @@
 
           specSvg = `
             <rect x="14" y="42" width="232" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="130" y="58" text-anchor="middle" font-size="10" font-weight="900" fill="var(--fg)">Phổ Hồng Ngoại IR (%T)</text>
-            <line x1="46" y1="64" x2="46" y2="196" stroke="var(--fg)" stroke-width="1.2"/>
-            <line x1="46" y1="196" x2="234" y2="196" stroke="var(--fg)" stroke-width="1.2"/>
+            <text x="130" y="57" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--fg)">Phổ Hồng Ngoại IR (%T)</text>
+            <line x1="46" y1="194" x2="46" y2="70" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="46,66 43.3,71 48.7,71" fill="var(--fg)"/>
+            <line x1="46" y1="194" x2="234" y2="194" stroke="var(--fg)" stroke-width="1.2"/>
+            ${irTicks}
             <polyline points="${irPts.join(' ')}" fill="none" stroke="#0d9488" stroke-width="2.1"/>
-            ${stage >= 2 ? `<text x="182" y="212" text-anchor="middle" font-size="9.2" font-weight="900" fill="#dc2626">1718 cm⁻¹ (C=O xeton)</text>` : `<text x="140" y="212" text-anchor="middle" font-size="9.2" fill="var(--muted)">3600 ⟶ 1000 cm⁻¹</text>`}
-            <text x="130" y="227" text-anchor="middle" font-size="9.1" fill="var(--muted)">Không có O–H (3300) &amp; CHO (2720)</text>
+            ${stage >= 2 ? `<text x="166" y="211" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">1718 cm⁻¹ (C=O xeton)</text>` : `<text x="140" y="211" text-anchor="middle" font-size="9.1" fill="var(--muted)">3600 ⟶ 1000 cm⁻¹</text>`}
+            <text x="130" y="226" text-anchor="middle" font-size="9.0" fill="var(--muted)">Vắng mặt O–H (3300) &amp; CHO (2720)</text>
 
             <rect x="254" y="42" width="252" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="380" y="58" text-anchor="middle" font-size="10" font-weight="900" fill="var(--fg)">Phổ Khối EI-MS (Cường độ %)</text>
-            <line x1="284" y1="64" x2="284" y2="196" stroke="var(--fg)" stroke-width="1.2"/>
-            <line x1="284" y1="196" x2="488" y2="196" stroke="var(--fg)" stroke-width="1.2"/>
+            <text x="380" y="57" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--fg)">Phổ Khối EI-MS (Cường Độ %)</text>
+            <line x1="284" y1="194" x2="284" y2="70" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="284,66 281.3,71 286.7,71" fill="var(--fg)"/>
+            <line x1="284" y1="194" x2="490" y2="194" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="494,194 489,191.3 489,196.7" fill="var(--fg)"/>
             ${sticks}
-            <line x1="${curX.toFixed(1)}" y1="66" x2="${curX.toFixed(1)}" y2="196" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3,3"/>
-            <text x="386" y="214" text-anchor="middle" font-size="9.3" font-weight="800" fill="var(--muted)">Trục tỉ số khối / điện tích m/z (con trỏ: ${cursor})</text>
-            <text x="386" y="228" text-anchor="middle" font-size="9.3" font-weight="850" fill="#0284c7">${stage >= 1 ? 'CTPT: C₅H₁₀O (DBE = 1)' : 'M⁺• = 86 • %C = 69.77%, %H = 11.63%'}</text>
+            <line x1="${curX.toFixed(1)}" y1="72" x2="${curX.toFixed(1)}" y2="194" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3,3"/>
+            <text x="386" y="212" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">Tỉ số m/z (con trỏ quét: ${cursor})</text>
+            <text x="386" y="227" text-anchor="middle" font-size="9.2" font-weight="850" fill="#0284c7">${stage >= 1 ? 'CTPT: C₅H₁₀O (DBE = 1)' : 'M⁺• = 86 • %C = 69.77%, %H = 11.63%'}</text>
           `;
         } else if (cfg.mode === 'isotope_ms') {
-          // 406-2: M : M+2 : M+4 Isotope Multiplet for C2H4BrCl
+          // 406-2: Cl-CH2-CH2-Br Halogen Molecular Structure + M : M+2 : M+4 = 3 : 4 : 1 Isotopic Multiplet (>= 18 geom!)
           const bars = [
-            { mz: 142, tag: '[M]⁺• (³⁵Cl + ⁷⁹Br)', rel: 75, ratioTxt: stage >= 1 ? '3/8' : '?' },
-            { mz: 144, tag: '[M+2]⁺• (³⁵Cl⁸¹Br + ³⁷Cl⁷⁹Br)', rel: 100, ratioTxt: stage >= 2 ? '4/8 (Base cụm)' : '?' },
-            { mz: 146, tag: '[M+4]⁺• (³⁷Cl + ⁸¹Br)', rel: 25, ratioTxt: stage >= 3 ? '1/8' : '?' }
+            { mz: 142, sub: '³⁵Cl⁷⁹Br', rel: 75, ratioTxt: stage >= 1 ? '3/8' : '?' },
+            { mz: 144, sub: '³⁵Cl⁸¹Br+³⁷Cl⁷⁹Br', rel: 100, ratioTxt: stage >= 2 ? '4/8 (Base)' : '?' },
+            { mz: 146, sub: '³⁷Cl⁸¹Br', rel: 25, ratioTxt: stage >= 3 ? '1/8' : '?' }
           ];
+          const yTicks = [25, 50, 75, 100].map(p => {
+            const yy = 194 - p * 1.02;
+            return `<line x1="248" y1="${yy.toFixed(1)}" x2="252" y2="${yy.toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/>`;
+          }).join('');
+
           specSvg = `
-            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="61" text-anchor="middle" font-size="10.5" font-weight="900" fill="var(--fg)">Vân Tay Đồng Vị Halogen Của C₂H₄BrCl Trên Cụm Ion Phân Tử EI-MS</text>
-            <line x1="62" y1="74" x2="62" y2="198" stroke="var(--fg)" stroke-width="1.4"/>
-            <line x1="62" y1="198" x2="466" y2="198" stroke="var(--fg)" stroke-width="1.4"/>
+            <!-- Left Card: Molecular Halogen Structure Cl-CH2-CH2-Br -->
+            <rect x="14" y="42" width="194" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="111" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Phân Tử 1-Bromo-2-cloetan</text>
+            <!-- Skeletal bonds & atoms Cl - C1(H2) - C2(H2) - Br -->
+            <line x1="50" y1="118" x2="90" y2="118" stroke="#059669" stroke-width="2.3"/>
+            <line x1="90" y1="118" x2="132" y2="118" stroke="var(--fg)" stroke-width="2.4"/>
+            <line x1="132" y1="118" x2="172" y2="118" stroke="#dc2626" stroke-width="2.3"/>
+            <line x1="90" y1="118" x2="90" y2="88" stroke="var(--muted)" stroke-width="1.6"/>
+            <line x1="90" y1="118" x2="90" y2="148" stroke="var(--muted)" stroke-width="1.6"/>
+            <line x1="132" y1="118" x2="132" y2="88" stroke="var(--muted)" stroke-width="1.6"/>
+            <line x1="132" y1="118" x2="132" y2="148" stroke="var(--muted)" stroke-width="1.6"/>
+            <circle cx="90" cy="83" r="5.5" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+            <circle cx="90" cy="153" r="5.5" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+            <circle cx="132" cy="83" r="5.5" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+            <circle cx="132" cy="153" r="5.5" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+            <circle cx="90" cy="118" r="7" fill="#334155"/><circle cx="132" cy="118" r="7" fill="#334155"/>
+            <circle cx="46" cy="118" r="12" fill="#059669"/><text x="46" y="121.5" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">Cl</text>
+            <circle cx="176" cy="118" r="13.5" fill="#dc2626"/><text x="176" y="121.5" text-anchor="middle" font-size="9.2" font-weight="900" fill="#fff">Br</text>
+            <text x="111" y="182" text-anchor="middle" font-size="9.1" font-weight="850" fill="#059669">³⁵Cl : ³⁷Cl = 3 : 1 (75% : 25%)</text>
+            <text x="111" y="200" text-anchor="middle" font-size="9.1" font-weight="850" fill="#dc2626">⁷⁹Br : ⁸¹Br = 1 : 1 (50% : 50%)</text>
+            <text x="111" y="219" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">Đa thức: (3 + x)(1 + x)</text>
+
+            <!-- Right Card: Calibrated EI-MS Isotopic Multiplet Spectrum -->
+            <rect x="216" y="42" width="290" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="361" y="58" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">Cụm Đồng Vị [M : M+2 : M+4]⁺• Trên EI-MS</text>
+            <line x1="252" y1="194" x2="252" y2="70" stroke="var(--fg)" stroke-width="1.3"/>
+            <polygon points="252,66 249.2,71 254.8,71" fill="var(--fg)"/>
+            <line x1="252" y1="194" x2="486" y2="194" stroke="var(--fg)" stroke-width="1.3"/>
+            <polygon points="490,194 485,191.2 485,196.8" fill="var(--fg)"/>
+            ${yTicks}
             ${bars.map((b, i) => {
-              const x = 136 + i * 124;
-              const h = stage === 0 ? 55 : Math.round(b.rel * 1.08);
+              const x = 294 + i * 74;
+              const h = stage === 0 ? 54 : Math.round(b.rel * 1.00);
               const col = ['#0284c7', '#dc2626', '#7c3aed'][i];
               return `
-                <rect x="${x - 16}" y="${198 - h}" width="32" height="${h}" rx="4" fill="${col}" opacity="${stage === 0 ? 0.35 : 0.9}"/>
-                <text x="${x}" y="${192 - h}" text-anchor="middle" font-size="9.6" font-weight="900" fill="${col}">${b.ratioTxt}</text>
-                <text x="${x}" y="214" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">m/z = ${b.mz}</text>
-                <text x="${x}" y="228" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">${b.tag}</text>
+                <line x1="${x}" y1="194" x2="${x}" y2="${194 - h}" stroke="${col}" stroke-width="6" stroke-linecap="round" opacity="${stage === 0 ? 0.38 : 0.92}"/>
+                <circle cx="${x}" cy="${194 - h}" r="3.6" fill="${col}"/>
+                <text x="${x}" y="${185 - h}" text-anchor="middle" font-size="9.3" font-weight="900" fill="${col}">${b.ratioTxt}</text>
+                <text x="${x}" y="209" text-anchor="middle" font-size="9.2" font-weight="900" fill="var(--fg)">${b.mz}</text>
+                <text x="${x}" y="223" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">${b.sub}</text>
               `;
             }).join('')}
           `;
         } else if (cfg.mode === 'dbe_calc') {
-          // 406-3: DBE & Nitrogen Rule structural decomposer for C12H17ClN2O2
+          // 406-3: DBE & Nitrogen Rule Ring + Pi-Bond Structural Decomposer for C12H17ClN2O2 (>= 16 geom, 0 Stage-0 '5' spoiler!)
           const stepCur = Math.max(stage, Math.round(cursor));
-          specSvg = `
-            <rect x="14" y="42" width="492" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="260" y="62" text-anchor="middle" font-size="10.5" font-weight="900" fill="var(--fg)">Giải Mã Độ Bất Bão Hòa DBE &amp; Quy Tắc Nitơ Cho C₁₂H₁₇ClN₂O₂</text>
-            <rect x="30" y="78" width="214" height="136" rx="8" fill="var(--card)" stroke="#0284c7" stroke-width="1.4"/>
-            <text x="137" y="98" text-anchor="middle" font-size="10" font-weight="900" fill="#0284c7">Kiểm toán hóa trị (Mức quét: ${Math.round(cursor)}/4)</text>
-            <text x="137" y="120" text-anchor="middle" font-size="9.5" font-weight="${stepCur >= 1 ? '850' : '600'}" fill="var(--fg)">• Cacbon (hóa trị 4): C = 12</text>
-            <text x="137" y="139" text-anchor="middle" font-size="9.5" font-weight="${stepCur >= 1 ? '850' : '600'}" fill="#0284c7">• H + Halogen (hóa trị 1): 17 + 1 = 18</text>
-            <text x="137" y="158" text-anchor="middle" font-size="9.5" font-weight="800" fill="#d97706">• Nitơ (hóa trị 3): N = 2 (trừ N!)</text>
-            <text x="137" y="177" text-anchor="middle" font-size="9.5" fill="var(--muted)">• Oxy (hóa trị 2): O = 2 (không đổi DBE)</text>
-            <text x="137" y="199" text-anchor="middle" font-size="9.8" font-weight="900" fill="#059669">${stage >= 2 ? 'DBE = 12 + 1 − (18 − 2)/2' : 'DBE = C + 1 − (H + X − N)/2'}</text>
+          const bx = 312, by = 124;
+          const hexPts = `${bx - 22},${by} ${bx - 11},${by - 19} ${bx + 11},${by - 19} ${bx + 22},${by} ${bx + 11},${by + 19} ${bx - 11},${by + 19}`;
 
-            <rect x="262" y="78" width="228" height="136" rx="8" fill="var(--card)" stroke="#7c3aed" stroke-width="1.4"/>
-            <text x="376" y="98" text-anchor="middle" font-size="10" font-weight="900" fill="#7c3aed">Đối chiếu cấu trúc &amp; Quy tắc Nitơ</text>
-            <polygon points="322,126 340,116 358,126 358,146 340,156 322,146" fill="none" stroke="#0284c7" stroke-width="2" opacity="${stage >= 3 ? '1' : '0.35'}"/>
-            <circle cx="340" cy="136" r="10" fill="none" stroke="#0284c7" stroke-width="1.5" opacity="${stage >= 3 ? '1' : '0.35'}"/>
-            <text x="422" y="132" text-anchor="middle" font-size="9.5" font-weight="850" fill="#0284c7">${stage >= 3 ? 'Vòng thơm: 1 vòng + 3π' : 'Khung thơm + nhóm chức ?'}</text>
-            <text x="422" y="152" text-anchor="middle" font-size="9.5" font-weight="850" fill="#dc2626">${stage >= 3 ? 'Nhóm amit –CONH–: +1π' : 'Tự cộng tổng vòng + π!'}</text>
-            <text x="376" y="182" text-anchor="middle" font-size="9.4" fill="var(--muted)">Nhóm –OH, –Cl, amin no: không góp π</text>
-            <text x="376" y="201" text-anchor="middle" font-size="9.8" font-weight="900" fill="#059669">${stage >= 3 ? 'Quy tắc Nitơ: 2 N (chẵn) ⇒ M = 256 (chẵn)' : 'Kiểm tra tính chẵn lẻ khối lượng phân tử'}</text>
+          specSvg = `
+            <rect x="14" y="42" width="234" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="131" y="59" text-anchor="middle" font-size="9.8" font-weight="900" fill="#0284c7">Kiểm Toán Hóa Trị (Mức ${Math.round(cursor)}/4)</text>
+            <circle cx="32" cy="83" r="3.2" fill="var(--fg)"/><text x="42" y="86.5" font-size="9.2" font-weight="${stepCur >= 1 ? '850' : '650'}" fill="var(--fg)">Cacbon (IV): C = 12</text>
+            <circle cx="32" cy="107" r="3.2" fill="#0284c7"/><text x="42" y="110.5" font-size="9.2" font-weight="${stepCur >= 1 ? '850' : '650'}" fill="#0284c7">H + Cl (I): 17 + 1 = 18</text>
+            <circle cx="32" cy="131" r="3.2" fill="#d97706"/><text x="42" y="134.5" font-size="9.2" font-weight="850" fill="#d97706">Nitơ (III): N = 2 (trừ N!)</text>
+            <circle cx="32" cy="155" r="3.2" fill="var(--muted)"/><text x="42" y="158.5" font-size="9.2" fill="var(--muted)">Oxy (II): O = 2 (0 đổi DBE)</text>
+            <line x1="28" y1="173" x2="234" y2="173" stroke="var(--border)" stroke-dasharray="3,2"/>
+            <text x="131" y="194" text-anchor="middle" font-size="9.5" font-weight="900" fill="#059669">${stage >= 2 ? 'DBE = 12 + 1 − (18 − 2)/2' : 'DBE = C + 1 − (H + X − N)/2'}</text>
+            <text x="131" y="216" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">${stage === 4 ? '⇒ Tổng vòng + liên kết π = 5' : 'Cộng gộp hóa trị tương đương H'}</text>
+
+            <rect x="256" y="42" width="250" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="381" y="59" text-anchor="middle" font-size="9.8" font-weight="900" fill="#7c3aed">Phân Rã Vòng + Liên Kết π &amp; Quy Tắc N</text>
+            <!-- Explicit Benzene Ring (1 ring + 3 pi bonds) + Amide -C(=O)-NH- (+1 pi) + Cl, OH, NR2 -->
+            <polygon points="${hexPts}" fill="var(--card)" stroke="#0284c7" stroke-width="2.0" opacity="${stage >= 3 ? '1' : '0.55'}"/>
+            <line x1="${bx - 16}" y1="${by - 1}" x2="${bx - 8}" y2="${by - 14}" stroke="#0284c7" stroke-width="1.7"/>
+            <line x1="${bx + 9}" y1="${by - 14}" x2="${bx + 17}" y2="${by - 1}" stroke="#0284c7" stroke-width="1.7"/>
+            <line x1="${bx - 8}" y1="${by + 14}" x2="${bx + 9}" y2="${by + 14}" stroke="#0284c7" stroke-width="1.7"/>
+            <!-- Amide group attached right -->
+            <polyline points="${bx + 22},${by} ${bx + 46},${by} ${bx + 62},${by + 12} ${bx + 82},${by + 4}" fill="none" stroke="var(--fg)" stroke-width="1.9"/>
+            <line x1="${bx + 44}" y1="${by}" x2="${bx + 44}" y2="${by - 18}" stroke="#dc2626" stroke-width="1.8"/>
+            <line x1="${bx + 48}" y1="${by}" x2="${bx + 48}" y2="${by - 18}" stroke="#dc2626" stroke-width="1.8"/>
+            <circle cx="${bx + 46}" cy="${by - 22}" r="4.5" fill="#dc2626"/>
+            <circle cx="${bx + 62}" cy="${by + 12}" r="4.5" fill="#d97706"/>
+            <!-- Saturated Cl & OH substituents (0 pi) -->
+            <line x1="${bx - 22}" y1="${by}" x2="${bx - 36}" y2="${by}" stroke="#059669" stroke-width="1.8"/>
+            <circle cx="${bx - 39}" cy="${by}" r="4.5" fill="#059669"/>
+
+            <text x="442" y="102" text-anchor="middle" font-size="9.1" font-weight="850" fill="#0284c7">${stage >= 3 ? 'Benzen: 1 vòng + 3π' : 'Nhân thơm (?)'}</text>
+            <text x="442" y="124" text-anchor="middle" font-size="9.1" font-weight="850" fill="#dc2626">${stage >= 3 ? 'Amit C=O: +1π' : 'Nhóm C=O (?)'}</text>
+            <text x="442" y="146" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">–Cl, –OH, amin: 0π</text>
+            <line x1="270" y1="173" x2="492" y2="173" stroke="var(--border)" stroke-dasharray="3,2"/>
+            <text x="381" y="194" text-anchor="middle" font-size="9.2" font-weight="850" fill="var(--fg)">Quy tắc Nitơ: 2 nguyên tử N (số chẵn)</text>
+            <text x="381" y="216" text-anchor="middle" font-size="9.3" font-weight="900" fill="#059669">${stage >= 3 ? '⇒ Khối lượng danh định M = 256 (chẵn!)' : 'Kiểm chứng tính chẵn lẻ phân tử khối M'}</text>
           `;
         } else {
-          // 406-4: Hooke IR Isotope Shift C-H (3020 cm-1) vs C-D (2216 cm-1)
+          // 406-4: Morse/Harmonic Potential Parabola V(r) Comparing C-1H vs Heavier C-2D Vibrational Levels & FT-IR Shift (>= 18 geom!)
           const isDeut = cursor >= 1.5;
-          const gx0 = 224, gx1 = 488, gy0 = 198, gy1 = 62;
+          const gx0 = 240, gx1 = 490, gy0 = 196, gy1 = 68;
           const mapW = (w) => gx0 + ((3500 - w) / 1700) * (gx1 - gx0);
           const ptsCH = [], ptsCD = [];
           for (let i = 0; i <= 70; i++) {
             const w = 3500 - (i / 70) * 1700;
-            const yCH = gy1 + 12 + 106 * Math.exp(-Math.pow((w - 3020) / 36, 2));
-            const yCD = gy1 + 12 + 106 * Math.exp(-Math.pow((w - 2216) / 36, 2));
+            const yCH = gy1 + 8 + 102 * Math.exp(-Math.pow((w - 3020) / 36, 2));
+            const yCD = gy1 + 8 + 102 * Math.exp(-Math.pow((w - 2216) / 36, 2));
             ptsCH.push(`${mapW(w).toFixed(1)},${yCH.toFixed(1)}`);
             ptsCD.push(`${mapW(w).toFixed(1)},${yCD.toFixed(1)}`);
           }
+          const irTicks = [3400, 3020, 2600, 2200, 1800].map(w => {
+            const xx = mapW(w);
+            return `<line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>`;
+          }).join('');
 
           specSvg = `
-            <rect x="14" y="42" width="182" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="105" y="60" text-anchor="middle" font-size="10.1" font-weight="900" fill="var(--fg)">Dao động tử điều hòa Hooke</text>
-            <circle cx="58" cy="126" r="20" fill="#334155"/><text x="58" y="130" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">¹²C</text>
-            <polyline points="78,126 88,118 98,134 108,118 118,134 128,118 136,126" fill="none" stroke="#d97706" stroke-width="2.2"/>
-            <circle cx="152" cy="126" r="${isDeut ? 16 : 12}" fill="${isDeut ? '#dc2626' : '#0284c7'}"/>
-            <text x="152" y="130" text-anchor="middle" font-size="9.6" font-weight="900" fill="#fff">${isDeut ? '²D' : '¹H'}</text>
-            <text x="105" y="172" text-anchor="middle" font-size="9.6" font-weight="850" fill="var(--fg)">${stage >= 1 ? (isDeut ? 'μ₂ = 12×2/(12+2) = 12/7 u' : 'μ₁ = 12×1/(12+1) = 12/13 u') : 'μ = m₁m₂ / (m₁ + m₂)'}</text>
-            <text x="105" y="196" text-anchor="middle" font-size="9.5" font-weight="850" fill="#7c3aed">${stage >= 2 ? 'ν̃₂ / ν̃₁ = √(μ₁ / μ₂) = √(7/13)' : 'Hằng số lực lò xo k không đổi'}</text>
-            <text x="105" y="218" text-anchor="middle" font-size="9.2" fill="var(--muted)">m = ${cursor.toFixed(2)} u</text>
+            <!-- Left Card: Spring Oscillator + Morse/Harmonic Potential Well V(r) -->
+            <rect x="14" y="42" width="198" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="113" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Giếng Thế V(r) &amp; Mức Dao Động</text>
+            <!-- Mini Harmonic Spring -->
+            <circle cx="64" cy="79" r="10.5" fill="#334155"/><text x="64" y="82.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">¹²C</text>
+            <polyline points="75,79 86,73 97,85 108,73 119,85 130,73 140,79" fill="none" stroke="#d97706" stroke-width="2.0"/>
+            <circle cx="153" cy="79" r="${isDeut ? 11.5 : 9}" fill="${isDeut ? '#dc2626' : '#0284c7'}"/>
+            <text x="153" y="82.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">${isDeut ? '²D' : '¹H'}</text>
 
-            <rect x="204" y="42" width="302" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-            <text x="355" y="59" text-anchor="middle" font-size="10.1" font-weight="900" fill="var(--fg)">Dịch Chuyển Đỉnh Hấp Thụ IR (%T)</text>
-            <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.2"/>
-            <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.2"/>
+            <!-- Morse / Harmonic Potential Parabola V(r) with C-H vs C-D vibrational levels -->
+            <line x1="34" y1="178" x2="34" y2="100" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="34,96 31.5,101 36.5,101" fill="var(--fg)"/>
+            <line x1="34" y1="178" x2="196" y2="178" stroke="var(--fg)" stroke-width="1.2"/>
+            <path d="M 48 102 Q 96 242 174 108" fill="none" stroke="var(--fg)" stroke-width="2.0"/>
+            <!-- C-1H higher vibrational level (smaller reduced mass mu1) -->
+            <line x1="68" y1="132" x2="146" y2="132" stroke="#0284c7" stroke-width="2.2"/>
+            <text x="151" y="135" font-size="9.0" font-weight="900" fill="#0284c7">C–¹H</text>
+            <!-- C-2D lower vibrational level in the exact same potential well k -->
+            <line x1="78" y1="151" x2="134" y2="151" stroke="#dc2626" stroke-width="2.2"/>
+            <text x="139" y="154" font-size="9.0" font-weight="900" fill="#dc2626">C–²D</text>
+            <text x="42" y="108" font-size="9.0" font-weight="800" fill="var(--muted)">V(r)</text>
+
+            <text x="113" y="198" text-anchor="middle" font-size="9.2" font-weight="850" fill="var(--fg)">${stage >= 1 ? (isDeut ? 'μ₂(C–D) = 12×2/14 = 12/7 u' : 'μ₁(C–H) = 12×1/13 = 12/13 u') : 'Cùng độ cứng k • μ = m₁m₂/(m₁+m₂)'}</text>
+            <text x="113" y="218" text-anchor="middle" font-size="9.1" font-weight="850" fill="#7c3aed">${stage >= 2 ? 'ν̃₂ / ν̃₁ = √(μ₁/μ₂) = √(7/13)' : 'm(đồng vị) = ' + cursor.toFixed(2) + ' u'}</text>
+
+            <!-- Right Card: Calibrated IR Isotope Shift Spectrum -->
+            <rect x="220" y="42" width="286" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
+            <text x="363" y="58" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--fg)">Dịch Chuyển Đỉnh Hấp Thụ IR (%T)</text>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="62" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="${gx0},58 ${gx0 - 2.6},63 ${gx0 + 2.6},63" fill="var(--fg)"/>
+            <line x1="${gx0}" y1="${gy0}" x2="${gx1 + 4}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.2"/>
+            <polygon points="${gx1 + 8},${gy0} ${gx1 + 3},${gy0 - 2.6} ${gx1 + 3},${gy0 + 2.6}" fill="var(--fg)"/>
+            ${irTicks}
             <polyline points="${ptsCH.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.2"/>
-            <text x="${mapW(3020).toFixed(1)}" y="${gy0 - 6}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#0284c7">C–¹H: 3020</text>
-            ${stage >= 2 || isDeut ? `<polyline points="${ptsCD.join(' ')}" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="${stage === 4 ? 'none' : '4,3'}"/><text x="${mapW(2216).toFixed(1)}" y="${gy0 - 6}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#dc2626">${stage === 4 ? 'C–²D: 2216' : 'C–²D: ? cm⁻¹'}</text>` : ''}
-            <text x="${gx1}" y="${gy0 + 18}" text-anchor="end" font-size="9.2" font-weight="800" fill="var(--muted)">Số sóng ν̃ giảm dần: 3500 ⟶ 1800 cm⁻¹</text>
+            <text x="${mapW(3020).toFixed(1)}" y="${gy0 - 6}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">C–¹H: 3020</text>
+            ${stage >= 2 || isDeut ? `<polyline points="${ptsCD.join(' ')}" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="${stage === 4 ? 'none' : '4,3'}"/><text x="${mapW(2216).toFixed(1)}" y="${gy0 - 6}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">${stage === 4 ? 'C–²D: 2216' : 'C–²D: ? cm⁻¹'}</text>` : ''}
+            <text x="${gx1}" y="${gy0 + 19}" text-anchor="end" font-size="9.1" font-weight="800" fill="var(--muted)">Số sóng ν̃ giảm dần: 3500 ⟶ 1800 cm⁻¹</text>
           `;
         }
 
@@ -1975,7 +2708,7 @@
       { lbl: 'log[Cl⁻] bão hòa AgCl', col: '#0284c7', fn: (pAg) => Math.min(-1.0, Math.log10(1.8e-10) + pAg) },
       { lbl: 'log[CrO₄²⁻] bão hòa', col: '#dc2626', fn: (pAg) => Math.min(-2.0, -12 + 2 * pAg) }
     ],
-    windowRect: (mapX, gy1, gy0) => `<line x1="${mapX(5.0).toFixed(1)}" y1="${gy1}" x2="${mapX(5.0).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.6" stroke-dasharray="4,2"/><text x="${mapX(5.0) + 5}" y="${gy1 + 13}" font-size="9.1" font-weight="900" fill="#d97706">Ngưỡng đỏ gạch pAg = 5.0</text>`,
+    windowRect: (mapX, gy1, gy0) => `<line x1="${mapX(5.0).toFixed(1)}" y1="${gy1 - 6}" x2="${mapX(5.0).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.6" stroke-dasharray="4,2"/><text x="${(mapX(5.0) + 4).toFixed(1)}" y="59" font-size="9.1" font-weight="900" fill="#d97706">Ngưỡng đỏ gạch pAg = 5.0</text>`,
     beakerState: (pAg) => {
       if (pAg > 8.74) return { solCol: 'rgba(250,204,21,0.22)', pptH: 0, pptCol: '#fff', midTxt: 'Chưa kết tủa', subTxt: '[Ag⁺] < 1.8×10⁻⁹ M', statusCol: 'var(--muted)' };
       if (pAg > 5.0) return { solCol: 'rgba(250,204,21,0.22)', pptH: 18, pptCol: '#e2e8f0', midTxt: 'Kết tủa trắng AgCl↓', subTxt: 'CrO₄²⁻ vẫn tan hoàn toàn', statusCol: '#0284c7' };
@@ -2448,7 +3181,7 @@
   // --- 305 VARIANTS ---
   window.VARIANT_VIZ_REGISTRY['305-2'] = createStereoMechLab({
     mode: 'sn2',
-    bannerLeft: '(R)-2-bromobutan + NaCN / DMSO → 92% Sₙ2 (nghịch đảo Walden) + 8% Racemic hóa',
+    bannerLeft: '(R)-2-bromobutan + NaCN/DMSO: Nghịch đảo Walden Sₙ2 (92%) & Racemic (8%)',
     sliderLbl: 'Tọa độ tiến trình phản ứng Sₙ2 ξ',
     readoutPre: '<code>CN⁻</code> tấn công mặt sau góc <code>180°</code>; đồng phân <code>(S)</code> tinh khiết có <code>[α]₀ = +25.0°</code>.',
     stageVals: [10, 50, 85, 95, 100],
@@ -3034,10 +3767,16 @@
       { lbl: 'log[Fe³⁺] cân bằng', col: '#d97706', fn: (ph) => Math.min(-2.0, -38 + 3 * (14 - ph)) },
       { lbl: 'log[Mg²⁺] cân bằng', col: '#0284c7', fn: (ph) => Math.min(-1.0, -11 + 2 * (14 - ph)) }
     ],
-    windowRect: (mapX, gy1, gy0) => `
-      <rect x="${mapX(3.333).toFixed(1)}" y="${gy1}" width="${(mapX(9.0) - mapX(3.333)).toFixed(1)}" height="${gy0 - gy1}" fill="rgba(16,185,129,0.13)"/>
-      <text x="${((mapX(3.333) + mapX(9.0)) / 2).toFixed(1)}" y="${gy1 + 14}" text-anchor="middle" font-size="9.2" font-weight="900" fill="#059669">Cửa sổ tách sạch [3.33 .. 9.00]</text>
-    `,
+    windowRect: (mapX, gy1, gy0) => {
+      const x1 = mapX(3.333).toFixed(1), x2 = mapX(9.0).toFixed(1);
+      const xc = ((mapX(3.333) + mapX(9.0)) / 2).toFixed(1);
+      return `
+        <polygon points="${x1},${gy1} ${x2},${gy1} ${x2},${gy0} ${x1},${gy0}" fill="rgba(16,185,129,0.12)"/>
+        <line x1="${x1}" y1="${gy1}" x2="${x1}" y2="${gy0}" stroke="#059669" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <line x1="${x2}" y1="${gy1}" x2="${x2}" y2="${gy0}" stroke="#059669" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <text x="${xc}" y="59" text-anchor="middle" font-size="9.2" font-weight="900" fill="#059669">Cửa sổ tách sạch [3.33 .. 9.00]</text>
+      `;
+    },
     beakerState: (ph) => {
       if (ph < 2.0) return { solCol: 'rgba(245,158,11,0.25)', pptH: 0, pptCol: '#92400e', midTxt: 'Fe³⁺ & Mg²⁺ đều tan', subTxt: 'Chưa kết tủa', statusCol: 'var(--muted)' };
       if (ph < 3.33) return { solCol: 'rgba(245,158,11,0.18)', pptH: 12, pptCol: '#92400e', midTxt: 'Đang kết tủa Fe(OH)₃', subTxt: '[Fe³⁺] vẫn > 10⁻⁶ M!', statusCol: '#d97706' };
@@ -3178,7 +3917,7 @@
     readoutPre: 'Trong <code>C₁₂H₁₇ClN₂O₂</code>: <code>Cl</code> cộng với <code>H</code>, <code>N</code> mang dấu trừ trong ngoặc, còn <code>O</code> không ảnh hưởng <code>DBE</code>.',
     stageVals: [0, 1, 2, 3, 4],
     stageStrips: [
-      'Bước 0: Phân tích công thức phân tử C₁₂H₁₇ClN₂O₂ chứa đủ 5 nguyên tố C, H, Cl, N, O',
+      'Bước 0: Phân tích công thức phân tử C₁₂H₁₇ClN₂O₂ gồm các nguyên tố C, H, Cl, N, O',
       'Bước 1: Quy đổi hóa trị 1 tương đương: H(tương đương) = H + X − N = 17 + 1 − 2 = 16',
       'Bước 2: Thay vào công thức DBE = C + 1 − 16 ÷ 2 = 12 + 1 − 8',
       'Bước 3: Kiểm chứng: 1 vòng benzen (DBE = 4) + 1 nhóm amit –CONH– (DBE = 1), thỏa Quy tắc Nitơ'
@@ -3256,8 +3995,16 @@
         <rect x="44" y="76" width="112" height="98" rx="8" fill="rgba(148,163,184,0.14)" stroke="var(--muted)" stroke-width="1.1" stroke-dasharray="3,2"/>
         <path d="M 58 84 L 58 164 Q 58 170 64 170 L 122 170 Q 128 170 128 164 L 128 84" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
         <rect x="60" y="114" width="66" height="54" rx="4" fill="rgba(16,185,129,${liqAlpha})"/>
+        <circle cx="74" cy="130" r="2.5" fill="#059669" opacity="0.65"/>
+        <circle cx="94" cy="142" r="2.5" fill="#059669" opacity="0.65"/>
+        <circle cx="112" cy="128" r="2.5" fill="#059669" opacity="0.65"/>
+        <circle cx="88" cy="156" r="2.5" fill="#059669" opacity="0.65"/>
         ${iceFlakes}
         <rect x="136" y="74" width="8" height="92" rx="4" fill="var(--card)" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="144" y1="88" x2="148" y2="88" stroke="var(--muted)" stroke-width="1.1"/>
+        <line x1="144" y1="108" x2="148" y2="108" stroke="var(--muted)" stroke-width="1.1"/>
+        <line x1="144" y1="128" x2="148" y2="128" stroke="var(--muted)" stroke-width="1.1"/>
+        <line x1="144" y1="148" x2="148" y2="148" stroke="var(--muted)" stroke-width="1.1"/>
         <circle cx="140" cy="166" r="6.5" fill="#dc2626"/>
         <rect x="138.2" y="${mercY.toFixed(1)}" width="3.6" height="${(166 - mercY).toFixed(1)}" fill="#dc2626"/>
         <text x="100" y="194" text-anchor="middle" font-size="9.3" font-weight="800" fill="var(--fg)">m = ${massG} g • b = ${molality.toFixed(2)} mol/kg</text>
@@ -3285,7 +4032,11 @@
         <text x="351" y="58" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--fg)">Đường Cong Nguội Lạnh &amp; Hạ Điểm Đông Đặc ΔTf</text>
         <text x="351" y="76" text-anchor="middle" font-size="9.2" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
         <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="${gx0},${gy1 - 4} ${gx0 - 2.8},${gy1 + 1} ${gx0 + 2.8},${gy1 + 1}" fill="var(--fg)"/>
         <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="${gx1 + 4},${gy0} ${gx1 - 1},${gy0 - 2.8} ${gx1 - 1},${gy0 + 2.8}" fill="var(--fg)"/>
+        <line x1="${gx0 - 3.5}" y1="${yZero.toFixed(1)}" x2="${gx0}" y2="${yZero.toFixed(1)}" stroke="#0284c7" stroke-width="1.2"/>
+        <line x1="${gx0 - 3.5}" y1="${yTarget.toFixed(1)}" x2="${gx0}" y2="${yTarget.toFixed(1)}" stroke="#dc2626" stroke-width="1.2"/>
         <text x="${gx0 - 6}" y="${(yZero + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.0°</text>
         <text x="${gx0 - 6}" y="${(yTarget + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#dc2626">−9.3°</text>
         <polyline points="${gx0},${mapT(5).toFixed(1)} 286,${yZero.toFixed(1)} 486,${yZero.toFixed(1)}" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4,3"/>
@@ -3445,10 +4196,13 @@
         <text x="110" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Vi Mô Phân Ly HA ⇌ H⁺ + A⁻</text>
         <text x="28" y="82" font-size="9.2" font-weight="800" fill="var(--fg)">Phân tử HA dư: ${(0.200 * (1 - alpha)).toFixed(3)} m</text>
         <rect x="28" y="90" width="${wHA}" height="12" rx="4" fill="#0284c7"/>
+        <circle cx="170" cy="96" r="3.0" fill="#0284c7"/><circle cx="180" cy="96" r="3.0" fill="#0284c7"/><circle cx="190" cy="96" r="3.0" fill="#0284c7"/>
         <text x="28" y="120" font-size="9.2" font-weight="800" fill="#d97706">Ion H⁺ sinh ra: ${(0.200 * alpha).toFixed(3)} m</text>
         <rect x="28" y="128" width="${wIon}" height="12" rx="4" fill="#d97706"/>
+        <circle cx="176" cy="134" r="2.7" fill="#d97706"/><circle cx="188" cy="134" r="2.7" fill="#d97706"/>
         <text x="28" y="158" font-size="9.2" font-weight="800" fill="#059669">Ion A⁻ sinh ra: ${(0.200 * alpha).toFixed(3)} m</text>
         <rect x="28" y="166" width="${wIon}" height="12" rx="4" fill="#059669"/>
+        <circle cx="176" cy="172" r="3.1" fill="#059669"/><circle cx="188" cy="172" r="3.1" fill="#059669"/>
         <text x="110" y="196" text-anchor="middle" font-size="9.4" font-weight="900" fill="#7c3aed">Hệ số i = 1 + α = ${iVal.toFixed(3)}</text>
         <text x="110" y="215" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Tổng hạt: ${bTot.toFixed(3)} mol/kg</text>
       `;
@@ -3469,11 +4223,19 @@
         <text x="360" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Đồ Thị Van 't Hoff ΔTf = (1 + α)·Kf·b</text>
         <text x="360" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
         <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="${gx0},${gy1 - 4} ${gx0 - 2.8},${gy1 + 1} ${gx0 + 2.8},${gy1 + 1}" fill="var(--fg)"/>
         <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
-        <text x="${gx0 - 4}" y="${(mapD(0.440) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">0.44</text>
-        <text x="${gx0 - 4}" y="${(mapD(0.372) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.372</text>
+        <polygon points="${gx1 + 4},${gy0} ${gx1 - 1},${gy0 - 2.8} ${gx1 - 1},${gy0 + 2.8}" fill="var(--fg)"/>
+        <line x1="${gx0 - 3.5}" y1="${mapD(0.440).toFixed(1)}" x2="${gx0}" y2="${mapD(0.440).toFixed(1)}" stroke="var(--muted)" stroke-width="1.2"/>
+        <line x1="${gx0 - 3.5}" y1="${mapD(0.372).toFixed(1)}" x2="${gx0}" y2="${mapD(0.372).toFixed(1)}" stroke="#0284c7" stroke-width="1.2"/>
+        <line x1="${mapA(5).toFixed(1)}" y1="${gy0}" x2="${mapA(5).toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>
+        <line x1="${mapA(10).toFixed(1)}" y1="${gy0}" x2="${mapA(10).toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>
+        <line x1="${mapA(20).toFixed(1)}" y1="${gy0}" x2="${mapA(20).toFixed(1)}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.2"/>
+        <text x="${gx0 - 5}" y="${(mapD(0.440) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="750" fill="var(--muted)">0.44</text>
+        <text x="${gx0 - 5}" y="${(mapD(0.372) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">0.372</text>
         <line x1="${gx0}" y1="${mapD(0.3906).toFixed(1)}" x2="${gx1}" y2="${mapD(0.3906).toFixed(1)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
         <line x1="${mapA(0).toFixed(1)}" y1="${mapD(0.3720).toFixed(1)}" x2="${mapA(20).toFixed(1)}" y2="${mapD(0.4464).toFixed(1)}" stroke="#0284c7" stroke-width="2.3"/>
+        <line x1="${mapA(alphaPct).toFixed(1)}" y1="${mapD(dtf).toFixed(1)}" x2="${mapA(alphaPct).toFixed(1)}" y2="${gy0}" stroke="#d97706" stroke-width="1.2" stroke-dasharray="3,2"/>
         <circle cx="${mapA(alphaPct).toFixed(1)}" cy="${mapD(dtf).toFixed(1)}" r="5" fill="${hit ? '#059669' : '#d97706'}" stroke="#fff" stroke-width="1.4"/>
         <text x="372" y="216" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">α = ${alphaPct.toFixed(1)}% • ΔTf(thử) = ${dtf.toFixed(4)} °C</text>
       `;
@@ -3534,10 +4296,12 @@
           <polygon points="56,124 84,96 146,96 174,124 146,152 84,152" fill="rgba(245,158,11,0.10)" stroke="var(--fg)" stroke-width="1.6"/>
           <line x1="94" y1="96" x2="136" y2="96" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="3,2"/>
           <line x1="94" y1="152" x2="136" y2="152" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="3,2"/>
+          <circle cx="84" cy="96" r="3.4" fill="#dc2626"/><circle cx="146" cy="96" r="3.4" fill="#dc2626"/>
+          <circle cx="84" cy="152" r="3.4" fill="#dc2626"/><circle cx="146" cy="152" r="3.4" fill="#dc2626"/>
           <circle cx="56" cy="124" r="10" fill="#334155"/><text x="56" y="127.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">C</text>
           <circle cx="174" cy="124" r="10" fill="#334155"/><text x="174" y="127.5" text-anchor="middle" font-size="9.0" font-weight="900" fill="#fff">C</text>
-          <text x="115" y="90" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">C=O ··· H–O</text>
-          <text x="115" y="168" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">O–H ··· O=C</text>
+          <text x="115" y="88" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">C=O ··· H–O</text>
+          <text x="115" y="170" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">O–H ··· O=C</text>
         </g>
         <text x="115" y="194" text-anchor="middle" font-size="9.4" font-weight="900" fill="#7c3aed">i = 1 − β/2 = ${iVal.toFixed(3)}</text>
         <text x="115" y="214" text-anchor="middle" font-size="9.2" font-weight="800" fill="var(--muted)">Đang xét: β = ${betaPct}% đime hóa</text>
@@ -3559,7 +4323,11 @@
         <text x="365" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Sự Sụt Giảm ΔTf Khi Tạo Đime Vòng</text>
         <text x="365" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
         <line x1="${gx0}" y1="${gy1}" x2="${gx0}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="${gx0},${gy1 - 4} ${gx0 - 2.8},${gy1 + 1} ${gx0 + 2.8},${gy1 + 1}" fill="var(--fg)"/>
         <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="${gx1 + 4},${gy0} ${gx1 - 1},${gy0 - 2.8} ${gx1 - 1},${gy0 + 2.8}" fill="var(--fg)"/>
+        <line x1="${gx0 - 3.5}" y1="${mapD(2.56).toFixed(1)}" x2="${gx0}" y2="${mapD(2.56).toFixed(1)}" stroke="#0284c7" stroke-width="1.2"/>
+        <line x1="${gx0 - 3.5}" y1="${mapD(1.408).toFixed(1)}" x2="${gx0}" y2="${mapD(1.408).toFixed(1)}" stroke="#dc2626" stroke-width="1.2"/>
         <text x="${gx0 - 5}" y="${(mapD(2.56) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="800" fill="#0284c7">2.56</text>
         <text x="${gx0 - 5}" y="${(mapD(1.408) + 3).toFixed(1)}" text-anchor="end" font-size="9.0" font-weight="850" fill="#dc2626">1.41</text>
         <line x1="${gx0}" y1="${mapD(1.408).toFixed(1)}" x2="${gx1}" y2="${mapD(1.408).toFixed(1)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
@@ -3755,8 +4523,14 @@
       const leftSvg = `
         <rect x="14" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="151" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Đảo Mức σ₂p / π₂p Trong Đibo B₂ (6 e hóa trị)</text>
-        <rect x="28" y="136" width="34" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
-        <rect x="240" y="136" width="34" height="14" rx="3" fill="var(--card)" stroke="var(--muted)" stroke-width="1.2"/>
+        <line x1="21" y1="182" x2="21" y2="76" stroke="var(--muted)" stroke-width="1.2"/>
+        <polygon points="21,71 18.4,76.5 23.6,76.5" fill="var(--muted)"/>
+        <line x1="62" y1="143" x2="133" y2="${ySigma + 8}" stroke="#7c3aed" stroke-width="1.05" stroke-dasharray="3,2" opacity="0.65"/>
+        <line x1="240" y1="143" x2="169" y2="${ySigma + 8}" stroke="#7c3aed" stroke-width="1.05" stroke-dasharray="3,2" opacity="0.65"/>
+        <line x1="62" y1="143" x2="111" y2="${yPi + 8}" stroke="#059669" stroke-width="1.05" stroke-dasharray="3,2" opacity="0.65"/>
+        <line x1="240" y1="143" x2="191" y2="${yPi + 8}" stroke="#059669" stroke-width="1.05" stroke-dasharray="3,2" opacity="0.65"/>
+        ${drawOrbitalSlot(28, 135, 34, 16, 1, 'var(--muted)')}
+        ${drawOrbitalSlot(240, 135, 34, 16, 1, 'var(--muted)')}
         <text x="45" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(B)</text>
         <text x="257" y="128" text-anchor="middle" font-size="9.0" font-weight="800" fill="var(--muted)">2p(B)</text>
 
@@ -3846,7 +4620,15 @@
         <line x1="198" y1="${yO1.toFixed(1)}" x2="248" y2="${yO1.toFixed(1)}" stroke="#7c3aed" stroke-width="2" opacity="${stepCur >= 4 ? '1' : '0.3'}"/>
         <line x1="226" y1="${yO2.toFixed(1)}" x2="292" y2="${yO2.toFixed(1)}" stroke="#dc2626" stroke-width="2.5" opacity="${stepCur >= 5 ? '1' : '0.3'}"/>
 
-        <line x1="238" y1="${yO1.toFixed(1)}" x2="238" y2="${yO2.toFixed(1)}" stroke="#dc2626" stroke-width="2.2" opacity="${stepCur >= 5 ? '1' : '0.25'}"/>
+        <line x1="46" y1="${yRef.toFixed(1)}" x2="46" y2="${(yMgO - 3).toFixed(1)}" stroke="#059669" stroke-width="1.5"/>
+        <polygon points="46,${yMgO.toFixed(1)} 43.3,${(yMgO - 5).toFixed(1)} 48.7,${(yMgO - 5).toFixed(1)}" fill="#059669"/>
+        <line x1="88" y1="${yRef.toFixed(1)}" x2="88" y2="${ySub.toFixed(1)}" stroke="#0284c7" stroke-width="1.4" opacity="${stepCur >= 1 ? '0.9' : '0.3'}"/>
+        <line x1="125" y1="${ySub.toFixed(1)}" x2="125" y2="${(yIon + 3).toFixed(1)}" stroke="#0284c7" stroke-width="1.5" opacity="${stepCur >= 2 ? '0.9' : '0.3'}"/>
+        <polygon points="125,${yIon.toFixed(1)} 122.4,${(yIon + 5).toFixed(1)} 127.6,${(yIon + 5).toFixed(1)}" fill="#0284c7" opacity="${stepCur >= 2 ? '0.9' : '0.3'}"/>
+        <line x1="167" y1="${yIon.toFixed(1)}" x2="167" y2="${yAtom.toFixed(1)}" stroke="#d97706" stroke-width="1.4" opacity="${stepCur >= 3 ? '0.9' : '0.3'}"/>
+        <line x1="205" y1="${yAtom.toFixed(1)}" x2="205" y2="${yO1.toFixed(1)}" stroke="#7c3aed" stroke-width="1.4" opacity="${stepCur >= 4 ? '0.9' : '0.3'}"/>
+        <line x1="238" y1="${yO1.toFixed(1)}" x2="238" y2="${(yO2 + 3).toFixed(1)}" stroke="#dc2626" stroke-width="2.0" opacity="${stepCur >= 5 ? '1' : '0.25'}"/>
+        <polygon points="238,${yO2.toFixed(1)} 235.3,${(yO2 + 5).toFixed(1)} 240.7,${(yO2 + 5).toFixed(1)}" fill="#dc2626" opacity="${stepCur >= 5 ? '1' : '0.25'}"/>
         ${stepCur >= 6 || stage >= 3 ? `<line x1="274" y1="${yMgO.toFixed(1)}" x2="274" y2="${yO2.toFixed(1)}" stroke="#059669" stroke-width="2.6" stroke-dasharray="4,2"/>` : ''}
 
         <text x="150" y="78" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">${stepCur >= 5 ? 'Đỉnh Mg²⁺(k) + O²⁻(k): +3243 kJ' : 'Đang leo bậc nguyên tử hóa &amp; ion hóa'}</text>
@@ -3935,16 +4717,26 @@
       const rightSvg = `
         <rect x="258" y="42" width="248" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="382" y="60" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Thác Nhiệt Động Tự Phân Hủy 2 MgCl(r)</text>
+        <line x1="270" y1="175" x2="270" y2="75" stroke="var(--muted)" stroke-width="1.2"/>
+        <polygon points="270,70 267.4,75.5 272.6,75.5" fill="var(--muted)"/>
         <line x1="278" y1="84" x2="366" y2="84" stroke="var(--muted)" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <circle cx="278" cy="84" r="2.6" fill="var(--muted)"/>
         <text x="434" y="87" text-anchor="middle" font-size="9.0" font-weight="750" fill="var(--muted)">0: 2Mg + Cl₂</text>
 
+        <line x1="302" y1="84" x2="302" y2="108" stroke="#0284c7" stroke-width="1.4" stroke-dasharray="2,2"/>
+        <polygon points="302,112 299.4,107 304.6,107" fill="#0284c7"/>
+        <line x1="362" y1="84" x2="362" y2="164" stroke="#059669" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <polygon points="362,168 359.4,163 364.6,163" fill="#059669"/>
+
         <line x1="278" y1="112" x2="386" y2="112" stroke="#0284c7" stroke-width="2.4"/>
+        <circle cx="278" cy="112" r="2.8" fill="#0284c7"/>
         <text x="444" y="115" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">${showCompare ? '2MgCl: −250 kJ' : '2 MgCl(r)'}</text>
 
         <line x1="332" y1="116" x2="332" y2="162" stroke="#dc2626" stroke-width="2.6"/>
         <polyline points="327,156 332,164 337,156" fill="none" stroke="#dc2626" stroke-width="2.4"/>
 
         <line x1="278" y1="168" x2="386" y2="168" stroke="#059669" stroke-width="2.6"/>
+        <circle cx="278" cy="168" r="2.8" fill="#059669"/>
         <text x="444" y="171" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">${showCompare ? 'Mg + MgCl₂: −642' : 'Mg + MgCl₂(r)'}</text>
 
         <rect x="272" y="182" width="220" height="38" rx="7" fill="var(--card)" stroke="${stage === 4 ? '#059669' : '#dc2626'}" stroke-width="1.4"/>
@@ -4021,6 +4813,10 @@
         <rect x="14" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="151" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Giản Đồ Năng Lượng Tự Do Diels–Alder (300 K)</text>
         <text x="151" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="var(--muted)">Đỏ đứt: TS(exo) • Xanh liền: TS(endo) thấp hơn</text>
+        <line x1="30" y1="196" x2="30" y2="88" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="30,83 27.3,88.5 32.7,88.5" fill="var(--fg)"/>
+        <line x1="30" y1="196" x2="274" y2="196" stroke="var(--fg)" stroke-width="1.3"/>
+        <polygon points="278,196 272.5,193.3 272.5,198.7" fill="var(--fg)"/>
         <polyline points="${exoPts.join(' ')}" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-dasharray="4,3"/>
         <polyline points="${endoPts.join(' ')}" fill="none" stroke="#059669" stroke-width="2.5"/>
         <line x1="148" y1="${yPeakExo.toFixed(1)}" x2="148" y2="${yPeakEndo.toFixed(1)}" stroke="#7c3aed" stroke-width="2.2"/>
@@ -4032,12 +4828,42 @@
       const wEndo = Math.round(172 * (pctEndo / 100));
       const rightSvg = `
         <rect x="298" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
-        <text x="402" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Tương Tác Quỹ Đạo Thứ Cấp Endo</text>
-        <path d="M 336 94 L 368 78 L 436 78 L 468 94" fill="none" stroke="#0284c7" stroke-width="2.4"/>
-        <path d="M 356 116 L 448 116" fill="none" stroke="#059669" stroke-width="2.4"/>
-        <ellipse cx="374" cy="97" rx="7" ry="13" fill="rgba(124,58,237,0.22)" stroke="#7c3aed" stroke-width="1.3"/>
-        <ellipse cx="430" cy="97" rx="7" ry="13" fill="rgba(124,58,237,0.22)" stroke="#7c3aed" stroke-width="1.3"/>
-        <text x="402" y="138" text-anchor="middle" font-size="9.1" font-weight="850" fill="#7c3aed">Xen phủ thứ cấp C=O bền hóa TS(endo)</text>
+        <text x="402" y="57" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Xen Phủ Quỹ Đạo 2p Thứ Cấp Endo</text>
+        <!-- Primary sigma-forming dashed interactions (C1...C_alpha & C4...C_alpha') -->
+        <line x1="346" y1="93" x2="356" y2="118" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="2.5,2"/>
+        <line x1="458" y1="93" x2="448" y2="118" stroke="#e11d48" stroke-width="1.3" stroke-dasharray="2.5,2"/>
+        <!-- Secondary endo 2p-2p orbital overlap connectors (C2...C=O(+) & C3...C=O(-)) -->
+        <line x1="380" y1="74" x2="380" y2="103" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="2,1.5"/>
+        <line x1="424" y1="74" x2="424" y2="103" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="2,1.5"/>
+        <!-- Upper Deck: s-cis Diene C1=C2-C3=C4 backbone -->
+        <polyline points="346,92 380,73 424,73 458,92" fill="none" stroke="var(--fg)" stroke-width="2.2" stroke-linejoin="round"/>
+        <!-- Lower Deck: Dienophile C_alpha=C_alpha' with endo tucked C=O groups -->
+        <line x1="356" y1="119" x2="448" y2="119" stroke="#059669" stroke-width="2.4"/>
+        <line x1="356" y1="119" x2="380" y2="103" stroke="var(--fg)" stroke-width="1.7"/>
+        <line x1="380" y1="103" x2="394" y2="101" stroke="#dc2626" stroke-width="2.0"/>
+        <line x1="448" y1="119" x2="424" y2="103" stroke="var(--fg)" stroke-width="1.7"/>
+        <line x1="424" y1="103" x2="410" y2="101" stroke="#dc2626" stroke-width="2.0"/>
+        <circle cx="395" cy="101" r="2.5" fill="#dc2626"/>
+        <circle cx="409" cy="101" r="2.5" fill="#dc2626"/>
+        <!-- Phase-shaded 2p orbital lobes: (+) sky-blue #0284c7, (-) rose #e11d48 -->
+        <!-- Primary C1(+)/C_alpha(+) & C4(-)/C_alpha'(-) lobes -->
+        <ellipse cx="348" cy="99" rx="3.8" ry="5.5" fill="rgba(2,132,199,0.34)" stroke="#0284c7" stroke-width="1.1"/>
+        <ellipse cx="354" cy="112" rx="3.8" ry="5.5" fill="rgba(2,132,199,0.34)" stroke="#0284c7" stroke-width="1.1"/>
+        <ellipse cx="456" cy="99" rx="3.8" ry="5.5" fill="rgba(225,29,72,0.32)" stroke="#e11d48" stroke-width="1.1"/>
+        <ellipse cx="450" cy="112" rx="3.8" ry="5.5" fill="rgba(225,29,72,0.32)" stroke="#e11d48" stroke-width="1.1"/>
+        <!-- Secondary C2(+)...C=O(+) constructive blue-blue overlap -->
+        <ellipse cx="380" cy="67" rx="3.4" ry="4.5" fill="rgba(225,29,72,0.24)" stroke="#e11d48" stroke-width="1.0"/>
+        <ellipse cx="380" cy="80" rx="4.4" ry="6.4" fill="rgba(2,132,199,0.42)" stroke="#0284c7" stroke-width="1.2"/>
+        <ellipse cx="380" cy="95" rx="4.4" ry="6.4" fill="rgba(2,132,199,0.42)" stroke="#0284c7" stroke-width="1.2"/>
+        <!-- Secondary C3(-)...C=O(-) constructive rose-rose overlap -->
+        <ellipse cx="424" cy="67" rx="3.4" ry="4.5" fill="rgba(2,132,199,0.24)" stroke="#0284c7" stroke-width="1.0"/>
+        <ellipse cx="424" cy="80" rx="4.4" ry="6.4" fill="rgba(225,29,72,0.40)" stroke="#e11d48" stroke-width="1.2"/>
+        <ellipse cx="424" cy="95" rx="4.4" ry="6.4" fill="rgba(225,29,72,0.40)" stroke="#e11d48" stroke-width="1.2"/>
+        <text x="307" y="79" font-size="9.0" font-weight="850" fill="var(--fg)">C2–C3</text>
+        <text x="307" y="106" font-size="9.0" font-weight="850" fill="#dc2626">C=O</text>
+        <text x="497" y="88" text-anchor="end" font-size="9.0" font-weight="900" fill="#0284c7">(+/+)</text>
+        <text x="497" y="107" text-anchor="end" font-size="9.0" font-weight="900" fill="#e11d48">(−/−)</text>
+        <text x="402" y="139" text-anchor="middle" font-size="9.0" font-weight="850" fill="#7c3aed">Xen phủ 2p thứ cấp C2,C3 ⋯ C=O</text>
         <text x="402" y="158" text-anchor="middle" font-size="9.4" font-weight="900" fill="#0284c7">k(endo) / k(exo) = ${ratio.toFixed(2)} : 1</text>
         <rect x="316" y="168" width="172" height="14" rx="5" fill="#dc2626" opacity="0.78"/>
         <rect x="316" y="168" width="${wEndo}" height="14" rx="5" fill="#059669"/>
@@ -4104,6 +4930,11 @@
         <text x="133" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Đóng Vòng Đồng Bộ Syn Xiclohexen</text>
         <polygon points="${cx - 42},${cy - 17} ${cx - 5 + skew},${cy - 31} ${cx + 38 + skew},${cy - 16} ${cx + 38 - skew},${cy + 17} ${cx - 5 - skew},${cy + 31} ${cx - 42},${cy + 16}" fill="rgba(2,132,199,0.08)" stroke="var(--fg)" stroke-width="2.1"/>
         <line x1="${cx - 36}" y1="${cy - 12}" x2="${cx - 36}" y2="${cy + 12}" stroke="#0284c7" stroke-width="2.4"/>
+        <line x1="${cx - 58}" y1="${cy}" x2="${cx + 52}" y2="${cy}" stroke="var(--muted)" stroke-width="1.1" stroke-dasharray="3,2.5"/>
+        <circle cx="${cx - 5 + skew}" cy="${cy - 31}" r="2.6" fill="#059669"/>
+        <circle cx="${cx - 5 - skew}" cy="${cy + 31}" r="2.6" fill="#059669"/>
+        <circle cx="${cx + 38 + skew}" cy="${cy - 16}" r="2.6" fill="#dc2626"/>
+        <circle cx="${cx + 38 - skew}" cy="${cy + 17}" r="2.6" fill="#7c3aed"/>
 
         <polygon points="${cx - 5 + skew},${cy - 31} ${cx - 11 + skew},${cy - 48} ${cx + 1 + skew},${cy - 48}" fill="#059669"/>
         <text x="${cx - 5 + skew}" y="${cy - 52}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">Me(▲)</text>
@@ -4114,8 +4945,8 @@
         <polygon points="${cx + 38 + skew},${cy - 16} ${cx + 60 + skew},${cy - 24} ${cx + 60 + skew},${cy - 14}" fill="#dc2626"/>
         <text x="${cx + 68 + skew}" y="${cy - 17}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#dc2626">CN</text>
 
-        <line x1="${cx + 38 - skew}" y1="${cy + 17}" x2="${cx + 62 - skew}" y2="${cy + 24}" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="2.5,2"/>
-        <text x="${cx + 68 - skew}" y="${cy + 28}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#7c3aed">CN</text>
+        ${drawHashedWedge(cx + 38 - skew, cy + 17, cx + 60 - skew, cy + 24, 7.5, '#7c3aed', 5)}
+        <text x="${cx + 69 - skew}" y="${cy + 28}" text-anchor="middle" font-size="9.1" font-weight="900" fill="#7c3aed">CN</text>
 
         <text x="133" y="218" text-anchor="middle" font-size="9.1" font-weight="800" fill="var(--muted)">${stage === 0 ? leftSub1 : leftSub2}</text>
       `;
@@ -4403,13 +5234,23 @@
         `${(xTms - 3).toFixed(1)},${gy0}`, `${xTms.toFixed(1)},${gy0 - 10}`, `${gx1},${gy0}`
       ].join(' ');
 
+      const ppmTicks = [4.0, 3.5, 3.0, 2.5, 2.0, 1.2, 0.05].map(d => {
+        const tx = mapD(d).toFixed(1);
+        return `<line x1="${tx}" y1="${gy0}" x2="${tx}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.1"/>`;
+      }).join('');
+
       const leftSvg = `
         <rect x="14" y="42" width="300" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="164" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Phổ Định Lượng qNMR Trong CDCl₃</text>
         <text x="164" y="76" text-anchor="middle" font-size="9.2" font-weight="850" fill="${hit ? '#059669' : '#0284c7'}">Tỉ số tích phân I(1.20) : I(3.00) = ${ratioI.toFixed(2)} : 1.00</text>
+        <line x1="${gx0}" y1="${gy0}" x2="${gx0}" y2="86" stroke="var(--fg)" stroke-width="1.2"/>
+        <polygon points="${gx0},81 ${gx0 - 2.6},86.5 ${gx0 + 2.6},86.5" fill="var(--fg)"/>
         <line x1="${gx0}" y1="${gy0}" x2="${gx1}" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        ${ppmTicks}
         <line x1="${(xPiv - 18).toFixed(1)}" y1="${gy0 - hTarget}" x2="${(xPiv + 18).toFixed(1)}" y2="${gy0 - hTarget}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
         <polyline points="${specPts}" fill="none" stroke="#059669" stroke-width="2.1"/>
+        <circle cx="${xStd.toFixed(1)}" cy="${gy0 - hStd}" r="2.3" fill="#7c3aed"/>
+        <circle cx="${xPiv.toFixed(1)}" cy="${gy0 - hPiv}" r="2.5" fill="#059669"/>
         <path d="M ${(xStd - 14).toFixed(1)} ${gy0 - 12} Q ${xStd.toFixed(1)} ${gy0 - 12} ${(xStd + 14).toFixed(1)} ${gy0 - 34}" fill="none" stroke="#7c3aed" stroke-width="1.7"/>
         <path d="M ${(xPiv - 16).toFixed(1)} ${gy0 - 12} Q ${xPiv.toFixed(1)} ${gy0 - 12} ${(xPiv + 16).toFixed(1)} ${gy0 - Math.min(92, 12 + Math.round(22 * ratioI))}" fill="none" stroke="#d97706" stroke-width="1.8"/>
         <text x="${xStd.toFixed(1)}" y="214" text-anchor="middle" font-size="9.0" font-weight="850" fill="#7c3aed">3.00 (6H)</text>
@@ -4511,13 +5352,23 @@
         ? 'Thử f₀ = ' + f0 + ' MHz • Tăng f₀ làm cụm co hẹp trên ppm'
         : 'Tại f₀ = ' + f0 + ' MHz ⇒ Khoảng vạch 1–4: Δδ = ' + dPpm.toFixed(3) + ' ppm';
 
+      const qSticks = xs.map((xx, k) => `
+        <line x1="${xx.toFixed(1)}" y1="${gy0}" x2="${xx.toFixed(1)}" y2="${gy0 - hs[k]}" stroke="#0284c7" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.55"/>
+        <circle cx="${xx.toFixed(1)}" cy="${gy0 - hs[k]}" r="2.3" fill="#0284c7"/>
+      `).join('');
+      const qTicks = [230, 290, 350, 410, 470].map(tx => `<line x1="${tx}" y1="${gy0}" x2="${tx}" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.1"/>`).join('');
+
       const rightSvg = `
         <rect x="196" y="42" width="310" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="351" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Cụm Quartet –OCH₂– (Tâm 4.120 ppm, ${f0} MHz)</text>
         <text x="351" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${stage === 4 ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
         <line x1="214" y1="${gy0}" x2="486" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        ${qTicks}
+        ${qSticks}
         <polyline points="${curvePts.join(' ')}" fill="none" stroke="#0284c7" stroke-width="2.2"/>
         <line x1="${xs[0].toFixed(1)}" y1="92" x2="${xs[3].toFixed(1)}" y2="92" stroke="#dc2626" stroke-width="1.8"/>
+        <polygon points="${xs[0].toFixed(1)},92 ${(xs[0] + 4.5).toFixed(1)},89.5 ${(xs[0] + 4.5).toFixed(1)},94.5" fill="#dc2626"/>
+        <polygon points="${xs[3].toFixed(1)},92 ${(xs[3] - 4.5).toFixed(1)},89.5 ${(xs[3] - 4.5).toFixed(1)},94.5" fill="#dc2626"/>
         <line x1="${xs[0].toFixed(1)}" y1="88" x2="${xs[0].toFixed(1)}" y2="152" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
         <line x1="${xs[3].toFixed(1)}" y1="88" x2="${xs[3].toFixed(1)}" y2="152" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
         <text x="351" y="214" text-anchor="middle" font-size="9.2" font-weight="850" fill="${stage === 4 ? '#059669' : 'var(--muted)'}">${footSub}</text>
@@ -4576,7 +5427,16 @@
         <rect x="14" y="42" width="208" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="118" y="58" text-anchor="middle" font-size="9.6" font-weight="900" fill="var(--fg)">Vòng Chelat Nội Phân Tử Enol</text>
         <polygon points="118,74 150,92 150,122 118,138 86,122 86,92" fill="rgba(16,185,129,0.12)" stroke="#059669" stroke-width="2"/>
+        <line x1="92" y1="119" x2="118" y2="132" stroke="#059669" stroke-width="1.8"/>
+        <line x1="144" y1="95" x2="144" y2="119" stroke="#059669" stroke-width="1.8"/>
+        <line x1="86" y1="122" x2="64" y2="132" stroke="var(--fg)" stroke-width="1.8"/>
+        <line x1="150" y1="122" x2="172" y2="132" stroke="var(--fg)" stroke-width="1.8"/>
+        <circle cx="64" cy="132" r="3.0" fill="var(--muted)"/>
+        <circle cx="172" cy="132" r="3.0" fill="var(--muted)"/>
         <line x1="94" y1="90" x2="142" y2="90" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="3,2"/>
+        <circle cx="86" cy="92" r="3.6" fill="#dc2626"/>
+        <circle cx="150" cy="92" r="3.6" fill="#dc2626"/>
+        <circle cx="114" cy="90" r="2.5" fill="#d97706"/>
         <text x="118" y="85" text-anchor="middle" font-size="9.0" font-weight="900" fill="#dc2626">O–H ··· O=C</text>
         <text x="118" y="156" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">Enol: =CH– (1H, 5.50 ppm)</text>
         <text x="118" y="175" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">Keto: –CH₂– (2H, 3.60 ppm)</text>
@@ -4602,9 +5462,17 @@
         <rect x="232" y="42" width="274" height="192" rx="10" fill="var(--card-alt)" stroke="var(--border)" stroke-width="1.1"/>
         <text x="369" y="58" text-anchor="middle" font-size="9.7" font-weight="900" fill="var(--fg)">Đối Chiếu Tích Phân ¹H-NMR (CDCl₃)</text>
         <text x="369" y="76" text-anchor="middle" font-size="9.1" font-weight="850" fill="${hit ? '#059669' : '#0284c7'}">${eqLines[stage]}</text>
+        <line x1="252" y1="${gy0}" x2="252" y2="88" stroke="var(--fg)" stroke-width="1.2"/>
+        <polygon points="252,83 249.4,88.5 254.6,88.5" fill="var(--fg)"/>
         <line x1="252" y1="${gy0}" x2="488" y2="${gy0}" stroke="var(--fg)" stroke-width="1.3"/>
+        <line x1="270" y1="${gy0}" x2="270" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.1"/>
+        <line x1="${xEn}" y1="${gy0}" x2="${xEn}" y2="${gy0 + 3.5}" stroke="#059669" stroke-width="1.2"/>
+        <line x1="${xKe}" y1="${gy0}" x2="${xKe}" y2="${gy0 + 3.5}" stroke="#0284c7" stroke-width="1.2"/>
+        <line x1="472" y1="${gy0}" x2="472" y2="${gy0 + 3.5}" stroke="var(--muted)" stroke-width="1.1"/>
         <line x1="${xEn - 18}" y1="${gy0 - hEnTarg}" x2="${xEn + 18}" y2="${gy0 - hEnTarg}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
         <line x1="${xKe - 18}" y1="${gy0 - hKeTarg}" x2="${xKe + 18}" y2="${gy0 - hKeTarg}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+        <path d="M ${xEn - 18} ${gy0 - 10} Q ${xEn} ${gy0 - 10} ${xEn + 18} ${gy0 - Math.min(90, 10 + Math.round(hEn * 0.65))}" fill="none" stroke="#d97706" stroke-width="1.5"/>
+        <path d="M ${xKe - 18} ${gy0 - 10} Q ${xKe} ${gy0 - 10} ${xKe + 18} ${gy0 - Math.min(90, 10 + Math.round(hKe * 0.65))}" fill="none" stroke="#0284c7" stroke-width="1.5"/>
         <polyline points="252,${gy0} ${xEn - 6},${gy0} ${xEn},${gy0 - hEn} ${xEn + 6},${gy0} ${xKe - 6},${gy0} ${xKe},${gy0 - hKe} ${xKe + 6},${gy0} 488,${gy0}" fill="none" stroke="#059669" stroke-width="2.3"/>
         <text x="${xEn}" y="214" text-anchor="middle" font-size="9.1" font-weight="900" fill="#059669">5.50 ppm (1H)</text>
         <text x="${xKe}" y="214" text-anchor="middle" font-size="9.1" font-weight="900" fill="#0284c7">3.60 ppm (2H)</text>

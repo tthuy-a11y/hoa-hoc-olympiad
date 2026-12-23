@@ -1933,7 +1933,7 @@
 
   function renderChipHtml(p) {
     const active = p.id === currentId;
-    const shortTopic = p.topic.replace(/^Dạng\s*\d+:\s*/i, '');
+    const shortTopic = p.topic.replace(/^(?:Dạng|Chuyên\s*đề)\s*\d+:\s*/i, '');
     const examPills = [1, 2, 3, 4].map(k => {
       const key = p.id + '-' + k;
       const st = masteryStatusOf(key);
@@ -4631,7 +4631,7 @@
           <thead>
             <tr style="border-bottom:2px solid var(--border);color:var(--muted);">
               <th style="padding:8px;">Mã CĐ</th>
-              <th style="padding:8px;">Bài 1 • Bài Mẫu (3 Cách)</th>
+              <th style="padding:8px;">Bài 1 • Bài Mẫu (Đa Cách)</th>
               <th style="padding:8px;">Bài 2 • Biến Đổi Tương Tự</th>
               <th style="padding:8px;">Bài 3 • Vận Dụng Thực Chiến</th>
               <th style="padding:8px;">Bài 4 • Thử Thách Nâng Cao</th>

@@ -1,6 +1,6 @@
 /* ==========================================================================
    HÓA HỌC OLYMPIAD STUDIO — CẤP ĐỘ 4 (LỚP 11–12 VChO, MENDELEEV IMChO & IChO)
-   6 Chuyên đề (401..406) × 4 Bài thực chiến = 24 Bài toán hoàn chỉnh
+   8 Chuyên đề (401..408) × 4 Bài thực chiến = 32 Bài toán hoàn chỉnh
    Nguồn chuẩn: HSG Quốc gia VChO • Mendeleev IMChO • IChO Preparatory & Competition
    ========================================================================== */
 
@@ -19,11 +19,11 @@
       domain: "atom",
       curriculumRank: 1,
       traditions: ["ru_eu","intl"],
-      topic: "Dạng 1: Thuyết Trường Tinh Thể Phức Chất Bát Diện (Δo, CFSE, Từ Tính) & Động Học Phóng Xạ",
+      topic: "Chuyên đề 01: Thuyết Trường Tinh Thể Phức Chất Bát Diện (Δo, CFSE, Từ Tính) & Động Học Phóng Xạ",
       shortTitle: "Thuyết Trường Tinh Thể Phức Chất (Δo, Từ Tính) & Động Học Phóng Xạ",
       title: "Năng Lượng Tách Trường Tinh Thể Bát Diện Δo Từ Cực Đại Hấp Thụ UV–Vis Của [Ti(H₂O)₆]³⁺",
       exam: "IChO Preparatory & Đề HSG Quốc Gia VChO",
-      stars: 5,
+      stars: 4,
       vizId: "chem_401_complex",
       vizTitle: "Giản Đồ Tách Mức Obitan 3d Bát Diện (t₂g / eg), Cạnh Tranh Spin Cao – Thấp & Quang Phổ Hấp Thụ",
       vizGuideHtml: "Kéo thanh trượt độ mạnh phối tử (dãy quang hóa) hoặc bước sóng kích thích <code>λ</code> để quan sát khoảng tách <code>Δo</code>, sự đảo cấu hình spin và màu sắc bổ phụ của dung dịch phức.",
@@ -100,7 +100,7 @@
           `
         },
         {
-          tab: "Cách 3: Hằng số tích gộp 119627 / λ(nm)",
+          tab: "Cách 3: Hằng số tích gộp 119705 / λ(nm)",
           title: "Công thức kiểm tra nhẩm nhanh trong phòng thi Olympiad",
           bodyHtml: `
             <p><b>Bước 1 (Hằng số photon mol phổ quát):</b> Tích số <code>Nₐ · h · c = 0.119705 J·m/mol = 1.19705 × 10⁵ kJ·nm/mol</code> là hằng số bất biến cho mọi bài toán quang hóa học!</p>
@@ -336,7 +336,7 @@
 
                     <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai con đường đều dẫn đến kết quả duy nhất <code>38880 cm⁻¹</code>. Trong các kỳ thi Mendeleev và IChO áp lực thời gian cao, <b>Cách 2</b> (công thức vi sai <code>|CFSE<sub>thấp</sub>| = |CFSE<sub>cao</sub>| + k·(Δ<sub>o</sub> − P)</code> với <code>k</code> là số electron dời từ <code>e<sub>g</sub></code> xuống <code>t₂g</code>) được các huấn luyện viên đội tuyển quốc gia đặc biệt ưa chuộng vì bạn chỉ cần nhìn số electron nhảy tầng (<code>k = 1</code> cho <code>d⁴, d⁷</code>; <code>k = 2</code> cho <code>d⁵, d⁶</code>) mà không bao giờ sợ đếm nhầm <code>p₀</code> của ion tự do!</p>
         `,
-        finalAnswerHtml: "Tổng độ lớn năng lượng bền hóa trường tinh thể là <code>38880 cm⁻¹</code> (<code>≈ 465.4 kJ/mol</code>).",
+        finalAnswerHtml: "Tổng độ lớn năng lượng bền hóa trường tinh thể là <code>38880 cm⁻¹</code> (<code>≈ 465.1 kJ/mol</code>).",
         answerCalcHtml: "<code>|CFSE₁| = 1.2 × 21600 = 25920 cm⁻¹</code>; <code>|CFSE₂| = 2.4 × 22900 − (3 − 1) × 21000 = 54960 − 42000 = 12960 cm⁻¹ ⇒ Tổng = 25920 + 12960 = 38880 cm⁻¹</code>.",
         answerVerifyHtml: "Đối chiếu qua trạng thái spin cao của <code>Co³⁺</code>: <code>|CFSE₂,cao| = 0.4 × 22900 = 9160 cm⁻¹ &lt; |CFSE₂,thấp| = 12960 cm⁻¹</code> (chênh lệch đúng bằng <code>2(Δ<sub>o2</sub> − P) = +3800 cm⁻¹ &gt; 0</code>, khẳng định phức spin thấp bền hơn spin cao đúng theo dữ kiện thực nghiệm).",
         altMethodAndTrapHtml: `
@@ -351,384 +351,15 @@
     },
 
     /* ======================================================================
-       402: PIN ĐIỆN HÓA NERNST & ĐỒ THỊ ĐIỆN PHÂN HỖN HỢP THEO THỜI GIAN
-       ====================================================================== */
-    {
-      id: 402,
-      grade: 4,
-      domain: "phys",
-      curriculumRank: 2,
-      traditions: ["vn","us","intl"],
-      topic: "Dạng 2: Pin Điện Hóa Phương Trình Nernst, Giản Đồ Latimer & Đồ Thị Điện Phân Theo Thời Gian",
-      shortTitle: "Pin Điện Hóa Nernst & Đồ Thị Điện Phân Hỗn Hợp Theo Thời Gian",
-      title: "Sức Điện Động Pin Điện Hóa Zn – Ag Phi Chuẩn Theo Phương Trình Nernst",
-      exam: "HSG Quốc Gia VChO & USNCO National",
-      stars: 4,
-      vizId: "chem_402_electro",
-      vizTitle: "Mô Hình Pin Galvanic Cầu Muối KNO₃ & Đồ Thị Khối Lượng Điện Phân Theo Thời Gian t",
-      vizGuideHtml: "Kéo thanh trượt nồng độ ion hoặc thời gian điện phân <code>t</code> để quan sát đồng hồ vôn kế Nernst đổi giá trị thực và điểm gãy khúc trên đồ thị điện phân nối tiếp.",
-      answerUnit: "V",
-      answerTolerance: {"value":1.462,"relTol":0.003,"absTol":0.003},
-      answerPlaceholder: "Nhập sức điện động E(pin) theo V (VD: 1.462)...",
-      acceptedAnswers: ["1.462","1,462"],
-      statementHtml: `
-        <p>Thiết lập một pin điện hóa Galvanic ở <code>T = 298.15 K</code> (<code>25 °C</code>) gồm hai nửa pin nối với nhau qua cầu muối <code>KNO₃</code> bão hòa theo sơ đồ quy ước IUPAC:</p>
-                <div class="math-block"><code>(−) Zn(r) | Zn²⁺ (0.200 M) || Ag⁺ (0.0100 M) | Ag(r) (+)</code></div>
-                <p>Biết thế điện cực khử chuẩn ở <code>25 °C</code> là <code>E°(Zn²⁺/Zn) = −0.760 V</code> và <code>E°(Ag⁺/Ag) = +0.800 V</code>; lấy hệ số Nernst chuẩn ở <code>25 °C</code> là <code>(R·T ÷ F)·ln 10 = 0.0592 V</code> (coi hệ số hoạt độ của các ion bằng <code>1</code>).</p>
-                <p>Tính sức điện động <code>E<sub>pin</sub></code> của pin điện hóa trên ở <code>25 °C</code> (theo đơn vị <code>V</code>, làm tròn đến 3 chữ số thập phân).</p>
-      `,
-      hints: [
-        "Tính sức điện động chuẩn của pin trước: <code>E°<sub>pin</sub> = E°(+) − E°(−) = E°(Ag⁺/Ag) − E°(Zn²⁺/Zn)</code>.",
-        "Viết phương trình phản ứng tổng cộng trong pin với số electron trao đổi cân bằng <code>n = 2</code>: <code>Zn(r) + 2Ag⁺(dd) ⟶ Zn²⁺(dd) + 2Ag(r)</code>.",
-        "Cẩn thận ở thương số phản ứng <code>Q</code>: vì hệ số của <code>Ag⁺</code> là <b>2</b> nên mẫu số phải bình phương: <code>Q = [Zn²⁺] ÷ [Ag⁺]²</code>! Thay vào <code>E<sub>pin</sub> = E°<sub>pin</sub> − (0.0592 ÷ 2) · log₁₀ Q</code>."
-      ],
-      thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Một pin điện hóa Galvanic là cỗ máy biến đổi trực tiếp độ giảm năng lượng tự do Gibbs (<code>ΔG &lt; 0</code>) của phản ứng oxi hóa – khử tự diễn biến thành công điện cực đại (<code>W′<sub>max</sub> = −ΔG = n · F · E<sub>pin</sub></code>) nhờ tách chất khử và chất oxi hóa ra hai ngăn riêng biệt nối qua cầu muối <code>KNO₃</code>. Ở điều kiện chuẩn (mọi ion có hoạt độ <code>1 M</code>), hiệu thế chuẩn của pin <code>Zn–Ag</code> đạt <code>E°<sub>pin</sub> = 1.560 V</code>. Khi nồng độ thực tế lệch khỏi <code>1 M</code> — cụ thể nồng độ chất oxi hóa <code>[Ag⁺]</code> ở catot giảm sâu xuống <code>0.0100 M</code> làm suy yếu "lực hút electron" tại cực dương, trong khi sản phẩm <code>[Zn²⁺]</code> ở anot là <code>0.200 M</code> — nguyên lý dịch chuyển cân bằng Le Chatelier báo trước động lực phản ứng thuận bị giảm nhẹ nên <code>E<sub>pin</sub></code> bắt buộc phải nhỏ hơn <code>1.560 V</code>. Một phép lắp công thức vội vàng sẽ sập bẫy ngay nếu học sinh nhân đôi thế khử chuẩn <code>E°(Ag⁺/Ag)</code> theo hệ số cân bằng <code>2Ag⁺</code>, hoặc quên bình phương nồng độ <code>[Ag⁺]²</code> dưới mẫu số của thương số phản ứng <code>Q</code>.</p>
-                  <ol>
-                    <li><b>Mở khóa 1 (Giải mã sơ đồ pin IUPAC và tính sức điện động chuẩn E°<sub>pin</sub>):</b> Xác định cực âm Anot bên trái (<code>Zn → Zn²⁺ + 2e</code>), cực dương Catot bên phải (<code>Ag⁺ + 1e → Ag</code>) và lấy hiệu <code>E°(+) − E°(−)</code> tuyệt đối không nhân hệ số tỉ lượng vào <code>E°</code>.</li>
-                    <li><b>Mở khóa 2 (Cân bằng bảo toàn electron n = 2 và lập chính xác thương số phản ứng Q):</b> Ghép phản ứng toàn pin với bội chung nhỏ nhất <code>n = 2</code> electron để thấy rõ số mũ bậc hai của <code>[Ag⁺]²</code> ở mẫu số <code>Q = [Zn²⁺] ÷ [Ag⁺]²</code>.</li>
-                    <li><b>Mở khóa 3 (Thay vào phương trình Nernst ở 25 °C và kiểm chứng bằng hiệu hai nửa pin):</b> Tính độ sụt thế <code>(0.0592 ÷ 2) · log₁₀ Q</code> và đối chiếu với hiệu thế thực tế của từng điện cực riêng rẽ.</li>
-                  </ol>
-      `,
-      solutions: [
-        {
-          tab: "Cách 1: Nernst toàn pin (n = 2) ★",
-          title: "Áp dụng phương trình Nernst trực tiếp cho phản ứng tổng quát trong pin Galvanic",
-          bodyHtml: `
-            <p><b>Bước 1 (Tóm tắt dữ kiện, Giải mã ký hiệu sơ đồ pin IUPAC &amp; Quy ước hoạt độ):</b> Từ sơ đồ pin chuẩn quốc tế <code>(−) Zn(r) | Zn²⁺ (0.200 M) || Ag⁺ (0.0100 M) | Ag(r) (+)</code> ở <code>T = 298.15 K (25 °C)</code>, ta trích xuất đầy đủ các thông số:</p>
-                      <ul>
-                        <li><b>Nửa pin trái — Anot (cực âm <code>−</code>, xảy ra sự oxi hóa):</b> <code>Zn(r)</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Zn²⁺(dd) + 2e</code> với <code>[Zn²⁺] = 0.200 M</code> và thế khử chuẩn <code>E°(Zn²⁺/Zn) = −0.760 V</code>.</li>
-                        <li><b>Nửa pin phải — Catot (cực dương <code>+</code>, xảy ra sự khử):</b> <code>Ag⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Ag(r)</code> với <code>[Ag⁺] = 0.0100 M = 1.00 × 10⁻² M</code> và thế khử chuẩn <code>E°(Ag⁺/Ag) = +0.800 V</code>.</li>
-                        <li><b>Điều kiện chuẩn hóa nhiệt động:</b> Cầu muối <code>KNO₃</code> bão hòa triệt tiêu thế khuếch tán tiếp xúc lỏng; các pha rắn nguyên chất có hoạt độ đơn vị <code>a(Zn) = a(Ag) = 1</code>; hệ số hoạt độ ion bằng <code>1</code>; hệ số Nernst thập phân tại <code>25 °C</code> là <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>.</li>
-                      </ul>
-                      <p>✅ <b>Chốt Bước 1:</b> Pin hoạt động với Anot <code>Zn</code> (<code>[Zn²⁺] = 0.200 M</code>) và Catot <code>Ag</code> (<code>[Ag⁺] = 0.0100 M</code>) tại <code>25 °C</code>.</p>
-
-                      <p><b>Bước 2 (Cân bằng phản ứng tổng cộng trong pin &amp; Lập phương trình Nernst chữ tường minh):</b> Nhân bán phản ứng khử tại catot với <code>2</code> để cân bằng số electron trao đổi <code>n = 2</code> với bán phản ứng oxi hóa tại anot:</p>
-                      <div class="math-block"><code>Zn(r) + 2Ag⁺(dd)</code> <span class="chem-arrow"><span class="cond">n = 2e</span><span class="arr">⟶</span></span> <code>Zn²⁺(dd) + 2Ag(r)</code></div>
-                      <p>Vì thế điện cực chuẩn <code>E°</code> là <b>đại lượng cường độ</b> (<i>intensive property</i>, thứ nguyên năng lượng trên một đơn vị điện lượng <code>J/C = V</code>), giá trị <code>E°(Ag⁺/Ag) = +0.800 V</code> giữ nguyên không đổi khi nhân hệ số <code>2</code>. Từ hệ thức nhiệt động <code>ΔG = ΔG° + R·T·ln Q</code> và <code>ΔG = −n·F·E<sub>pin</sub></code>, phương trình Nernst ở <code>25 °C</code> có dạng tường minh:</p>
-                      <div class="math-block"><code>E<sub>pin</sub></code> = <code>E°<sub>pin</sub></code> − <span class="m-frac"><span class="num">0.0592</span><span class="den">n</span></span> · log₁₀ <code>Q</code> = [<code>E°(Ag⁺/Ag) − E°(Zn²⁺/Zn)</code>] − <span class="m-frac"><span class="num">0.0592</span><span class="den">2</span></span> · log₁₀<span class="m-frac"><span class="num">[Zn²⁺]</span><span class="den">[Ag⁺]²</span></span></div>
-                      <ul>
-                        <li><code>E°<sub>pin</sub> = E°(+) − E°(−)</code> là sức điện động chuẩn của pin khi mọi hoạt độ bằng <code>1</code>.</li>
-                        <li><code>n = 2</code> là số mol electron trao đổi trong phương trình hợp thức đã cân bằng tương ứng với biểu thức <code>Q</code>.</li>
-                        <li><code>Q = [Zn²⁺] ÷ [Ag⁺]²</code> là thương số phản ứng (không chứa chất rắn <code>Zn, Ag</code> vì hoạt độ của chúng bằng <code>1</code>; <code>[Ag⁺]</code> mang số mũ <code>2</code> đúng bằng hệ số tỉ lượng!).</li>
-                      </ul>
-                      <p>✅ <b>Chốt Bước 2:</b> Công thức tính toán là <code>E<sub>pin</sub> = E°<sub>pin</sub> − (0.0592 ÷ 2) · log₁₀([Zn²⁺] ÷ [Ag⁺]²)</code>.</p>
-
-                      <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính lần lượt sức điện động chuẩn <code>E°<sub>pin</sub></code>, thương số phản ứng <code>Q</code> và số hạng hiệu chỉnh nồng độ Nernst:</p>
-                      <div class="math-block"><code>E°<sub>pin</sub></code> = (+0.800 V) − (−0.760 V) = +1.560 V</div>
-                      <div class="math-block"><code>Q</code> = <span class="m-frac"><span class="num">0.200</span><span class="den">(0.0100)²</span></span> = <span class="m-frac"><span class="num">0.200</span><span class="den">1.00 × 10⁻⁴</span></span> = 2000 = 2.00 × 10³ &nbsp; ⇒ &nbsp; log₁₀ <code>Q</code> = log₁₀(2000) ≈ 3.30103</div>
-                      <p>Thay <code>E°<sub>pin</sub> = 1.560 V</code>, <code>n = 2</code> và <code>log₁₀ Q = 3.30103</code> vào phương trình Nernst:</p>
-                      <div class="math-block"><code>E<sub>pin</sub></code> = 1.560 V − <span class="m-frac"><span class="num">0.0592 V</span><span class="den">2</span></span> × 3.30103 = 1.560 V − 0.0296 V × 3.30103<br/>= 1.560 V − 0.09771 V = 1.46229 V ≈ <b>1.462 V</b></div>
-                      <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 3 chữ số thập phân, sức điện động thực tế của pin là <code>E<sub>pin</sub> = 1.462 V</code>.</p>
-
-                      <p><b>Bước 4 (Thử lại bằng nguyên lý Le Chatelier, Kiểm tra năng lượng Gibbs &amp; Kết luận):</b></p>
-                      <ul>
-                        <li><b>Kiểm tra chiều dịch chuyển vật lý:</b> So với trạng thái chuẩn (<code>Q = 1</code>), ở đây <code>Q = 2000 &gt; 1</code> (nồng độ chất đầu <code>Ag⁺</code> bị pha loãng 100 lần nên tích bình phương giảm 10000 lần, lớn hơn mức giảm 5 lần của <code>Zn²⁺</code>), làm giảm động lực tiến thuận ⇒ <code>E<sub>pin</sub> = 1.462 V &lt; E°<sub>pin</sub> = 1.560 V</code> là hoàn toàn hợp quy luật nhiệt động.</li>
-                        <li><b>Kiểm tra tính tự diễn biến:</b> Vì <code>E<sub>pin</sub> = +1.462 V &gt; 0</code> nên <code>ΔG = −2 × 96485 × 1.46229 = −282.2 kJ/mol &lt; 0</code>, xác nhận cực <code>Zn</code> đóng vai trò cực âm <code>(−)</code> và cực <code>Ag</code> đóng vai trò cực dương <code>(+)</code> đúng như sơ đồ quy ước.</li>
-                      </ul>
-                      <p>Vậy sức điện động của pin điện hóa ở <code>25 °C</code> là <b><code>E<sub>pin</sub> = 1.462 V</code></b>.</p>
-          `
-        },
-        {
-          tab: "Cách 2: Thế khử riêng từng nửa pin",
-          title: "Tính thế điện cực thực tế E(+) và E(−) độc lập rồi lấy hiệu số điện thế",
-          bodyHtml: `
-            <p><b>Bước 1 (Tính thế điện cực khử thực tế E(+) của bán pin bạc Bạc Ag⁺/Ag với n₁ = 1):</b> Áp dụng phương trình Nernst riêng cho cặp oxi hóa – khử liên hợp <code>Ag⁺(dd) + 1e ⇌ Ag(r)</code> tại ngăn phải:</p>
-                      <div class="math-block"><code>E(+) = E(Ag⁺/Ag)</code> = <code>E°(Ag⁺/Ag)</code> + <span class="m-frac"><span class="num">0.0592</span><span class="den">1</span></span> · log₁₀<code>[Ag⁺]</code> = +0.800 + 0.0592 × log₁₀(10⁻²) = +0.800 − 0.11840 = +0.68160 V</div>
-
-                      <p><b>Bước 2 (Tính thế điện cực khử thực tế E(−) của bán pin Kẽm Zn²⁺/Zn với n₂ = 2 rồi lấy hiệu hai cực):</b> Áp dụng phương trình Nernst dạng thế khử chuẩn IUPAC cho cặp <code>Zn²⁺(dd) + 2e ⇌ Zn(r)</code> tại ngăn trái:</p>
-                      <div class="math-block"><code>E(−) = E(Zn²⁺/Zn)</code> = <code>E°(Zn²⁺/Zn)</code> + <span class="m-frac"><span class="num">0.0592</span><span class="den">2</span></span> · log₁₀<code>[Zn²⁺]</code> = −0.760 + 0.0296 × (−0.69897) = −0.78069 V<br/>⇒ <code>E<sub>pin</sub> = E(+) − E(−)</code> = (+0.68160 V) − (−0.78069 V) = 1.46229 V ≈ <b>1.462 V</b></div>
-
-                      <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách khớp nhau tuyệt đối đến từng chữ số thứ 5 sau dấu phẩy (<code>1.46229 V</code>). Trong phòng thi VChO / USNCO, <b>Cách 2</b> (tính riêng từng điện cực) là chiến thuật chống sai số tối ưu khi hai nửa pin có hệ số electron lệch lớn và kèm theo pH phức tạp (chẳng hạn ghép cặp <code>MnO₄⁻ + 8H⁺ + 5e</code> với cặp <code>Cr₂O₇²⁻ + 14H⁺ + 6e</code> — nếu gộp chung thành phương trình <code>30e</code> ở Cách 1 thì mũ <code>48</code> hay <code>70</code> của <code>[H⁺]</code> trong <code>Q</code> sẽ gây tràn số máy tính bỏ túi, trong khi tính riêng từng nửa pin ở Cách 2 giữ mọi số mũ nhỏ gọn và trực quan tuyệt đối!).</p>
-          `
-        },
-        {
-          tab: "Cách 3: Qua năng lượng tự do Gibbs ΔG",
-          title: "Liên hệ nhiệt động ΔG = ΔG° + RT ln Q = −nFE(pin)",
-          bodyHtml: `
-            <p><b>Bước 1 (Tính ΔG° và số hạng hiệu chỉnh nhiệt động):</b> Với <code>F = 96485 C/mol</code>, <code>ΔG° = −2 × 96485 × 1.560 = −301.03 kJ/mol</code>, còn <code>R·T·ln(2000) = 8.314 × 298.15 × 7.6009 = +18.84 kJ/mol</code>.</p>
-                        <p><b>Bước 2 (Suy ra sức điện động từ ΔG = −282.19 kJ/mol):</b> <code>E<sub>pin</sub> = −ΔG ÷ (2F) = 282190 ÷ (2 × 96485) = <b>1.462 V</b></code>.</p>
-          `
-        }
-      ],
-      finalAnswerHtml: "Sức điện động của pin ở <code>25 °C</code> là <code>E<sub>pin</sub> = 1.462 V</code>.",
-      answerCalcHtml: "<code>E°<sub>pin</sub> = 0.800 − (−0.760) = 1.560 V</code>; <code>Q = 0.200 ÷ (0.0100)² = 2000 ⇒ E<sub>pin</sub> = 1.560 − (0.0592 ÷ 2) × log₁₀(2000) = 1.560 − 0.09771 = 1.462 V</code>.",
-      answerVerifyHtml: "Đối chiếu thế từng cực độc lập: <code>E(+) = +0.68160 V</code> và <code>E(−) = −0.78069 V ⇒ E(+) − E(−) = +1.46229 V</code>; kiểm tra biến thiên năng lượng tự do <code>ΔG = ΔG° + RT ln(2000) = −301.03 + 18.84 = −282.19 kJ/mol ⇒ E = −ΔG/(2F) = 1.462 V</code> (khớp 100%).",
-      trapHtml: `
-        <div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp trong bài toán Pin Nernst</div>
-                  <ul>
-                    <li><b>Bẫy 1 (Nhân đôi thế điện cực chuẩn E°(Ag⁺/Ag) theo hệ số cân bằng 2):</b> Nhân <code>2 × (+0.800 V) = +1.600 V</code> rồi tính <code>E°<sub>pin</sub> = 1.600 − (−0.760) = 2.360 V</code> (dẫn tới đáp số sai <code>2.262 V</code>). Hãy khắc cốt ghi tâm: <code>ΔG°</code> nhân 2 nhưng <code>E° = −ΔG°/(nF)</code> có cả tử lẫn mẫu cùng nhân 2 nên <b>không bao giờ đổi khi nhân hệ số phương trình</b>!</li>
-                    <li><b>Bẫy 2 (Quên bình phương [Ag⁺]² trong thương số Q):</b> Viết <code>Q = [Zn²⁺] ÷ [Ag⁺] = 0.200 ÷ 0.0100 = 20</code> thay vì <code>2000</code>, làm độ sụt thế chỉ còn <code>0.0385 V</code> (dẫn tới đáp số sai <code>1.521 V</code>).</li>
-                    <li><b>Bẫy 3 (Đảo ngược dấu cộng và dấu trừ trong phương trình Nernst hoặc đảo tử/mẫu Q):</b> Cộng <code>+0.0977 V</code> vào <code>1.560 V</code> thay vì trừ đi (dẫn tới đáp số sai <code>1.658 V</code> — vi phạm nguyên lý Le Chatelier khi pha loãng chất phản ứng <code>Ag⁺</code>!).</li>
-                  </ul>
-      `,
-      mindsetHtml: `
-        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi pin phóng điện đến cạn kiệt hoàn toàn (đạt cân bằng hóa học, <code>E<sub>pin</sub> = 0 V</code>), thương số <code>Q</code> chạm hằng số cân bằng khổng lồ <code>K = 10<sup>2 × 1.560 / 0.0592</sup> ≈ 5.0 × 10⁵²</code>!</p>
-      `,
-
-      exam2: {
-        title: "Định Luật Faraday & Độ Giảm Khối Lượng Dung Dịch Điện Phân Hỗn Hợp CuSO₄ + NaCl",
-        exam: "Đề HSG Quốc Gia VChO & Chuyên THPT",
-        twistSummary: "Phân tích trình tự phóng điện độc lập tại Catot và Anot theo tổng số mol electron ne = I·t/F khi cả hai điện cực đều bước sang giai đoạn điện phân nước!",
-        answerUnit: "g",
-        answerTolerance: {"value":24.4,"relTol":0.005,"absTol":0.08},
-        answerPlaceholder: "Nhập độ giảm khối lượng dung dịch Δm (VD: 24.4)...",
-        acceptedAnswers: ["24.4","24.40","24,4","24,40"],
-        statementHtml: `
-          <p>Tiến hành điện phân dung dịch <code>X</code> chứa đồng thời <code>0.20 mol CuSO₄</code> và <code>0.24 mol NaCl</code> bằng dòng điện một chiều có cường độ không đổi <code>I = 5.00 A</code> với điện cực trơ, có màng ngăn xốp và hiệu suất dòng điện đạt <code>100%</code>. Dừng điện phân tại thời điểm <code>t = 11580 giây</code>. Lấy hằng số Faraday <code>F = 96500 C/mol</code>; cho nguyên tử khối: <code>Cu = 64.0, Cl = 35.5, O = 16.0, H = 1.0</code> (bỏ qua sự bay hơi của nước và lượng khí hòa tan lại trong dung dịch).</p>
-                    <p>Tính độ giảm khối lượng <code>Δm</code> của dung dịch sau <code>11580 giây</code> điện phân (theo đơn vị <code>g</code>).</p>
-        `,
-        hints: [
-          "Tính tổng số mol electron đã truyền qua bình điện phân theo Định luật Faraday: <code>n<sub>e</sub> = (I × t) ÷ F = (5.00 × 11580) ÷ 96500</code>.",
-          "Xét riêng <b>Catot (−)</b> với tổng quỹ <code>0.60 mol e</code>: <code>Cu²⁺</code> nhận trước (<code>0.20 mol Cu²⁺</code> mới chỉ hết <code>0.40 mol e</code>), phần <code>0.20 mol e</code> còn dư khử nước giải phóng khí <code>H₂</code>!",
-          "Xét riêng <b>Anot (+)</b> với cùng tổng quỹ <code>0.60 mol e</code>: <code>Cl⁻</code> nhường trước (<code>0.24 mol Cl⁻</code> mới hết <code>0.24 mol e</code>), phần <code>0.36 mol e</code> còn dư oxi hóa nước giải phóng khí <code>O₂</code> (chú ý <code>4e</code> cho <code>1 O₂</code>!). Cộng khối lượng mọi kim loại bám cực và khí thoát ra!"
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Trong một bình điện phân mắc nối tiếp với nguồn điện một chiều cường độ không đổi <code>I = 5.00 A</code>, mạch ngoài đóng vai trò một "máy bơm electron" cưỡng bức: cứ mỗi mol electron bị hút ra khỏi các chất khử tại bề mặt Anot <code>(+)</code> thì có đúng bấy nhiêu mol electron được bơm vào các chất oxi hóa tại bề mặt Catot <code>(−)</code>. Sai lầm kinh điển nhất của học sinh THPT là cố viết các phương trình điện phân phân tử nối tiếp nhau — rất dễ rối loạn khi số mol ion ở hai cực cạn kiệt lệch pha thời gian với nhau (ở đây <code>Cl⁻</code> tại Anot hết ở mốc <code>0.24 mol e</code>, trong khi <code>Cu²⁺</code> tại Catot mãi tới mốc <code>0.40 mol e</code> mới hết!). Chìa khóa hóa lý triệt để nhất là lập <b>hai bảng sổ cái kế toán electron độc lập tại Catot và Anot</b> cùng có tổng định mức bằng <code>n<sub>e</sub> = I·t ÷ F</code>, sau đó cộng tổng khối lượng mọi pha rắn kết tủa bám lên điện cực và mọi chất khí bay thoát khỏi dung dịch!</p>
-                    <ol>
-                      <li><b>Mở khóa 1 (Định lượng tổng quỹ electron Faraday truyền qua bình điện phân):</b> Dùng định luật Faraday <code>n<sub>e</sub> = (I · t) ÷ F</code> để tìm chính xác tổng số mol electron trao đổi tại mỗi điện cực trong <code>11580 giây</code>.</li>
-                      <li><b>Mở khóa 2 (Phân bổ độc lập quỹ electron theo trật tự ưu tiên phóng điện ở từng cực):</b> Tại Catot cho <code>Cu²⁺</code> nhận electron trước rồi mới đến <code>H₂O</code> tạo <code>H₂</code>; tại Anot cho <code>Cl⁻</code> nhường electron trước rồi mới đến <code>H₂O</code> tạo <code>O₂</code> (chú ý <code>4e</code> cho <code>1 O₂</code>!).</li>
-                      <li><b>Mở khóa 3 (Kiểm toán bảo toàn khối lượng pha lỏng Δm và trung hòa điện tích dung dịch cuối):</b> Tổng hợp khối lượng <code>Cu↓, H₂↑, Cl₂↑, O₂↑</code> tách khỏi dung dịch và đối chiếu với đồ thị gãy khúc 3 giai đoạn.</li>
-                    </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi điện lượng chuẩn SI &amp; Tính tổng quỹ số mol electron Faraday):</b> Từ thông số bình điện phân có màng ngăn xốp và hiệu suất dòng <code>H = 100%</code>:</p>
-                    <ul>
-                      <li><b>Thành phần các ion ban đầu trong dung dịch <code>X</code>:</b> Từ <code>0.20 mol CuSO₄</code> và <code>0.24 mol NaCl</code> phân li hoàn toàn, dung dịch chứa <code>0.20 mol Cu²⁺</code>, <code>0.24 mol Na⁺</code>, <code>0.24 mol Cl⁻</code>, <code>0.20 mol SO₄²⁻</code> và dung môi <code>H₂O</code>.</li>
-                      <li><b>Thông số dòng điện &amp; thời gian chuẩn SI:</b> Cường độ dòng một chiều <code>I = 5.00 A = 5.00 C/s</code>; thời gian điện phân <code>t = 11580 s</code>; hằng số Faraday đề cho <code>F = 96500 C/mol</code>.</li>
-                      <li><b>Tổng điện lượng và số mol electron truyền qua mỗi điện cực:</b> <code>Q = I · t = 5.00 C/s × 11580 s = 57900 C</code> ⇒ <code>n<sub>e</sub> = Q ÷ F = 57900 ÷ 96500 = 0.600 mol</code>.</li>
-                    </ul>
-                    <p>✅ <b>Chốt Bước 1:</b> Trong <code>11580 giây</code>, cả Catot lẫn Anot đều trao đổi một tổng quỹ electron đúng bằng <code>n<sub>e</sub> = 0.600 mol</code>.</p>
-
-                    <p><b>Bước 2 (Xác lập trật tự phóng điện điện hóa tại hai cực trơ &amp; Biểu thức độ giảm khối lượng Δm):</b> Xét quy luật nhiệt động học kết hợp quá thế điện cực trơ trong dung dịch nước:</p>
-                    <ul>
-                      <li><b>Tại Catot <code>(−)</code> (quá trình khử — nhận electron):</b> Trật tự tính oxi hóa là <code>Cu²⁺ &gt; H₂O (sinh H₂) ≫ Na⁺</code> (ion <code>Na⁺</code> không bao giờ bị điện phân trong dung dịch nước). Vậy <code>Cu²⁺</code> phóng điện hết trước, phần electron dư mới khử nước.</li>
-                      <li><b>Tại Anot <code>(+)</code> (quá trình oxi hóa — nhường electron):</b> Ion có oxi bền <code>SO₄²⁻</code> không bị điện phân trong nước; do quá thế thoát khí <code>O₂</code> trên cực trơ lớn hơn <code>Cl₂</code> nên <code>Cl⁻</code> bị oxi hóa hết thành <code>Cl₂↑</code> trước, sau đó phần electron còn lại mới oxi hóa <code>H₂O</code> giải phóng <code>O₂↑</code>.</li>
-                    </ul>
-                    <p>Vì quá trình điện phân không thêm bất kỳ hóa chất ngoại lai nào vào bình, theo định luật bảo toàn khối lượng, độ giảm khối lượng của dung dịch bằng tổng khối lượng kim loại kết tủa bám lên catot cộng tổng khối lượng các khí bay ra khỏi pha lỏng:</p>
-                    <div class="math-block"><code>Δm<sub>dd</sub></code> = <code>m(Cu↓) + m(H₂↑) + m(Cl₂↑) + m(O₂↑)</code></div>
-                    <p>✅ <b>Chốt Bước 2:</b> Hai điện cực chia sẻ cùng quỹ <code>n<sub>e</sub> = 0.600 mol</code> nhưng đổi giai đoạn sang điện phân nước ở hai mốc khác nhau (<code>0.400 mol e</code> ở Catot và <code>0.240 mol e</code> ở Anot).</p>
-
-                    <p><b>Bước 3 (Phân bổ tuần tự 0.600 mol electron ở từng điện cực &amp; Thay số tính Δm):</b></p>
-                    <p><i>a) Sổ cái electron tại Catot <code>(−)</code> (tổng nhận <code>0.600 mol e</code>):</i></p>
-                    <ul>
-                      <li>Giai đoạn C1: <code>Cu²⁺ + 2e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Cu↓</code>. Toàn bộ <code>0.200 mol Cu²⁺</code> nhận tối đa <code>2 × 0.200 = 0.400 mol e &lt; 0.600 mol e</code> (vậy <code>Cu²⁺</code> điện phân hết sạch), tạo thành <code>0.200 mol Cu</code> kết tủa có khối lượng <code>m(Cu) = 0.200 × 64.0 = 12.80 g</code>.</li>
-                      <li>Giai đoạn C2: <code>2H₂O + 2e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>H₂↑ + 2OH⁻</code>. Nước nhận nốt lượng electron dư <code>0.600 − 0.400 = 0.200 mol e</code>, giải phóng <code>n(H₂) = 0.200 ÷ 2 = 0.100 mol</code> khí hiđro có khối lượng <code>m(H₂) = 0.100 × 2.0 = 0.20 g</code>.</li>
-                    </ul>
-                    <p><i>b) Sổ cái electron tại Anot <code>(+)</code> (tổng nhường <code>0.600 mol e</code>):</i></p>
-                    <ul>
-                      <li>Giai đoạn A1: <code>2Cl⁻</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Cl₂↑ + 2e</code>. Toàn bộ <code>0.240 mol Cl⁻</code> nhường tối đa <code>0.240 mol e &lt; 0.600 mol e</code> (vậy <code>Cl⁻</code> điện phân hết sạch), giải phóng <code>n(Cl₂) = 0.240 ÷ 2 = 0.120 mol</code> khí clo có khối lượng <code>m(Cl₂) = 0.120 × 71.0 = 8.52 g</code>.</li>
-                      <li>Giai đoạn A2: <code>2H₂O</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>O₂↑ + 4H⁺ + 4e</code>. Nước nhường nốt lượng electron còn thiếu <code>0.600 − 0.240 = 0.360 mol e</code>, giải phóng <code>n(O₂) = 0.360 ÷ 4 = 0.090 mol</code> khí oxy có khối lượng <code>m(O₂) = 0.090 × 32.0 = 2.88 g</code>.</li>
-                    </ul>
-                    <p>Cộng tất cả các chất rắn và khí đã tách khỏi dung dịch:</p>
-                    <div class="math-block"><code>Δm<sub>dd</sub></code> = 12.80 g + 0.20 g + 8.52 g + 2.88 g = 24.40 g = <b>24.4 g</b></div>
-                    <p>✅ <b>Chốt Bước 3:</b> Độ giảm khối lượng của dung dịch sau <code>11580 giây</code> điện phân bằng <code>Δm = 24.4 g</code>.</p>
-
-                    <p><b>Bước 4 (Kiểm chứng bảo toàn điện tích &amp; Thành phần dung dịch sau điện phân &amp; Kết luận):</b></p>
-                    <ul>
-                      <li><b>Kiểm tra trung hòa điện của dung dịch cuối:</b> Khi khuếch tán cân bằng sau khi ngắt điện, lượng <code>0.360 mol H⁺</code> sinh ra ở Anot trung hòa hoàn toàn <code>0.200 mol OH⁻</code> sinh ra ở Catot (tạo lại <code>0.200 mol H₂O</code> nằm trong dung dịch), để lại <code>0.160 mol H⁺</code> tự do. Dung dịch cuối chứa <code>0.240 mol Na⁺</code>, <code>0.160 mol H⁺</code> (tổng điện tích dương <code>+0.400 mol</code>) và <code>0.200 mol SO₄²⁻</code> (tổng điện tích âm <code>−0.400 mol</code>) — bảo toàn điện tích khớp 100%!</li>
-                      <li><b>Kiểm tra bảo toàn nguyên tố tổng thể:</b> So với tổng chất tan ban đầu (<code>0.20 × 160.0 + 0.24 × 58.5 = 46.04 g</code>), lượng chất tan cuối tương đương <code>0.12 mol Na₂SO₄ + 0.08 mol H₂SO₄ = 0.12 × 142.0 + 0.08 × 98.0 = 24.88 g</code> (giảm <code>21.16 g</code> chất tan); cộng với lượng nước bị tiêu hao ròng (<code>0.20 mol H₂O</code> ở Catot + <code>0.18 mol H₂O</code> ở Anot − <code>0.20 mol H₂O</code> tái tạo do <code>0.20 mol H⁺</code> trung hòa <code>0.20 mol OH⁻</code> = <code>0.18 mol H₂O = 3.24 g</code>) cho tổng độ giảm khối lượng <code>21.16 + 3.24 = 24.40 g</code> khớp tuyệt đối!</li>
-                    </ul>
-                    <p>Vậy độ giảm khối lượng dung dịch sau điện phân là <b><code>Δm = 24.4 g</code></b>.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Chia trục tiến trình điện phân n<sub>e</sub> ∈ [0; 0.60] thành 3 đoạn tuyến tính theo 2 điểm gãy khúc):</b> Trên đồ thị khối lượng giảm theo thời gian <code>Δm(t)</code>, hai mốc cạn kiệt ion là <code>n<sub>e1</sub> = 0.240 mol</code> (hết <code>Cl⁻</code> ở Anot) và <code>n<sub>e2</sub> = 0.400 mol</code> (hết <code>Cu²⁺</code> ở Catot) chia quá trình thành đúng 3 đoạn thẳng nối tiếp:</p>
-                    <ul>
-                      <li><b>Đoạn I (<code>0 → 0.240 mol e</code>, rộng <code>0.240 mol e</code>):</b> Điện phân tương đương <code>CuCl₂ ⟶ Cu↓ + Cl₂↑</code> (<code>2e</code> tách <code>135.0 g</code>).</li>
-                      <li><b>Đoạn II (<code>0.240 → 0.400 mol e</code>, rộng <code>0.160 mol e</code>):</b> Điện phân <code>2CuSO₄ + 2H₂O ⟶ 2Cu↓ + O₂↑ + 2H₂SO₄</code> (<code>4e</code> tách <code>2×64 + 32 = 160.0 g</code>).</li>
-                      <li><b>Đoạn III (<code>0.400 → 0.600 mol e</code>, rộng <code>0.200 mol e</code>):</b> Điện phân nước thuần túy <code>2H₂O ⟶ 2H₂↑ + O₂↑</code> (<code>2e</code> phân hủy <code>1 mol H₂O = 18.0 g</code>).</li>
-                    </ul>
-
-                    <p><b>Bước 2 (Cộng tích phân độ giảm khối lượng trên cả 3 đoạn đồ thị):</b></p>
-                    <div class="math-block"><code>Δm</code> = (0.240 × <span class="m-frac"><span class="num">135.0</span><span class="den">2</span></span>) + (0.160 × <span class="m-frac"><span class="num">160.0</span><span class="den">4</span></span>) + (0.200 × <span class="m-frac"><span class="num">18.0</span><span class="den">2</span></span>)<br/>= 16.20 g + 6.40 g + 1.80 g = 24.40 g = <b>24.4 g</b></div>
-
-                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách độc lập cho cùng kết quả <code>24.40 g</code>. <b>Cách 1</b> (tách độc lập sổ cái Catot / Anot) nhanh và ít nhầm nhất khi bài toán chỉ hỏi trạng thái tại 1 thời điểm cố định <code>t</code>; ngược lại, <b>Cách 2</b> (hệ số góc từng đoạn <code>67.5 → 40.0 → 9.0 g/mol e</code>) là chìa khóa vàng không thể thay thế để giải các bài toán <b>đồ thị điện phân ngược</b> đặc sản của đề thi HSG Quốc gia VChO (cho hình vẽ đường gấp khúc <code>Δm</code> theo <code>t</code> và yêu cầu giải ngược nồng độ từng muối ban đầu)!</p>
-        `,
-        finalAnswerHtml: "Độ giảm khối lượng của dung dịch là <code>Δm = 24.4 g</code>.",
-        answerCalcHtml: "<code>n<sub>e</sub> = (5.00 × 11580) ÷ 96500 = 0.600 mol</code> ⇒ Catot: <code>0.20 mol Cu (12.80 g) + 0.10 mol H₂ (0.20 g)</code>; Anot: <code>0.12 mol Cl₂ (8.52 g) + 0.09 mol O₂ (2.88 g) ⇒ Δm = 24.40 g</code>.",
-        answerVerifyHtml: "Kiểm chứng qua 3 đoạn hệ số góc đồ thị: <code>Δm₁(0→0.24e) = 16.20 g</code> + <code>Δm₂(0.24→0.40e) = 6.40 g</code> + <code>Δm₃(0.40→0.60e, điện phân 0.10 mol H₂O) = 1.80 g</code> = <code>24.40 g</code>; kiểm tra điện tích dung dịch cuối <code>0.24 Na⁺ + 0.16 H⁺ = 0.20 SO₄²⁻ × 2</code> cân bằng tuyệt đối.",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Các bẫy sai lầm kinh điển trong bài toán Điện phân hỗn hợp VChO</div>
-                    <ul>
-                      <li><b>Bẫy 1 (Chia nhầm cho 2 thay vì cho 4 khi tính số mol khí O₂ ở Anot):</b> Quên rằng <code>2H₂O ⟶ O₂ + 4H⁺ + 4e</code> trao đổi <b>4 electron</b> cho 1 phân tử <code>O₂</code>, nhiều học sinh tính <code>n(O₂) = 0.360 ÷ 2 = 0.180 mol</code> (<code>5.76 g</code>), dẫn tới đáp số sai <code>27.28 g</code>!</li>
-                      <li><b>Bẫy 2 (Bỏ sót giai đoạn điện phân nước ở Catot hoặc nghĩ điện phân tự dừng khi hết Cu²⁺):</b> Dừng tính toán tại <code>0.400 mol e</code> mà quên cộng <code>0.100 mol H₂ (0.20 g)</code> ở Catot (dẫn tới đáp số sai <code>24.20 g</code>) hoặc dừng cả hai cực ở <code>0.240 mol e</code> (ra sai <code>16.20 g</code>).</li>
-                      <li><b>Bẫy 3 (Quên đổi thời gian về giây hoặc dùng sai hằng số Faraday):</b> Đề đã cho rõ <code>t = 11580 giây</code> và <code>F = 96500 C/mol</code> để ra số tròn <code>0.600 mol e</code>; nếu tự ý thay <code>F = 96485</code> rồi làm tròn ẩu ở bước giữa sẽ gây lệch chữ số cuối.</li>
-                    </ul>
-        `
-      },
-
-      exam3: {
-        title: "Đo Tích Số Tan pKsp Của AgCl Bằng Pin Điện Hóa Nồng Độ Hai Điện Cực Bạc",
-        exam: "IChO Preparatory & USNCO National",
-        twistSummary: "Ứng dụng tinh tế của điện hóa phân tích: dùng hiệu điện thế giữa hai thanh Ag nhúng trong AgNO₃ và KCl bão hòa AgCl để đo nồng độ vết [Ag⁺] cỡ 10⁻⁹ M!",
-        answerUnit: "",
-        answerTolerance: {"value":9.77,"relTol":0.004,"absTol":0.03},
-        answerPlaceholder: "Nhập giá trị pKsp của AgCl (VD: 9.77)...",
-        acceptedAnswers: ["9.77","9,77"],
-        statementHtml: `
-          <p>Để xác định thực nghiệm tích số tan <code>K<sub>sp</sub></code> của bạc clorua (<code>AgCl</code>) ở <code>25 °C</code> (với hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>), người ta lắp một <b>pin nồng độ</b> gồm hai điện cực bạc kim loại giống hệt nhau nối qua cầu muối <code>KNO₃</code>:</p>
-                    <div class="math-block"><code>(−) Ag(r) | AgCl(r, bão hòa), KCl (0.100 M) || AgNO₃ (0.100 M) | Ag(r) (+)</code></div>
-                    <p>Vôn kế số nội trở rất lớn đo được sức điện động của pin bằng <code>E<sub>pin</sub> = 0.460 V</code>. Coi các muối mạnh <code>KCl</code> và <code>AgNO₃</code> phân li hoàn toàn với hệ số hoạt độ bằng <code>1</code>.</p>
-                    <p>Tính chỉ số tích số tan <code>pK<sub>sp</sub> = −log₁₀(K<sub>sp</sub>)</code> của <code>AgCl</code> ở <code>25 °C</code> (làm tròn đến 2 chữ số thập phân).</p>
-        `,
-        hints: [
-          "Cả hai điện cực đều là cặp <code>Ag⁺/Ag</code> nên hiệu thế chuẩn của pin nồng độ bằng <code>E°<sub>pin</sub> = 0 V</code>, với <code>n = 1</code> electron: <code>E<sub>pin</sub> = 0.0592 · log₁₀([Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub>)</code>.",
-          "Ở cực dương, <code>[Ag⁺]<sub>(+)</sub> = 0.100 M</code>. Ở cực âm có kết tủa <code>AgCl</code> nằm cân bằng với <code>[Cl⁻] = 0.100 M</code>, nên <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ 0.100 = 10 · K<sub>sp</sub></code>!",
-          "Thế tỉ số <code>[Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub> = 0.100 ÷ (10 · K<sub>sp</sub>) = 10⁻² ÷ K<sub>sp</sub></code> vào phương trình Nernst để giải trực tiếp ra <code>pK<sub>sp</sub> = −log₁₀ K<sub>sp</sub></code>!"
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Làm thế nào để đo được nồng độ ion bạc tự do siêu vi lượng cỡ một phần tỷ mol trên lít (<code>~10⁻⁹ M</code>) nằm cân bằng với kết tủa <code>AgCl</code> mà không một phép chuẩn độ thể tích hay cân phân tích trọng lượng nào chạm tới nổi? Câu trả lời của hóa lý phân tích là lắp một <b>pin nồng độ</b> (<i>concentration cell</i>): dùng hai thanh bạc kim loại giống hệt nhau nên thế chuẩn tự triệt tiêu hoàn toàn (<code>E°<sub>pin</sub> = 0 V</code>), biến vôn kế điện tử thành một "thước đo logarit nồng độ" siêu nhạy — cứ tỉ số <code>[Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub></code> gấp <code>10</code> lần là vôn kế nhích thêm đúng <code>59.2 mV</code> ở <code>25 °C</code>! Điện áp đo được <code>0.460 V (460 mV)</code> tiết lộ ngay rằng nồng độ <code>[Ag⁺]</code> ở ngăn phải lớn gấp gần <code>60 triệu</code> lần ở ngăn trái nhờ lượng dư <code>Cl⁻ (0.100 M)</code> đã ép cân bằng kết tủa <code>AgCl</code> sát về bên trái. Sai lầm phổ biến nhất là nhìn thấy hai con số <code>0.100 M</code> ở hai ngăn giống nhau rồi vội vã gạch bỏ triệt tiêu chúng cho nhau!</p>
-                    <ol>
-                      <li><b>Mở khóa 1 (Thiết lập phương trình Nernst thuần túy cho pin nồng độ Ag⁺/Ag với E°<sub>pin</sub> = 0 và n = 1):</b> Viết <code>E<sub>pin</sub> = 0.0592 · log₁₀([Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub>)</code> mà không cần biết giá trị cụ thể của <code>E°(Ag⁺/Ag)</code>.</li>
-                      <li><b>Mở khóa 2 (Liên hệ nồng độ vết [Ag⁺]<sub>(−)</sub> tại cực âm với tích số tan Ksp):</b> Dùng điều kiện bão hòa <code>AgCl(r)</code> trong <code>KCl 0.100 M</code> để biểu diễn <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ [Cl⁻]<sub>(−)</sub></code> và kiểm tra tính hợp lệ của xấp xỉ <code>[Cl⁻]<sub>(−)</sub> ≈ 0.100 M</code>.</li>
-                      <li><b>Mở khóa 3 (Tách logarit của tích hai nồng độ 0.100 × 0.100 = 10⁻² để giải thẳng pKsp):</b> Biến đổi cẩn thận dấu của <code>−log₁₀ K<sub>sp</sub> = pK<sub>sp</sub></code> tránh nhầm <code>+2.00</code> thành <code>−2.00</code> hoặc <code>0</code>.</li>
-                    </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân tích cấu trúc hai ngăn pin nồng độ &amp; Nồng độ ion chính):</b> Xét sơ đồ pin ở <code>T = 298.15 K (25 °C)</code>: <code>(−) Ag(r) | AgCl(r, bão hòa), KCl (0.100 M) || AgNO₃ (0.100 M) | Ag(r) (+)</code>:</p>
-                    <ul>
-                      <li><b>Ngăn phải — Catot <code>(+)</code>:</b> Muối mạnh <code>AgNO₃ 0.100 M</code> phân li hoàn toàn với hệ số hoạt độ bằng <code>1</code>, cung cấp nồng độ ion bạc tự do cao: <code>[Ag⁺]<sub>(+)</sub> = 0.100 M = 1.00 × 10⁻¹ M</code>.</li>
-                      <li><b>Ngăn trái — Anot <code>(−)</code>:</b> Dung dịch chứa <code>KCl 0.100 M</code> phân li hoàn toàn cho <code>[Cl⁻]₀ = 0.100 M</code> và được làm bão hòa bởi kết tủa <code>AgCl(r)</code> nằm cân bằng dị thể <code>AgCl(r)</code> <span class="chem-arrow"><span class="cond">Ksp</span><span class="arr">⇌</span></span> <code>Ag⁺(dd) + Cl⁻(dd)</code>.</li>
-                      <li><b>Thông số đo điện hóa:</b> Hai điện cực cùng làm bằng kim loại <code>Ag(r)</code> nguyên chất; sức điện động đo trên vôn kế nội trở rất lớn (dòng bằng 0, trạng thái thuận nghịch nhiệt động) là <code>E<sub>pin</sub> = 0.460 V</code>; hệ số Nernst ở <code>25 °C</code> là <code>0.0592 V</code>.</li>
-                    </ul>
-                    <p>✅ <b>Chốt Bước 1:</b> Đây là pin nồng độ thuận nghịch của cặp <code>Ag⁺/Ag</code> (<code>n = 1</code>, <code>E°<sub>pin</sub> = 0 V</code>) với <code>[Ag⁺]<sub>(+)</sub> = 0.100 M</code> và <code>E<sub>pin</sub> = 0.460 V</code>.</p>
-
-                    <p><b>Bước 2 (Áp dụng phương trình Nernst &amp; Ghép biểu thức tích số tan K<sub>sp</sub> tại ngăn âm):</b> Phản ứng truyền chất ròng khi <code>1 mol</code> electron chạy từ cực âm sang cực dương là <code>Ag⁺<sub>(+)</sub></code> <span class="chem-arrow"><span class="cond">n = 1e</span><span class="arr">⟶</span></span> <code>Ag⁺<sub>(−)</sub></code> (bạc tan ra ở cực trái và kết tủa ở cực phải với lượng bằng nhau). Vì <code>E°(+) = E°(−) = E°(Ag⁺/Ag)</code> nên hiệu thế chuẩn bằng <code>0</code>, phương trình Nernst rút gọn thành:</p>
-                    <div class="math-block"><code>E<sub>pin</sub></code> = 0 − <span class="m-frac"><span class="num">0.0592</span><span class="den">1</span></span> · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(−)</sub></span><span class="den">[Ag⁺]<sub>(+)</sub></span></span> = 0.0592 · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(+)</sub></span><span class="den">[Ag⁺]<sub>(−)</sub></span></span></div>
-                    <p>Tại ngăn âm bão hòa <code>AgCl(r)</code>, tích số tan thỏa mãn <code>K<sub>sp</sub> = [Ag⁺]<sub>(−)</sub> · [Cl⁻]<sub>(−)</sub></code>. Do hiệu ứng ion chung của <code>0.100 M Cl⁻</code> ép độ tan của <code>AgCl</code> xuống cực nhỏ (<code>[Ag⁺]<sub>(−)</sub> ≪ 0.100 M</code>), nồng độ clorua lúc cân bằng bằng <code>[Cl⁻]<sub>(−)</sub> = 0.100 + [Ag⁺]<sub>(−)</sub> ≈ 0.100 M</code>. Rút <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ [Cl⁻]<sub>(−)</sub></code> thế vào mẫu số của biểu thức Nernst:</p>
-                    <div class="math-block"><code>E<sub>pin</sub></code> = 0.0592 · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></span><span class="den">K<sub>sp</sub></span></span> = 0.0592 · [log₁₀(<code>[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></code>) − log₁₀ <code>K<sub>sp</sub></code>]</div>
-                    <p>✅ <b>Chốt Bước 2:</b> Với định nghĩa <code>pK<sub>sp</sub> = −log₁₀ K<sub>sp</sub></code>, ta thu được hệ thức tuyến tính <code>E<sub>pin</sub> = 0.0592 · [pK<sub>sp</sub> + log₁₀([Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub>)]</code>.</p>
-
-                    <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số giải tìm pK<sub>sp</sub>):</b> Tính tích hai nồng độ đã biết ở tử số logarit:</p>
-                    <div class="math-block"><code>[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></code> = 0.100 × 0.100 = 0.0100 = 1.00 × 10⁻² &nbsp; ⇒ &nbsp; log₁₀(1.00 × 10⁻²) = −2.00</div>
-                    <p>Thay <code>E<sub>pin</sub> = 0.460 V</code> và giá trị logarit <code>−2.00</code> vào phương trình để giải <code>pK<sub>sp</sub></code> từng bước:</p>
-                    <div class="math-block">0.460 = 0.0592 · (<code>pK<sub>sp</sub></code> − 2.00) &nbsp; ⇔ &nbsp; <code>pK<sub>sp</sub></code> − 2.00 = <span class="m-frac"><span class="num">0.460</span><span class="den">0.0592</span></span> = 7.77027<br/>⇒ <code>pK<sub>sp</sub></code> = 7.77027 + 2.00 = 9.77027 ≈ <b>9.77</b></div>
-                    <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 2 chữ số thập phân, chỉ số tích số tan của <code>AgCl</code> ở <code>25 °C</code> là <code>pK<sub>sp</sub> = 9.77</code>.</p>
-
-                    <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm chứng xấp xỉ ion chung &amp; Kết luận):</b></p>
-                    <ul>
-                      <li><b>Kiểm tra độ chính xác của xấp xỉ <code>[Cl⁻]<sub>(−)</sub> ≈ 0.100 M</code>:</b> Từ <code>pK<sub>sp</sub> = 9.7703</code> suy ra <code>K<sub>sp</sub> = 10<sup>−9.7703</sup> = 1.697 × 10⁻¹⁰</code> ⇒ nồng độ bạc tự do ở ngăn âm là <code>[Ag⁺]<sub>(−)</sub> = 1.697 × 10⁻¹⁰ ÷ 0.100 = 1.697 × 10⁻⁹ M</code>. Sai số tương đối khi bỏ qua <code>1.7 × 10⁻⁹ M</code> cạnh <code>0.100 M</code> chỉ là <code>1.7 × 10⁻⁶ %</code> (nhỏ hơn một phần triệu phần trăm!).</li>
-                      <li><b>Thử lại sức điện động &amp; Đối chiếu chuẩn IUPAC:</b> Thay ngược vào <code>E<sub>pin</sub> = 0.0592 × log₁₀(0.100 ÷ 1.697 × 10⁻⁹) = 0.0592 × 7.7703 = 0.4600 V</code> khớp 100%, và giá trị <code>K<sub>sp</sub> = 1.70 × 10⁻¹⁰</code> khớp sát với hằng số nhiệt động chuẩn quốc tế của <code>AgCl</code> ở <code>25 °C</code> (<code>1.77 × 10⁻¹⁰</code> khi hiệu chỉnh hệ số hoạt độ Debye–Hückel).</li>
-                    </ul>
-                    <p>Vậy chỉ số tích số tan của bạc clorua ở <code>25 °C</code> là <b><code>pK<sub>sp</sub> = 9.77</code></b>.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tổ hợp trực tiếp hai bán phản ứng thành phản ứng kết tủa dị thể tổng cộng của toàn pin):</b> Xem ngăn trái là <b>điện cực loại hai bạc – bạc clorua</b> có bán phản ứng oxi hóa thực tế <code>Ag(r) + Cl⁻<sub>(−)</sub></code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>AgCl(r) + 1e</code>, và ngăn phải có bán phản ứng khử <code>Ag⁺<sub>(+)</sub> + 1e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Ag(r)</code>. Cộng hai vế triệt tiêu hoàn toàn kim loại <code>Ag(r)</code>, ta thu được phản ứng hóa học thực sự sinh công trong pin là phản ứng tạo kết tủa:</p>
-                    <div class="math-block"><code>Ag⁺(0.100 M) + Cl⁻(0.100 M)</code> <span class="chem-arrow"><span class="cond">n = 1e</span><span class="arr">⟶</span></span> <code>AgCl(r)</code> &nbsp;&nbsp;&nbsp; với &nbsp; <code>K<sub>pư</sub></code> = <span class="m-frac"><span class="num">1</span><span class="den">K<sub>sp</sub></span></span> &nbsp; và &nbsp; <code>Q<sub>pư</sub></code> = <span class="m-frac"><span class="num">1</span><span class="den">[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></span></span> = 100</div>
-
-                    <p><b>Bước 2 (Liên hệ năng lượng tự do Gibbs ΔG = ΔG° + RT ln Q<sub>pư</sub> với −nFE<sub>pin</sub>):</b> Chia hai vế của <code>−F·E<sub>pin</sub> = −R·T·ln K<sub>pư</sub> + R·T·ln Q<sub>pư</sub></code> cho <code>−F</code> tại <code>25 °C</code> (với <code>log₁₀ K<sub>pư</sub> = −log₁₀ K<sub>sp</sub> = pK<sub>sp</sub></code> và <code>log₁₀ Q<sub>pư</sub> = log₁₀(100) = 2.00</code>):</p>
-                    <div class="math-block"><code>E<sub>pin</sub></code> = 0.0592 · (log₁₀ <code>K<sub>pư</sub></code> − log₁₀ <code>Q<sub>pư</sub></code>) = 0.0592 · (<code>pK<sub>sp</sub></code> − 2.00) = 0.460 V ⇒ <code>pK<sub>sp</sub></code> = 2.00 + <span class="m-frac"><span class="num">0.460</span><span class="den">0.0592</span></span> = <b>9.77</b></div>
-
-                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ về đúng phương trình <code>0.0592(pK<sub>sp</sub> − 2.00) = 0.460</code>. <b>Cách 2</b> (nhìn thẳng vào phản ứng tổng cộng <code>Ag⁺ + Cl⁻ ⟶ AgCl↓</code> có <code>Q<sub>pư</sub> = 1 ÷ ([Ag⁺][Cl⁻])</code>) là tuyệt chiêu sư phạm của các đề thi IChO vì nó phơi bày bản chất nhiệt động học: cả <code>Ag⁺</code> ở ngăn phải lẫn <code>Cl⁻</code> ở ngăn trái đều nằm chung ở <b>vế chất tham gia</b> nên nồng độ của chúng bắt buộc phải <b>nhân với nhau</b> (<code>0.100 × 0.100 = 10⁻²</code>), xóa sổ 100% nguy cơ học sinh ngộ nhận triệt tiêu <code>0.100 ÷ 0.100 = 1</code>!</p>
-        `,
-        finalAnswerHtml: "Chỉ số tích số tan của <code>AgCl</code> ở <code>25 °C</code> là <code>pK<sub>sp</sub> = 9.77</code> (tức <code>K<sub>sp</sub> ≈ 1.70 × 10⁻¹⁰</code>).",
-        answerCalcHtml: "<code>E<sub>pin</sub> = 0.0592 × log₁₀[(0.100 × 0.100) ÷ K<sub>sp</sub>] = 0.0592 × (pK<sub>sp</sub> − 2.00) = 0.460 V ⇒ pK<sub>sp</sub> = 2.00 + (0.460 ÷ 0.0592) = 9.7703 ≈ 9.77</code>.",
-        answerVerifyHtml: "Từ <code>pK<sub>sp</sub> = 9.77 ⇒ K<sub>sp</sub> = 1.70 × 10⁻¹⁰ ⇒ [Ag⁺]<sub>(−)</sub> = 1.70 × 10⁻⁹ M</code>; kiểm tra hiệu điện thế <code>0.0592 × log₁₀(0.100 ÷ 1.70×10⁻⁹) = 0.460 V</code> khớp chính xác số đọc vôn kế và thỏa mãn hoàn toàn điều kiện <code>[Ag⁺]<sub>(−)</sub> ≪ 0.100 M</code>.",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Các bẫy đại số logarit thường gặp nhất ở Bài 3 (Pin nồng độ đo K<sub>sp</sub>)</div>
-                    <ul>
-                      <li><b>Bẫy 1 (Triệt tiêu nhầm hai con số 0.100 M ở hai ngăn cho nhau):</b> Nhìn thấy cả <code>KCl</code> lẫn <code>AgNO₃</code> đều là <code>0.100 M</code> nên viết ẩu <code>E<sub>pin</sub> = 0.0592 · pK<sub>sp</sub></code>, dẫn tới đáp số sai <code>pK<sub>sp</sub> = 0.460 ÷ 0.0592 = 7.77</code> (lệch mất 2 bậc độ lớn, tức sai gấp 100 lần trị số <code>K<sub>sp</sub></code>!).</li>
-                      <li><b>Bẫy 2 (Nhầm dấu −2.00 thành +2.00 khi khai triển log₁₀(10⁻² / K<sub>sp</sub>)):</b> Viết thành <code>pK<sub>sp</sub> + 2.00 = 7.77</code> rồi trừ đi 2, dẫn tới đáp số sai càng nặng hơn là <code>5.77</code>!</li>
-                      <li><b>Bẫy 3 (Nhầm số electron trao đổi n = 2 vì thấy có hai thanh bạc Ag ở hai bên):</b> Trong phản ứng <code>Ag(trái) + Ag⁺(phải) ⟶ Ag⁺(trái) + Ag(phải)</code>, mỗi nguyên tử bạc tan ở cực trái chuyển đúng <b><code>n = 1</code> electron</b> sang cực phải để kết tủa 1 nguyên tử bạc, tuyệt đối không phải <code>n = 2</code>!</li>
-                    </ul>
-        `
-      },
-
-      exam4: {
-        title: "Giản Đồ Latimer & Hằng Số Cân Bằng Tự Phân Hủy Của Ion Đồng(I) Trong Nước",
-        exam: "Mendeleev IMChO & IChO Competition",
-        twistSummary: "Nguyên tắc vàng của giản đồ thế khử Latimer: thế điện cực không có tính cộng tính trực tiếp mà phải bảo toàn năng lượng tự do Gibbs n₃E°₃ = n₁E°₁ − n₂E°₂!",
-        answerUnit: "",
-        answerTolerance: {"value":6.32,"relTol":0.006,"absTol":0.03},
-        answerPlaceholder: "Nhập giá trị log₁₀ K (VD: 6.32)...",
-        acceptedAnswers: ["6.32","6,32"],
-        statementHtml: `
-          <p>Trong dung dịch nước ở <code>25 °C</code> (hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>), giản đồ thế khử chuẩn Latimer của nguyên tố đồng cho biết hai giá trị thực nghiệm: <code>E°(Cu²⁺/Cu) = +0.340 V</code> và <code>E°(Cu²⁺/Cu⁺) = +0.153 V</code>. Khi cho muối đồng(I) không tạo phức vào nước, ion <code>Cu⁺(dd)</code> tự oxi hóa – khử (tự phân hủy) theo cân bằng:</p>
-                    <div class="math-block"><code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code></div>
-                    <p>Tính giá trị <code>log₁₀ K</code> của hằng số cân bằng nhiệt động <code>K</code> của phản ứng tự phân hủy trên ở <code>25 °C</code> (làm tròn đến 2 chữ số thập phân).</p>
-        `,
-        hints: [
-          "Trước hết phải tìm thế khử chuẩn chưa biết <code>E°(Cu⁺/Cu)</code> từ chu trình 2 bước: <code>Cu²⁺ (+1e) → Cu⁺ (+1e) → Cu</code> bằng tổng quá trình <code>Cu²⁺ (+2e) → Cu</code>.",
-          "Áp dụng định luật bảo toàn năng lượng Gibbs (<code>ΔG° = −nFE°</code>): <code>1 · E°(Cu²⁺/Cu⁺) + 1 · E°(Cu⁺/Cu) = 2 · E°(Cu²⁺/Cu)</code> ⇒ Tính <code>E°(Cu⁺/Cu)</code>!",
-          "Với phản ứng <code>2Cu⁺ ⇌ Cu²⁺ + Cu</code>, tách thành 2 bán phản ứng <code>Cu⁺ + 1e → Cu</code> (khử) và <code>Cu⁺ → Cu²⁺ + 1e</code> (oxi hóa) với số electron trao đổi <code>n<sub>pư</sub> = 1</code>! Tính <code>log₁₀ K = n<sub>pư</sub> · [E°(Cu⁺/Cu) − E°(Cu²⁺/Cu⁺)] ÷ 0.0592</code>."
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Giản đồ Latimer tóm tắt toàn bộ hóa học oxi hóa – khử của một nguyên tố trên một tia số theo chiều giảm dần số oxi hóa: <code>Cu²⁺ (+0.153 V) → Cu⁺ (E°ₓ) → Cu⁰</code>, kèm cầu nối tổng <code>Cu²⁺ (+0.340 V) → Cu⁰</code>. Vì thế điện cực chuẩn <code>E°</code> là tỉ số giữa biến thiên năng lượng tự do Gibbs và điện lượng truyền qua (<code>E° = −ΔG° ÷ (nF)</code> — một đại lượng cường độ giống như nhiệt độ hay mật độ!), bạn <b>không bao giờ được cộng trừ trực tiếp hai thế <code>E°</code> của các bước nối tiếp</b>! Đại lượng có tính cộng tính theo định luật Hess là <b>năng lượng tự do Gibbs <code>ΔG° = −nFE°</code></b> (hay tích số "điện lượng × thế" <code>n · E°</code>). Ngay khi tìm ra <code>E°(Cu⁺/Cu) = +0.527 V</code> lớn hơn hẳn <code>E°(Cu²⁺/Cu⁺) = +0.153 V</code> (trên giản đồ Latimer, thế bên phải lớn hơn thế bên trái!), ta nhận diện ngay ion <code>Cu⁺</code> là trạng thái trung gian không bền nhiệt động: một ion <code>Cu⁺</code> sẵn sàng cướp electron của chính một ion <code>Cu⁺</code> bên cạnh để tự phân hủy (<i>disproportionation</i>) thành <code>Cu²⁺</code> và <code>Cu</code> kim loại!</p>
-                    <ol>
-                      <li><b>Mở khóa 1 (Áp dụng định luật bảo toàn năng lượng Gibbs n₃E°₃ = n₁E°₁ + n₂E°₂ tìm thế khử ẩn):</b> Tính <code>E°(Cu⁺/Cu)</code> từ chu trình khép kín 2 electron <code>Cu²⁺ → Cu⁺ → Cu</code>.</li>
-                      <li><b>Mở khóa 2 (Tách phản ứng tự phân hủy 2Cu⁺ ⇌ Cu²⁺ + Cu thành hai bán phản ứng 1 electron):</b> Xác định chính xác số electron thực sự chuyển giao giữa chất khử <code>Cu⁺</code> và chất oxi hóa <code>Cu⁺</code> là <code>n<sub>pư</sub> = 1</code> (chứ không phải <code>2</code>!).</li>
-                      <li><b>Mở khóa 3 (Chuyển đổi hiệu thế chuẩn ΔE°<sub>pư</sub> sang hằng số cân bằng nhiệt động log₁₀ K):</b> Dùng hệ thức <code>ΔG°<sub>pư</sub> = −n<sub>pư</sub>FE°<sub>pư</sub> = −RT ln K</code> và kiểm chứng độc lập bằng phép tổ hợp <code>ΔG°</code> trực tiếp không qua thế trung gian.</li>
-                    </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Vẽ cấu trúc giản đồ Latimer của Đồng &amp; Nguyên lý cộng tính ΔG°):</b> Từ dữ liệu thực nghiệm trong dung dịch nước ở <code>T = 298.15 K (25 °C)</code> với hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>:</p>
-                    <ul>
-                      <li><b>Bán phản ứng tổng (cầu 2 electron):</b> <code>Cu²⁺(dd) + 2e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>n<sub>tổng</sub> = 2</code>, <code>E°<sub>tổng</sub> = E°(Cu²⁺/Cu) = +0.340 V</code> ⇒ <code>ΔG°<sub>tổng</sub> = −2 · F · (+0.340)</code>.</li>
-                      <li><b>Bán phản ứng chặng 1 (1 electron):</b> <code>Cu²⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu⁺(dd)</code> có <code>n₁ = 1</code>, <code>E°₁ = E°(Cu²⁺/Cu⁺) = +0.153 V</code> ⇒ <code>ΔG°₁ = −1 · F · (+0.153)</code>.</li>
-                      <li><b>Bán phản ứng chặng 2 (1 electron, ẩn số):</b> <code>Cu⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>n₂ = 1</code>, <code>E°₂ = E°(Cu⁺/Cu)</code> ⇒ <code>ΔG°₂ = −1 · F · E°₂</code>.</li>
-                    </ul>
-                    <p>✅ <b>Chốt Bước 1:</b> Chu trình khép kín <code>Cu²⁺ (+1e) → Cu⁺ (+1e) → Cu</code> tuân theo định luật Hess cho năng lượng tự do Gibbs: <code>ΔG°<sub>tổng</sub> = ΔG°₁ + ΔG°₂</code>.</p>
-
-                    <p><b>Bước 2 (Áp dụng quy tắc Luther tìm E°(Cu⁺/Cu) &amp; Thiết lập phương trình log₁₀ K cho cân bằng tự phân hủy):</b> Chia hai vế của <code>ΔG°<sub>tổng</sub> = ΔG°₁ + ΔG°₂</code> cho <code>−F</code>, ta có quy tắc cộng tích điện lượng – thế trên giản đồ Latimer:</p>
-                    <div class="math-block"><code>n<sub>tổng</sub> · E°(Cu²⁺/Cu) = n₁ · E°(Cu²⁺/Cu⁺) + n₂ · E°(Cu⁺/Cu)</code></div>
-                    <p>Tiếp theo, xét cân bằng tự oxi hóa – khử <code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="cond">K</span><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code>. Phản ứng này là tổng của đúng hai bán phản ứng sơ cấp trao đổi <b><code>n<sub>pư</sub> = 1</code> electron</b>:</p>
-                    <ul>
-                      <li>Bán phản ứng khử (Catot giả định): <code>Cu⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> với thế chuẩn <code>E°(+) = E°(Cu⁺/Cu)</code>.</li>
-                      <li>Bán phản ứng oxi hóa (Anot giả định): <code>Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + 1e</code> với thế khử chuẩn của cặp liên hợp <code>E°(−) = E°(Cu²⁺/Cu⁺)</code>.</li>
-                    </ul>
-                    <p>Từ <code>ΔG°<sub>pư</sub> = −n<sub>pư</sub> · F · E°<sub>pư</sub> = −R · T · ln K = −(F × 0.0592) · log₁₀ K</code>, rút ra biểu thức chữ tường minh:</p>
-                    <div class="math-block"><code>log₁₀ K</code> = <span class="m-frac"><span class="num">n<sub>pư</sub> · [E°(Cu⁺/Cu) − E°(Cu²⁺/Cu⁺)]</span><span class="den">0.0592</span></span> &nbsp;&nbsp; (với <code>n<sub>pư</sub> = 1</code>)</div>
-                    <p>✅ <b>Chốt Bước 2:</b> Phản ứng <code>2Cu⁺ ⇌ Cu²⁺ + Cu</code> có 1 ion <code>Cu⁺</code> truyền đúng <code>1</code> electron cho 1 ion <code>Cu⁺</code> còn lại nên <code>n<sub>pư</sub> = 1</code>.</p>
-
-                    <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Giải tìm <code>E°(Cu⁺/Cu)</code> từ phương trình Latimer:</p>
-                    <div class="math-block">2 × (+0.340 V) = 1 × (+0.153 V) + 1 × <code>E°(Cu⁺/Cu)</code><br/>⇒ <code>E°(Cu⁺/Cu)</code> = +0.680 V − 0.153 V = +0.527 V</div>
-                    <p>Tính sức điện động chuẩn của phản ứng tự phân hủy <code>E°<sub>pư</sub></code> và thay vào biểu thức của <code>log₁₀ K</code>:</p>
-                    <div class="math-block"><code>E°<sub>pư</sub></code> = (+0.527 V) − (+0.153 V) = +0.374 V<br/>⇒ <code>log₁₀ K</code> = <span class="m-frac"><span class="num">1 × 0.374 V</span><span class="den">0.0592 V</span></span> = 6.31757 ≈ <b>6.32</b></div>
-                    <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 2 chữ số thập phân, giá trị logarit thập phân của hằng số cân bằng đạt <code>log₁₀ K = 6.32</code>.</p>
-
-                    <p><b>Bước 4 (Kiểm chứng tiêu chuẩn bất ổn định Latimer / Frost &amp; Ý nghĩa hóa học thực nghiệm):</b></p>
-                    <ul>
-                      <li><b>Kiểm tra quy tắc Latimer:</b> Trên tia <code>Cu²⁺ (+0.153 V) → Cu⁺ (+0.527 V) → Cu⁰</code>, thế khử bên phải (<code>+0.527 V</code>) lớn hơn hẳn thế khử bên trái (<code>+0.153 V</code>), dẫn tới <code>E°<sub>pư</sub> = +0.374 V &gt; 0</code> và <code>K = [Cu²⁺] ÷ [Cu⁺]² = 10<sup>6.3176</sup> ≈ 2.08 × 10⁶ ≫ 1</code>!</li>
-                      <li><b>Ý nghĩa thực nghiệm:</b> Nếu hòa tan muối <code>Cu₂SO₄</code> khan vào nước để tạo dung dịch có tổng đồng <code>1.0 M</code>, ở cân bằng nồng độ <code>[Cu⁺]</code> còn sót lại chỉ là <code>√(0.50 ÷ 2.08×10⁶) ≈ 4.9 × 10⁻⁴ M</code> (hơn <code>99.9%</code> biến ngay thành dung dịch xanh lam <code>CuSO₄</code> và bột <code>Cu</code> đỏ lắng xuống đáy!).</li>
-                    </ul>
-                    <p>Vậy giá trị cần tìm của hằng số cân bằng tự phân hủy là <b><code>log₁₀ K = 6.32</code></b>.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Tổ hợp đại số trực tiếp hai phương trình đề bài mà KHÔNG cần tìm thế trung gian E°(Cu⁺/Cu)):</b> Viết hai bán phản ứng đề bài đã cho kèm theo biến thiên năng lượng tự do Gibbs chuẩn <code>ΔG° = −nFE°</code> của chúng:</p>
-                    <ul>
-                      <li>Phương trình (A): <code>Cu²⁺(dd) + 2e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>ΔG°<sub>A</sub> = −2 · F · (+0.340) = −0.680 · F</code>.</li>
-                      <li>Phương trình (B): <code>Cu²⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu⁺(dd)</code> có <code>ΔG°<sub>B</sub> = −1 · F · (+0.153) = −0.153 · F</code>.</li>
-                    </ul>
-
-                    <p><b>Bước 2 (Lấy tổ hợp tuyến tính (A) − 2×(B) để khử trực tiếp electron và rút thẳng log₁₀ K):</b> Khi lấy <code>(A) − 2×(B)</code>, toàn bộ <code>2e</code> ở hai vế tự triệt tiêu hoàn toàn, biến thành phương trình đích <code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code>:</p>
-                    <div class="math-block"><code>ΔG°<sub>pư</sub> = ΔG°<sub>A</sub> − 2 · ΔG°<sub>B</sub></code> = −0.680 · <code>F</code> − 2 × (−0.153 · <code>F</code>) = −0.374 · <code>F</code><br/>Mà <code>ΔG°<sub>pư</sub> = −(F × 0.0592) · log₁₀ K</code> &nbsp; ⇒ &nbsp; <code>log₁₀ K</code> = <span class="m-frac"><span class="num">0.374</span><span class="den">0.0592</span></span> = 6.3176 ≈ <b>6.32</b></div>
-
-                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều cho tích số bất biến <code>−ΔG°<sub>pư</sub> ÷ F = +0.374 V</code> và kết quả <code>6.32</code>. Tuy nhiên, trong các đề thi Mendeleev IMChO và IChO có phản ứng tự phân hủy hệ số bất đối xứng phức tạp (ví dụ <code>3ClO⁻ ⇌ ClO₃⁻ + 2Cl⁻</code> hay <code>3MnO₄²⁻ + 4H⁺ ⇌ 2MnO₄⁻ + MnO₂ + 2H₂O</code>), thí sinh dùng Cách 1 rất dễ lúng túng không biết chọn <code>n<sub>pư</sub> = 2</code>, <code>3</code> hay <code>4</code>; trái lại, <b>Cách 2</b> (tổ hợp tuyến tính trực tiếp các <code>ΔG° = −nFE°</code> sao cho electron triệt tiêu vừa khít!) hoàn toàn miễn nhiễm với bẫy chọn <code>n<sub>pư</sub></code> và ngắn gọn chỉ trong 2 dòng!</p>
-        `,
-        finalAnswerHtml: "<code>log₁₀ K = 6.32</code> (hằng số cân bằng <code>K ≈ 2.08 × 10⁶</code>).",
-        answerCalcHtml: "<code>E°(Cu⁺/Cu) = 2 × 0.340 − 0.153 = +0.527 V ⇒ ΔE°<sub>pư</sub> = 0.527 − 0.153 = +0.374 V</code> (với <code>n<sub>pư</sub> = 1</code>) <code>⇒ log₁₀ K = 0.374 ÷ 0.0592 = 6.3176 ≈ 6.32</code>.",
-        answerVerifyHtml: "Kiểm chứng độc lập qua tổ hợp tuyến tính Gibbs: <code>ΔG°<sub>pư</sub> = ΔG°(Cu²⁺→Cu) − 2·ΔG°(Cu²⁺→Cu⁺) = −2F(0.340 − 0.153) = −0.374F ⇒ log₁₀ K = 0.374 ÷ 0.0592 = 6.32</code> (khử hoàn toàn trung gian và xác nhận 100% <code>n<sub>pư</sub> = 1</code>!).",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Hai bẫy chết người kinh điển của Giản đồ Latimer trong đề IChO &amp; VChO</div>
-                    <ul>
-                      <li><b>Bẫy 1 (Trừ trực tiếp hai thế chuẩn mà quên nhân hệ số electron n = 2):</b> Tính sai <code>E°(Cu⁺/Cu) = 0.340 − 0.153 = +0.187 V</code>, dẫn tới <code>ΔE°<sub>pư</sub> = 0.187 − 0.153 = 0.034 V</code> và ra đáp số sai thảm hại <code>log₁₀ K = 0.57</code>!</li>
-                      <li><b>Bẫy 2 (Thay nhầm n<sub>pư</sub> = 2 vì nhìn thấy hệ số 2 đứng trước 2Cu⁺ ở vế trái):</b> Tính đúng <code>ΔE°<sub>pư</sub> = +0.374 V</code> nhưng nhân nhầm với <code>n = 2</code>: <code>(2 × 0.374) ÷ 0.0592</code>, dẫn tới đáp số sai gấp đôi <code>log₁₀ K = 12.64</code>! Nhớ rằng trong <code>2Cu⁺ → Cu²⁺ + Cu</code>, hai ion <code>Cu⁺</code> đóng hai vai khác nhau (1 ion khử + 1 ion oxi hóa) chỉ trao đổi đúng <code>1</code> electron!</li>
-                      <li><b>Bẫy 3 (Lấy ngược dấu E°<sub>trái</sub> − E°<sub>phải</sub>):</b> Lấy <code>0.153 − 0.527 = −0.374 V</code> dẫn tới <code>log₁₀ K = −6.32</code> (tưởng nhầm <code>Cu⁺</code> bền trong nước!).</li>
-                    </ul>
-        `
-      }
-    },
-
-    /* ======================================================================
        403: ĐỘNG HỌC PHẢN ỨNG BẬC 1–2, PHƯƠNG TRÌNH ARRHENIUS & TRẠNG THÁI DỪNG
        ====================================================================== */
     {
       id: 403,
       grade: 4,
       domain: "phys",
-      curriculumRank: 3,
+      curriculumRank: 2,
       traditions: ["us","uk_eu","intl"],
-      topic: "Dạng 3: Động Học Tích Phân Bậc 1–2, Phương Trình Arrhenius & Xấp Xỉ Trạng Thái Dừng",
+      topic: "Chuyên đề 02: Động Học Tích Phân Bậc 1–2, Phương Trình Arrhenius & Xấp Xỉ Trạng Thái Dừng",
       shortTitle: "Động Học Phản Ứng Bậc 1–2, Phương Trình Arrhenius & Trạng Thái Dừng",
       title: "Xác Định Năng Lượng Hoạt Hóa Ea Của Phản Ứng Xà Phòng Hóa Este Theo Arrhenius",
       exam: "USNCO National & HSG Quốc Gia VChO",
@@ -1071,6 +702,375 @@
     },
 
     /* ======================================================================
+       402: PIN ĐIỆN HÓA NERNST & ĐỒ THỊ ĐIỆN PHÂN HỖN HỢP THEO THỜI GIAN
+       ====================================================================== */
+    {
+      id: 402,
+      grade: 4,
+      domain: "phys",
+      curriculumRank: 3,
+      traditions: ["vn","us","intl"],
+      topic: "Chuyên đề 03: Pin Điện Hóa Phương Trình Nernst, Giản Đồ Latimer & Đồ Thị Điện Phân Theo Thời Gian",
+      shortTitle: "Pin Điện Hóa Nernst & Đồ Thị Điện Phân Hỗn Hợp Theo Thời Gian",
+      title: "Sức Điện Động Pin Điện Hóa Zn – Ag Phi Chuẩn Theo Phương Trình Nernst",
+      exam: "HSG Quốc Gia VChO & USNCO National",
+      stars: 5,
+      vizId: "chem_402_electro",
+      vizTitle: "Mô Hình Pin Galvanic Cầu Muối KNO₃ & Đồ Thị Khối Lượng Điện Phân Theo Thời Gian t",
+      vizGuideHtml: "Kéo thanh trượt nồng độ ion hoặc thời gian điện phân <code>t</code> để quan sát đồng hồ vôn kế Nernst đổi giá trị thực và điểm gãy khúc trên đồ thị điện phân nối tiếp.",
+      answerUnit: "V",
+      answerTolerance: {"value":1.462,"relTol":0.003,"absTol":0.003},
+      answerPlaceholder: "Nhập sức điện động E(pin) theo V (VD: 1.462)...",
+      acceptedAnswers: ["1.462","1,462"],
+      statementHtml: `
+        <p>Thiết lập một pin điện hóa Galvanic ở <code>T = 298.15 K</code> (<code>25 °C</code>) gồm hai nửa pin nối với nhau qua cầu muối <code>KNO₃</code> bão hòa theo sơ đồ quy ước IUPAC:</p>
+                <div class="math-block"><code>(−) Zn(r) | Zn²⁺ (0.200 M) || Ag⁺ (0.0100 M) | Ag(r) (+)</code></div>
+                <p>Biết thế điện cực khử chuẩn ở <code>25 °C</code> là <code>E°(Zn²⁺/Zn) = −0.760 V</code> và <code>E°(Ag⁺/Ag) = +0.800 V</code>; lấy hệ số Nernst chuẩn ở <code>25 °C</code> là <code>(R·T ÷ F)·ln 10 = 0.0592 V</code> (coi hệ số hoạt độ của các ion bằng <code>1</code>).</p>
+                <p>Tính sức điện động <code>E<sub>pin</sub></code> của pin điện hóa trên ở <code>25 °C</code> (theo đơn vị <code>V</code>, làm tròn đến 3 chữ số thập phân).</p>
+      `,
+      hints: [
+        "Tính sức điện động chuẩn của pin trước: <code>E°<sub>pin</sub> = E°(+) − E°(−) = E°(Ag⁺/Ag) − E°(Zn²⁺/Zn)</code>.",
+        "Viết phương trình phản ứng tổng cộng trong pin với số electron trao đổi cân bằng <code>n = 2</code>: <code>Zn(r) + 2Ag⁺(dd) ⟶ Zn²⁺(dd) + 2Ag(r)</code>.",
+        "Cẩn thận ở thương số phản ứng <code>Q</code>: vì hệ số của <code>Ag⁺</code> là <b>2</b> nên mẫu số phải bình phương: <code>Q = [Zn²⁺] ÷ [Ag⁺]²</code>! Thay vào <code>E<sub>pin</sub> = E°<sub>pin</sub> − (0.0592 ÷ 2) · log₁₀ Q</code>."
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Một pin điện hóa Galvanic là cỗ máy biến đổi trực tiếp độ giảm năng lượng tự do Gibbs (<code>ΔG &lt; 0</code>) của phản ứng oxi hóa – khử tự diễn biến thành công điện cực đại (<code>W′<sub>max</sub> = −ΔG = n · F · E<sub>pin</sub></code>) nhờ tách chất khử và chất oxi hóa ra hai ngăn riêng biệt nối qua cầu muối <code>KNO₃</code>. Ở điều kiện chuẩn (mọi ion có hoạt độ <code>1 M</code>), hiệu thế chuẩn của pin <code>Zn–Ag</code> đạt <code>E°<sub>pin</sub> = 1.560 V</code>. Khi nồng độ thực tế lệch khỏi <code>1 M</code> — cụ thể nồng độ chất oxi hóa <code>[Ag⁺]</code> ở catot giảm sâu xuống <code>0.0100 M</code> làm suy yếu "lực hút electron" tại cực dương, trong khi sản phẩm <code>[Zn²⁺]</code> ở anot là <code>0.200 M</code> — nguyên lý dịch chuyển cân bằng Le Chatelier báo trước động lực phản ứng thuận bị giảm nhẹ nên <code>E<sub>pin</sub></code> bắt buộc phải nhỏ hơn <code>1.560 V</code>. Một phép lắp công thức vội vàng sẽ sập bẫy ngay nếu học sinh nhân đôi thế khử chuẩn <code>E°(Ag⁺/Ag)</code> theo hệ số cân bằng <code>2Ag⁺</code>, hoặc quên bình phương nồng độ <code>[Ag⁺]²</code> dưới mẫu số của thương số phản ứng <code>Q</code>.</p>
+                  <ol>
+                    <li><b>Mở khóa 1 (Giải mã sơ đồ pin IUPAC và tính sức điện động chuẩn E°<sub>pin</sub>):</b> Xác định cực âm Anot bên trái (<code>Zn → Zn²⁺ + 2e</code>), cực dương Catot bên phải (<code>Ag⁺ + 1e → Ag</code>) và lấy hiệu <code>E°(+) − E°(−)</code> tuyệt đối không nhân hệ số tỉ lượng vào <code>E°</code>.</li>
+                    <li><b>Mở khóa 2 (Cân bằng bảo toàn electron n = 2 và lập chính xác thương số phản ứng Q):</b> Ghép phản ứng toàn pin với bội chung nhỏ nhất <code>n = 2</code> electron để thấy rõ số mũ bậc hai của <code>[Ag⁺]²</code> ở mẫu số <code>Q = [Zn²⁺] ÷ [Ag⁺]²</code>.</li>
+                    <li><b>Mở khóa 3 (Thay vào phương trình Nernst ở 25 °C và kiểm chứng bằng hiệu hai nửa pin):</b> Tính độ sụt thế <code>(0.0592 ÷ 2) · log₁₀ Q</code> và đối chiếu với hiệu thế thực tế của từng điện cực riêng rẽ.</li>
+                  </ol>
+      `,
+      solutions: [
+        {
+          tab: "Cách 1: Nernst toàn pin (n = 2) ★",
+          title: "Áp dụng phương trình Nernst trực tiếp cho phản ứng tổng quát trong pin Galvanic",
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Giải mã ký hiệu sơ đồ pin IUPAC &amp; Quy ước hoạt độ):</b> Từ sơ đồ pin chuẩn quốc tế <code>(−) Zn(r) | Zn²⁺ (0.200 M) || Ag⁺ (0.0100 M) | Ag(r) (+)</code> ở <code>T = 298.15 K (25 °C)</code>, ta trích xuất đầy đủ các thông số:</p>
+                      <ul>
+                        <li><b>Nửa pin trái — Anot (cực âm <code>−</code>, xảy ra sự oxi hóa):</b> <code>Zn(r)</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Zn²⁺(dd) + 2e</code> với <code>[Zn²⁺] = 0.200 M</code> và thế khử chuẩn <code>E°(Zn²⁺/Zn) = −0.760 V</code>.</li>
+                        <li><b>Nửa pin phải — Catot (cực dương <code>+</code>, xảy ra sự khử):</b> <code>Ag⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Ag(r)</code> với <code>[Ag⁺] = 0.0100 M = 1.00 × 10⁻² M</code> và thế khử chuẩn <code>E°(Ag⁺/Ag) = +0.800 V</code>.</li>
+                        <li><b>Điều kiện chuẩn hóa nhiệt động:</b> Cầu muối <code>KNO₃</code> bão hòa triệt tiêu thế khuếch tán tiếp xúc lỏng; các pha rắn nguyên chất có hoạt độ đơn vị <code>a(Zn) = a(Ag) = 1</code>; hệ số hoạt độ ion bằng <code>1</code>; hệ số Nernst thập phân tại <code>25 °C</code> là <code>(R·T ÷ F)·ln 10 = 0.0592 V</code> (tương đương <code>59.2 mV</code> với quy đổi chuẩn <code>1 V = 1000 mV</code>, <code>1 mV = 10⁻³ V</code>).</li>
+                      </ul>
+                      <p>✅ <b>Chốt Bước 1:</b> Pin hoạt động với Anot <code>Zn</code> (<code>[Zn²⁺] = 0.200 M</code>) và Catot <code>Ag</code> (<code>[Ag⁺] = 0.0100 M</code>) tại <code>25 °C</code>.</p>
+
+                      <p><b>Bước 2 (Cân bằng phản ứng tổng cộng trong pin &amp; Lập phương trình Nernst chữ tường minh):</b> Nhân bán phản ứng khử tại catot với <code>2</code> để cân bằng số electron trao đổi <code>n = 2</code> với bán phản ứng oxi hóa tại anot:</p>
+                      <div class="math-block"><code>Zn(r) + 2Ag⁺(dd)</code> <span class="chem-arrow"><span class="cond">n = 2e</span><span class="arr">⟶</span></span> <code>Zn²⁺(dd) + 2Ag(r)</code></div>
+                      <p>Vì thế điện cực chuẩn <code>E°</code> là <b>đại lượng cường độ</b> (<i>intensive property</i>, thứ nguyên năng lượng trên một đơn vị điện lượng <code>J/C = V</code>), giá trị <code>E°(Ag⁺/Ag) = +0.800 V</code> giữ nguyên không đổi khi nhân hệ số <code>2</code>. Từ hệ thức nhiệt động <code>ΔG = ΔG° + R·T·ln Q</code> và <code>ΔG = −n·F·E<sub>pin</sub></code>, phương trình Nernst ở <code>25 °C</code> có dạng tường minh:</p>
+                      <div class="math-block"><code>E<sub>pin</sub></code> = <code>E°<sub>pin</sub></code> − <span class="m-frac"><span class="num">0.0592</span><span class="den">n</span></span> · log₁₀ <code>Q</code> = [<code>E°(Ag⁺/Ag) − E°(Zn²⁺/Zn)</code>] − <span class="m-frac"><span class="num">0.0592</span><span class="den">2</span></span> · log₁₀<span class="m-frac"><span class="num">[Zn²⁺]</span><span class="den">[Ag⁺]²</span></span></div>
+                      <ul>
+                        <li><code>E°<sub>pin</sub> = E°(+) − E°(−)</code> là sức điện động chuẩn của pin khi mọi hoạt độ bằng <code>1</code>.</li>
+                        <li><code>n = 2</code> là số mol electron trao đổi trong phương trình hợp thức đã cân bằng tương ứng với biểu thức <code>Q</code>.</li>
+                        <li><code>Q = [Zn²⁺] ÷ [Ag⁺]²</code> là thương số phản ứng (không chứa chất rắn <code>Zn, Ag</code> vì hoạt độ của chúng bằng <code>1</code>; <code>[Ag⁺]</code> mang số mũ <code>2</code> đúng bằng hệ số tỉ lượng!).</li>
+                      </ul>
+                      <p>✅ <b>Chốt Bước 2:</b> Công thức tính toán là <code>E<sub>pin</sub> = E°<sub>pin</sub> − (0.0592 ÷ 2) · log₁₀([Zn²⁺] ÷ [Ag⁺]²)</code>.</p>
+
+                      <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính lần lượt sức điện động chuẩn <code>E°<sub>pin</sub></code>, thương số phản ứng <code>Q</code> và số hạng hiệu chỉnh nồng độ Nernst:</p>
+                      <div class="math-block"><code>E°<sub>pin</sub></code> = (+0.800 V) − (−0.760 V) = +1.560 V</div>
+                      <div class="math-block"><code>Q</code> = <span class="m-frac"><span class="num">0.200</span><span class="den">(0.0100)²</span></span> = <span class="m-frac"><span class="num">0.200</span><span class="den">1.00 × 10⁻⁴</span></span> = 2000 = 2.00 × 10³ &nbsp; ⇒ &nbsp; log₁₀ <code>Q</code> = log₁₀(2000) ≈ 3.30103</div>
+                      <p>Thay <code>E°<sub>pin</sub> = 1.560 V</code>, <code>n = 2</code> và <code>log₁₀ Q = 3.30103</code> vào phương trình Nernst:</p>
+                      <div class="math-block"><code>E<sub>pin</sub></code> = 1.560 V − <span class="m-frac"><span class="num">0.0592 V</span><span class="den">2</span></span> × 3.30103 = 1.560 V − 0.0296 V × 3.30103<br/>= 1.560 V − 0.09771 V = 1.46229 V ≈ <b>1.462 V</b></div>
+                      <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 3 chữ số thập phân, sức điện động thực tế của pin là <code>E<sub>pin</sub> = 1.462 V</code>.</p>
+
+                      <p><b>Bước 4 (Thử lại bằng nguyên lý Le Chatelier, Kiểm tra năng lượng Gibbs &amp; Kết luận):</b></p>
+                      <ul>
+                        <li><b>Kiểm tra chiều dịch chuyển vật lý:</b> So với trạng thái chuẩn (<code>Q = 1</code>), ở đây <code>Q = 2000 &gt; 1</code> (nồng độ chất đầu <code>Ag⁺</code> bị pha loãng 100 lần nên tích bình phương giảm 10000 lần, lớn hơn mức giảm 5 lần của <code>Zn²⁺</code>), làm giảm động lực tiến thuận ⇒ <code>E<sub>pin</sub> = 1.462 V &lt; E°<sub>pin</sub> = 1.560 V</code> là hoàn toàn hợp quy luật nhiệt động.</li>
+                        <li><b>Kiểm tra tính tự diễn biến:</b> Vì <code>E<sub>pin</sub> = +1.462 V &gt; 0</code> nên <code>ΔG = −2 × 96485 × 1.46229 = −282.2 kJ/mol &lt; 0</code>, xác nhận cực <code>Zn</code> đóng vai trò cực âm <code>(−)</code> và cực <code>Ag</code> đóng vai trò cực dương <code>(+)</code> đúng như sơ đồ quy ước.</li>
+                      </ul>
+                      <p>Vậy sức điện động của pin điện hóa ở <code>25 °C</code> là <b><code>E<sub>pin</sub> = 1.462 V</code></b>.</p>
+          `
+        },
+        {
+          tab: "Cách 2: Thế khử riêng từng nửa pin",
+          title: "Tính thế điện cực thực tế E(+) và E(−) độc lập rồi lấy hiệu số điện thế",
+          bodyHtml: `
+            <p><b>Bước 1 (Tính thế điện cực khử thực tế E(+) của bán pin bạc Bạc Ag⁺/Ag với n₁ = 1):</b> Áp dụng phương trình Nernst riêng cho cặp oxi hóa – khử liên hợp <code>Ag⁺(dd) + 1e ⇌ Ag(r)</code> tại ngăn phải:</p>
+                      <div class="math-block"><code>E(+) = E(Ag⁺/Ag)</code> = <code>E°(Ag⁺/Ag)</code> + <span class="m-frac"><span class="num">0.0592</span><span class="den">1</span></span> · log₁₀<code>[Ag⁺]</code> = +0.800 + 0.0592 × log₁₀(10⁻²) = +0.800 − 0.11840 = +0.68160 V</div>
+
+                      <p><b>Bước 2 (Tính thế điện cực khử thực tế E(−) của bán pin Kẽm Zn²⁺/Zn với n₂ = 2 rồi lấy hiệu hai cực):</b> Áp dụng phương trình Nernst dạng thế khử chuẩn IUPAC cho cặp <code>Zn²⁺(dd) + 2e ⇌ Zn(r)</code> tại ngăn trái:</p>
+                      <div class="math-block"><code>E(−) = E(Zn²⁺/Zn)</code> = <code>E°(Zn²⁺/Zn)</code> + <span class="m-frac"><span class="num">0.0592</span><span class="den">2</span></span> · log₁₀<code>[Zn²⁺]</code> = −0.760 + 0.0296 × (−0.69897) = −0.78069 V<br/>⇒ <code>E<sub>pin</sub> = E(+) − E(−)</code> = (+0.68160 V) − (−0.78069 V) = 1.46229 V ≈ <b>1.462 V</b></div>
+
+                      <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách khớp nhau tuyệt đối đến từng chữ số thứ 5 sau dấu phẩy (<code>1.46229 V</code>). Trong phòng thi VChO / USNCO, <b>Cách 2</b> (tính riêng từng điện cực) là chiến thuật chống sai số tối ưu khi hai nửa pin có hệ số electron lệch lớn và kèm theo pH phức tạp (chẳng hạn ghép cặp <code>MnO₄⁻ + 8H⁺ + 5e</code> với cặp <code>Cr₂O₇²⁻ + 14H⁺ + 6e</code> — nếu gộp chung thành phương trình <code>30e</code> ở Cách 1 thì mũ <code>48</code> hay <code>70</code> của <code>[H⁺]</code> trong <code>Q</code> sẽ gây tràn số máy tính bỏ túi, trong khi tính riêng từng nửa pin ở Cách 2 giữ mọi số mũ nhỏ gọn và trực quan tuyệt đối!).</p>
+          `
+        },
+        {
+          tab: "Cách 3: Qua năng lượng tự do Gibbs ΔG",
+          title: "Liên hệ nhiệt động ΔG = ΔG° + RT ln Q = −nFE(pin)",
+          bodyHtml: `
+            <p><b>Bước 1 (Tính ΔG° và số hạng hiệu chỉnh nhiệt động):</b> Với <code>F = 96485 C/mol</code>, <code>ΔG° = −2 × 96485 × 1.560 = −301.03 kJ/mol</code>, còn <code>R·T·ln(2000) = 8.314 × 298.15 × 7.6009 = +18.84 kJ/mol</code>.</p>
+                        <p><b>Bước 2 (Suy ra sức điện động từ ΔG = −282.19 kJ/mol):</b> <code>E<sub>pin</sub> = −ΔG ÷ (2F) = 282190 ÷ (2 × 96485) = <b>1.462 V</b></code>.</p>
+          `
+        }
+      ],
+      finalAnswerHtml: "Sức điện động của pin ở <code>25 °C</code> là <code>E<sub>pin</sub> = 1.462 V</code>.",
+      answerCalcHtml: "<code>E°<sub>pin</sub> = 0.800 − (−0.760) = 1.560 V</code>; <code>Q = 0.200 ÷ (0.0100)² = 2000 ⇒ E<sub>pin</sub> = 1.560 − (0.0592 ÷ 2) × log₁₀(2000) = 1.560 − 0.09771 = 1.462 V</code>.",
+      answerVerifyHtml: "Đối chiếu thế từng cực độc lập: <code>E(+) = +0.68160 V</code> và <code>E(−) = −0.78069 V ⇒ E(+) − E(−) = +1.46229 V</code>; kiểm tra biến thiên năng lượng tự do <code>ΔG = ΔG° + RT ln(2000) = −301.03 + 18.84 = −282.19 kJ/mol ⇒ E = −ΔG/(2F) = 1.462 V</code> (khớp 100%).",
+      trapHtml: `
+        <div class="trap-title">⚠️ Sai lầm &amp; Bẫy thực nghiệm thường gặp trong bài toán Pin Nernst</div>
+                  <ul>
+                    <li><b>Bẫy 1 (Nhân đôi thế điện cực chuẩn E°(Ag⁺/Ag) theo hệ số cân bằng 2):</b> Nhân <code>2 × (+0.800 V) = +1.600 V</code> rồi tính <code>E°<sub>pin</sub> = 1.600 − (−0.760) = 2.360 V</code> (dẫn tới đáp số sai <code>2.262 V</code>). Hãy khắc cốt ghi tâm: <code>ΔG°</code> nhân 2 nhưng <code>E° = −ΔG°/(nF)</code> có cả tử lẫn mẫu cùng nhân 2 nên <b>không bao giờ đổi khi nhân hệ số phương trình</b>!</li>
+                    <li><b>Bẫy 2 (Quên bình phương [Ag⁺]² trong thương số Q):</b> Viết <code>Q = [Zn²⁺] ÷ [Ag⁺] = 0.200 ÷ 0.0100 = 20</code> thay vì <code>2000</code>, làm độ sụt thế chỉ còn <code>0.0385 V</code> (dẫn tới đáp số sai <code>1.521 V</code>).</li>
+                    <li><b>Bẫy 3 (Đảo ngược dấu cộng và dấu trừ trong phương trình Nernst hoặc đảo tử/mẫu Q):</b> Cộng <code>+0.0977 V</code> vào <code>1.560 V</code> thay vì trừ đi (dẫn tới đáp số sai <code>1.658 V</code> — vi phạm nguyên lý Le Chatelier khi pha loãng chất phản ứng <code>Ag⁺</code>!).</li>
+                  </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Khi pin phóng điện đến cạn kiệt hoàn toàn (đạt cân bằng hóa học, <code>E<sub>pin</sub> = 0 V</code>), thương số <code>Q</code> chạm hằng số cân bằng khổng lồ <code>K = 10<sup>2 × 1.560 / 0.0592</sup> ≈ 5.0 × 10⁵²</code>!</p>
+      `,
+
+      exam2: {
+        title: "Định Luật Faraday & Độ Giảm Khối Lượng Dung Dịch Điện Phân Hỗn Hợp CuSO₄ + NaCl",
+        exam: "Đề HSG Quốc Gia VChO & Chuyên THPT",
+        twistSummary: "Phân tích trình tự phóng điện độc lập tại Catot và Anot theo tổng số mol electron ne = I·t/F khi cả hai điện cực đều bước sang giai đoạn điện phân nước!",
+        answerUnit: "g",
+        answerTolerance: {"value":24.4,"relTol":0.005,"absTol":0.08},
+        answerPlaceholder: "Nhập độ giảm khối lượng dung dịch Δm (VD: 24.4)...",
+        acceptedAnswers: ["24.4","24.40","24,4","24,40"],
+        statementHtml: `
+          <p>Tiến hành điện phân dung dịch <code>X</code> chứa đồng thời <code>0.20 mol CuSO₄</code> và <code>0.24 mol NaCl</code> bằng dòng điện một chiều có cường độ không đổi <code>I = 5.00 A</code> với điện cực trơ, có màng ngăn xốp và hiệu suất dòng điện đạt <code>100%</code>. Dừng điện phân tại thời điểm <code>t = 11580 giây</code>. Lấy hằng số Faraday <code>F = 96500 C/mol</code>; cho nguyên tử khối: <code>Cu = 64.0, Cl = 35.5, O = 16.0, H = 1.0</code> (bỏ qua sự bay hơi của nước và lượng khí hòa tan lại trong dung dịch).</p>
+                    <p>Tính độ giảm khối lượng <code>Δm</code> của dung dịch sau <code>11580 giây</code> điện phân (theo đơn vị <code>g</code>).</p>
+        `,
+        hints: [
+          "Tính tổng số mol electron đã truyền qua bình điện phân theo Định luật Faraday: <code>n<sub>e</sub> = (I × t) ÷ F = (5.00 × 11580) ÷ 96500</code>.",
+          "Xét riêng <b>Catot (−)</b> với tổng quỹ <code>0.60 mol e</code>: <code>Cu²⁺</code> nhận trước (<code>0.20 mol Cu²⁺</code> mới chỉ hết <code>0.40 mol e</code>), phần <code>0.20 mol e</code> còn dư khử nước giải phóng khí <code>H₂</code>!",
+          "Xét riêng <b>Anot (+)</b> với cùng tổng quỹ <code>0.60 mol e</code>: <code>Cl⁻</code> nhường trước (<code>0.24 mol Cl⁻</code> mới hết <code>0.24 mol e</code>), phần <code>0.36 mol e</code> còn dư oxi hóa nước giải phóng khí <code>O₂</code> (chú ý <code>4e</code> cho <code>1 O₂</code>!). Cộng khối lượng mọi kim loại bám cực và khí thoát ra!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Trong một bình điện phân mắc nối tiếp với nguồn điện một chiều cường độ không đổi <code>I = 5.00 A</code>, mạch ngoài đóng vai trò một "máy bơm electron" cưỡng bức: cứ mỗi mol electron bị hút ra khỏi các chất khử tại bề mặt Anot <code>(+)</code> thì có đúng bấy nhiêu mol electron được bơm vào các chất oxi hóa tại bề mặt Catot <code>(−)</code>. Sai lầm kinh điển nhất của học sinh THPT là cố viết các phương trình điện phân phân tử nối tiếp nhau — rất dễ rối loạn khi số mol ion ở hai cực cạn kiệt lệch pha thời gian với nhau (ở đây <code>Cl⁻</code> tại Anot hết ở mốc <code>0.24 mol e</code>, trong khi <code>Cu²⁺</code> tại Catot mãi tới mốc <code>0.40 mol e</code> mới hết!). Chìa khóa hóa lý triệt để nhất là lập <b>hai bảng sổ cái kế toán electron độc lập tại Catot và Anot</b> cùng có tổng định mức bằng <code>n<sub>e</sub> = I·t ÷ F</code>, sau đó cộng tổng khối lượng mọi pha rắn kết tủa bám lên điện cực và mọi chất khí bay thoát khỏi dung dịch!</p>
+                    <ol>
+                      <li><b>Mở khóa 1 (Định lượng tổng quỹ electron Faraday truyền qua bình điện phân):</b> Dùng định luật Faraday <code>n<sub>e</sub> = (I · t) ÷ F</code> để tìm chính xác tổng số mol electron trao đổi tại mỗi điện cực trong <code>11580 giây</code>.</li>
+                      <li><b>Mở khóa 2 (Phân bổ độc lập quỹ electron theo trật tự ưu tiên phóng điện ở từng cực):</b> Tại Catot cho <code>Cu²⁺</code> nhận electron trước rồi mới đến <code>H₂O</code> tạo <code>H₂</code>; tại Anot cho <code>Cl⁻</code> nhường electron trước rồi mới đến <code>H₂O</code> tạo <code>O₂</code> (chú ý <code>4e</code> cho <code>1 O₂</code>!).</li>
+                      <li><b>Mở khóa 3 (Kiểm toán bảo toàn khối lượng pha lỏng Δm và trung hòa điện tích dung dịch cuối):</b> Tổng hợp khối lượng <code>Cu↓, H₂↑, Cl₂↑, O₂↑</code> tách khỏi dung dịch và đối chiếu với đồ thị gãy khúc 3 giai đoạn.</li>
+                    </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi điện lượng chuẩn SI &amp; Tính tổng quỹ số mol electron Faraday):</b> Từ thông số bình điện phân có màng ngăn xốp và hiệu suất dòng <code>H = 100%</code>:</p>
+                    <ul>
+                      <li><b>Thành phần các ion ban đầu trong dung dịch <code>X</code>:</b> Từ <code>0.20 mol CuSO₄</code> và <code>0.24 mol NaCl</code> phân li hoàn toàn, dung dịch chứa <code>0.20 mol Cu²⁺</code>, <code>0.24 mol Na⁺</code>, <code>0.24 mol Cl⁻</code>, <code>0.20 mol SO₄²⁻</code> và dung môi <code>H₂O</code>.</li>
+                      <li><b>Thông số dòng điện &amp; thời gian chuẩn SI:</b> Cường độ dòng một chiều <code>I = 5.00 A = 5.00 C/s</code>; thời gian điện phân <code>t = 11580 s</code>; hằng số Faraday đề cho <code>F = 96500 C/mol</code>.</li>
+                      <li><b>Tổng điện lượng và số mol electron truyền qua mỗi điện cực:</b> <code>Q = I · t = 5.00 C/s × 11580 s = 57900 C</code> ⇒ <code>n<sub>e</sub> = Q ÷ F = 57900 ÷ 96500 = 0.600 mol</code>.</li>
+                    </ul>
+                    <p>✅ <b>Chốt Bước 1:</b> Trong <code>11580 giây</code>, cả Catot lẫn Anot đều trao đổi một tổng quỹ electron đúng bằng <code>n<sub>e</sub> = 0.600 mol</code>.</p>
+
+                    <p><b>Bước 2 (Xác lập trật tự phóng điện điện hóa tại hai cực trơ &amp; Biểu thức độ giảm khối lượng Δm):</b> Xét quy luật nhiệt động học kết hợp quá thế điện cực trơ trong dung dịch nước:</p>
+                    <ul>
+                      <li><b>Tại Catot <code>(−)</code> (quá trình khử — nhận electron):</b> Trật tự tính oxi hóa là <code>Cu²⁺ &gt; H₂O (sinh H₂) ≫ Na⁺</code> (ion <code>Na⁺</code> không bao giờ bị điện phân trong dung dịch nước). Vậy <code>Cu²⁺</code> phóng điện hết trước, phần electron dư mới khử nước.</li>
+                      <li><b>Tại Anot <code>(+)</code> (quá trình oxi hóa — nhường electron):</b> Ion có oxi bền <code>SO₄²⁻</code> không bị điện phân trong nước; do quá thế thoát khí <code>O₂</code> trên cực trơ lớn hơn <code>Cl₂</code> nên <code>Cl⁻</code> bị oxi hóa hết thành <code>Cl₂↑</code> trước, sau đó phần electron còn lại mới oxi hóa <code>H₂O</code> giải phóng <code>O₂↑</code>.</li>
+                    </ul>
+                    <p>Vì quá trình điện phân không thêm bất kỳ hóa chất ngoại lai nào vào bình, theo định luật bảo toàn khối lượng, độ giảm khối lượng của dung dịch bằng tổng khối lượng kim loại kết tủa bám lên catot cộng tổng khối lượng các khí bay ra khỏi pha lỏng:</p>
+                    <div class="math-block"><code>Δm<sub>dd</sub></code> = <code>m(Cu↓) + m(H₂↑) + m(Cl₂↑) + m(O₂↑)</code></div>
+                    <p>✅ <b>Chốt Bước 2:</b> Hai điện cực chia sẻ cùng quỹ <code>n<sub>e</sub> = 0.600 mol</code> nhưng đổi giai đoạn sang điện phân nước ở hai mốc khác nhau (<code>0.400 mol e</code> ở Catot và <code>0.240 mol e</code> ở Anot).</p>
+
+                    <p><b>Bước 3 (Phân bổ tuần tự 0.600 mol electron ở từng điện cực &amp; Thay số tính Δm):</b></p>
+                    <p><i>a) Sổ cái electron tại Catot <code>(−)</code> (tổng nhận <code>0.600 mol e</code>):</i></p>
+                    <ul>
+                      <li>Giai đoạn C1: <code>Cu²⁺ + 2e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Cu↓</code>. Toàn bộ <code>0.200 mol Cu²⁺</code> nhận tối đa <code>2 × 0.200 = 0.400 mol e &lt; 0.600 mol e</code> (vậy <code>Cu²⁺</code> điện phân hết sạch), tạo thành <code>0.200 mol Cu</code> kết tủa có khối lượng <code>m(Cu) = 0.200 × 64.0 = 12.80 g</code>.</li>
+                      <li>Giai đoạn C2: <code>2H₂O + 2e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>H₂↑ + 2OH⁻</code>. Nước nhận nốt lượng electron dư <code>0.600 − 0.400 = 0.200 mol e</code>, giải phóng <code>n(H₂) = 0.200 ÷ 2 = 0.100 mol</code> khí hiđro có khối lượng <code>m(H₂) = 0.100 × 2.0 = 0.20 g</code>.</li>
+                    </ul>
+                    <p><i>b) Sổ cái electron tại Anot <code>(+)</code> (tổng nhường <code>0.600 mol e</code>):</i></p>
+                    <ul>
+                      <li>Giai đoạn A1: <code>2Cl⁻</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Cl₂↑ + 2e</code>. Toàn bộ <code>0.240 mol Cl⁻</code> nhường tối đa <code>0.240 mol e &lt; 0.600 mol e</code> (vậy <code>Cl⁻</code> điện phân hết sạch), giải phóng <code>n(Cl₂) = 0.240 ÷ 2 = 0.120 mol</code> khí clo có khối lượng <code>m(Cl₂) = 0.120 × 71.0 = 8.52 g</code>.</li>
+                      <li>Giai đoạn A2: <code>2H₂O</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>O₂↑ + 4H⁺ + 4e</code>. Nước nhường nốt lượng electron còn thiếu <code>0.600 − 0.240 = 0.360 mol e</code>, giải phóng <code>n(O₂) = 0.360 ÷ 4 = 0.090 mol</code> khí oxy có khối lượng <code>m(O₂) = 0.090 × 32.0 = 2.88 g</code>.</li>
+                    </ul>
+                    <p>Cộng tất cả các chất rắn và khí đã tách khỏi dung dịch:</p>
+                    <div class="math-block"><code>Δm<sub>dd</sub></code> = 12.80 g + 0.20 g + 8.52 g + 2.88 g = 24.40 g = <b>24.4 g</b></div>
+                    <p>✅ <b>Chốt Bước 3:</b> Độ giảm khối lượng của dung dịch sau <code>11580 giây</code> điện phân bằng <code>Δm = 24.4 g</code>.</p>
+
+                    <p><b>Bước 4 (Kiểm chứng bảo toàn điện tích &amp; Thành phần dung dịch sau điện phân &amp; Kết luận):</b></p>
+                    <ul>
+                      <li><b>Kiểm tra trung hòa điện của dung dịch cuối:</b> Khi khuếch tán cân bằng sau khi ngắt điện, lượng <code>0.360 mol H⁺</code> sinh ra ở Anot trung hòa hoàn toàn <code>0.200 mol OH⁻</code> sinh ra ở Catot (tạo lại <code>0.200 mol H₂O</code> nằm trong dung dịch), để lại <code>0.160 mol H⁺</code> tự do. Dung dịch cuối chứa <code>0.240 mol Na⁺</code>, <code>0.160 mol H⁺</code> (tổng điện tích dương <code>+0.400 mol</code>) và <code>0.200 mol SO₄²⁻</code> (tổng điện tích âm <code>−0.400 mol</code>) — bảo toàn điện tích khớp 100%!</li>
+                      <li><b>Kiểm tra bảo toàn nguyên tố tổng thể:</b> So với tổng chất tan ban đầu (<code>0.20 × 160.0 + 0.24 × 58.5 = 46.04 g</code>), lượng chất tan cuối tương đương <code>0.12 mol Na₂SO₄ + 0.08 mol H₂SO₄ = 0.12 × 142.0 + 0.08 × 98.0 = 24.88 g</code> (giảm <code>21.16 g</code> chất tan); cộng với lượng nước bị tiêu hao ròng (<code>0.20 mol H₂O</code> ở Catot + <code>0.18 mol H₂O</code> ở Anot − <code>0.20 mol H₂O</code> tái tạo do <code>0.20 mol H⁺</code> trung hòa <code>0.20 mol OH⁻</code> = <code>0.18 mol H₂O = 3.24 g</code>) cho tổng độ giảm khối lượng <code>21.16 + 3.24 = 24.40 g</code> khớp tuyệt đối!</li>
+                    </ul>
+                    <p>Vậy độ giảm khối lượng dung dịch sau điện phân là <b><code>Δm = 24.4 g</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Chia trục tiến trình điện phân n<sub>e</sub> ∈ [0; 0.60] thành 3 đoạn tuyến tính theo 2 điểm gãy khúc):</b> Trên đồ thị khối lượng giảm theo thời gian <code>Δm(t)</code>, hai mốc cạn kiệt ion là <code>n<sub>e1</sub> = 0.240 mol</code> (hết <code>Cl⁻</code> ở Anot) và <code>n<sub>e2</sub> = 0.400 mol</code> (hết <code>Cu²⁺</code> ở Catot) chia quá trình thành đúng 3 đoạn thẳng nối tiếp:</p>
+                    <ul>
+                      <li><b>Đoạn I (<code>0 → 0.240 mol e</code>, rộng <code>0.240 mol e</code>):</b> Điện phân tương đương <code>CuCl₂ ⟶ Cu↓ + Cl₂↑</code> (<code>2e</code> tách <code>135.0 g</code>).</li>
+                      <li><b>Đoạn II (<code>0.240 → 0.400 mol e</code>, rộng <code>0.160 mol e</code>):</b> Điện phân <code>2CuSO₄ + 2H₂O ⟶ 2Cu↓ + O₂↑ + 2H₂SO₄</code> (<code>4e</code> tách <code>2×64 + 32 = 160.0 g</code>).</li>
+                      <li><b>Đoạn III (<code>0.400 → 0.600 mol e</code>, rộng <code>0.200 mol e</code>):</b> Điện phân nước thuần túy <code>2H₂O ⟶ 2H₂↑ + O₂↑</code> (<code>2e</code> phân hủy <code>1 mol H₂O = 18.0 g</code>).</li>
+                    </ul>
+
+                    <p><b>Bước 2 (Cộng tích phân độ giảm khối lượng trên cả 3 đoạn đồ thị):</b></p>
+                    <div class="math-block"><code>Δm</code> = (0.240 × <span class="m-frac"><span class="num">135.0</span><span class="den">2</span></span>) + (0.160 × <span class="m-frac"><span class="num">160.0</span><span class="den">4</span></span>) + (0.200 × <span class="m-frac"><span class="num">18.0</span><span class="den">2</span></span>)<br/>= 16.20 g + 6.40 g + 1.80 g = 24.40 g = <b>24.4 g</b></div>
+
+                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách độc lập cho cùng kết quả <code>24.40 g</code>. <b>Cách 1</b> (tách độc lập sổ cái Catot / Anot) nhanh và ít nhầm nhất khi bài toán chỉ hỏi trạng thái tại 1 thời điểm cố định <code>t</code>; ngược lại, <b>Cách 2</b> (hệ số góc từng đoạn <code>67.5 → 40.0 → 9.0 g/mol e</code>) là chìa khóa vàng không thể thay thế để giải các bài toán <b>đồ thị điện phân ngược</b> đặc sản của đề thi HSG Quốc gia VChO (cho hình vẽ đường gấp khúc <code>Δm</code> theo <code>t</code> và yêu cầu giải ngược nồng độ từng muối ban đầu)!</p>
+        `,
+        finalAnswerHtml: "Độ giảm khối lượng của dung dịch là <code>Δm = 24.4 g</code>.",
+        answerCalcHtml: "<code>n<sub>e</sub> = (5.00 × 11580) ÷ 96500 = 0.600 mol</code> ⇒ Catot: <code>0.20 mol Cu (12.80 g) + 0.10 mol H₂ (0.20 g)</code>; Anot: <code>0.12 mol Cl₂ (8.52 g) + 0.09 mol O₂ (2.88 g) ⇒ Δm = 24.40 g</code>.",
+        answerVerifyHtml: "Kiểm chứng qua 3 đoạn hệ số góc đồ thị: <code>Δm₁(0→0.24e) = 16.20 g</code> + <code>Δm₂(0.24→0.40e) = 6.40 g</code> + <code>Δm₃(0.40→0.60e, điện phân 0.10 mol H₂O) = 1.80 g</code> = <code>24.40 g</code>; kiểm tra điện tích dung dịch cuối <code>0.24 Na⁺ + 0.16 H⁺ = 0.20 SO₄²⁻ × 2</code> cân bằng tuyệt đối.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy sai lầm kinh điển trong bài toán Điện phân hỗn hợp VChO</div>
+                    <ul>
+                      <li><b>Bẫy 1 (Chia nhầm cho 2 thay vì cho 4 khi tính số mol khí O₂ ở Anot):</b> Quên rằng <code>2H₂O ⟶ O₂ + 4H⁺ + 4e</code> trao đổi <b>4 electron</b> cho 1 phân tử <code>O₂</code>, nhiều học sinh tính <code>n(O₂) = 0.360 ÷ 2 = 0.180 mol</code> (<code>5.76 g</code>), dẫn tới đáp số sai <code>27.28 g</code>!</li>
+                      <li><b>Bẫy 2 (Bỏ sót giai đoạn điện phân nước ở Catot hoặc nghĩ điện phân tự dừng khi hết Cu²⁺):</b> Dừng tính toán tại <code>0.400 mol e</code> mà quên cộng <code>0.100 mol H₂ (0.20 g)</code> ở Catot (dẫn tới đáp số sai <code>24.20 g</code>) hoặc dừng cả hai cực ở <code>0.240 mol e</code> (ra sai <code>16.20 g</code>).</li>
+                      <li><b>Bẫy 3 (Quên đổi thời gian về giây hoặc dùng sai hằng số Faraday):</b> Đề đã cho rõ <code>t = 11580 giây</code> và <code>F = 96500 C/mol</code> để ra số tròn <code>0.600 mol e</code>; nếu tự ý thay <code>F = 96485</code> rồi làm tròn ẩu ở bước giữa sẽ gây lệch chữ số cuối.</li>
+                    </ul>
+        `
+      },
+
+      exam3: {
+        title: "Đo Tích Số Tan pKsp Của AgCl Bằng Pin Điện Hóa Nồng Độ Hai Điện Cực Bạc",
+        exam: "IChO Preparatory & USNCO National",
+        twistSummary: "Ứng dụng tinh tế của điện hóa phân tích: dùng hiệu điện thế giữa hai thanh Ag nhúng trong AgNO₃ và KCl bão hòa AgCl để đo nồng độ vết [Ag⁺] cỡ 10⁻⁹ M!",
+        answerUnit: "",
+        answerTolerance: {"value":9.77,"relTol":0.004,"absTol":0.03},
+        answerPlaceholder: "Nhập giá trị pKsp của AgCl (VD: 9.77)...",
+        acceptedAnswers: ["9.77","9,77"],
+        statementHtml: `
+          <p>Để xác định thực nghiệm tích số tan <code>K<sub>sp</sub></code> của bạc clorua (<code>AgCl</code>) ở <code>25 °C</code> (với hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>), người ta lắp một <b>pin nồng độ</b> gồm hai điện cực bạc kim loại giống hệt nhau nối qua cầu muối <code>KNO₃</code>:</p>
+                    <div class="math-block"><code>(−) Ag(r) | AgCl(r, bão hòa), KCl (0.100 M) || AgNO₃ (0.100 M) | Ag(r) (+)</code></div>
+                    <p>Vôn kế số nội trở rất lớn đo được sức điện động của pin bằng <code>E<sub>pin</sub> = 0.460 V</code>. Coi các muối mạnh <code>KCl</code> và <code>AgNO₃</code> phân li hoàn toàn với hệ số hoạt độ bằng <code>1</code>.</p>
+                    <p>Tính chỉ số tích số tan <code>pK<sub>sp</sub> = −log₁₀(K<sub>sp</sub>)</code> của <code>AgCl</code> ở <code>25 °C</code> (làm tròn đến 2 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Cả hai điện cực đều là cặp <code>Ag⁺/Ag</code> nên hiệu thế chuẩn của pin nồng độ bằng <code>E°<sub>pin</sub> = 0 V</code>, với <code>n = 1</code> electron: <code>E<sub>pin</sub> = 0.0592 · log₁₀([Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub>)</code>.",
+          "Ở cực dương, <code>[Ag⁺]<sub>(+)</sub> = 0.100 M</code>. Ở cực âm có kết tủa <code>AgCl</code> nằm cân bằng với <code>[Cl⁻] = 0.100 M</code>, nên <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ 0.100 = 10 · K<sub>sp</sub></code>!",
+          "Thế tỉ số <code>[Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub> = 0.100 ÷ (10 · K<sub>sp</sub>) = 10⁻² ÷ K<sub>sp</sub></code> vào phương trình Nernst để giải trực tiếp ra <code>pK<sub>sp</sub> = −log₁₀ K<sub>sp</sub></code>!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Làm thế nào để đo được nồng độ ion bạc tự do siêu vi lượng cỡ một phần tỷ mol trên lít (<code>~10⁻⁹ M</code>) nằm cân bằng với kết tủa <code>AgCl</code> mà không một phép chuẩn độ thể tích hay cân phân tích trọng lượng nào chạm tới nổi? Câu trả lời của hóa lý phân tích là lắp một <b>pin nồng độ</b> (<i>concentration cell</i>): dùng hai thanh bạc kim loại giống hệt nhau nên thế chuẩn tự triệt tiêu hoàn toàn (<code>E°<sub>pin</sub> = 0 V</code>), biến vôn kế điện tử thành một "thước đo logarit nồng độ" siêu nhạy — cứ tỉ số <code>[Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub></code> gấp <code>10</code> lần là vôn kế nhích thêm đúng <code>59.2 mV</code> ở <code>25 °C</code>! Điện áp đo được <code>0.460 V (460 mV)</code> tiết lộ ngay rằng nồng độ <code>[Ag⁺]</code> ở ngăn phải lớn gấp gần <code>60 triệu</code> lần ở ngăn trái nhờ lượng dư <code>Cl⁻ (0.100 M)</code> đã ép cân bằng kết tủa <code>AgCl</code> sát về bên trái. Sai lầm phổ biến nhất là nhìn thấy hai con số <code>0.100 M</code> ở hai ngăn giống nhau rồi vội vã gạch bỏ triệt tiêu chúng cho nhau!</p>
+                    <ol>
+                      <li><b>Mở khóa 1 (Thiết lập phương trình Nernst thuần túy cho pin nồng độ Ag⁺/Ag với E°<sub>pin</sub> = 0 và n = 1):</b> Viết <code>E<sub>pin</sub> = 0.0592 · log₁₀([Ag⁺]<sub>(+)</sub> ÷ [Ag⁺]<sub>(−)</sub>)</code> mà không cần biết giá trị cụ thể của <code>E°(Ag⁺/Ag)</code>.</li>
+                      <li><b>Mở khóa 2 (Liên hệ nồng độ vết [Ag⁺]<sub>(−)</sub> tại cực âm với tích số tan Ksp):</b> Dùng điều kiện bão hòa <code>AgCl(r)</code> trong <code>KCl 0.100 M</code> để biểu diễn <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ [Cl⁻]<sub>(−)</sub></code> và kiểm tra tính hợp lệ của xấp xỉ <code>[Cl⁻]<sub>(−)</sub> ≈ 0.100 M</code>.</li>
+                      <li><b>Mở khóa 3 (Tách logarit của tích hai nồng độ 0.100 × 0.100 = 10⁻² để giải thẳng pKsp):</b> Biến đổi cẩn thận dấu của <code>−log₁₀ K<sub>sp</sub> = pK<sub>sp</sub></code> tránh nhầm <code>+2.00</code> thành <code>−2.00</code> hoặc <code>0</code>.</li>
+                    </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân tích cấu trúc hai ngăn pin nồng độ &amp; Nồng độ ion chính):</b> Xét sơ đồ pin ở <code>T = 298.15 K (25 °C)</code>: <code>(−) Ag(r) | AgCl(r, bão hòa), KCl (0.100 M) || AgNO₃ (0.100 M) | Ag(r) (+)</code>:</p>
+                    <ul>
+                      <li><b>Ngăn phải — Catot <code>(+)</code>:</b> Muối mạnh <code>AgNO₃ 0.100 M</code> phân li hoàn toàn với hệ số hoạt độ bằng <code>1</code>, cung cấp nồng độ ion bạc tự do cao: <code>[Ag⁺]<sub>(+)</sub> = 0.100 M = 1.00 × 10⁻¹ M</code>.</li>
+                      <li><b>Ngăn trái — Anot <code>(−)</code>:</b> Dung dịch chứa <code>KCl 0.100 M</code> phân li hoàn toàn cho <code>[Cl⁻]₀ = 0.100 M</code> và được làm bão hòa bởi kết tủa <code>AgCl(r)</code> nằm cân bằng dị thể <code>AgCl(r)</code> <span class="chem-arrow"><span class="cond">Ksp</span><span class="arr">⇌</span></span> <code>Ag⁺(dd) + Cl⁻(dd)</code>.</li>
+                      <li><b>Thông số đo điện hóa:</b> Hai điện cực cùng làm bằng kim loại <code>Ag(r)</code> nguyên chất; sức điện động đo trên vôn kế nội trở rất lớn (dòng bằng 0, trạng thái thuận nghịch nhiệt động) là <code>E<sub>pin</sub> = 0.460 V</code> (<code>460 mV</code>, với <code>1 V = 1000 mV</code>); hệ số Nernst ở <code>25 °C</code> là <code>0.0592 V</code> (<code>59.2 mV</code>).</li>
+                    </ul>
+                    <p>✅ <b>Chốt Bước 1:</b> Đây là pin nồng độ thuận nghịch của cặp <code>Ag⁺/Ag</code> (<code>n = 1</code>, <code>E°<sub>pin</sub> = 0 V</code>) với <code>[Ag⁺]<sub>(+)</sub> = 0.100 M</code> và <code>E<sub>pin</sub> = 0.460 V</code>.</p>
+
+                    <p><b>Bước 2 (Áp dụng phương trình Nernst &amp; Ghép biểu thức tích số tan K<sub>sp</sub> tại ngăn âm):</b> Phản ứng truyền chất ròng khi <code>1 mol</code> electron chạy từ cực âm sang cực dương là <code>Ag⁺<sub>(+)</sub></code> <span class="chem-arrow"><span class="cond">n = 1e</span><span class="arr">⟶</span></span> <code>Ag⁺<sub>(−)</sub></code> (bạc tan ra ở cực trái và kết tủa ở cực phải với lượng bằng nhau). Vì <code>E°(+) = E°(−) = E°(Ag⁺/Ag)</code> nên hiệu thế chuẩn bằng <code>0</code>, phương trình Nernst rút gọn thành:</p>
+                    <div class="math-block"><code>E<sub>pin</sub></code> = 0 − <span class="m-frac"><span class="num">0.0592</span><span class="den">1</span></span> · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(−)</sub></span><span class="den">[Ag⁺]<sub>(+)</sub></span></span> = 0.0592 · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(+)</sub></span><span class="den">[Ag⁺]<sub>(−)</sub></span></span></div>
+                    <p>Tại ngăn âm bão hòa <code>AgCl(r)</code>, tích số tan thỏa mãn <code>K<sub>sp</sub> = [Ag⁺]<sub>(−)</sub> · [Cl⁻]<sub>(−)</sub></code>. Do hiệu ứng ion chung của <code>0.100 M Cl⁻</code> ép độ tan của <code>AgCl</code> xuống cực nhỏ (<code>[Ag⁺]<sub>(−)</sub> ≪ 0.100 M</code>), nồng độ clorua lúc cân bằng bằng <code>[Cl⁻]<sub>(−)</sub> = 0.100 + [Ag⁺]<sub>(−)</sub> ≈ 0.100 M</code>. Rút <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ [Cl⁻]<sub>(−)</sub></code> thế vào mẫu số của biểu thức Nernst:</p>
+                    <div class="math-block"><code>E<sub>pin</sub></code> = 0.0592 · log₁₀<span class="m-frac"><span class="num">[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></span><span class="den">K<sub>sp</sub></span></span> = 0.0592 · [log₁₀(<code>[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></code>) − log₁₀ <code>K<sub>sp</sub></code>]</div>
+                    <p>✅ <b>Chốt Bước 2:</b> Với định nghĩa <code>pK<sub>sp</sub> = −log₁₀ K<sub>sp</sub></code>, ta thu được hệ thức tuyến tính <code>E<sub>pin</sub> = 0.0592 · [pK<sub>sp</sub> + log₁₀([Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub>)]</code>.</p>
+
+                    <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số giải tìm pK<sub>sp</sub>):</b> Tính tích hai nồng độ đã biết ở tử số logarit:</p>
+                    <div class="math-block"><code>[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></code> = 0.100 × 0.100 = 0.0100 = 1.00 × 10⁻² &nbsp; ⇒ &nbsp; log₁₀(1.00 × 10⁻²) = −2.00</div>
+                    <p>Thay <code>E<sub>pin</sub> = 0.460 V</code> và giá trị logarit <code>−2.00</code> vào phương trình để giải <code>pK<sub>sp</sub></code> từng bước:</p>
+                    <div class="math-block">0.460 = 0.0592 · (<code>pK<sub>sp</sub></code> − 2.00) &nbsp; ⇔ &nbsp; <code>pK<sub>sp</sub></code> − 2.00 = <span class="m-frac"><span class="num">0.460</span><span class="den">0.0592</span></span> = 7.77027<br/>⇒ <code>pK<sub>sp</sub></code> = 7.77027 + 2.00 = 9.77027 ≈ <b>9.77</b></div>
+                    <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 2 chữ số thập phân, chỉ số tích số tan của <code>AgCl</code> ở <code>25 °C</code> là <code>pK<sub>sp</sub> = 9.77</code>.</p>
+
+                    <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm chứng xấp xỉ ion chung &amp; Kết luận):</b></p>
+                    <ul>
+                      <li><b>Kiểm tra độ chính xác của xấp xỉ <code>[Cl⁻]<sub>(−)</sub> ≈ 0.100 M</code>:</b> Từ <code>pK<sub>sp</sub> = 9.7703</code> suy ra <code>K<sub>sp</sub> = 10<sup>−9.7703</sup> = 1.697 × 10⁻¹⁰</code> ⇒ nồng độ bạc tự do ở ngăn âm là <code>[Ag⁺]<sub>(−)</sub> = 1.697 × 10⁻¹⁰ ÷ 0.100 = 1.697 × 10⁻⁹ M</code>. Sai số tương đối khi bỏ qua <code>1.7 × 10⁻⁹ M</code> cạnh <code>0.100 M</code> chỉ là <code>1.7 × 10⁻⁶ %</code> (nhỏ hơn một phần triệu phần trăm!).</li>
+                      <li><b>Thử lại sức điện động &amp; Đối chiếu chuẩn IUPAC:</b> Thay ngược vào <code>E<sub>pin</sub> = 0.0592 × log₁₀(0.100 ÷ 1.697 × 10⁻⁹) = 0.0592 × 7.7703 = 0.4600 V</code> khớp 100%, và giá trị <code>K<sub>sp</sub> = 1.70 × 10⁻¹⁰</code> khớp sát với hằng số nhiệt động chuẩn quốc tế của <code>AgCl</code> ở <code>25 °C</code> (<code>1.77 × 10⁻¹⁰</code> khi hiệu chỉnh hệ số hoạt độ Debye–Hückel).</li>
+                    </ul>
+                    <p>Vậy chỉ số tích số tan của bạc clorua ở <code>25 °C</code> là <b><code>pK<sub>sp</sub> = 9.77</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tổ hợp trực tiếp hai bán phản ứng thành phản ứng kết tủa dị thể tổng cộng của toàn pin):</b> Xem ngăn trái là <b>điện cực loại hai bạc – bạc clorua</b> có bán phản ứng oxi hóa thực tế <code>Ag(r) + Cl⁻<sub>(−)</sub></code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>AgCl(r) + 1e</code>, và ngăn phải có bán phản ứng khử <code>Ag⁺<sub>(+)</sub> + 1e</code> <span class="chem-arrow"><span class="arr">⟶</span></span> <code>Ag(r)</code>. Cộng hai vế triệt tiêu hoàn toàn kim loại <code>Ag(r)</code>, ta thu được phản ứng hóa học thực sự sinh công trong pin là phản ứng tạo kết tủa:</p>
+                    <div class="math-block"><code>Ag⁺(0.100 M) + Cl⁻(0.100 M)</code> <span class="chem-arrow"><span class="cond">n = 1e</span><span class="arr">⟶</span></span> <code>AgCl(r)</code> &nbsp;&nbsp;&nbsp; với &nbsp; <code>K<sub>pư</sub></code> = <span class="m-frac"><span class="num">1</span><span class="den">K<sub>sp</sub></span></span> &nbsp; và &nbsp; <code>Q<sub>pư</sub></code> = <span class="m-frac"><span class="num">1</span><span class="den">[Ag⁺]<sub>(+)</sub> · [Cl⁻]<sub>(−)</sub></span></span> = 100</div>
+
+                    <p><b>Bước 2 (Liên hệ năng lượng tự do Gibbs ΔG = ΔG° + RT ln Q<sub>pư</sub> với −nFE<sub>pin</sub>):</b> Chia hai vế của <code>−F·E<sub>pin</sub> = −R·T·ln K<sub>pư</sub> + R·T·ln Q<sub>pư</sub></code> cho <code>−F</code> tại <code>25 °C</code> (với <code>log₁₀ K<sub>pư</sub> = −log₁₀ K<sub>sp</sub> = pK<sub>sp</sub></code> và <code>log₁₀ Q<sub>pư</sub> = log₁₀(100) = 2.00</code>):</p>
+                    <div class="math-block"><code>E<sub>pin</sub></code> = 0.0592 · (log₁₀ <code>K<sub>pư</sub></code> − log₁₀ <code>Q<sub>pư</sub></code>) = 0.0592 · (<code>pK<sub>sp</sub></code> − 2.00) = 0.460 V ⇒ <code>pK<sub>sp</sub></code> = 2.00 + <span class="m-frac"><span class="num">0.460</span><span class="den">0.0592</span></span> = <b>9.77</b></div>
+
+                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ về đúng phương trình <code>0.0592(pK<sub>sp</sub> − 2.00) = 0.460</code>. <b>Cách 2</b> (nhìn thẳng vào phản ứng tổng cộng <code>Ag⁺ + Cl⁻ ⟶ AgCl↓</code> có <code>Q<sub>pư</sub> = 1 ÷ ([Ag⁺][Cl⁻])</code>) là tuyệt chiêu sư phạm của các đề thi IChO vì nó phơi bày bản chất nhiệt động học: cả <code>Ag⁺</code> ở ngăn phải lẫn <code>Cl⁻</code> ở ngăn trái đều nằm chung ở <b>vế chất tham gia</b> nên nồng độ của chúng bắt buộc phải <b>nhân với nhau</b> (<code>0.100 × 0.100 = 10⁻²</code>), xóa sổ 100% nguy cơ học sinh ngộ nhận triệt tiêu <code>0.100 ÷ 0.100 = 1</code>!</p>
+        `,
+        finalAnswerHtml: "Chỉ số tích số tan của <code>AgCl</code> ở <code>25 °C</code> là <code>pK<sub>sp</sub> = 9.77</code> (tức <code>K<sub>sp</sub> ≈ 1.70 × 10⁻¹⁰</code>).",
+        answerCalcHtml: "<code>E<sub>pin</sub> = 0.0592 × log₁₀[(0.100 × 0.100) ÷ K<sub>sp</sub>] = 0.0592 × (pK<sub>sp</sub> − 2.00) = 0.460 V ⇒ pK<sub>sp</sub> = 2.00 + (0.460 ÷ 0.0592) = 9.7703 ≈ 9.77</code>.",
+        answerVerifyHtml: "Từ <code>pK<sub>sp</sub> = 9.77 ⇒ K<sub>sp</sub> = 1.70 × 10⁻¹⁰ ⇒ [Ag⁺]<sub>(−)</sub> = 1.70 × 10⁻⁹ M</code>; kiểm tra hiệu điện thế <code>0.0592 × log₁₀(0.100 ÷ 1.70×10⁻⁹) = 0.460 V</code> khớp chính xác số đọc vôn kế và thỏa mãn hoàn toàn điều kiện <code>[Ag⁺]<sub>(−)</sub> ≪ 0.100 M</code>.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy đại số logarit thường gặp nhất ở Bài 3 (Pin nồng độ đo K<sub>sp</sub>)</div>
+                    <ul>
+                      <li><b>Bẫy 1 (Triệt tiêu nhầm hai con số 0.100 M ở hai ngăn cho nhau):</b> Nhìn thấy cả <code>KCl</code> lẫn <code>AgNO₃</code> đều là <code>0.100 M</code> nên viết ẩu <code>E<sub>pin</sub> = 0.0592 · pK<sub>sp</sub></code>, dẫn tới đáp số sai <code>pK<sub>sp</sub> = 0.460 ÷ 0.0592 = 7.77</code> (lệch mất 2 bậc độ lớn, tức sai gấp 100 lần trị số <code>K<sub>sp</sub></code>!).</li>
+                      <li><b>Bẫy 2 (Nhầm dấu −2.00 thành +2.00 khi khai triển log₁₀(10⁻² / K<sub>sp</sub>)):</b> Viết thành <code>pK<sub>sp</sub> + 2.00 = 7.77</code> rồi trừ đi 2, dẫn tới đáp số sai càng nặng hơn là <code>5.77</code>!</li>
+                      <li><b>Bẫy 3 (Nhầm số electron trao đổi n = 2 vì thấy có hai thanh bạc Ag ở hai bên):</b> Trong phản ứng <code>Ag(trái) + Ag⁺(phải) ⟶ Ag⁺(trái) + Ag(phải)</code>, mỗi nguyên tử bạc tan ở cực trái chuyển đúng <b><code>n = 1</code> electron</b> sang cực phải để kết tủa 1 nguyên tử bạc, tuyệt đối không phải <code>n = 2</code>!</li>
+                    </ul>
+        `
+      },
+
+      exam4: {
+        title: "Giản Đồ Latimer & Hằng Số Cân Bằng Tự Phân Hủy Của Ion Đồng(I) Trong Nước",
+        exam: "Mendeleev IMChO & IChO Competition",
+        twistSummary: "Nguyên tắc vàng của giản đồ thế khử Latimer: thế điện cực không có tính cộng tính trực tiếp mà phải bảo toàn năng lượng tự do Gibbs n₃E°₃ = n₁E°₁ − n₂E°₂!",
+        answerUnit: "",
+        answerTolerance: {"value":6.32,"relTol":0.006,"absTol":0.03},
+        answerPlaceholder: "Nhập giá trị log₁₀ K (VD: 6.32)...",
+        acceptedAnswers: ["6.32","6,32"],
+        statementHtml: `
+          <p>Trong dung dịch nước ở <code>25 °C</code> (hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code>), giản đồ thế khử chuẩn Latimer của nguyên tố đồng cho biết hai giá trị thực nghiệm: <code>E°(Cu²⁺/Cu) = +0.340 V</code> và <code>E°(Cu²⁺/Cu⁺) = +0.153 V</code>. Khi cho muối đồng(I) không tạo phức vào nước, ion <code>Cu⁺(dd)</code> tự oxi hóa – khử (tự phân hủy) theo cân bằng:</p>
+                    <div class="math-block"><code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code></div>
+                    <p>Tính giá trị <code>log₁₀ K</code> của hằng số cân bằng nhiệt động <code>K</code> của phản ứng tự phân hủy trên ở <code>25 °C</code> (làm tròn đến 2 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Trước hết phải tìm thế khử chuẩn chưa biết <code>E°(Cu⁺/Cu)</code> từ chu trình 2 bước: <code>Cu²⁺ (+1e) → Cu⁺ (+1e) → Cu</code> bằng tổng quá trình <code>Cu²⁺ (+2e) → Cu</code>.",
+          "Áp dụng định luật bảo toàn năng lượng Gibbs (<code>ΔG° = −nFE°</code>): <code>1 · E°(Cu²⁺/Cu⁺) + 1 · E°(Cu⁺/Cu) = 2 · E°(Cu²⁺/Cu)</code> ⇒ Tính <code>E°(Cu⁺/Cu)</code>!",
+          "Với phản ứng <code>2Cu⁺ ⇌ Cu²⁺ + Cu</code>, tách thành 2 bán phản ứng <code>Cu⁺ + 1e → Cu</code> (khử) và <code>Cu⁺ → Cu²⁺ + 1e</code> (oxi hóa) với số electron trao đổi <code>n<sub>pư</sub> = 1</code>! Tính <code>log₁₀ K = n<sub>pư</sub> · [E°(Cu⁺/Cu) − E°(Cu²⁺/Cu⁺)] ÷ 0.0592</code>."
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Giản đồ Latimer tóm tắt toàn bộ hóa học oxi hóa – khử của một nguyên tố trên một tia số theo chiều giảm dần số oxi hóa: <code>Cu²⁺ (+0.153 V) → Cu⁺ (E°ₓ) → Cu⁰</code>, kèm cầu nối tổng <code>Cu²⁺ (+0.340 V) → Cu⁰</code>. Vì thế điện cực chuẩn <code>E°</code> là tỉ số giữa biến thiên năng lượng tự do Gibbs và điện lượng truyền qua (<code>E° = −ΔG° ÷ (nF)</code> — một đại lượng cường độ giống như nhiệt độ hay mật độ!), bạn <b>không bao giờ được cộng trừ trực tiếp hai thế <code>E°</code> của các bước nối tiếp</b>! Đại lượng có tính cộng tính theo định luật Hess là <b>năng lượng tự do Gibbs <code>ΔG° = −nFE°</code></b> (hay tích số "điện lượng × thế" <code>n · E°</code>). Ngay khi tìm ra <code>E°(Cu⁺/Cu) = +0.527 V</code> lớn hơn hẳn <code>E°(Cu²⁺/Cu⁺) = +0.153 V</code> (trên giản đồ Latimer, thế bên phải lớn hơn thế bên trái!), ta nhận diện ngay ion <code>Cu⁺</code> là trạng thái trung gian không bền nhiệt động: một ion <code>Cu⁺</code> sẵn sàng cướp electron của chính một ion <code>Cu⁺</code> bên cạnh để tự phân hủy (<i>disproportionation</i>) thành <code>Cu²⁺</code> và <code>Cu</code> kim loại!</p>
+                    <ol>
+                      <li><b>Mở khóa 1 (Áp dụng định luật bảo toàn năng lượng Gibbs n₃E°₃ = n₁E°₁ + n₂E°₂ tìm thế khử ẩn):</b> Tính <code>E°(Cu⁺/Cu)</code> từ chu trình khép kín 2 electron <code>Cu²⁺ → Cu⁺ → Cu</code>.</li>
+                      <li><b>Mở khóa 2 (Tách phản ứng tự phân hủy 2Cu⁺ ⇌ Cu²⁺ + Cu thành hai bán phản ứng 1 electron):</b> Xác định chính xác số electron thực sự chuyển giao giữa chất khử <code>Cu⁺</code> và chất oxi hóa <code>Cu⁺</code> là <code>n<sub>pư</sub> = 1</code> (chứ không phải <code>2</code>!).</li>
+                      <li><b>Mở khóa 3 (Chuyển đổi hiệu thế chuẩn ΔE°<sub>pư</sub> sang hằng số cân bằng nhiệt động log₁₀ K):</b> Dùng hệ thức <code>ΔG°<sub>pư</sub> = −n<sub>pư</sub>FE°<sub>pư</sub> = −RT ln K</code> và kiểm chứng độc lập bằng phép tổ hợp <code>ΔG°</code> trực tiếp không qua thế trung gian.</li>
+                    </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Vẽ cấu trúc giản đồ Latimer của Đồng &amp; Nguyên lý cộng tính ΔG°):</b> Từ dữ liệu thực nghiệm trong dung dịch nước ở <code>T = 298.15 K (25 °C)</code> với hệ số Nernst <code>(R·T ÷ F)·ln 10 = 0.0592 V</code> (tức <code>59.2 mV</code>, quy đổi chuẩn <code>1 V = 1000 mV</code>):</p>
+                    <ul>
+                      <li><b>Bán phản ứng tổng (cầu 2 electron):</b> <code>Cu²⁺(dd) + 2e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>n<sub>tổng</sub> = 2</code>, <code>E°<sub>tổng</sub> = E°(Cu²⁺/Cu) = +0.340 V</code> ⇒ <code>ΔG°<sub>tổng</sub> = −2 · F · (+0.340)</code>.</li>
+                      <li><b>Bán phản ứng chặng 1 (1 electron):</b> <code>Cu²⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu⁺(dd)</code> có <code>n₁ = 1</code>, <code>E°₁ = E°(Cu²⁺/Cu⁺) = +0.153 V</code> ⇒ <code>ΔG°₁ = −1 · F · (+0.153)</code>.</li>
+                      <li><b>Bán phản ứng chặng 2 (1 electron, ẩn số):</b> <code>Cu⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>n₂ = 1</code>, <code>E°₂ = E°(Cu⁺/Cu)</code> ⇒ <code>ΔG°₂ = −1 · F · E°₂</code>.</li>
+                    </ul>
+                    <p>✅ <b>Chốt Bước 1:</b> Chu trình khép kín <code>Cu²⁺ (+1e) → Cu⁺ (+1e) → Cu</code> tuân theo định luật Hess cho năng lượng tự do Gibbs: <code>ΔG°<sub>tổng</sub> = ΔG°₁ + ΔG°₂</code>.</p>
+
+                    <p><b>Bước 2 (Áp dụng quy tắc Luther tìm E°(Cu⁺/Cu) &amp; Thiết lập phương trình log₁₀ K cho cân bằng tự phân hủy):</b> Chia hai vế của <code>ΔG°<sub>tổng</sub> = ΔG°₁ + ΔG°₂</code> cho <code>−F</code>, ta có quy tắc cộng tích điện lượng – thế trên giản đồ Latimer:</p>
+                    <div class="math-block"><code>n<sub>tổng</sub> · E°(Cu²⁺/Cu) = n₁ · E°(Cu²⁺/Cu⁺) + n₂ · E°(Cu⁺/Cu)</code></div>
+                    <p>Tiếp theo, xét cân bằng tự oxi hóa – khử <code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="cond">K</span><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code>. Phản ứng này là tổng của đúng hai bán phản ứng sơ cấp trao đổi <b><code>n<sub>pư</sub> = 1</code> electron</b>:</p>
+                    <ul>
+                      <li>Bán phản ứng khử (Catot giả định): <code>Cu⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> với thế chuẩn <code>E°(+) = E°(Cu⁺/Cu)</code>.</li>
+                      <li>Bán phản ứng oxi hóa (Anot giả định): <code>Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + 1e</code> với thế khử chuẩn của cặp liên hợp <code>E°(−) = E°(Cu²⁺/Cu⁺)</code>.</li>
+                    </ul>
+                    <p>Từ <code>ΔG°<sub>pư</sub> = −n<sub>pư</sub> · F · E°<sub>pư</sub> = −R · T · ln K = −(F × 0.0592) · log₁₀ K</code>, rút ra biểu thức chữ tường minh:</p>
+                    <div class="math-block"><code>log₁₀ K</code> = <span class="m-frac"><span class="num">n<sub>pư</sub> · [E°(Cu⁺/Cu) − E°(Cu²⁺/Cu⁺)]</span><span class="den">0.0592</span></span> &nbsp;&nbsp; (với <code>n<sub>pư</sub> = 1</code>)</div>
+                    <p>✅ <b>Chốt Bước 2:</b> Phản ứng <code>2Cu⁺ ⇌ Cu²⁺ + Cu</code> có 1 ion <code>Cu⁺</code> truyền đúng <code>1</code> electron cho 1 ion <code>Cu⁺</code> còn lại nên <code>n<sub>pư</sub> = 1</code>.</p>
+
+                    <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Giải tìm <code>E°(Cu⁺/Cu)</code> từ phương trình Latimer:</p>
+                    <div class="math-block">2 × (+0.340 V) = 1 × (+0.153 V) + 1 × <code>E°(Cu⁺/Cu)</code><br/>⇒ <code>E°(Cu⁺/Cu)</code> = +0.680 V − 0.153 V = +0.527 V</div>
+                    <p>Tính sức điện động chuẩn của phản ứng tự phân hủy <code>E°<sub>pư</sub></code> và thay vào biểu thức của <code>log₁₀ K</code>:</p>
+                    <div class="math-block"><code>E°<sub>pư</sub></code> = (+0.527 V) − (+0.153 V) = +0.374 V<br/>⇒ <code>log₁₀ K</code> = <span class="m-frac"><span class="num">1 × 0.374 V</span><span class="den">0.0592 V</span></span> = 6.31757 ≈ <b>6.32</b></div>
+                    <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 2 chữ số thập phân, giá trị logarit thập phân của hằng số cân bằng đạt <code>log₁₀ K = 6.32</code>.</p>
+
+                    <p><b>Bước 4 (Kiểm chứng tiêu chuẩn bất ổn định Latimer / Frost &amp; Ý nghĩa hóa học thực nghiệm):</b></p>
+                    <ul>
+                      <li><b>Kiểm tra quy tắc Latimer:</b> Trên tia <code>Cu²⁺ (+0.153 V) → Cu⁺ (+0.527 V) → Cu⁰</code>, thế khử bên phải (<code>+0.527 V</code>) lớn hơn hẳn thế khử bên trái (<code>+0.153 V</code>), dẫn tới <code>E°<sub>pư</sub> = +0.374 V &gt; 0</code> và <code>K = [Cu²⁺] ÷ [Cu⁺]² = 10<sup>6.3176</sup> ≈ 2.08 × 10⁶ ≫ 1</code>!</li>
+                      <li><b>Ý nghĩa thực nghiệm:</b> Nếu hòa tan muối <code>Cu₂SO₄</code> khan vào nước để tạo dung dịch có tổng đồng <code>1.0 M</code>, ở cân bằng nồng độ <code>[Cu⁺]</code> còn sót lại chỉ là <code>√(0.50 ÷ 2.08×10⁶) ≈ 4.9 × 10⁻⁴ M</code> (hơn <code>99.9%</code> biến ngay thành dung dịch xanh lam <code>CuSO₄</code> và bột <code>Cu</code> đỏ lắng xuống đáy!).</li>
+                    </ul>
+                    <p>Vậy giá trị cần tìm của hằng số cân bằng tự phân hủy là <b><code>log₁₀ K = 6.32</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Tổ hợp đại số trực tiếp hai phương trình đề bài mà KHÔNG cần tìm thế trung gian E°(Cu⁺/Cu)):</b> Viết hai bán phản ứng đề bài đã cho kèm theo biến thiên năng lượng tự do Gibbs chuẩn <code>ΔG° = −nFE°</code> của chúng:</p>
+                    <ul>
+                      <li>Phương trình (A): <code>Cu²⁺(dd) + 2e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu(r)</code> có <code>ΔG°<sub>A</sub> = −2 · F · (+0.340) = −0.680 · F</code>.</li>
+                      <li>Phương trình (B): <code>Cu²⁺(dd) + 1e</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu⁺(dd)</code> có <code>ΔG°<sub>B</sub> = −1 · F · (+0.153) = −0.153 · F</code>.</li>
+                    </ul>
+
+                    <p><b>Bước 2 (Lấy tổ hợp tuyến tính (A) − 2×(B) để khử trực tiếp electron và rút thẳng log₁₀ K):</b> Khi lấy <code>(A) − 2×(B)</code>, toàn bộ <code>2e</code> ở hai vế tự triệt tiêu hoàn toàn, biến thành phương trình đích <code>2Cu⁺(dd)</code> <span class="chem-arrow"><span class="arr">⇌</span></span> <code>Cu²⁺(dd) + Cu(r)</code>:</p>
+                    <div class="math-block"><code>ΔG°<sub>pư</sub> = ΔG°<sub>A</sub> − 2 · ΔG°<sub>B</sub></code> = −0.680 · <code>F</code> − 2 × (−0.153 · <code>F</code>) = −0.374 · <code>F</code><br/>Mà <code>ΔG°<sub>pư</sub> = −(F × 0.0592) · log₁₀ K</code> &nbsp; ⇒ &nbsp; <code>log₁₀ K</code> = <span class="m-frac"><span class="num">0.374</span><span class="den">0.0592</span></span> = 6.3176 ≈ <b>6.32</b></div>
+
+                    <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách đều cho tích số bất biến <code>−ΔG°<sub>pư</sub> ÷ F = +0.374 V</code> và kết quả <code>6.32</code>. Tuy nhiên, trong các đề thi Mendeleev IMChO và IChO có phản ứng tự phân hủy hệ số bất đối xứng phức tạp (ví dụ <code>3ClO⁻ ⇌ ClO₃⁻ + 2Cl⁻</code> hay <code>3MnO₄²⁻ + 4H⁺ ⇌ 2MnO₄⁻ + MnO₂ + 2H₂O</code>), thí sinh dùng Cách 1 rất dễ lúng túng không biết chọn <code>n<sub>pư</sub> = 2</code>, <code>3</code> hay <code>4</code>; trái lại, <b>Cách 2</b> (tổ hợp tuyến tính trực tiếp các <code>ΔG° = −nFE°</code> sao cho electron triệt tiêu vừa khít!) hoàn toàn miễn nhiễm với bẫy chọn <code>n<sub>pư</sub></code> và ngắn gọn chỉ trong 2 dòng!</p>
+        `,
+        finalAnswerHtml: "<code>log₁₀ K = 6.32</code> (hằng số cân bằng <code>K ≈ 2.08 × 10⁶</code>).",
+        answerCalcHtml: "<code>E°(Cu⁺/Cu) = 2 × 0.340 − 0.153 = +0.527 V ⇒ ΔE°<sub>pư</sub> = 0.527 − 0.153 = +0.374 V</code> (với <code>n<sub>pư</sub> = 1</code>) <code>⇒ log₁₀ K = 0.374 ÷ 0.0592 = 6.3176 ≈ 6.32</code>.",
+        answerVerifyHtml: "Kiểm chứng độc lập qua tổ hợp tuyến tính Gibbs: <code>ΔG°<sub>pư</sub> = ΔG°(Cu²⁺→Cu) − 2·ΔG°(Cu²⁺→Cu⁺) = −2F(0.340 − 0.153) = −0.374F ⇒ log₁₀ K = 0.374 ÷ 0.0592 = 6.32</code> (khử hoàn toàn trung gian và xác nhận 100% <code>n<sub>pư</sub> = 1</code>!).",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Hai bẫy chết người kinh điển của Giản đồ Latimer trong đề IChO &amp; VChO</div>
+                    <ul>
+                      <li><b>Bẫy 1 (Trừ trực tiếp hai thế chuẩn mà quên nhân hệ số electron n = 2):</b> Tính sai <code>E°(Cu⁺/Cu) = 0.340 − 0.153 = +0.187 V</code>, dẫn tới <code>ΔE°<sub>pư</sub> = 0.187 − 0.153 = 0.034 V</code> và ra đáp số sai thảm hại <code>log₁₀ K = 0.57</code>!</li>
+                      <li><b>Bẫy 2 (Thay nhầm n<sub>pư</sub> = 2 vì nhìn thấy hệ số 2 đứng trước 2Cu⁺ ở vế trái):</b> Tính đúng <code>ΔE°<sub>pư</sub> = +0.374 V</code> nhưng nhân nhầm với <code>n = 2</code>: <code>(2 × 0.374) ÷ 0.0592</code>, dẫn tới đáp số sai gấp đôi <code>log₁₀ K = 12.64</code>! Nhớ rằng trong <code>2Cu⁺ → Cu²⁺ + Cu</code>, hai ion <code>Cu⁺</code> đóng hai vai khác nhau (1 ion khử + 1 ion oxi hóa) chỉ trao đổi đúng <code>1</code> electron!</li>
+                      <li><b>Bẫy 3 (Lấy ngược dấu E°<sub>trái</sub> − E°<sub>phải</sub>):</b> Lấy <code>0.153 − 0.527 = −0.374 V</code> dẫn tới <code>log₁₀ K = −6.32</code> (tưởng nhầm <code>Cu⁺</code> bền trong nước!).</li>
+                    </ul>
+        `
+      }
+    },
+
+    /* ======================================================================
        404: TÍCH SỐ TAN Ksp, KẾT TỦA PHÂN ĐOẠN & CÂN BẰNG TẠO PHỨC
        ====================================================================== */
     {
@@ -1079,7 +1079,7 @@
       domain: "analyt",
       curriculumRank: 4,
       traditions: ["vn","ru_eu","intl"],
-      topic: "Dạng 4: Tích Số Tan Ksp, Kết Tủa Phân Đoạn, Ảnh Hưởng Của pH & Cân Bằng Tạo Phức Cạnh Tranh",
+      topic: "Chuyên đề 04: Tích Số Tan Ksp, Kết Tủa Phân Đoạn, Ảnh Hưởng Của pH & Cân Bằng Tạo Phức Cạnh Tranh",
       shortTitle: "Tích Số Tan Ksp, Kết Tủa Phân Đoạn & Cân Bằng Tạo Phức",
       title: "Kết Tủa Phân Đoạn Cl⁻ Và Chỉ Thị CrO₄²⁻ Trong Phép Chuẩn Độ Bạc Phương Pháp Mohr",
       exam: "HSG Quốc Gia VChO & USNCO National",
@@ -1437,7 +1437,7 @@
       domain: "org",
       curriculumRank: 5,
       traditions: ["vn","uk_eu","intl"],
-      topic: "Dạng 5: Giải Trình Tự Peptit Bằng Enzyme, Vòng Haworth Cacbohidrat & Tổng Hợp Đa Bước",
+      topic: "Chuyên đề 05: Giải Trình Tự Peptit Bằng Enzyme, Vòng Haworth Cacbohidrat & Tổng Hợp Đa Bước",
       shortTitle: "Thủy Phân Peptit, Vòng Haworth Đường & Tổng Hợp Hữu Cơ Đa Bước",
       title: "Giải Mã Trình Tự Hexapeptit Sinh Học Bằng Thoái Phân Edman, Trypsin & Chymotrypsin",
       exam: "IChO Competition & Đề HSG Quốc Gia VChO Ngày 2",
@@ -1779,15 +1779,349 @@
     },
 
     /* ======================================================================
+       407: ĐÓNG VÒNG DIELS–ALDER [4+2] ENDO/EXO, ROBINSON & TỔNG HỢP HỘI TỤ
+       ====================================================================== */
+    {
+      id: 407,
+      grade: 4,
+      domain: "org",
+      curriculumRank: 6,
+      traditions: ["eu_cont", "uk_eu", "intl"],
+      topic: "Chuyên đề 06: Phản Ứng Quanh Vòng Diels–Alder [4+2] Endo/Exo, Đóng Vòng Robinson & Tổng Hợp Hội Tụ",
+      shortTitle: "Đóng Vòng Diels–Alder [4+2] Endo/Exo, Robinson & Tổng Hợp Hội Tụ",
+      title: "Chọn Lọc Lập Thể Endo/Exo Theo Phương Trình Eyring Trong Đóng Vòng Diels–Alder [4+2]",
+      exam: "Olimpiada Chemiczna (Ba Lan) & IChO Official Competition",
+      stars: 5,
+      vizId: "chem_407_diels",
+      vizTitle: "Tương Tác Quỹ Đạo Biên HOMO–LUMO [4+2] Endo/Exo, Chuỗi Đóng Vòng Robinson & Cây Tổng Hợp Hội Tụ",
+      vizGuideHtml: "Chuyển đổi hướng tiếp cận <i>endo / exo</i> của anhiđrit maleic trên xiclopenta-1,3-đien, điều chỉnh nhiệt độ <code>T</code> hoặc so sánh cây tổng hợp tuyến tính với tổng hợp hội tụ để quan sát tỉ lệ đồng phân và hiệu suất thu hồi.",
+      answerUnit: "%",
+      answerTolerance: {"value": 90.0, "relTol": 0.006, "absTol": 0.3},
+      answerPlaceholder: "Nhập phần trăm mol sản phẩm endo theo % (VD: 90.0)...",
+      acceptedAnswers: ["90", "90.0"],
+      statementHtml: `
+        <p>Trong phản ứng đóng vòng Diels–Alder <code>[4+2]</code> dưới kiểm soát động học giữa xiclopenta-1,3-đien (<code>C₅H₆</code>) và anhiđrit maleic (<code>C₄H₂O₃</code>) ở nhiệt độ <code>T = 300 K</code>, hai nhánh cộng hợp đồng bộ cạnh tranh song song tạo ra hai đồng phân lập thể cầu hai vòng norbornen là <i>endo</i> và <i>exo</i>. Nhờ tương tác quỹ đạo thứ cấp (<i>Secondary Orbital Interaction</i>) cùng pha giữa các thùy <code>π*</code> cacbonyl trên <code>LUMO</code> của anhiđrit maleic với các thùy <code>C2–C3</code> trên <code>HOMO (ψ₂)</code> của xiclopenta-1,3-đien, trạng thái chuyển tiếp <i>endo</i> được bền hóa nên có năng lượng tự do hoạt hóa thấp hơn hướng <i>exo</i> một lượng <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol</code>. Lấy hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code>, theo thuyết trạng thái chuyển tiếp Eyring tỉ số hai hằng số tốc độ là <code>k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</p>
+        <p>Tính phần trăm số mol sản phẩm <i>endo</i> thu được trong hỗn hợp sản phẩm dưới kiểm soát động học ở <code>300 K</code> (theo đơn vị <code>%</code>, làm tròn đến 1 chữ số thập phân).</p>
+      `,
+      hints: [
+        "Đổi độ chênh năng lượng tự do hoạt hóa <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol</code> về đơn vị chuẩn SI là <code>5480 J/mol</code> để đồng nhất thứ nguyên với tích <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>!",
+        "Tính tỉ số hằng số tốc độ hai nhánh song song không thuận nghịch: <code>r = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(5480 ÷ 2494.2)</code>.",
+        "Đừng nhầm tỉ số <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> ≈ 9.00</code> với phần trăm! Phần trăm mol sản phẩm <i>endo</i> phải tính trên tổng hai đồng phân: <code>%endo = [r ÷ (1 + r)] × 100%</code>."
+      ],
+      thinkingHtml: `
+        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong phản ứng đóng vòng quanh vòng <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> giữa xiclopenta-1,3-đien và anhiđrit maleic, sản phẩm <i>exo</i> (vòng anhiđrit quay ra xa cầu <code>–CH₂–</code> nhỏ gọn, tránh lực đẩy không gian với mặt dưới bộ khung norbornen) mới là đồng phân <b>bền nhiệt động học hơn</b>! Thế nhưng ở nhiệt độ phòng <code>T = 300 K</code>, phản ứng gần như không thuận nghịch nên rơi hoàn toàn vào chế độ <b>kiểm soát động học</b> (<i>Kinetic Control</i>): nhánh nào có rào cản năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> thấp hơn sẽ chạy nhanh hơn theo hàm mũ Eyring và chiếm lĩnh hỗn hợp sản phẩm. Khi anhiđrit maleic chui xuống ngay bên dưới hệ <code>π</code> của đien (hướng tiếp cận <b><i>endo</i></b>), ngoài hai liên kết <code>σ</code> mới đang hình thành ở hai đầu <code>C1–C4</code>, các obitan trống trên hai nhóm <code>C=O</code> của <code>LUMO</code> đienophin còn xen phủ cùng dấu bổ trợ với hai thùy trong <code>C2, C3</code> của <code>HOMO (ψ₂)</code> đien (quy tắc cộng <i>endo</i> Alder – Woodward – Hoffmann), kéo rào cản <code>ΔG<sup>‡</sup>(endo)</code> tụt xuống thấp hơn <code>ΔG<sup>‡</sup>(exo)</code> đúng <code>5.480 kJ/mol</code>. Hai sai lầm chí mạng khi bấm máy là quên đổi <code>kJ/mol → J/mol</code> (khiến số mũ tiến về <code>0</code> và ra sai tỉ lệ <code>50% : 50%</code>) hoặc nhầm tỉ số hai nhánh <code>r = 9.0</code> thành <code>9.0%</code> hay <code>99%</code>!</p>
+        <ol>
+          <li><b>Mở khóa 1 (Đồng bộ hóa thứ nguyên năng lượng nhiệt RT và rào hoạt hóa ΔΔG<sup>‡</sup>):</b> Chuyển <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol = 5480 J/mol</code> để chia cho năng lượng nhiệt mol <code>RT = 2494.2 J/mol</code> thu được số mũ không thứ nguyên chính xác.</li>
+          <li><b>Mở khóa 2 (Giải tỉ số tốc độ Eyring cho hai phản ứng song song cùng bậc):</b> Từ <code>v<sub>endo</sub> = k<sub>endo</sub>[Đien][Đienophin]</code> và <code>v<sub>exo</sub> = k<sub>exo</sub>[Đien][Đienophin]</code>, tích nồng độ tự triệt tiêu hoàn toàn, cho <code>n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</li>
+          <li><b>Mở khóa 3 (Chuẩn hóa từ tỉ số chênh lệch r sang phần mol x<sub>endo</sub>):</b> Dùng biến đổi bảo toàn tổng số mol hai đồng phân <code>%endo = [r ÷ (1 + r)] × 100%</code> và kiểm tra giới hạn vật lý khi <code>ΔΔG<sup>‡</sup> &gt; 0</code> thì <code>%endo &gt; 50%</code>.</li>
+        </ol>
+      `,
+      solutions: [
+        {
+          tab: "Cách 1: Thuyết trạng thái chuyển tiếp Eyring ★",
+          title: "Chứng minh tỉ lệ phân nhánh động học song song từ phương trình Eyring – Polanyi",
+          bodyHtml: `
+            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị chuẩn SI &amp; Thiết lập sơ đồ hai nhánh động học song song):</b> Xét hai hướng cộng đóng vòng <code>[4+2]</code> cạnh tranh đồng thời và không thuận nghịch ở nhiệt độ thấp <code>T = 300 K</code> giữa xiclopenta-1,3-đien (<code>D</code>) và anhiđrit maleic (<code>M</code>):</p>
+            <ul>
+              <li><b>Độ chênh năng lượng tự do hoạt hóa chuẩn SI:</b> <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol = 5.480 × 1000 J/mol = 5480 J/mol</code> (dấu dương xác nhận trạng thái chuyển tiếp <i>endo</i> nằm thấp hơn trạng thái chuyển tiếp <i>exo</i>).</li>
+              <li><b>Nhiệt độ tuyệt đối và tích năng lượng nhiệt mol:</b> <code>T = 300 K</code>; hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code> ⇒ <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>.</li>
+              <li><b>Cơ chế động học:</b> Hai nhánh <code>D + M → Sản phẩm endo (k<sub>endo</sub>)</code> và <code>D + M → Sản phẩm exo (k<sub>exo</sub>)</code> đều là phản ứng lưỡng phân tử đồng bộ bậc hai sơ cấp xuất phát từ cùng một hỗn hợp tác chất tại mọi thời điểm <code>t</code>.</li>
+            </ul>
+            <p>✅ <b>Chốt Bước 1:</b> Hệ có <code>ΔΔG<sup>‡</sup> = 5480 J/mol</code> và năng lượng nhiệt mol <code>R · T = 2494.2 J/mol</code> dưới chế độ kiểm soát động học hoàn toàn.</p>
+
+            <p><b>Bước 2 (Áp dụng phương trình Eyring &amp; Định lý phân nhánh động học song song lập biểu thức chữ):</b> Theo thuyết trạng thái chuyển tiếp Eyring, hằng số tốc độ mỗi nhánh tại nhiệt độ <code>T</code> là <code>k = (k<sub>B</sub>T ÷ h) · exp(−ΔG<sup>‡</sup> ÷ RT)</code> (với hệ số truyền qua <code>κ = 1</code> như nhau cho hai hướng đóng vòng cùng bản chất). Chia vế theo vế hai phương trình tốc độ tức thời <code>d[endo]/dt = k<sub>endo</sub>[D][M]</code> và <code>d[exo]/dt = k<sub>exo</sub>[D][M]</code>, thừa số tiền mũ phổ quát <code>k<sub>B</sub>T ÷ h</code> và tích nồng độ <code>[D][M]</code> tự triệt tiêu hoàn toàn:</p>
+            <div class="math-block"><span class="m-frac"><span class="num">d[endo]</span><span class="den">d[exo]</span></span> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = <span class="m-frac"><span class="num">exp[−ΔG<sup>‡</sup>(endo) ÷ RT]</span><span class="den">exp[−ΔG<sup>‡</sup>(exo) ÷ RT]</span></span> = exp(<span class="m-frac"><span class="num">ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo)</span><span class="den">R · T</span></span>) = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
+            <p>Tích phân từ <code>t = 0</code> (khi chưa có sản phẩm: <code>n<sub>endo</sub> = n<sub>exo</sub> = 0</code>) tới thời điểm bất kỳ cho tỉ số mol bất biến <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub></code>. Từ bảo toàn tổng hai đồng phân <code>n<sub>tổng</sub> = n<sub>endo</sub> + n<sub>exo</sub></code>, phần trăm số mol đồng phân <i>endo</i> được xác định bởi:</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">n<sub>endo</sub></span><span class="den">n<sub>endo</sub> + n<sub>exo</sub></span></span> × 100% = <span class="m-frac"><span class="num">r</span><span class="den">1 + r</span></span> × 100%, &nbsp;&nbsp;&nbsp; với &nbsp; <code>r</code> = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
+            <p>✅ <b>Chốt Bước 2:</b> Phần trăm sản phẩm động học <i>endo</i> phụ thuộc duy nhất vào tỉ số không thứ nguyên <code>ΔΔG<sup>‡</sup> ÷ (R · T)</code> qua hàm <code>%endo = 100% × r ÷ (1 + r)</code>.</p>
+
+            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Trước hết tính chính xác số mũ không thứ nguyên rồi lấy hàm mũ tự nhiên <code>e<sup>u</sup></code>:</p>
+            <div class="math-block"><code>u</code> = <span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span> = <span class="m-frac"><span class="num">5480 J/mol</span><span class="den">2494.2 J/mol</span></span> = 2.1970973 &nbsp; ⇒ &nbsp; <code>r</code> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = e<sup>2.1970973</sup> = 8.998854 ≈ 9.00</div>
+            <p>Thay giá trị chưa làm tròn <code>r = 8.998854</code> vào công thức phần trăm mol để tránh sai số làm tròn trung gian:</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">8.998854</span><span class="den">1 + 8.998854</span></span> × 100% = <span class="m-frac"><span class="num">8.998854</span><span class="den">9.998854</span></span> × 100% = 89.99885% ≈ <b>90.0%</b></div>
+            <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, sản phẩm <i>endo</i> chiếm <code>90.0%</code> số mol hỗn hợp động học (đồng phân <i>exo</i> chỉ chiếm <code>10.0%</code>).</p>
+
+            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra giới hạn nhiệt động – động học &amp; Kết luận):</b></p>
+            <ul>
+              <li><b>Thử lại ngược độ chênh rào hoạt hóa:</b> Từ <code>%endo = 90.0%</code> và <code>%exo = 10.0%</code>, ta có <code>r = 90.0 ÷ 10.0 = 9.00</code> ⇒ <code>ΔΔG<sup>‡</sup> = R · T · ln(9.00) = 2494.2 × 2.197225 = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối 4 chữ số có nghĩa của đề bài!).</li>
+              <li><b>Ý nghĩa hóa lý hữu cơ sâu sắc:</b> Chỉ một sự bền hóa quỹ đạo thứ cấp rất khiêm tốn cỡ một liên kết hiđro yếu (<code>5.48 kJ/mol ≈ 1.31 kcal/mol</code>) ở <code>300 K</code> đã đủ khuếch đại tốc độ hình thành đồng phân <i>endo</i> lên gấp <code>9.00</code> lần hướng <i>exo</i>! Nếu đun nóng lâu ở nhiệt độ cao (<code>~470 K</code>) nơi phản ứng retro-Diels–Alder mở vòng thuận nghịch xảy ra, hệ mới dịch chuyển dần sang kiểm soát nhiệt động giàu đồng phân <i>exo</i> bền hơn.</li>
+            </ul>
+            <p>Vậy phần trăm mol sản phẩm <i>endo</i> thu được trong hỗn hợp động học là <b><code>90.0%</code></b>.</p>
+          `
+        },
+        {
+          tab: "Cách 2: Hàm phân bố Fermi–Logistic & Quy tắc log₁₀",
+          title: "Tính trực tiếp một bước qua hàm sigmoid năng lượng tự do và quy chuẩn 5.74 kJ/mol mỗi bậc 10",
+          bodyHtml: `
+            <p><b>Bước 1 (Rút gọn trực tiếp biểu thức %endo về hàm phân bố Logistic hai mức năng lượng không qua biến trung gian r):</b> Chia cả tử và mẫu của <code>%endo = k<sub>endo</sub> ÷ (k<sub>endo</sub> + k<sub>exo</sub>) × 100%</code> cho <code>k<sub>endo</sub></code>, ta thu được hàm sigmoid thống kê Boltzmann–Eyring cực gọn (loại bỏ hoàn toàn nguy cơ tràn số hoặc làm tròn sớm của <code>r</code>):</p>
+            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + (k<sub>exo</sub> ÷ k<sub>endo</sub>)</span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + exp(−ΔΔG<sup>‡</sup> ÷ RT)</span></span></div>
+
+            <p><b>Bước 2 (Đối chiếu qua thang logarit thập phân chuẩn Olympiad 2.3026 RT = 5.743 kJ/mol tại 300 K):</b> Trong Hóa hữu cơ vật lý (Olimpiada Chemiczna &amp; IChO), năng lượng chuyển đổi một bậc thập phân (tỉ lệ <code>10 : 1</code>) ở <code>300 K</code> là hằng số vàng <code>E₁₀ = R · T · ln 10 = 2494.2 × 2.302585 = 5743.1 J/mol = 5.743 kJ/mol</code>. Thay số trực tiếp:</p>
+            <div class="math-block"><code>log₁₀(k<sub>endo</sub> ÷ k<sub>exo</sub>)</code> = <span class="m-frac"><span class="num">5.480 kJ/mol</span><span class="den">5.7431 kJ/mol</span></span> = 0.95419 &nbsp; ⇒ &nbsp; <code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 10<sup>−0.95419</sup></span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 0.111125</span></span> = <b>90.0%</b></div>
+
+            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ chính xác về <code>89.999% ≈ 90.0%</code>. Trong phòng thi Olympiad quốc tế khi gặp các bài toán chọn lọc quang học (<i>ee%</i> trong xúc tác bất đối xứng <code>ee = tanh(ΔΔG<sup>‡</sup> ÷ 2RT)</code>) hoặc chọn lọc vùng/lập thể có <code>ΔΔG<sup>‡</sup></code> lớn (<code>15–25 kJ/mol</code>), <b>mốc nhẩm 5.7 kJ/mol ≈ tỉ lệ 10 : 1 (91%), 11.5 kJ/mol ≈ 100 : 1 (99%), 17.2 kJ/mol ≈ 1000 : 1 (99.9%) của Cách 2</b> giúp bạn kiểm soát bậc độ lớn của đáp số ngay trong 2 giây trước cả khi chạm tay vào máy tính!</p>
+          `
+        }
+      ],
+      finalAnswerHtml: "Hỗn hợp sản phẩm động học ở <code>300 K</code> chứa <code>90.0%</code> đồng phân <i>endo</i> (tỉ lệ <i>endo</i> : <i>exo</i> = <code>9.0 : 1.0</code>).",
+      answerCalcHtml: "<code>ΔΔG<sup>‡</sup> = 5480 J/mol</code>; <code>RT = 8.314 × 300 = 2494.2 J/mol ⇒ k<sub>endo</sub>/k<sub>exo</sub> = exp(5480 ÷ 2494.2) = 8.999 ≈ 9.00 ⇒ %endo = 8.999 ÷ (1 + 8.999) × 100% = 90.0%</code>.",
+      answerVerifyHtml: "Kiểm chứng hai chiều: với <code>%endo = 90.0%</code> thì <code>%exo = 10.0% ⇒ k<sub>endo</sub>/k<sub>exo</sub> = 9.00 ⇒ ΔΔG<sup>‡</sup> = 8.314 × 300 × ln(9.00) = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối đề gốc và quy chuẩn <code>5.74 kJ/mol ↔ 10 : 1</code> ở <code>300 K</code>).",
+      trapHtml: `
+        <div class="trap-title">⚠️ Các bẫy động học lập thể kinh điển ở Bài 1 (Đóng vòng Diels–Alder Endo/Exo)</div>
+        <ul>
+          <li><b>Bẫy 1 (Quên đổi ΔΔG<sup>‡</sup> từ kJ/mol sang J/mol trước khi chia cho R = 8.314 J·mol⁻¹·K⁻¹):</b> Nếu bấm thẳng <code>exp(5.480 ÷ 2494.2) = exp(0.002197) = 1.0022</code>, thí sinh sẽ thu được đáp số sai lệch hoàn toàn <code>50.1%</code>!</li>
+          <li><b>Bẫy 2 (Viết thẳng tỉ số r = 9.0 làm đáp số hoặc chia nhầm r / 100 thay vì r / (1 + r)):</b> Ra được <code>k<sub>endo</sub> / k<sub>exo</sub> = 9.0</code> nhưng vội kết luận <code>90%</code> bằng cảm tính sai hoặc nhầm tỉ lệ <code>9 : 1</code> thành <code>88.9%</code> (chia cho 9 thay vì chia cho <code>9 + 1 = 10</code>!).</li>
+          <li><b>Bẫy 3 (Đảo ngược dấu số mũ vì tưởng sản phẩm exo ít cản trở không gian hơn nên tốc độ tạo thành nhanh hơn):</b> Ở <code>300 K</code> dưới kiểm soát động học, tương tác quỹ đạo thứ cấp làm <code>ΔG<sup>‡</sup>(endo) &lt; ΔG<sup>‡</sup>(exo)</code> nên <i>endo</i> là sản phẩm chính (<code>90.0%</code>); nếu đảo dấu thành <code>exp(−2.197) = 1/9</code> sẽ ra đáp số ngược <code>10.0%</code>!</li>
+        </ul>
+      `,
+      mindsetHtml: `
+        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Sự đối lập giữa <b>sản phẩm động học <i>endo</i></b> (ưu tiên ở nhiệt độ thấp, thời gian ngắn nhờ tương tác quỹ đạo biên thứ cấp HOMO–LUMO) và <b>sản phẩm nhiệt động <i>exo</i></b> (ưu tiên khi đun nóng thuận nghịch lâu dài, điển hình là phản ứng furan + maleimit) là thước đo kinh điển nhất để phân biệt hai chế độ điều khiển phản ứng hữu cơ trong đề thi IChO!</p>
+      `,
+
+      exam2: {
+        title: "Bảo Toàn Đối Xứng Đóng Vòng Đồng Bộ Syn [4+2] Trên 4 Tâm Bất Đối Mới Của Vòng Xiclohexen",
+        exam: "Olimpiada Chemiczna (Ba Lan) & USNCO Part II",
+        twistSummary: "Kết hợp quy tắc Out–In–Cis trên đien (2E,4E) với cộng syn trên đienophin trans (E) để khóa cứng 16 cấu hình lý thuyết xuống chỉ còn đúng 1 cặp đối quang racemic (2 đồng phân)!",
+        answerUnit: "đồng phân",
+        answerTolerance: {"value": 2, "relTol": 0.001, "absTol": 0.01},
+        answerPlaceholder: "Nhập tổng số đồng phân lập thể sản phẩm (VD: 2)...",
+        acceptedAnswers: ["2"],
+        statementHtml: `
+          <p>Thực hiện phản ứng đóng vòng Diels–Alder đồng bộ (<i>concerted suprafacial syn-addition</i>, tuân theo quy tắc bảo toàn đối xứng obitan Woodward–Hoffmann <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code>) giữa đien đối xứng <code>(2E,4E)-hexa-2,4-đien</code> (<code>CH₃–CH=CH–CH=CH–CH₃</code>, phản ứng qua cấu dạng phẳng <i>s-cis</i>) và đienophin đối xứng cấu hình <i>trans</i> là <code>(E)-but-2-enđinitril</code> (fumaronitril, <code>NC–CH=CH–CN</code>). Sản phẩm cộng đóng vòng là dẫn xuất <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> chứa tới <code>4</code> nguyên tử cacbon bất đối mới hình thành liên tiếp trên vòng xiclohexen tại các vị trí <code>C3, C4, C5, C6</code>.</p>
+          <p>Xác định tổng số đồng phân lập thể sản phẩm tạo ra từ phản ứng trên khi xét đầy đủ cấu hình lập thể không gian tại cả <code>4</code> tâm bất đối mới (<code>C3, C4, C5, C6</code>).</p>
+        `,
+        hints: [
+          "Xét riêng đien <code>(2E,4E)-hexa-2,4-đien</code> ở cấu dạng chữ C (<i>s-cis</i>): cả hai nhóm <code>–CH₃</code> đầu mạch đều chĩa ra phía ngoài (<i>out – out</i>). Theo quy tắc đồng bộ <b>Out–In–Cis</b>, hai nhóm cùng hướng <i>out</i> bắt buộc phải nằm <b>cùng một phía (<i>cis</i>)</b> đối với nhau tại <code>C3</code> và <code>C6</code> trên vòng xiclohexen!",
+          "Xét riêng đienophin <i>trans</i> fumaronitril <code>(E)-NC–CH=CH–CN</code>: vì phản ứng cộng hợp <i>syn</i> một bước không quay quanh liên kết, quan hệ <b><i>trans</i></b> giữa hai nhóm <code>–CN</code> tại <code>C4</code> và <code>C5</code> được bảo toàn tuyệt đối (một nhóm hướng lên, một nhóm hướng xuống)!",
+          "Vì đienophin là <i>trans</i> đối xứng nên trong MỌI hướng tiếp cận luôn có đúng 1 nhóm <code>–CN</code> nằm <i>endo</i> và 1 nhóm <code>–CN</code> nằm <i>exo</i> (không tách thành hai cặp <i>endo / exo</i> riêng như đienophin <i>cis</i>!). Hãy kiểm tra xem phân tử sản phẩm có mặt phẳng hay tâm đối xứng không để kết luận nó là 1 hợp chất <i>meso</i> hay 1 cặp đối quang (<code>2</code> enantiomer)!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Nhìn thấy vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sở hữu tới <code>4</code> nguyên tử cacbon bất đối (<code>C3, C4, C5, C6</code>), phản xạ công thức học vẹt <code>2ⁿ = 2⁴ = 16</code> (hoặc trừ đối xứng còn <code>10</code> đồng phân cấu hình tổng cộng của khung cấu tạo đó) sẽ sập bẫy ngay lập tức! Điểm kỳ diệu của phản ứng Diels–Alder <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> là tính <b>đặc thù lập thể tuyệt đối</b> (<i>100% stereospecificity</i>): hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code> khép lại đồng thời trên cùng một mặt phẳng tiếp cận mà không qua bất kỳ trung gian lưỡng cực hay gốc tự do nào kịp quay tự do. Do đó cấu hình tương đối của cặp <code>(C3, C6)</code> bị khóa cứng <code>100%</code> là <b><i>cis</i></b> (do hai nhóm <code>–CH₃</code> của <code>(2E,4E)</code> đều ở vị trí <i>out</i>), còn cấu hình tương đối của cặp <code>(C4, C5)</code> bị khóa cứng <code>100%</code> là <b><i>trans</i></b> (bảo toàn từ fumaronitril). Hơn nữa, khác hẳn với đienophin <i>cis</i> (như maleonitril có hai chế độ <i>endo-endo</i> và <i>exo-exo</i> khác nhau), ở đienophin <i>trans</i> đối xứng thì hễ đầu <code>C4–CN</code> chĩa vào dưới đien (<i>endo</i>) thì đầu <code>C5–CN</code> tự động chĩa ra ngoài (<i>exo</i>)! Kết hợp hai ràng buộc <code>(3,6)-cis</code> và <code>(4,5)-trans</code> phá vỡ mặt phẳng gương đối xứng của vòng xiclohexen, biến sản phẩm duy nhất thành một phân tử thủ tính (<i>chiral</i>, nhóm điểm <code>C₁</code>) tồn tại dưới dạng <b>hỗn hợp racemic <code>1 : 1</code> gồm đúng <code>2</code> chất đối quang</b>!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Áp dụng quy tắc Out–In–Cis khóa cấu hình tương đối tại C3 và C6 của đien):</b> Xác nhận ở cấu dạng <i>s-cis</i> của <code>(2E,4E)-hexa-2,4-đien</code>, hai nhóm <code>–CH₃</code> cùng hướng ra ngoài (<i>out, out</i>) nên khi xoay đồng bộ (<i>disrotatory-like</i>) tạo liên kết <code>σ</code> trên cùng một mặt sẽ nằm <b><i>cis</i></b> với nhau (cùng nét đậm hoặc cùng nét đứt).</li>
+            <li><b>Mở khóa 2 (Áp dụng bảo toàn lập thể syn khóa cấu hình tương đối tại C4 và C5 của đienophin):</b> Fumaronitril có cấu hình <code>(E)</code> (<i>trans</i>) nên hai nhóm <code>–CN</code> ở <code>C4, C5</code> bắt buộc nằm ngược phía nhau (một nét đậm, một nét đứt), đồng thời tự triệt tiêu sự phân nhánh <i>endo/exo</i> diastereomer.</li>
+            <li><b>Mở khóa 3 (Kiểm tra yếu tố đối xứng σ, i, S<sub>n</sub> để đếm chính xác cặp đối quang):</b> Phối hợp <code>(3-lên-Me, 6-lên-Me)</code> với <code>(4-xuống-CN, 5-lên-CN)</code> và ảnh gương <code>(4-lên-CN, 5-xuống-CN)</code> để chứng minh hai cấu trúc không chồng khít lên nhau và có cấu hình tuyệt đối đối lập hoàn toàn <code>(3R,4R,5R,6S)</code> vs <code>(3S,4S,5S,6R)</code>!</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Dựng cấu dạng phản ứng s-cis của đien &amp; Hình học phẳng của đienophin):</b> Đánh số chuẩn vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sao cho nối đôi mới nằm ở <code>C1=C2</code>, hai cacbon đầu mút của đien trở thành <code>C3</code> và <code>C6</code>, còn hai cacbon của đienophin trở thành <code>C4</code> và <code>C5</code>:</p>
+          <ul>
+            <li><b>Hình học của đien <code>(2E,4E)-hexa-2,4-đien</code>:</b> Khi quay liên kết đơn trung tâm về cấu dạng chữ C phẳng <i>s-cis</i> (nhóm điểm đối xứng <code>C<sub>2v</sub></code>), cả hai nối đôi đầu mạch đều mang cấu hình <code>E</code> nên hai nhóm <code>–CH₃</code> ở <code>C3</code> và <code>C6</code> đều chĩa ra ngoài lề (vị trí <i>out</i>), còn hai nguyên tử <code>–H</code> đều chĩa vào lòng chữ C (vị trí <i>in</i>).</li>
+            <li><b>Hình học của đienophin <code>(E)-NC–CH=CH–CN</code> (fumaronitril):</b> Phân tử phẳng đối xứng tâm (nhóm điểm <code>C<sub>2h</sub></code>), trong đó hai nhóm thế <code>–CN</code> tại <code>C4</code> và <code>C5</code> nằm đối diện nhau (<i>trans</i>) qua trục nối đôi <code>C=C</code>.</li>
+            <li><b>Bản chất cơ chế:</b> Cộng đóng vòng đồng bộ <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> xảy ra trong một bước duy nhất từ hai tác chất đều phi thủ tính (<i>achiral</i>, quang học không hoạt động).</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Đien đối xứng <code>(2E,4E)</code> có cặp nhóm <code>–CH₃</code> kiểu <i>(out, out)</i>, còn đienophin đối xứng <code>(E)</code> có cặp nhóm <code>–CN</code> kiểu <i>trans</i>.</p>
+
+          <p><b>Bước 2 (Áp dụng định luật bảo toàn lập thể Woodward–Hoffmann khóa cấu hình tương đối của 4 tâm C3..C6):</b> Xét sự tiến vào của đienophin từ mặt dưới của mặt phẳng đien <i>s-cis</i> để tạo đồng thời hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code>:</p>
+          <div class="math-block"><code>Đien (out-CH₃, out-CH₃)</code> + <code>Đienophin (trans-CN, CN)</code> &nbsp; ⟶ &nbsp; <code>Vòng Xiclohexen [(3,6)-cis-đimetyl ; (4,5)-trans-đixiano]</code></div>
+          <ul>
+            <li><b>Tại cặp tâm <code>(C3, C6)</code> — Quy tắc Out–In–Cis:</b> Khi hai thùy dưới của obitan <code>p<sub>z</sub></code> tại <code>C3</code> và <code>C6</code> cụp đồng bộ xuống dưới để ghép với đienophin, cả hai nhóm <code>–CH₃</code> đang nằm ở vị trí <i>out</i> cùng bị bật ngửa lên mặt trên (cùng mang nét đậm <b>▲</b>: <code>3-lên-CH₃, 6-lên-CH₃</code>). Vậy <code>C3</code> và <code>C6</code> bắt buộc <code>100%</code> ở cấu hình <b><i>cis</i></b> với nhau!</li>
+            <li><b>Tại cặp tâm <code>(C4, C5)</code> — Quy tắc cộng <i>syn</i> và triệt tiêu <i>endo/exo</i>:</b> Vì đienophin cộng <i>syn</i> lên một mặt nối đôi <code>(E)</code> nên hai nhóm <code>–CN</code> giữ nguyên vị trí <b><i>trans</i></b> trên vòng (một nhóm hướng lên <b>▲</b>, một nhóm hướng xuống <b>▽</b>). Hơn nữa, vì hai nhóm <code>–CN</code> nằm <i>trans</i> đối xứng, ở bất kỳ tư thế chồng lấp nào cũng luôn có <b>đúng 1 nhóm <code>–CN</code> hướng vào dưới đien (<i>endo</i> → xuống ▽) và đúng 1 nhóm <code>–CN</code> hướng ra ngoài (<i>exo</i> → lên ▲)</b> — hoàn toàn không tồn tại cặp đồng phân dia <i>endo ≠ exo</i>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Toàn bộ sản phẩm của phản ứng đều có chung một bộ quan hệ lập thể tương đối duy nhất: hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>cis</i> và hai nhóm <code>–CN (C4, C5)</code> nằm <i>trans</i>.</p>
+
+          <p><b>Bước 3 (Kiểm kê toàn bộ 4 tư thế tiếp cận không gian &amp; Xác định cấu hình tuyệt đối R/S):</b> Ta liệt kê đủ <code>2 (mặt đien) × 2 (mặt đienophin) = 4</code> tổ hợp va chạm hình học và rút gọn bằng phép quay cứng vật lý trong không gian 3 chiều:</p>
+          <div class="math-block"><b>Đồng phân (I):</b> <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3R, 4R, 5R, 6S)</code><br/><b>Đồng phân (II):</b> <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3S, 4S, 5S, 6R)</code></div>
+          <ul>
+            <li><b>Khi đienophin tiến vào từ mặt dưới đien (<code>3▲-CH₃, 6▲-CH₃</code>):</b> Mặt thứ nhất của fumaronitril cho <b>Đồng phân (I)</b> <code>(4▽-CN, 5▲-CN)</code>; lật mặt kia của fumaronitril cho <b>Đồng phân (II)</b> <code>(4▲-CN, 5▽-CN)</code>.</li>
+            <li><b>Khi đienophin tiến vào từ mặt trên đien (<code>3▽-CH₃, 6▽-CH₃</code>):</b> Ta thu được <code>(3▽-CH₃, 4▲-CN, 5▽-CN, 6▽-CH₃)</code> và <code>(3▽-CH₃, 4▽-CN, 5▲-CN, 6▽-CH₃)</code>. Thực hiện phép quay cứng cả vòng xiclohexen một góc <code>180°</code> quanh trục nằm trong mặt phẳng vòng đi qua trung điểm <code>C1=C2</code> và trung điểm <code>C4–C5</code> (phép quay này hoán vị <code>C3 ↔ C6</code>, <code>C4 ↔ C5</code> đồng thời đảo <code>▲ ↔ ▽</code>!): cấu trúc thứ nhất biến thành chính xác <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃) =</code> <b>Đồng phân (II)</b>, và cấu trúc thứ hai biến thành chính xác <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃) =</code> <b>Đồng phân (I)</b>!</li>
+            <li><b>Chứng minh (I) và (II) không trùng nhau (không phải <i>meso</i>):</b> Lấy đối xứng gương của <b>(I)</b> qua mặt phẳng trung trực vuông góc với <code>C1=C2</code> và <code>C4–C5</code> (hoán vị <code>3 ↔ 6</code>, <code>4 ↔ 5</code> nhưng giữ nguyên hướng <code>▲/▽</code>), <b>(I)</b> biến thành đúng <b>(II)</b>! Nếu cố quay <b>(I)</b> trong không gian để chồng lên <b>(II)</b>: giữ nguyên <code>(3▲-CH₃, 6▲-CH₃)</code> thì không thể đổi <code>(4▽, 5▲)</code> thành <code>(4▲, 5▽)</code>; còn nếu lật <code>180°</code> vòng thì hai nhóm <code>–CH₃</code> lại lật xuống <code>(3▽, 6▽)</code>! Xác định theo thứ tự ưu tiên Cahn–Ingold–Prelog (tại <code>C3</code>: <code>–C4H(CN)– &gt; –C2H=C1H– &gt; –CH₃ &gt; –H</code>; tại <code>C4</code>: <code>–CN &gt; –C5H(CN)– &gt; –C3H(CH₃)– &gt; –H</code>), <b>(I)</b> là <code>(3R,4R,5R,6S)</code> và <b>(II)</b> là đối quang đảo ngược cả 4 tâm <code>(3S,4S,5S,6R)</code>!</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 3:</b> Bốn hướng va chạm hội tụ về đúng <b><code>2</code> đồng phân lập thể</b> là cặp đối quang <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code> với tỉ lệ <code>1 : 1</code> (hỗn hợp racemic).</p>
+
+          <p><b>Bước 4 (Kiểm chứng định luật bảo toàn tính phi quang hoạt &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra tính quang hoạt tổng cộng:</b> Hai chất đầu <code>(2E,4E)-hexa-2,4-đien</code> và fumaronitril cùng dung môi đều phi thủ tính (<code>[α] = 0°</code>), nên hai trạng thái chuyển tiếp dẫn tới <b>(I)</b> và <b>(II)</b> là ảnh gương của nhau, có năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> bằng nhau tuyệt đối ⇒ sinh ra hỗn hợp racemic <code>50% (I) : 50% (II)</code> có góc quay cực tổng bằng <code>0°</code> (tuân thủ nghiêm ngặt nguyên lý Pasteur!).</li>
+            <li><b>Kiểm tra đối chứng phổ NMR:</b> Vì hai chất đối quang cho cùng một phổ cộng hưởng từ trong dung môi thường, nhưng bên trong mỗi phân tử <b>(I)</b> không còn mặt phẳng gương hay trục <code>C₂</code> (nhóm điểm <code>C₁</code>!), hai nhóm <code>–CH₃</code> tại <code>C3</code> và <code>C6</code> (một nhóm <i>cis</i> với <code>C4–CN</code> kề nó, một nhóm <i>trans</i> với <code>C5–CN</code> kề nó!) trở thành không tương đương hóa học và cho <b>2 tín hiệu doublet tách biệt</b> trên phổ <code>¹H-NMR</code> — bằng chứng thực nghiệm sắc bén xác nhận sự triệt tiêu đối xứng của sản phẩm!</li>
+          </ul>
+          <p>Vậy phản ứng tạo ra tất cả <b><code>2</code> đồng phân lập thể</b> sản phẩm.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Phân rã bậc tự do tổ hợp 2⁴ = 16 cấu hình bằng 3 toán tử ràng buộc đối xứng liên tiếp):</b> Với <code>4</code> tâm bất đối <code>(C3, C4, C5, C6)</code> trên khung vòng đối xứng hai đầu, không gian cấu hình nhị phân chưa ràng buộc có <code>N₀ = 2⁴ = 16</code> bộ chỉ số <code>(R/S)⁴</code>. Ta áp lần lượt 3 định lý cắt giảm bậc tự do của cơ chế quanh vòng:</p>
+          <ul>
+            <li><b>Ràng buộc 1 (Khóa Out–In–Cis trên đien):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>trans</i> ⇒ giảm một nửa: <code>16 ÷ 2 = 8</code> tổ hợp.</li>
+            <li><b>Ràng buộc 2 (Khóa cộng <i>syn</i> trên đienophin <i>trans</i>):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CN (C4, C5)</code> nằm <i>cis</i> ⇒ giảm tiếp một nửa: <code>8 ÷ 2 = 4</code> trạng thái tiếp cận.</li>
+          </ul>
+
+          <p><b>Bước 2 (Chia cho bậc đối xứng quay thuần túy |C₂| = 2 của cặp tác chất để khử cấu trúc trùng lặp):</b> Trong <code>4</code> trạng thái tiếp cận còn lại, tổ hợp hệ phẳng (đien <code>C<sub>2v</sub></code> + fumaronitril <code>C<sub>2h</sub></code>) có phép quay cứng <code>C₂ (180°)</code> biến mặt trên đien thành mặt dưới đien đồng thời giữ nguyên hình học trạng thái chuyển tiếp, trong khi bản thân sản phẩm có nhóm điểm <code>C₁</code> (bậc quay riêng <code>|G<sub>sp</sub>| = 1</code>, không có mặt phẳng gương <i>meso</i>):</p>
+          <div class="math-block"><code>N<sub>đồng phân</sub></code> = <span class="m-frac"><span class="num">2⁴</span><span class="den">2<sub>(khóa đien)</sub> × 2<sub>(khóa đienophin)</sub> × 2<sub>(quay C₂ trùng nhau)</sub></span></span> = <span class="m-frac"><span class="num">16</span><span class="den">8</span></span> = <b>2 đồng phân</b> &nbsp; (1 cặp đối quang racemic)</div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai phương pháp đều khẳng định đáp số chính xác bằng <code>2</code>. Trong các kỳ thi Olimpiada Chemiczna (Ba Lan) và USNCO Part II khi đề bài hỏi liên hoàn cho 3 cặp tác chất khác nhau: (a) <code>(2E,4E) + trans-fumaronitril → 2</code> (1 cặp đối quang); (b) <code>(2E,4E) + cis-maleonitril → 2</code> (nhưng là <b>2 đồng phân dia dạng <i>meso</i> không quang hoạt</b>: một <i>endo</i> và một <i>exo</i>!); (c) <code>(2E,4Z) + trans-fumaronitril → 4</code> (2 cặp đối quang racemic!), phương pháp đếm nhóm điểm đối xứng của <b>Cách 2</b> giúp phân biệt rạch ròi từng trường hợp trong 30 giây mà không bao giờ vẽ nhầm hình chiếu 3D!</p>
+        `,
+        finalAnswerHtml: "Phản ứng tạo ra đúng <code>2</code> đồng phân lập thể sản phẩm (một cặp đối quang racemic: <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code>).",
+        answerCalcHtml: "<code>(2E,4E)-đien (out, out) ⇒ (3,6)-cis</code>; <code>(E)-fumaronitril ⇒ (4,5)-trans</code> (tự cân bằng 1 CN <i>endo</i> + 1 CN <i>exo</i>); sản phẩm thuộc nhóm điểm <code>C₁</code> (phi đối xứng, không <i>meso</i>) ⇒ tồn tại đúng <code>1 cặp đối quang = 2 đồng phân lập thể</code>.",
+        answerVerifyHtml: "Kiểm chứng bằng cấu hình CIP đầy đủ của 4 tâm: đối chiếu gương <code>(3R,4R,5R,6S) ↔ (3S,4S,5S,6R)</code> thấy hai bộ nhãn không trùng nhau dưới phép hoán vị quay trục <code>C₂</code> của khung xiclohexen (quay <code>180°</code> chỉ hoán vị vị trí <code>3↔6, 4↔5</code> giữ nguyên nhãn thành <code>(3S,4R,5R,6R)</code> khác hẳn!), chứng minh chắc chắn có đúng <code>2</code> đồng phân đối quang.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy lập thể không gian cực hiểm ở Bài 2 (Diels–Alder 4 tâm bất đối)</div>
+          <ul>
+            <li><b>Bẫy 1 (Nhân đôi giả tạo cho 2 hướng endo và exo nên ra đáp số sai 4 đồng phân):</b> Học sinh quen thuộc với đienophin <i>cis</i> (như anhiđrit maleic) có hai sản phẩm dia <i>endo ≠ exo</i> nên lấy <code>2 (endo/exo) × 2 (đối quang) = 4</code>! Với đienophin <b><i>trans</i> đối xứng</b> như fumaronitril, hễ một nhóm <code>–CN</code> quay vào <i>endo</i> thì nhóm <code>–CN</code> kia bắt buộc quay ra <i>exo</i>, nên <i>endo</i> ở <code>C4</code> và <i>endo</i> ở <code>C5</code> chỉ là hai đối quang của cùng một cặp duy nhất (đáp số đúng là <code>2</code>, không phải <code>4</code>!).</li>
+            <li><b>Bẫy 2 (Tưởng hai tác chất đều đối xứng nên sản phẩm phải là hợp chất meso duy nhất → đáp số sai 1):</b> Quên mất rằng <code>(3,6)-cis</code> có mặt phẳng gương <code>σ</code>, nhưng <code>(4,5)-trans</code> lại có trục quay <code>C₂</code> (không có mặt phẳng gương <code>σ</code>!) — hai yếu tố đối xứng lệch pha nhau (<code>σ ∩ C₂ = ∅</code>) triệt tiêu sạch cả hai, biến phân tử sản phẩm thành thủ tính (<i>chiral</i>) gồm <code>2</code> đối quang!</li>
+            <li><b>Bẫy 3 (Áp máy móc công thức 2ⁿ = 2⁴ = 16 hoặc 10 đồng phân mà quên tính đặc thù lập thể 100% của cơ chế đồng bộ):</b> Các đồng phân <code>(3,6)-trans</code> hay <code>(4,5)-cis</code> bị cấm hoàn toàn về mặt đối xứng obitan nên không sinh ra một vết nào!</li>
+          </ul>
+        `
+      },
+
+      exam3: {
+        title: "Chuỗi Đóng Vòng Robinson Bất Đối Xứng Xúc Tác L-Proline Tổng Hợp Xeton Wieland–Miescher",
+        exam: "UKChO Round 2 (RSC) & IChO Preparatory",
+        twistSummary: "Theo dõi bảo toàn bộ khung nhị vòng steroid qua chuỗi 2 giai đoạn Cộng hợp liên hợp 1,4-Michael + Ngưng tụ Aldol nội phân tử tách nước (phản ứng Hajos–Parrish–Eder–Sauer–Wiechert).",
+        answerUnit: "g",
+        answerTolerance: {"value": 24.208, "relTol": 0.006, "absTol": 0.1},
+        answerPlaceholder: "Nhập khối lượng xeton Wieland–Miescher theo g (VD: 24.2)...",
+        acceptedAnswers: ["24.2", "24.21"],
+        statementHtml: `
+          <p>Xeton hai vòng <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>, <code>M = 178.0 g/mol</code> — viên gạch nền tảng để tổng hợp toàn phần các hoocmôn steroid và hoạt chất kháng ung thư Taxol) được điều chế từ <code>25.20 g</code> <code>2-metylxiclohexan-1,3-đion</code> (<code>C₇H₁₀O₂</code>, <code>M = 126.0 g/mol</code>) tác dụng với lượng dư metyl vinyl xeton (<code>CH₃–CO–CH=CH₂</code>, <code>MVK</code>) qua chuỗi đóng vòng Robinson hai bước liên tiếp: <b>Bước 1</b> là phản ứng cộng hợp liên hợp 1,4-Michael tạo trixeton trung gian <code>2-metyl-2-(3-oxobutyl)xiclohexan-1,3-đion</code> đạt hiệu suất <code>85.0%</code>; <b>Bước 2</b> là phản ứng ngưng tụ aldol nội phân tử tách một phân tử <code>H₂O</code> dưới xúc tác hữu cơ bất đối xứng amino axit <code>L-proline</code> tạo hệ enon hai vòng <i>Wieland–Miescher</i> đạt hiệu suất tinh chế <code>80.0%</code>.</p>
+          <p>Tính khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được sau hai bước (theo đơn vị <code>g</code>, làm tròn đến 1 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Xác định chất giới hạn: metyl vinyl xeton dùng dư nên mọi phép tính lượng chất phải quy theo <code>2-metylxiclohexan-1,3-đion</code> ban đầu: <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>.",
+          "Kiểm tra tỉ lệ mol hợp thức của chuỗi đóng vòng Robinson: <code>1 mol</code> đixeton (<code>C₇H₁₀O₂</code>) + <code>1 mol MVK (C₄H₆O)</code> → <code>1 mol</code> trixeton trung gian (<code>C₁₁H₁₆O₃</code>) → tách <code>1 mol H₂O</code> cho đúng <code>1 mol</code> xeton <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>)!",
+          "Nhân số mol ban đầu <code>n₀</code> với tích hiệu suất hai bước nối tiếp <code>0.850 × 0.800 = 0.680</code> rồi nhân với khối lượng mol sản phẩm <code>M = 178.0 g/mol</code>!"
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Đóng vòng <b>Robinson</b> (<i>Robinson Annulation</i>, phát minh bởi Sir Robert Robinson năm 1935 — Nobel Hóa học 1947) là chiến lược ghép thêm một vòng xiclohexenon 6 cạnh mới lên một vòng xeton có sẵn chỉ bằng hai phản ứng cacbonyl cổ điển nối đuôi nhau: (1) <b>Cộng 1,4-Michael</b> giữa carbanion enolat bền của <code>2-metylxiclohexan-1,3-đion</code> (<code>pKₐ ≈ 5.2</code>, rất dễ tách proton ở giữa hai nhóm <code>C=O</code>!) vào cacbon <code>β</code> thiếu electron của <code>CH₃–CO–CH=CH₂</code>, sinh ra trixeton đối xứng tiền thủ tính <code>C₁₁H₁₆O₃</code>; và (2) <b>Ngưng tụ Aldol nội phân tử tách nước</b>: phân tử xúc tác <code>L-proline</code> kết hợp với nhóm <code>C=O</code> mạch nhánh tạo trung gian enamin rồi chọn lọc tấn công vào <i>một trong hai</i> nhóm <code>C=O</code> đối xứng gương trên vòng 6 cạnh (phản ứng bất đối xứng hóa <i>Hajos–Parrish–Eder–Sauer–Wiechert</i>, nền tảng giải Nobel Hóa học 2021 về xúc tác hữu cơ!), khép vòng tạo <code>(S)-(+)-Wieland–Miescher ketone</code> (<code>C₁₁H₁₄O₂</code>) kèm tách <code>1</code> phân tử <code>H₂O</code>! Sai lầm phổ biến của học sinh là quên trừ khối lượng phân tử nước tách ra ở bước ngưng tụ aldol (lấy nhầm <code>M = 126 + 70 = 196 g/mol</code> thay vì <code>178 g/mol</code>) hoặc cộng trung bình hai hiệu suất thay vì nhân tích hiệu suất nối tiếp!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Thiết lập phương trình hợp thức từng giai đoạn và kiểm chứng bảo toàn nguyên tố C, H, O):</b> Đối chiếu <code>C₇H₁₀O₂ (126.0) + C₄H₆O (70.0) → C₁₁H₁₆O₃ (196.0) → C₁₁H₁₄O₂ (178.0) + H₂O (18.0)</code> để khẳng định tỉ lệ bảo toàn khung cacbon <code>1 : 1 : 1</code>.</li>
+            <li><b>Mở khóa 2 (Tính số mol sản phẩm trung gian và sản phẩm cuối qua hiệu suất nối tiếp):</b> Xuất phát từ chất hết <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>, áp dụng <code>n₂ = n₀ · η₁ · η₂</code>.</li>
+            <li><b>Mở khóa 3 (Quy ra khối lượng sản phẩm tinh chế và kiểm chứng Độ kinh tế nguyên tử AE):</b> Nhân số mol thực thu với <code>M<sub>WM</sub> = 178.0 g/mol</code> và đối chiếu với khối lượng lý thuyết cực đại khi hiệu suất 100%.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm chứng phương trình bảo toàn nguyên tử &amp; Xác định số mol chất giới hạn):</b> Viết chuỗi phương trình hóa học thu gọn của quy trình đóng vòng Robinson hai bước:</p>
+          <ul>
+            <li><b>Giai đoạn 1 (Cộng hợp liên hợp 1,4-Michael, hiệu suất <code>η₁ = 85.0% = 0.850</code>):</b> <code>C₇H₁₀O₂ + C₄H₆O (dư) ⟶ C₁₁H₁₆O₃</code> (trixeton trung gian có <code>M<sub>TG</sub> = 126.0 + 70.0 = 196.0 g/mol</code>).</li>
+            <li><b>Giai đoạn 2 (Ngưng tụ Aldol nội phân tử tách nước xúc tác <code>L-proline</code>, hiệu suất <code>η₂ = 80.0% = 0.800</code>):</b> <code>C₁₁H₁₆O₃ ⟶ C₁₁H₁₄O₂ + H₂O</code> (xeton <i>Wieland–Miescher</i> có <code>M<sub>WM</sub> = 196.0 − 18.0 = 178.0 g/mol</code>, khớp hoàn toàn dữ kiện đề bài).</li>
+            <li><b>Số mol chất đầu giới hạn <code>2-metylxiclohexan-1,3-đion</code>:</b> Vì metyl vinyl xeton được dùng dư nên toàn bộ lượng sản phẩm tính theo <code>C₇H₁₀O₂</code>: <code>n₀ = m₀ ÷ M₀ = 25.20 g ÷ 126.0 g/mol = 0.2000 mol</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Lượng chất đầu giới hạn là <code>n₀(C₇H₁₀O₂) = 0.2000 mol</code> và tỉ lệ hợp thức toàn chuỗi là <code>1 mol C₇H₁₀O₂ : 1 mol C₁₁H₁₆O₃ : 1 mol C₁₁H₁₄O₂</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập hệ thức hiệu suất chuỗi phản ứng nối tiếp &amp; Biểu thức khối lượng sản phẩm):</b> Với chuỗi hai phản ứng nối tiếp có tỉ lệ hợp thức <code>1 : 1</code>, số mol trixeton thu được sau Bước 1 là <code>n₁ = n₀ · η₁</code>, và số mol xeton <i>Wieland–Miescher</i> tinh khiết thu được sau Bước 2 là <code>n₂ = n₁ · η₂ = n₀ · (η₁ · η₂)</code>. Nhân với khối lượng mol <code>M<sub>WM</sub></code>, ta có biểu thức chữ tường minh:</p>
+          <div class="math-block"><code>m<sub>WM</sub> = n₂ · M<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code> = (<span class="m-frac"><span class="num">m₀</span><span class="den">M₀</span></span>) · <code>η₁ · η₂ · M<sub>WM</sub></code></div>
+          <ul>
+            <li>Tích <code>η<sub>tổng</sub> = η₁ · η₂</code> là hiệu suất tổng cộng của chuỗi tổng hợp hai bước.</li>
+            <li>Tỉ số <code>m₀ ÷ M₀ = n₀</code> là số mol cực đại theo lý thuyết nếu cả hai bước đạt hiệu suất <code>100%</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 2:</b> Công thức tính không nhảy bước là <code>m<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tuần tự số mol qua từng giai đoạn thực nghiệm rồi nhân với khối lượng mol <code>178.0 g/mol</code>:</p>
+          <div class="math-block"><code>n₁(C₁₁H₁₆O₃)</code> = 0.2000 mol × 0.850 = 0.1700 mol &nbsp; ⇒ &nbsp; <code>n₂(C₁₁H₁₄O₂)</code> = 0.1700 mol × 0.800 = 0.1360 mol</div>
+          <p>(Hoặc qua hiệu suất tổng của chuỗi 2 bước: <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.6800 = 68.0% ⇒ n₂ = 0.2000 × 0.6800 = 0.1360 mol</code>). Khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là:</p>
+          <div class="math-block"><code>m<sub>WM</sub></code> = 0.1360 mol × 178.0 g/mol = 24.208 g ≈ <b>24.2 g</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được là <code>24.2 g</code>.</p>
+
+          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra cân bằng khối lượng toàn quy trình &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Kiểm tra khối lượng lý thuyết 100% và sự tăng khối lượng khung cacbon:</b> Mặc dù hiệu suất tổng chỉ đạt <code>68.0%</code>, khối lượng sản phẩm <code>24.208 g</code> lại gần xấp xỉ khối lượng chất đầu <code>25.20 g</code> vì mỗi phân tử chất đầu đã gắn thêm mảnh <code>+C₄H₄ (+52.0 g/mol = +70.0 MVK − 18.0 H₂O)</code>, nâng khối lượng lý thuyết <code>100%</code> lên <code>0.2000 × 178.0 = 35.60 g</code> (và <code>24.208 ÷ 35.60 = 0.6800 = 68.0%</code> khớp tuyệt đối!).</li>
+            <li><b>Kiểm tra chỉ số Hóa học xanh (Atom Economy):</b> Độ kinh tế nguyên tử của phản ứng đóng vòng Robinson đạt mức cực cao <code>AE = 178.0 ÷ (126.0 + 70.0) × 100% = 90.82%</code> vì sản phẩm phụ duy nhất tách ra là nước sạch (<code>H₂O</code>), đồng thời xúc tác <code>L-proline</code> chỉ dùng lượng nhỏ (<code>3–5 mol%</code>) mà đạt độ dư đối quang <code>ee &gt; 93%</code>!</li>
+          </ul>
+          <p>Vậy khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là <b><code>24.2 g</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Thiết lập hệ số phóng đại khối lượng khung vòng bảo toàn M<sub>WM</sub> / M₀ không cần qua số mol trung gian):</b> Vì toàn bộ <code>7</code> nguyên tử cacbon của vòng đixeton đầu đi trọn vẹn vào đúng <code>1</code> phân tử hệ nhị vòng <i>Wieland–Miescher</i> (bảo toàn số khung nhị vòng <code>1 : 1</code>), khối lượng sản phẩm lý thuyết cực đại tỉ lệ thuận trực tiếp với khối lượng chất đầu theo hệ số phân tử khối bất biến <code>k<sub>m</sub> = M<sub>WM</sub> ÷ M₀ = 178.0 ÷ 126.0 = 89 ÷ 63</code>.</p>
+
+          <p><b>Bước 2 (Nhân trực tiếp khối lượng đầu với hệ số phân tử khối và tích hiệu suất hai bước):</b></p>
+          <div class="math-block"><code>m<sub>WM</sub></code> = <code>m₀</code> × (<span class="m-frac"><span class="num">M<sub>WM</sub></span><span class="den">M₀</span></span>) × (<code>η₁ · η₂</code>) = 25.20 g × <span class="m-frac"><span class="num">178.0</span><span class="den">126.0</span></span> × (0.850 × 0.800) = 35.60 g × 0.680 = 24.208 g ≈ <b>24.2 g</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Phép giản ước <code>25.20 ÷ 126.0 = 0.2000</code> nằm ẩn ngay trong tỉ số khối lượng của <b>Cách 2</b>, trả về cùng đáp số chính xác <code>24.208 g ≈ 24.2 g</code>. Trong các bài thi tổng hợp toàn phần hợp chất thiên nhiên của UKChO và IChO kéo dài 8–12 bước liên tiếp (<i>Total Synthesis of Steroids / Taxol / Strychnine</i>), bạn tuyệt đối không nên tính khối lượng từng chất trung gian ở giữa: chỉ cần kiểm tra bảo toàn tỉ lệ khung vòng <code>1 : 1</code> rồi áp dụng công thức một dòng <code>m<sub>cuối</sub> = m<sub>đầu</sub> · (M<sub>cuối</sub> ÷ M<sub>đầu</sub>) · ∏ η<sub>i</sub></code> của <b>Cách 2</b> là triệt tiêu hoàn toàn sai số làm tròn qua nhiều chặng!</p>
+        `,
+        finalAnswerHtml: "Khối lượng xeton <i>Wieland–Miescher</i> tinh chế được là <code>24.2 g</code> (chính xác <code>24.208 g</code>, hiệu suất tổng <code>68.0%</code>).",
+        answerCalcHtml: "<code>n₀(C₇H₁₀O₂) = 25.20 ÷ 126.0 = 0.2000 mol</code>; <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.680 ⇒ n(WM) = 0.2000 × 0.680 = 0.1360 mol ⇒ m(WM) = 0.1360 × 178.0 = 24.208 ≈ 24.2 g</code>.",
+        answerVerifyHtml: "Kiểm chứng khối lượng lý thuyết 100%: <code>0.2000 mol × (126.0 + 70.0 − 18.0) g/mol = 35.60 g</code>; qua Bước 1 còn <code>0.1700 mol</code> trixeton (<code>33.32 g</code>), qua Bước 2 tách nước đạt 80% thu <code>0.1360 mol × 178.0 = 24.208 g</code> (tỉ lệ <code>24.208 ÷ 35.60 = 68.0%</code> khớp tuyệt đối).",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy tổng hợp hữu cơ thường gặp nhất ở Bài 3 (Đóng vòng Robinson)</div>
+          <ul>
+            <li><b>Bẫy 1 (Quên tách 1 phân tử H₂O ở bước ngưng tụ aldol thành xeton α,β-không no):</b> Nếu học sinh tự tính phân tử khối sản phẩm bằng cách cộng <code>126.0 + 70.0 = 196.0 g/mol</code> (đây mới là sản phẩm cộng aldol β-hiđroxixeton <code>C₁₁H₁₆O₃</code> chưa tách nước!) sẽ ra đáp số sai <code>0.1360 × 196.0 = 26.66 g</code>!</li>
+            <li><b>Bẫy 2 (Áp nhầm hiệu suất trực tiếp lên khối lượng chất đầu 25.20 × 0.680 mà quên đổi theo khối lượng mol):</b> Bấm <code>25.20 × 0.85 × 0.80 = 17.14 g</code> là sai bản chất hóa học vì hiệu suất phản ứng <code>η%</code> luôn được định nghĩa theo tỉ lệ <b>số mol</b> (<code>n<sub>thực</sub> ÷ n<sub>lý thuyết</sub></code>) chứ không phải tỉ lệ gam trực tiếp giữa hai chất có <code>M</code> khác nhau!</li>
+            <li><b>Bẫy 3 (Tưởng xúc tác bất đối xứng L-proline chỉ chuyển hóa tối đa 50% như phân giải động học racemic):</b> Đixeton đầu và trixeton trung gian là phân tử <b>tiền thủ tính đối xứng (<i>achiral meso-like prochiral</i>)</b> chứ không phải hỗn hợp racemic, nên phản ứng khử đối xứng hóa (<i>desymmetrization</i>) có hiệu suất cực đại lý thuyết là <b><code>100%</code></b> (chứ không bị giới hạn ở trần <code>50%</code>)!</li>
+          </ul>
+        `
+      },
+
+      exam4: {
+        title: "Ưu Thế Số Học Của Chiến Lược Tổng Hợp Hội Tụ (Convergent) So Với Tổng Hợp Tuyến Tính (Linear)",
+        exam: "Baltic & Nordic Chemistry Olympiad (BChO / NChO) & IChO",
+        twistSummary: "Chứng minh định lý Chuỗi Tuyến Tính Dài Nhất (Longest Linear Sequence — LLS) của E. J. Corey: dù tổng số phản ứng tăng từ 6 lên 7 bước, sơ đồ hội tụ vẫn nâng hiệu suất thu nhận dược chất từ 26.21% vọt lên 40.96%!",
+        answerUnit: "%",
+        answerTolerance: {"value": 40.96, "relTol": 0.005, "absTol": 0.1},
+        answerPlaceholder: "Nhập hiệu suất tổng theo nguyên liệu đầu M₁ (VD: 40.96)...",
+        acceptedAnswers: ["40.96", "41.0"],
+        statementHtml: `
+          <p>Trong thiết kế tổng hợp ngược (<i>Retrosynthetic Analysis</i> — giải Nobel Hóa học 1990 của E. J. Corey) để điều chế một phân tử dược chất đích <code>T</code>, nếu đi theo sơ đồ <b>tổng hợp tuyến tính</b> gồm <code>6</code> bước nối tiếp nhau (<code>A₀ ⟶ A₁ ⟶ A₂ ⟶ A₃ ⟶ A₄ ⟶ A₅ ⟶ A₆ = T</code>) với hiệu suất mỗi bước đều bằng <code>80.0%</code> thì hiệu suất tổng cộng chỉ đạt <code>0.800⁶ × 100% = 26.21%</code>. Để khắc phục sự hao hụt lũy tiến này, nhà hóa học thiết kế lại theo sơ đồ <b>tổng hợp hội tụ (<i>convergent synthesis</i>)</b>: điều chế song song mảnh <code>X</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code>) và điều chế độc lập mảnh <code>Y</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₂</code>), sau đó ghép hai mảnh <code>X + Y ⟶ T</code> theo đúng tỉ lệ hợp thức <code>1 : 1</code> ở bước cuối cùng với hiệu suất cũng bằng <code>80.0%</code>.</p>
+          <p>Tính hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code> trong sơ đồ tổng hợp hội tụ trên (theo đơn vị <code>%</code>, làm tròn đến 2 chữ số thập phân).</p>
+        `,
+        hints: [
+          "Tính riêng số mol mảnh <code>X</code> thu được ở cuối Nhánh 1 (sau <code>3</code> bước nối tiếp từ <code>1.00 mol M₁</code>): <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>.",
+          "Tính riêng số mol mảnh <code>Y</code> thu được ở cuối Nhánh 2 (sau <code>3</code> bước độc lập từ <code>1.00 mol M₂</code>): <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code> ⇒ Khi ghép <code>X + Y → T</code> tỉ lệ <code>1 : 1</code>, cả hai mảnh vừa khít không mảnh nào bị thiếu!",
+          "Nhân số mol ở nút ghép <code>0.512 mol</code> với hiệu suất bước ghép cuối <code>80.0%</code>: <code>n(T) = 0.512 × 0.800</code> (chú ý <b>tuyệt đối không</b> nhân <code>0.800³ × 0.800³ × 0.800 = 0.800⁷</code>!)."
+        ],
+        thinkingHtml: `
+          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao trong công nghiệp hóa dược hiện đại (như tổng hợp thuốc chống HIV <i>Indinavir</i>, kháng thể liên hợp hay tiền chất <i>Halichondrin B / Eribulin</i> dài trên 60 bước!), không một nhà hóa học nào đi nối từng mẩu nhỏ theo một sợi dây thẳng tắp từ đầu đến cuối? Bởi vì trên dây chuyền <b>tuyến tính</b>, một sự hao hụt <code>20%</code> ở bước thứ 5 hay thứ 6 sẽ <b>phá hủy luôn toàn bộ công sức và khối lượng quý giá</b> đã tích lũy qua cả 4–5 bước trước đó (hiệu suất suy giảm theo hàm mũ <code>h<sup>N</sup></code>)! Ngược lại, trong <b>tổng hợp hội tụ</b> (<i>Convergent Synthesis</i>), hai nửa phân tử phức tạp <code>X</code> và <code>Y</code> được chế tạo độc lập trong hai bình cầu song song: sự hao hụt <code>20%/bước</code> khi làm mảnh <code>Y</code> ở Bình 2 hoàn toàn <b>không làm mất một nguyên tử nào</b> của mảnh <code>X</code> đang nằm an toàn ở Bình 1! Cái bẫy lớn nhất mà hơn một nửa thí sinh chưa học lý thuyết đồ thị tổng hợp mắc phải là thấy tổng cộng có <code>3 + 3 + 1 = 7</code> phản ứng hóa học trong phòng thí nghiệm nên nhắm mắt bấm <code>0.800⁷ = 20.97%</code> (thấp hơn cả tổng hợp tuyến tính 6 bước!), quên mất rằng hai nhánh chạy song song độc lập chứ không phải nối tiếp trên cùng một dòng vật chất!</p>
+          <ol>
+            <li><b>Mở khóa 1 (Theo dõi cân bằng số mol độc lập trên hai nhánh song song M₁ → X và M₂ → Y):</b> Tính chính xác lượng chất thực tế đi tới nút hội tụ từ mỗi bình phản ứng: <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code> và <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>.</li>
+            <li><b>Mở khóa 2 (Kiểm tra bài toán chất giới hạn tại nút ghép hội tụ X + Y → T):</b> Với tỉ lệ hợp thức <code>1 : 1</code>, lượng sản phẩm tối đa trước khi nhân hiệu suất bước ghép được quyết định bởi <code>min[n(X), n(Y)] = 0.512 mol</code>, sau đó nhân hiệu suất bước ghép <code>0.800</code>.</li>
+            <li><b>Mở khóa 3 (Khái quát hóa bằng Định lý Chuỗi Tuyến Tính Dài Nhất LLS và định lượng hệ số vượt trội so với sơ đồ tuyến tính):</b> Đối chiếu <code>H<sub>hội tụ</sub> = 0.800⁴ = 40.96%</code> với <code>H<sub>tuyến tính</sub> = 0.800⁶ = 26.21%</code> để làm rõ mức tăng sản lượng gấp <code>1.5625</code> lần.</li>
+          </ol>
+        `,
+        solutionHtml: `
+          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân tách cấu trúc đồ thị cây phản ứng &amp; Kiểm tra lượng nguyên liệu đầu hai nhánh):</b> Sơ đồ tổng hợp hội tụ dược chất đích <code>T</code> gồm hai nhánh điều chế song song độc lập hội tụ về một nút ghép cuối cùng:</p>
+          <ul>
+            <li><b>Nhánh 1 (Điều chế mảnh <code>X</code> từ nguyên liệu chuẩn <code>M₁</code>):</b> Xuất phát từ <code>n₀(M₁) = 1.00 mol</code>, đi qua <code>k₁ = 3</code> bước nối tiếp (<code>M₁ ⟶ X₁ ⟶ X₂ ⟶ X</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
+            <li><b>Nhánh 2 (Điều chế mảnh <code>Y</code> từ nguyên liệu phụ trợ <code>M₂</code>):</b> Xuất phát độc lập từ <code>n₀(M₂) = 1.00 mol</code>, đi qua <code>k₂ = 3</code> bước nối tiếp (<code>M₂ ⟶ Y₁ ⟶ Y₂ ⟶ Y</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
+            <li><b>Bước ghép hội tụ cuối cùng:</b> Phản ứng <code>X + Y ⟶ T</code> theo tỉ lệ hợp thức <code>1 : 1 : 1</code> với hiệu suất <code>h<sub>ghép</sub> = 80.0% = 0.800</code>.</li>
+          </ul>
+          <p>✅ <b>Chốt Bước 1:</b> Mặc dù toàn sơ đồ thực hiện tổng cộng <code>3 + 3 + 1 = 7</code> phản ứng riêng rẽ, mỗi nguyên tử của nguyên liệu đầu <code>M₁</code> chỉ phải trải qua đúng <code>3 + 1 = 4</code> bước biến đổi hóa học để đi tới phân tử đích <code>T</code>.</p>
+
+          <p><b>Bước 2 (Thiết lập phương trình số mol từng nhánh &amp; Điều kiện chất giới hạn tại nút ghép X + Y ⟶ T):</b> Trên mỗi nhánh đơn tuyến tính riêng biệt, số mol chất thu được bằng số mol đầu nhân tích hiệu suất các bước của riêng nhánh đó. Tại nút ghép tỉ lệ <code>1 : 1</code>, số mol phản ứng lý thuyết bị chặn bởi giá trị nhỏ hơn trong hai lượng <code>n(X)</code> và <code>n(Y)</code>:</p>
+          <div class="math-block"><code>n(X) = n₀(M₁) · h³</code>; &nbsp;&nbsp; <code>n(Y) = n₀(M₂) · h³</code> &nbsp; ⇒ &nbsp; <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code></div>
+          <p>Theo định nghĩa chuẩn IUPAC của hóa tổng hợp hữu cơ, hiệu suất tổng thu nhận dược chất đích <code>T</code> tính trên nguyên liệu đầu <code>M₁</code> (với tỉ lệ hợp thức <code>1 mol M₁</code> cấu thành nên <code>1 mol T</code>) là:</p>
+          <div class="math-block"><code>H<sub>hội tụ</sub>(theo M₁)</code> = <span class="m-frac"><span class="num">n(T)</span><span class="den">n₀(M₁)</span></span> × 100%</div>
+          <p>✅ <b>Chốt Bước 2:</b> Hệ thức tổng quát tại nút ghép hai nhánh song song tỉ lệ <code>1 : 1</code> là <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code>.</p>
+
+          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tường minh số mol của mảnh <code>X</code> và mảnh <code>Y</code> đem vào bình ghép cuối cùng:</p>
+          <div class="math-block"><code>n(X)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol<br/><code>n(Y)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol</div>
+          <p>Vì <code>n(X) = n(Y) = 0.5120 mol</code> khớp đúng tỉ lệ hợp thức <code>1 : 1</code>, cả hai mảnh cùng phản ứng vừa đủ (<code>min[0.5120, 0.5120] = 0.5120 mol</code>). Nhân với hiệu suất bước ghép <code>h<sub>ghép</sub> = 0.800</code> rồi chia cho <code>n₀(M₁) = 1.00 mol</code>:</p>
+          <div class="math-block"><code>n(T)</code> = 0.5120 mol × 0.800 = 0.4096 mol &nbsp; ⇒ &nbsp; <code>H<sub>hội tụ</sub></code> = <span class="m-frac"><span class="num">0.4096 mol</span><span class="den">1.00 mol</span></span> × 100% = <b>40.96%</b></div>
+          <p>✅ <b>Chốt Bước 3:</b> Hiệu suất tổng thu nhận dược chất <code>T</code> theo nguyên liệu đầu <code>M₁</code> đạt chính xác <code>40.96%</code>.</p>
+
+          <p><b>Bước 4 (Đối chiếu định lượng với sơ đồ tuyến tính, Kiểm tra giới hạn bảo toàn &amp; Kết luận):</b></p>
+          <ul>
+            <li><b>Định lượng lợi ích đột phá của chiến lược hội tụ:</b> So với sơ đồ tuyến tính 6 bước (<code>H<sub>tuyến tính</sub> = 0.800⁶ = 0.262144 = 26.21%</code>), thiết kế hội tụ thu được <code>0.4096 mol</code> thay vì <code>0.2621 mol</code> dược chất <code>T</code> từ cùng <code>1.00 mol M₁</code> — tăng thêm <code>+14.75</code> điểm phần trăm tuyệt đối, tương đương sản lượng thuốc tăng gấp <code>0.4096 ÷ 0.262144 = 1 ÷ 0.800² = 1.5625 lần</code> (tăng <code>+56.25%</code> lượng thuốc thu hồi!).</li>
+            <li><b>Kiểm tra tính đối xứng hai nguyên liệu:</b> Nếu tính hiệu suất theo <code>1.00 mol M₂</code> (hoặc tính theo tổng số cặp mol <code>(M₁, M₂)</code> nạp vào theo đúng hợp thức <code>M₁ + M₂ → T</code>), kết quả cũng đều bằng <code>0.4096 ÷ 1.00 = 40.96%</code>, hoàn toàn nhất quán về mặt bảo toàn khung phân tử.</li>
+          </ul>
+          <p>Vậy hiệu suất tổng thu nhận dược chất <code>T</code> trong sơ đồ hội tụ là <b><code>40.96%</code></b>.</p>
+        `,
+        secondWayHtml: `
+          <p><b>Bước 1 (Áp dụng Định lý Chuỗi Tuyến Tính Dài Nhất — Longest Linear Sequence LLS trên đồ thị cây tổng hợp):</b> Trong lý thuyết đồ thị tổng hợp ngược (<i>Corey Retrosynthetic Tree Theory</i>), một quy trình tổng hợp không chu trình là một cây có gốc tại sản phẩm đích <code>T</code> và các lá là nguyên liệu đầu <code>M₁, M₂...</code>. Khi các nhánh phụ được cung cấp đủ lượng hợp thức không gây thiếu hụt tại nút ghép, hiệu suất tổng tính từ một lá chính <code>M₁</code> tới gốc <code>T</code> <b>chỉ phụ thuộc vào độ sâu đường đi <code>L<sub>LLS</sub></code> nối từ <code>M₁</code> tới <code>T</code></b>, hoàn toàn độc lập với số bước nằm trên các nhánh song song khác!</p>
+
+          <p><b>Bước 2 (Đếm độ dài đường đi L<sub>LLS</sub> từ M₁ tới T và tính lũy thừa phân số tối giản):</b> Đường đi duy nhất của các nguyên tử thuộc <code>M₁</code> là <code>M₁ → X₁ → X₂ → X → T</code> gồm đúng <code>L<sub>LLS</sub> = 3 + 1 = 4</code> cạnh liên tiếp, mỗi cạnh có hệ số truyền <code>h = 4/5 = 0.800</code>:</p>
+          <div class="math-block"><code>H<sub>hội tụ</sub> = h<sup>L<sub>LLS</sub></sup></code> × 100% = (<span class="m-frac"><span class="num">4</span><span class="den">5</span></span>)⁴ × 100% = <span class="m-frac"><span class="num">256</span><span class="den">625</span></span> × 100% = <b>40.96%</b></div>
+
+          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách cho kết quả trùng khít tuyệt đối <code>256/625 = 40.96%</code>. Trong các đề thi BChO và IChO vẽ sơ đồ tổng hợp toàn phần phức tạp gồm 3–4 nhánh phụ chập vào nhau ở nhiều tầng khác nhau, <b>Định lý LLS của Cách 2</b> cho phép bạn chỉ dùng bút tô đậm đường đi từ nguyên liệu đắt tiền nhất tới sản phẩm cuối, đếm số mũi tên trên đường tô đậm đó để bấm máy trong 5 giây — với một chốt kiểm tra duy nhất là luôn xác nhận nhánh phụ không bị thiếu mol tại nút ghép (như đã kiểm chứng ở Cách 1)!</p>
+        `,
+        finalAnswerHtml: "Hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol M₁</code> trong sơ đồ hội tụ là <code>40.96%</code> (cao gấp <code>1.5625</code> lần sơ đồ tuyến tính <code>26.21%</code>).",
+        answerCalcHtml: "<code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>; <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>; ghép <code>1 : 1</code> hiệu suất <code>80.0% ⇒ n(T) = 0.512 × 0.800 = 0.4096 mol ⇒ H = (0.4096 ÷ 1.00) × 100% = 40.96%</code>.",
+        answerVerifyHtml: "Kiểm chứng qua Định lý Chuỗi Tuyến Tính Dài Nhất (<code>LLS = 3 + 1 = 4</code> bước từ <code>M₁</code> tới <code>T</code>): <code>H = 0.800⁴ × 100% = (4/5)⁴ × 100% = 256/625 × 100% = 40.96%</code>; tỉ số vượt trội so với tuyến tính 6 bước là <code>0.800⁴ ÷ 0.800⁶ = 1 ÷ 0.64 = 1.5625</code> lần.",
+        altMethodAndTrapHtml: `
+          <div class="trap-title">⚠️ Các bẫy tư duy sơ đồ tổng hợp đa bước thường gặp ở Bài 4</div>
+          <ul>
+            <li><b>Bẫy 1 (Nhân gộp tất cả 7 mũi tên phản ứng của cả hai nhánh song song thành 0.800⁷):</b> Thấy Nhánh 1 có 3 bước, Nhánh 2 có 3 bước và bước ghép cuối là 7 bước nên bấm <code>0.800⁷ × 100% = 20.97%</code>! Sai lầm này coi hai bình phản ứng độc lập như nối tiếp nhau, dẫn tới nghịch lý phi lý là tổng hợp hội tụ lại tệ hơn tổng hợp tuyến tính!</li>
+            <li><b>Bẫy 2 (Quên nhân hiệu suất 80.0% của bước ghép cuối cùng X + Y → T):</b> Dừng lại ở hiệu suất tạo mảnh <code>X</code> là <code>0.800³ × 100% = 51.20%</code> mà quên bước ghép nối thứ tư để tạo ra <code>T</code>.</li>
+            <li><b>Bẫy 3 (Chia nhầm cho tổng số mol M₁ + M₂ = 2.00 mol dẫn tới đáp số sai 20.48%):</b> Phản ứng tổng quát có phương trình hợp thức <code>1 M₁ + 1 M₂ → 1 T</code> (cứ 1 mol <code>M₁</code> và 1 mol <code>M₂</code> tạo tối đa lý thuyết <b><code>1.00 mol T</code></b> chứ không phải <code>2.00 mol T</code>!), nên dù tính theo <code>M₁</code>, theo <code>M₂</code> hay theo <code>n<sub>lý thuyết</sub>(T) = 1.00 mol</code> thì mẫu số vẫn là <code>1.00 mol</code> và hiệu suất vẫn là <code>40.96%</code>!</li>
+          </ul>
+        `
+      }
+    },
+
+    /* ======================================================================
        406: GIẢI MÃ PHỔ KHỐI MS – HỒNG NGOẠI IR & ĐỘ BẤT BÃO HÒA DBE
        ====================================================================== */
     {
       id: 406,
       grade: 4,
       domain: "lab",
-      curriculumRank: 6,
+      curriculumRank: 7,
       traditions: ["uk_eu","us","intl"],
-      topic: "Dạng 6: Độ Bất Bão Hòa DBE, Giải Mã Tổ Hợp Phổ Khối Lượng EI-MS & Phổ Hồng Ngoại IR",
+      topic: "Chuyên đề 07: Độ Bất Bão Hòa DBE, Giải Mã Tổ Hợp Phổ Khối Lượng EI-MS & Phổ Hồng Ngoại IR",
       shortTitle: "Giải Mã Phổ Khối MS – Hồng Ngoại IR & Độ Bất Bão Hòa DBE",
       title: "Giải Mã Cấu Trúc Đồng Phân Xeton Từ Phân Mảnh α-Cleavage & Chuyển Vị McLafferty Trên MS – IR",
       exam: "UKChO & IChO Preparatory",
@@ -2125,340 +2459,6 @@
     },
 
     /* ======================================================================
-       407: ĐÓNG VÒNG DIELS–ALDER [4+2] ENDO/EXO, ROBINSON & TỔNG HỢP HỘI TỤ
-       ====================================================================== */
-    {
-      id: 407,
-      grade: 4,
-      domain: "org",
-      curriculumRank: 7,
-      traditions: ["eu_cont", "uk_eu", "intl"],
-      topic: "Dạng 7: Phản Ứng Quanh Vòng Diels–Alder [4+2] Endo/Exo, Đóng Vòng Robinson & Tổng Hợp Hội Tụ",
-      shortTitle: "Đóng Vòng Diels–Alder [4+2] Endo/Exo, Robinson & Tổng Hợp Hội Tụ",
-      title: "Chọn Lọc Lập Thể Endo/Exo Theo Phương Trình Eyring Trong Đóng Vòng Diels–Alder [4+2]",
-      exam: "Olimpiada Chemiczna (Ba Lan) & IChO Official Competition",
-      stars: 5,
-      vizId: "chem_407_diels",
-      vizTitle: "Tương Tác Quỹ Đạo Biên HOMO–LUMO [4+2] Endo/Exo, Chuỗi Đóng Vòng Robinson & Cây Tổng Hợp Hội Tụ",
-      vizGuideHtml: "Chuyển đổi hướng tiếp cận <i>endo / exo</i> của anhiđrit maleic trên xiclopenta-1,3-đien, điều chỉnh nhiệt độ <code>T</code> hoặc so sánh cây tổng hợp tuyến tính với tổng hợp hội tụ để quan sát tỉ lệ đồng phân và hiệu suất thu hồi.",
-      answerUnit: "%",
-      answerTolerance: {"value": 90.0, "relTol": 0.006, "absTol": 0.3},
-      answerPlaceholder: "Nhập phần trăm mol sản phẩm endo theo % (VD: 90.0)...",
-      acceptedAnswers: ["90", "90.0"],
-      statementHtml: `
-        <p>Trong phản ứng đóng vòng Diels–Alder <code>[4+2]</code> dưới kiểm soát động học giữa xiclopenta-1,3-đien (<code>C₅H₆</code>) và anhiđrit maleic (<code>C₄H₂O₃</code>) ở nhiệt độ <code>T = 300 K</code>, hai nhánh cộng hợp đồng bộ cạnh tranh song song tạo ra hai đồng phân lập thể cầu hai vòng norbornen là <i>endo</i> và <i>exo</i>. Nhờ tương tác quỹ đạo thứ cấp (<i>Secondary Orbital Interaction</i>) cùng pha giữa các thùy <code>π*</code> cacbonyl trên <code>LUMO</code> của anhiđrit maleic với các thùy <code>C2–C3</code> trên <code>HOMO (ψ₂)</code> của xiclopenta-1,3-đien, trạng thái chuyển tiếp <i>endo</i> được bền hóa nên có năng lượng tự do hoạt hóa thấp hơn hướng <i>exo</i> một lượng <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol</code>. Lấy hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code>, theo thuyết trạng thái chuyển tiếp Eyring tỉ số hai hằng số tốc độ là <code>k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</p>
-        <p>Tính phần trăm số mol sản phẩm <i>endo</i> thu được trong hỗn hợp sản phẩm dưới kiểm soát động học ở <code>300 K</code> (theo đơn vị <code>%</code>, làm tròn đến 1 chữ số thập phân).</p>
-      `,
-      hints: [
-        "Đổi độ chênh năng lượng tự do hoạt hóa <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol</code> về đơn vị chuẩn SI là <code>5480 J/mol</code> để đồng nhất thứ nguyên với tích <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>!",
-        "Tính tỉ số hằng số tốc độ hai nhánh song song không thuận nghịch: <code>r = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(5480 ÷ 2494.2)</code>.",
-        "Đừng nhầm tỉ số <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> ≈ 9.00</code> với phần trăm! Phần trăm mol sản phẩm <i>endo</i> phải tính trên tổng hai đồng phân: <code>%endo = [r ÷ (1 + r)] × 100%</code>."
-      ],
-      thinkingHtml: `
-        <p><b>Giải nghĩa bản chất từ gốc:</b> Trong phản ứng đóng vòng quanh vòng <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> giữa xiclopenta-1,3-đien và anhiđrit maleic, sản phẩm <i>exo</i> (vòng anhiđrit quay ra xa cầu <code>–CH₂–</code> nhỏ gọn, tránh lực đẩy không gian với mặt dưới bộ khung norbornen) mới là đồng phân <b>bền nhiệt động học hơn</b>! Thế nhưng ở nhiệt độ phòng <code>T = 300 K</code>, phản ứng gần như không thuận nghịch nên rơi hoàn toàn vào chế độ <b>kiểm soát động học</b> (<i>Kinetic Control</i>): nhánh nào có rào cản năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> thấp hơn sẽ chạy nhanh hơn theo hàm mũ Eyring và chiếm lĩnh hỗn hợp sản phẩm. Khi anhiđrit maleic chui xuống ngay bên dưới hệ <code>π</code> của đien (hướng tiếp cận <b><i>endo</i></b>), ngoài hai liên kết <code>σ</code> mới đang hình thành ở hai đầu <code>C1–C4</code>, các obitan trống trên hai nhóm <code>C=O</code> của <code>LUMO</code> đienophin còn xen phủ cùng dấu bổ trợ với hai thùy trong <code>C2, C3</code> của <code>HOMO (ψ₂)</code> đien (quy tắc cộng <i>endo</i> Alder – Woodward – Hoffmann), kéo rào cản <code>ΔG<sup>‡</sup>(endo)</code> tụt xuống thấp hơn <code>ΔG<sup>‡</sup>(exo)</code> đúng <code>5.480 kJ/mol</code>. Hai sai lầm chí mạng khi bấm máy là quên đổi <code>kJ/mol → J/mol</code> (khiến số mũ tiến về <code>0</code> và ra sai tỉ lệ <code>50% : 50%</code>) hoặc nhầm tỉ số hai nhánh <code>r = 9.0</code> thành <code>9.0%</code> hay <code>99%</code>!</p>
-        <ol>
-          <li><b>Mở khóa 1 (Đồng bộ hóa thứ nguyên năng lượng nhiệt RT và rào hoạt hóa ΔΔG<sup>‡</sup>):</b> Chuyển <code>ΔΔG<sup>‡</sup> = 5.480 kJ/mol = 5480 J/mol</code> để chia cho năng lượng nhiệt mol <code>RT = 2494.2 J/mol</code> thu được số mũ không thứ nguyên chính xác.</li>
-          <li><b>Mở khóa 2 (Giải tỉ số tốc độ Eyring cho hai phản ứng song song cùng bậc):</b> Từ <code>v<sub>endo</sub> = k<sub>endo</sub>[Đien][Đienophin]</code> và <code>v<sub>exo</sub> = k<sub>exo</sub>[Đien][Đienophin]</code>, tích nồng độ tự triệt tiêu hoàn toàn, cho <code>n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp(ΔΔG<sup>‡</sup> ÷ RT)</code>.</li>
-          <li><b>Mở khóa 3 (Chuẩn hóa từ tỉ số chênh lệch r sang phần mol x<sub>endo</sub>):</b> Dùng biến đổi bảo toàn tổng số mol hai đồng phân <code>%endo = [r ÷ (1 + r)] × 100%</code> và kiểm tra giới hạn vật lý khi <code>ΔΔG<sup>‡</sup> &gt; 0</code> thì <code>%endo &gt; 50%</code>.</li>
-        </ol>
-      `,
-      solutions: [
-        {
-          tab: "Cách 1: Thuyết trạng thái chuyển tiếp Eyring ★",
-          title: "Chứng minh tỉ lệ phân nhánh động học song song từ phương trình Eyring – Polanyi",
-          bodyHtml: `
-            <p><b>Bước 1 (Tóm tắt dữ kiện, Đổi đơn vị chuẩn SI &amp; Thiết lập sơ đồ hai nhánh động học song song):</b> Xét hai hướng cộng đóng vòng <code>[4+2]</code> cạnh tranh đồng thời và không thuận nghịch ở nhiệt độ thấp <code>T = 300 K</code> giữa xiclopenta-1,3-đien (<code>D</code>) và anhiđrit maleic (<code>M</code>):</p>
-            <ul>
-              <li><b>Độ chênh năng lượng tự do hoạt hóa chuẩn SI:</b> <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo) = 5.480 kJ/mol = 5.480 × 1000 J/mol = 5480 J/mol</code> (dấu dương xác nhận trạng thái chuyển tiếp <i>endo</i> nằm thấp hơn trạng thái chuyển tiếp <i>exo</i>).</li>
-              <li><b>Nhiệt độ tuyệt đối và tích năng lượng nhiệt mol:</b> <code>T = 300 K</code>; hằng số khí <code>R = 8.314 J·mol⁻¹·K⁻¹</code> ⇒ <code>R · T = 8.314 × 300 = 2494.2 J/mol</code>.</li>
-              <li><b>Cơ chế động học:</b> Hai nhánh <code>D + M → Sản phẩm endo (k<sub>endo</sub>)</code> và <code>D + M → Sản phẩm exo (k<sub>exo</sub>)</code> đều là phản ứng lưỡng phân tử đồng bộ bậc hai sơ cấp xuất phát từ cùng một hỗn hợp tác chất tại mọi thời điểm <code>t</code>.</li>
-            </ul>
-            <p>✅ <b>Chốt Bước 1:</b> Hệ có <code>ΔΔG<sup>‡</sup> = 5480 J/mol</code> và năng lượng nhiệt mol <code>R · T = 2494.2 J/mol</code> dưới chế độ kiểm soát động học hoàn toàn.</p>
-
-            <p><b>Bước 2 (Áp dụng phương trình Eyring &amp; Định lý phân nhánh động học song song lập biểu thức chữ):</b> Theo thuyết trạng thái chuyển tiếp Eyring, hằng số tốc độ mỗi nhánh tại nhiệt độ <code>T</code> là <code>k = (k<sub>B</sub>T ÷ h) · exp(−ΔG<sup>‡</sup> ÷ RT)</code> (với hệ số truyền qua <code>κ = 1</code> như nhau cho hai hướng đóng vòng cùng bản chất). Chia vế theo vế hai phương trình tốc độ tức thời <code>d[endo]/dt = k<sub>endo</sub>[D][M]</code> và <code>d[exo]/dt = k<sub>exo</sub>[D][M]</code>, thừa số tiền mũ phổ quát <code>k<sub>B</sub>T ÷ h</code> và tích nồng độ <code>[D][M]</code> tự triệt tiêu hoàn toàn:</p>
-            <div class="math-block"><span class="m-frac"><span class="num">d[endo]</span><span class="den">d[exo]</span></span> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = <span class="m-frac"><span class="num">exp[−ΔG<sup>‡</sup>(endo) ÷ RT]</span><span class="den">exp[−ΔG<sup>‡</sup>(exo) ÷ RT]</span></span> = exp(<span class="m-frac"><span class="num">ΔG<sup>‡</sup>(exo) − ΔG<sup>‡</sup>(endo)</span><span class="den">R · T</span></span>) = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
-            <p>Tích phân từ <code>t = 0</code> (khi chưa có sản phẩm: <code>n<sub>endo</sub> = n<sub>exo</sub> = 0</code>) tới thời điểm bất kỳ cho tỉ số mol bất biến <code>r = n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub></code>. Từ bảo toàn tổng hai đồng phân <code>n<sub>tổng</sub> = n<sub>endo</sub> + n<sub>exo</sub></code>, phần trăm số mol đồng phân <i>endo</i> được xác định bởi:</p>
-            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">n<sub>endo</sub></span><span class="den">n<sub>endo</sub> + n<sub>exo</sub></span></span> × 100% = <span class="m-frac"><span class="num">r</span><span class="den">1 + r</span></span> × 100%, &nbsp;&nbsp;&nbsp; với &nbsp; <code>r</code> = exp(<span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span>)</div>
-            <p>✅ <b>Chốt Bước 2:</b> Phần trăm sản phẩm động học <i>endo</i> phụ thuộc duy nhất vào tỉ số không thứ nguyên <code>ΔΔG<sup>‡</sup> ÷ (R · T)</code> qua hàm <code>%endo = 100% × r ÷ (1 + r)</code>.</p>
-
-            <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Trước hết tính chính xác số mũ không thứ nguyên rồi lấy hàm mũ tự nhiên <code>e<sup>u</sup></code>:</p>
-            <div class="math-block"><code>u</code> = <span class="m-frac"><span class="num">ΔΔG<sup>‡</sup></span><span class="den">R · T</span></span> = <span class="m-frac"><span class="num">5480 J/mol</span><span class="den">2494.2 J/mol</span></span> = 2.1970973 &nbsp; ⇒ &nbsp; <code>r</code> = <span class="m-frac"><span class="num">k<sub>endo</sub></span><span class="den">k<sub>exo</sub></span></span> = e<sup>2.1970973</sup> = 8.998854 ≈ 9.00</div>
-            <p>Thay giá trị chưa làm tròn <code>r = 8.998854</code> vào công thức phần trăm mol để tránh sai số làm tròn trung gian:</p>
-            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">8.998854</span><span class="den">1 + 8.998854</span></span> × 100% = <span class="m-frac"><span class="num">8.998854</span><span class="den">9.998854</span></span> × 100% = 89.99885% ≈ <b>90.0%</b></div>
-            <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, sản phẩm <i>endo</i> chiếm <code>90.0%</code> số mol hỗn hợp động học (đồng phân <i>exo</i> chỉ chiếm <code>10.0%</code>).</p>
-
-            <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra giới hạn nhiệt động – động học &amp; Kết luận):</b></p>
-            <ul>
-              <li><b>Thử lại ngược độ chênh rào hoạt hóa:</b> Từ <code>%endo = 90.0%</code> và <code>%exo = 10.0%</code>, ta có <code>r = 90.0 ÷ 10.0 = 9.00</code> ⇒ <code>ΔΔG<sup>‡</sup> = R · T · ln(9.00) = 2494.2 × 2.197225 = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối 4 chữ số có nghĩa của đề bài!).</li>
-              <li><b>Ý nghĩa hóa lý hữu cơ sâu sắc:</b> Chỉ một sự bền hóa quỹ đạo thứ cấp rất khiêm tốn cỡ một liên kết hiđro yếu (<code>5.48 kJ/mol ≈ 1.31 kcal/mol</code>) ở <code>300 K</code> đã đủ khuếch đại tốc độ hình thành đồng phân <i>endo</i> lên gấp <code>9.00</code> lần hướng <i>exo</i>! Nếu đun nóng lâu ở nhiệt độ cao (<code>~470 K</code>) nơi phản ứng retro-Diels–Alder mở vòng thuận nghịch xảy ra, hệ mới dịch chuyển dần sang kiểm soát nhiệt động giàu đồng phân <i>exo</i> bền hơn.</li>
-            </ul>
-            <p>Vậy phần trăm mol sản phẩm <i>endo</i> thu được trong hỗn hợp động học là <b><code>90.0%</code></b>.</p>
-          `
-        },
-        {
-          tab: "Cách 2: Hàm phân bố Fermi–Logistic & Quy tắc log₁₀",
-          title: "Tính trực tiếp một bước qua hàm sigmoid năng lượng tự do và quy chuẩn 5.74 kJ/mol mỗi bậc 10",
-          bodyHtml: `
-            <p><b>Bước 1 (Rút gọn trực tiếp biểu thức %endo về hàm phân bố Logistic hai mức năng lượng không qua biến trung gian r):</b> Chia cả tử và mẫu của <code>%endo = k<sub>endo</sub> ÷ (k<sub>endo</sub> + k<sub>exo</sub>) × 100%</code> cho <code>k<sub>endo</sub></code>, ta thu được hàm sigmoid thống kê Boltzmann–Eyring cực gọn (loại bỏ hoàn toàn nguy cơ tràn số hoặc làm tròn sớm của <code>r</code>):</p>
-            <div class="math-block"><code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + (k<sub>exo</sub> ÷ k<sub>endo</sub>)</span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + exp(−ΔΔG<sup>‡</sup> ÷ RT)</span></span></div>
-
-            <p><b>Bước 2 (Đối chiếu qua thang logarit thập phân chuẩn Olympiad 2.3026 RT = 5.743 kJ/mol tại 300 K):</b> Trong Hóa hữu cơ vật lý (Olimpiada Chemiczna &amp; IChO), năng lượng chuyển đổi một bậc thập phân (tỉ lệ <code>10 : 1</code>) ở <code>300 K</code> là hằng số vàng <code>E₁₀ = R · T · ln 10 = 2494.2 × 2.302585 = 5743.1 J/mol = 5.743 kJ/mol</code>. Thay số trực tiếp:</p>
-            <div class="math-block"><code>log₁₀(k<sub>endo</sub> ÷ k<sub>exo</sub>)</code> = <span class="m-frac"><span class="num">5.480 kJ/mol</span><span class="den">5.7431 kJ/mol</span></span> = 0.95419 &nbsp; ⇒ &nbsp; <code>%endo</code> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 10<sup>−0.95419</sup></span></span> = <span class="m-frac"><span class="num">100%</span><span class="den">1 + 0.111125</span></span> = <b>90.0%</b></div>
-
-            <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai cách đều hội tụ chính xác về <code>89.999% ≈ 90.0%</code>. Trong phòng thi Olympiad quốc tế khi gặp các bài toán chọn lọc quang học (<i>ee%</i> trong xúc tác bất đối xứng <code>ee = tanh(ΔΔG<sup>‡</sup> ÷ 2RT)</code>) hoặc chọn lọc vùng/lập thể có <code>ΔΔG<sup>‡</sup></code> lớn (<code>15–25 kJ/mol</code>), <b>mốc nhẩm 5.7 kJ/mol ≈ tỉ lệ 10 : 1 (91%), 11.5 kJ/mol ≈ 100 : 1 (99%), 17.2 kJ/mol ≈ 1000 : 1 (99.9%) của Cách 2</b> giúp bạn kiểm soát bậc độ lớn của đáp số ngay trong 2 giây trước cả khi chạm tay vào máy tính!</p>
-          `
-        }
-      ],
-      finalAnswerHtml: "Hỗn hợp sản phẩm động học ở <code>300 K</code> chứa <code>90.0%</code> đồng phân <i>endo</i> (tỉ lệ <i>endo</i> : <i>exo</i> = <code>9.0 : 1.0</code>).",
-      answerCalcHtml: "<code>ΔΔG<sup>‡</sup> = 5480 J/mol</code>; <code>RT = 8.314 × 300 = 2494.2 J/mol ⇒ k<sub>endo</sub>/k<sub>exo</sub> = exp(5480 ÷ 2494.2) = 8.999 ≈ 9.00 ⇒ %endo = 8.999 ÷ (1 + 8.999) × 100% = 90.0%</code>.",
-      answerVerifyHtml: "Kiểm chứng hai chiều: với <code>%endo = 90.0%</code> thì <code>%exo = 10.0% ⇒ k<sub>endo</sub>/k<sub>exo</sub> = 9.00 ⇒ ΔΔG<sup>‡</sup> = 8.314 × 300 × ln(9.00) = 5480.3 J/mol = 5.480 kJ/mol</code> (khớp tuyệt đối đề gốc và quy chuẩn <code>5.74 kJ/mol ↔ 10 : 1</code> ở <code>300 K</code>).",
-      trapHtml: `
-        <div class="trap-title">⚠️ Các bẫy động học lập thể kinh điển ở Bài 1 (Đóng vòng Diels–Alder Endo/Exo)</div>
-        <ul>
-          <li><b>Bẫy 1 (Quên đổi ΔΔG<sup>‡</sup> từ kJ/mol sang J/mol trước khi chia cho R = 8.314 J·mol⁻¹·K⁻¹):</b> Nếu bấm thẳng <code>exp(5.480 ÷ 2494.2) = exp(0.002197) = 1.0022</code>, thí sinh sẽ thu được đáp số sai lệch hoàn toàn <code>50.1%</code>!</li>
-          <li><b>Bẫy 2 (Viết thẳng tỉ số r = 9.0 làm đáp số hoặc chia nhầm r / 100 thay vì r / (1 + r)):</b> Ra được <code>k<sub>endo</sub> / k<sub>exo</sub> = 9.0</code> nhưng vội kết luận <code>90%</code> bằng cảm tính sai hoặc nhầm tỉ lệ <code>9 : 1</code> thành <code>88.9%</code> (chia cho 9 thay vì chia cho <code>9 + 1 = 10</code>!).</li>
-          <li><b>Bẫy 3 (Đảo ngược dấu số mũ vì tưởng sản phẩm exo ít cản trở không gian hơn nên tốc độ tạo thành nhanh hơn):</b> Ở <code>300 K</code> dưới kiểm soát động học, tương tác quỹ đạo thứ cấp làm <code>ΔG<sup>‡</sup>(endo) &lt; ΔG<sup>‡</sup>(exo)</code> nên <i>endo</i> là sản phẩm chính (<code>90.0%</code>); nếu đảo dấu thành <code>exp(−2.197) = 1/9</code> sẽ ra đáp số ngược <code>10.0%</code>!</li>
-        </ul>
-      `,
-      mindsetHtml: `
-        <p><b>Mở rộng &amp; Tổng quát hóa:</b> Sự đối lập giữa <b>sản phẩm động học <i>endo</i></b> (ưu tiên ở nhiệt độ thấp, thời gian ngắn nhờ tương tác quỹ đạo biên thứ cấp HOMO–LUMO) và <b>sản phẩm nhiệt động <i>exo</i></b> (ưu tiên khi đun nóng thuận nghịch lâu dài, điển hình là phản ứng furan + maleimit) là thước đo kinh điển nhất để phân biệt hai chế độ điều khiển phản ứng hữu cơ trong đề thi IChO!</p>
-      `,
-
-      exam2: {
-        title: "Bảo Toàn Đối Xứng Đóng Vòng Đồng Bộ Syn [4+2] Trên 4 Tâm Bất Đối Mới Của Vòng Xiclohexen",
-        exam: "Olimpiada Chemiczna (Ba Lan) & USNCO Part II",
-        twistSummary: "Kết hợp quy tắc Out–In–Cis trên đien (2E,4E) với cộng syn trên đienophin trans (E) để khóa cứng 16 cấu hình lý thuyết xuống chỉ còn đúng 1 cặp đối quang racemic (2 đồng phân)!",
-        answerUnit: "đồng phân",
-        answerTolerance: {"value": 2, "relTol": 0.001, "absTol": 0.01},
-        answerPlaceholder: "Nhập tổng số đồng phân lập thể sản phẩm (VD: 2)...",
-        acceptedAnswers: ["2"],
-        statementHtml: `
-          <p>Thực hiện phản ứng đóng vòng Diels–Alder đồng bộ (<i>concerted suprafacial syn-addition</i>, tuân theo quy tắc bảo toàn đối xứng obitan Woodward–Hoffmann <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code>) giữa đien đối xứng <code>(2E,4E)-hexa-2,4-đien</code> (<code>CH₃–CH=CH–CH=CH–CH₃</code>, phản ứng qua cấu dạng phẳng <i>s-cis</i>) và đienophin đối xứng cấu hình <i>trans</i> là <code>(E)-but-2-enđinitril</code> (fumaronitril, <code>NC–CH=CH–CN</code>). Sản phẩm cộng đóng vòng là dẫn xuất <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> chứa tới <code>4</code> nguyên tử cacbon bất đối mới hình thành liên tiếp trên vòng xiclohexen tại các vị trí <code>C3, C4, C5, C6</code>.</p>
-          <p>Xác định tổng số đồng phân lập thể sản phẩm tạo ra từ phản ứng trên khi xét đầy đủ cấu hình lập thể không gian tại cả <code>4</code> tâm bất đối mới (<code>C3, C4, C5, C6</code>).</p>
-        `,
-        hints: [
-          "Xét riêng đien <code>(2E,4E)-hexa-2,4-đien</code> ở cấu dạng chữ C (<i>s-cis</i>): cả hai nhóm <code>–CH₃</code> đầu mạch đều chĩa ra phía ngoài (<i>out – out</i>). Theo quy tắc đồng bộ <b>Out–In–Cis</b>, hai nhóm cùng hướng <i>out</i> bắt buộc phải nằm <b>cùng một phía (<i>cis</i>)</b> đối với nhau tại <code>C3</code> và <code>C6</code> trên vòng xiclohexen!",
-          "Xét riêng đienophin <i>trans</i> fumaronitril <code>(E)-NC–CH=CH–CN</code>: vì phản ứng cộng hợp <i>syn</i> một bước không quay quanh liên kết, quan hệ <b><i>trans</i></b> giữa hai nhóm <code>–CN</code> tại <code>C4</code> và <code>C5</code> được bảo toàn tuyệt đối (một nhóm hướng lên, một nhóm hướng xuống)!",
-          "Vì đienophin là <i>trans</i> đối xứng nên trong MỌI hướng tiếp cận luôn có đúng 1 nhóm <code>–CN</code> nằm <i>endo</i> và 1 nhóm <code>–CN</code> nằm <i>exo</i> (không tách thành hai cặp <i>endo / exo</i> riêng như đienophin <i>cis</i>!). Hãy kiểm tra xem phân tử sản phẩm có mặt phẳng hay tâm đối xứng không để kết luận nó là 1 hợp chất <i>meso</i> hay 1 cặp đối quang (<code>2</code> enantiomer)!"
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Nhìn thấy vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sở hữu tới <code>4</code> nguyên tử cacbon bất đối (<code>C3, C4, C5, C6</code>), phản xạ công thức học vẹt <code>2ⁿ = 2⁴ = 16</code> (hoặc trừ đối xứng còn <code>10</code> đồng phân cấu hình tổng cộng của khung cấu tạo đó) sẽ sập bẫy ngay lập tức! Điểm kỳ diệu của phản ứng Diels–Alder <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> là tính <b>đặc thù lập thể tuyệt đối</b> (<i>100% stereospecificity</i>): hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code> khép lại đồng thời trên cùng một mặt phẳng tiếp cận mà không qua bất kỳ trung gian lưỡng cực hay gốc tự do nào kịp quay tự do. Do đó cấu hình tương đối của cặp <code>(C3, C6)</code> bị khóa cứng <code>100%</code> là <b><i>cis</i></b> (do hai nhóm <code>–CH₃</code> của <code>(2E,4E)</code> đều ở vị trí <i>out</i>), còn cấu hình tương đối của cặp <code>(C4, C5)</code> bị khóa cứng <code>100%</code> là <b><i>trans</i></b> (bảo toàn từ fumaronitril). Hơn nữa, khác hẳn với đienophin <i>cis</i> (như maleonitril có hai chế độ <i>endo-endo</i> và <i>exo-exo</i> khác nhau), ở đienophin <i>trans</i> đối xứng thì hễ đầu <code>C4–CN</code> chĩa vào dưới đien (<i>endo</i>) thì đầu <code>C5–CN</code> tự động chĩa ra ngoài (<i>exo</i>)! Kết hợp hai ràng buộc <code>(3,6)-cis</code> và <code>(4,5)-trans</code> phá vỡ mặt phẳng gương đối xứng của vòng xiclohexen, biến sản phẩm duy nhất thành một phân tử thủ tính (<i>chiral</i>, nhóm điểm <code>C₁</code>) tồn tại dưới dạng <b>hỗn hợp racemic <code>1 : 1</code> gồm đúng <code>2</code> chất đối quang</b>!</p>
-          <ol>
-            <li><b>Mở khóa 1 (Áp dụng quy tắc Out–In–Cis khóa cấu hình tương đối tại C3 và C6 của đien):</b> Xác nhận ở cấu dạng <i>s-cis</i> của <code>(2E,4E)-hexa-2,4-đien</code>, hai nhóm <code>–CH₃</code> cùng hướng ra ngoài (<i>out, out</i>) nên khi xoay đồng bộ (<i>disrotatory-like</i>) tạo liên kết <code>σ</code> trên cùng một mặt sẽ nằm <b><i>cis</i></b> với nhau (cùng nét đậm hoặc cùng nét đứt).</li>
-            <li><b>Mở khóa 2 (Áp dụng bảo toàn lập thể syn khóa cấu hình tương đối tại C4 và C5 của đienophin):</b> Fumaronitril có cấu hình <code>(E)</code> (<i>trans</i>) nên hai nhóm <code>–CN</code> ở <code>C4, C5</code> bắt buộc nằm ngược phía nhau (một nét đậm, một nét đứt), đồng thời tự triệt tiêu sự phân nhánh <i>endo/exo</i> diastereomer.</li>
-            <li><b>Mở khóa 3 (Kiểm tra yếu tố đối xứng σ, i, S<sub>n</sub> để đếm chính xác cặp đối quang):</b> Phối hợp <code>(3-lên-Me, 6-lên-Me)</code> với <code>(4-xuống-CN, 5-lên-CN)</code> và ảnh gương <code>(4-lên-CN, 5-xuống-CN)</code> để chứng minh hai cấu trúc không chồng khít lên nhau và có cấu hình tuyệt đối đối lập hoàn toàn <code>(3R,4R,5R,6S)</code> vs <code>(3S,4S,5S,6R)</code>!</li>
-          </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Dựng cấu dạng phản ứng s-cis của đien &amp; Hình học phẳng của đienophin):</b> Đánh số chuẩn vòng sản phẩm <code>4,5-đixiano-3,6-đimetylxiclohex-1-en</code> sao cho nối đôi mới nằm ở <code>C1=C2</code>, hai cacbon đầu mút của đien trở thành <code>C3</code> và <code>C6</code>, còn hai cacbon của đienophin trở thành <code>C4</code> và <code>C5</code>:</p>
-          <ul>
-            <li><b>Hình học của đien <code>(2E,4E)-hexa-2,4-đien</code>:</b> Khi quay liên kết đơn trung tâm về cấu dạng chữ C phẳng <i>s-cis</i> (nhóm điểm đối xứng <code>C<sub>2v</sub></code>), cả hai nối đôi đầu mạch đều mang cấu hình <code>E</code> nên hai nhóm <code>–CH₃</code> ở <code>C3</code> và <code>C6</code> đều chĩa ra ngoài lề (vị trí <i>out</i>), còn hai nguyên tử <code>–H</code> đều chĩa vào lòng chữ C (vị trí <i>in</i>).</li>
-            <li><b>Hình học của đienophin <code>(E)-NC–CH=CH–CN</code> (fumaronitril):</b> Phân tử phẳng đối xứng tâm (nhóm điểm <code>C<sub>2h</sub></code>), trong đó hai nhóm thế <code>–CN</code> tại <code>C4</code> và <code>C5</code> nằm đối diện nhau (<i>trans</i>) qua trục nối đôi <code>C=C</code>.</li>
-            <li><b>Bản chất cơ chế:</b> Cộng đóng vòng đồng bộ <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code> xảy ra trong một bước duy nhất từ hai tác chất đều phi thủ tính (<i>achiral</i>, quang học không hoạt động).</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Đien đối xứng <code>(2E,4E)</code> có cặp nhóm <code>–CH₃</code> kiểu <i>(out, out)</i>, còn đienophin đối xứng <code>(E)</code> có cặp nhóm <code>–CN</code> kiểu <i>trans</i>.</p>
-
-          <p><b>Bước 2 (Áp dụng định luật bảo toàn lập thể Woodward–Hoffmann khóa cấu hình tương đối của 4 tâm C3..C6):</b> Xét sự tiến vào của đienophin từ mặt dưới của mặt phẳng đien <i>s-cis</i> để tạo đồng thời hai liên kết <code>σ</code> mới <code>C3–C4</code> và <code>C6–C5</code>:</p>
-          <div class="math-block"><code>Đien (out-CH₃, out-CH₃)</code> + <code>Đienophin (trans-CN, CN)</code> &nbsp; ⟶ &nbsp; <code>Vòng Xiclohexen [(3,6)-cis-đimetyl ; (4,5)-trans-đixiano]</code></div>
-          <ul>
-            <li><b>Tại cặp tâm <code>(C3, C6)</code> — Quy tắc Out–In–Cis:</b> Khi hai thùy dưới của obitan <code>p<sub>z</sub></code> tại <code>C3</code> và <code>C6</code> cụp đồng bộ xuống dưới để ghép với đienophin, cả hai nhóm <code>–CH₃</code> đang nằm ở vị trí <i>out</i> cùng bị bật ngửa lên mặt trên (cùng mang nét đậm <b>▲</b>: <code>3-lên-CH₃, 6-lên-CH₃</code>). Vậy <code>C3</code> và <code>C6</code> bắt buộc <code>100%</code> ở cấu hình <b><i>cis</i></b> với nhau!</li>
-            <li><b>Tại cặp tâm <code>(C4, C5)</code> — Quy tắc cộng <i>syn</i> và triệt tiêu <i>endo/exo</i>:</b> Vì đienophin cộng <i>syn</i> lên một mặt nối đôi <code>(E)</code> nên hai nhóm <code>–CN</code> giữ nguyên vị trí <b><i>trans</i></b> trên vòng (một nhóm hướng lên <b>▲</b>, một nhóm hướng xuống <b>▽</b>). Hơn nữa, vì hai nhóm <code>–CN</code> nằm <i>trans</i> đối xứng, ở bất kỳ tư thế chồng lấp nào cũng luôn có <b>đúng 1 nhóm <code>–CN</code> hướng vào dưới đien (<i>endo</i> → xuống ▽) và đúng 1 nhóm <code>–CN</code> hướng ra ngoài (<i>exo</i> → lên ▲)</b> — hoàn toàn không tồn tại cặp đồng phân dia <i>endo ≠ exo</i>!</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 2:</b> Toàn bộ sản phẩm của phản ứng đều có chung một bộ quan hệ lập thể tương đối duy nhất: hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>cis</i> và hai nhóm <code>–CN (C4, C5)</code> nằm <i>trans</i>.</p>
-
-          <p><b>Bước 3 (Kiểm kê toàn bộ 4 tư thế tiếp cận không gian &amp; Xác định cấu hình tuyệt đối R/S):</b> Ta liệt kê đủ <code>2 (mặt đien) × 2 (mặt đienophin) = 4</code> tổ hợp va chạm hình học và rút gọn bằng phép quay cứng vật lý trong không gian 3 chiều:</p>
-          <div class="math-block"><b>Đồng phân (I):</b> <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3R, 4R, 5R, 6S)</code><br/><b>Đồng phân (II):</b> <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃)</code> &nbsp; ≡ &nbsp; Cấu hình tuyệt đối <code>(3S, 4S, 5S, 6R)</code></div>
-          <ul>
-            <li><b>Khi đienophin tiến vào từ mặt dưới đien (<code>3▲-CH₃, 6▲-CH₃</code>):</b> Mặt thứ nhất của fumaronitril cho <b>Đồng phân (I)</b> <code>(4▽-CN, 5▲-CN)</code>; lật mặt kia của fumaronitril cho <b>Đồng phân (II)</b> <code>(4▲-CN, 5▽-CN)</code>.</li>
-            <li><b>Khi đienophin tiến vào từ mặt trên đien (<code>3▽-CH₃, 6▽-CH₃</code>):</b> Ta thu được <code>(3▽-CH₃, 4▲-CN, 5▽-CN, 6▽-CH₃)</code> và <code>(3▽-CH₃, 4▽-CN, 5▲-CN, 6▽-CH₃)</code>. Thực hiện phép quay cứng cả vòng xiclohexen một góc <code>180°</code> quanh trục nằm trong mặt phẳng vòng đi qua trung điểm <code>C1=C2</code> và trung điểm <code>C4–C5</code> (phép quay này hoán vị <code>C3 ↔ C6</code>, <code>C4 ↔ C5</code> đồng thời đảo <code>▲ ↔ ▽</code>!): cấu trúc thứ nhất biến thành chính xác <code>(3▲-CH₃, 4▲-CN, 5▽-CN, 6▲-CH₃) =</code> <b>Đồng phân (II)</b>, và cấu trúc thứ hai biến thành chính xác <code>(3▲-CH₃, 4▽-CN, 5▲-CN, 6▲-CH₃) =</code> <b>Đồng phân (I)</b>!</li>
-            <li><b>Chứng minh (I) và (II) không trùng nhau (không phải <i>meso</i>):</b> Lấy đối xứng gương của <b>(I)</b> qua mặt phẳng trung trực vuông góc với <code>C1=C2</code> và <code>C4–C5</code> (hoán vị <code>3 ↔ 6</code>, <code>4 ↔ 5</code> nhưng giữ nguyên hướng <code>▲/▽</code>), <b>(I)</b> biến thành đúng <b>(II)</b>! Nếu cố quay <b>(I)</b> trong không gian để chồng lên <b>(II)</b>: giữ nguyên <code>(3▲-CH₃, 6▲-CH₃)</code> thì không thể đổi <code>(4▽, 5▲)</code> thành <code>(4▲, 5▽)</code>; còn nếu lật <code>180°</code> vòng thì hai nhóm <code>–CH₃</code> lại lật xuống <code>(3▽, 6▽)</code>! Xác định theo thứ tự ưu tiên Cahn–Ingold–Prelog (tại <code>C3</code>: <code>–C4H(CN)– &gt; –C2H=C1H– &gt; –CH₃ &gt; –H</code>; tại <code>C4</code>: <code>–CN &gt; –C5H(CN)– &gt; –C3H(CH₃)– &gt; –H</code>), <b>(I)</b> là <code>(3R,4R,5R,6S)</code> và <b>(II)</b> là đối quang đảo ngược cả 4 tâm <code>(3S,4S,5S,6R)</code>!</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 3:</b> Bốn hướng va chạm hội tụ về đúng <b><code>2</code> đồng phân lập thể</b> là cặp đối quang <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code> với tỉ lệ <code>1 : 1</code> (hỗn hợp racemic).</p>
-
-          <p><b>Bước 4 (Kiểm chứng định luật bảo toàn tính phi quang hoạt &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm tra tính quang hoạt tổng cộng:</b> Hai chất đầu <code>(2E,4E)-hexa-2,4-đien</code> và fumaronitril cùng dung môi đều phi thủ tính (<code>[α] = 0°</code>), nên hai trạng thái chuyển tiếp dẫn tới <b>(I)</b> và <b>(II)</b> là ảnh gương của nhau, có năng lượng tự do hoạt hóa <code>ΔG<sup>‡</sup></code> bằng nhau tuyệt đối ⇒ sinh ra hỗn hợp racemic <code>50% (I) : 50% (II)</code> có góc quay cực tổng bằng <code>0°</code> (tuân thủ nghiêm ngặt nguyên lý Pasteur!).</li>
-            <li><b>Kiểm tra đối chứng phổ NMR:</b> Vì hai chất đối quang cho cùng một phổ cộng hưởng từ trong dung môi thường, nhưng bên trong mỗi phân tử <b>(I)</b> không còn mặt phẳng gương hay trục <code>C₂</code> (nhóm điểm <code>C₁</code>!), hai nhóm <code>–CH₃</code> tại <code>C3</code> và <code>C6</code> (một nhóm <i>cis</i> với <code>C4–CN</code> kề nó, một nhóm <i>trans</i> với <code>C5–CN</code> kề nó!) trở thành không tương đương hóa học và cho <b>2 tín hiệu doublet tách biệt</b> trên phổ <code>¹H-NMR</code> — bằng chứng thực nghiệm sắc bén xác nhận sự triệt tiêu đối xứng của sản phẩm!</li>
-          </ul>
-          <p>Vậy phản ứng tạo ra tất cả <b><code>2</code> đồng phân lập thể</b> sản phẩm.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Phân rã bậc tự do tổ hợp 2⁴ = 16 cấu hình bằng 3 toán tử ràng buộc đối xứng liên tiếp):</b> Với <code>4</code> tâm bất đối <code>(C3, C4, C5, C6)</code> trên khung vòng đối xứng hai đầu, không gian cấu hình nhị phân chưa ràng buộc có <code>N₀ = 2⁴ = 16</code> bộ chỉ số <code>(R/S)⁴</code>. Ta áp lần lượt 3 định lý cắt giảm bậc tự do của cơ chế quanh vòng:</p>
-          <ul>
-            <li><b>Ràng buộc 1 (Khóa Out–In–Cis trên đien):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CH₃ (C3, C6)</code> nằm <i>trans</i> ⇒ giảm một nửa: <code>16 ÷ 2 = 8</code> tổ hợp.</li>
-            <li><b>Ràng buộc 2 (Khóa cộng <i>syn</i> trên đienophin <i>trans</i>):</b> Loại bỏ toàn bộ nửa không gian có hai nhóm <code>–CN (C4, C5)</code> nằm <i>cis</i> ⇒ giảm tiếp một nửa: <code>8 ÷ 2 = 4</code> trạng thái tiếp cận.</li>
-          </ul>
-
-          <p><b>Bước 2 (Chia cho bậc đối xứng quay thuần túy |C₂| = 2 của cặp tác chất để khử cấu trúc trùng lặp):</b> Trong <code>4</code> trạng thái tiếp cận còn lại, tổ hợp hệ phẳng (đien <code>C<sub>2v</sub></code> + fumaronitril <code>C<sub>2h</sub></code>) có phép quay cứng <code>C₂ (180°)</code> biến mặt trên đien thành mặt dưới đien đồng thời giữ nguyên hình học trạng thái chuyển tiếp, trong khi bản thân sản phẩm có nhóm điểm <code>C₁</code> (bậc quay riêng <code>|G<sub>sp</sub>| = 1</code>, không có mặt phẳng gương <i>meso</i>):</p>
-          <div class="math-block"><code>N<sub>đồng phân</sub></code> = <span class="m-frac"><span class="num">2⁴</span><span class="den">2<sub>(khóa đien)</sub> × 2<sub>(khóa đienophin)</sub> × 2<sub>(quay C₂ trùng nhau)</sub></span></span> = <span class="m-frac"><span class="num">16</span><span class="den">8</span></span> = <b>2 đồng phân</b> &nbsp; (1 cặp đối quang racemic)</div>
-
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Cả hai phương pháp đều khẳng định đáp số chính xác bằng <code>2</code>. Trong các kỳ thi Olimpiada Chemiczna (Ba Lan) và USNCO Part II khi đề bài hỏi liên hoàn cho 3 cặp tác chất khác nhau: (a) <code>(2E,4E) + trans-fumaronitril → 2</code> (1 cặp đối quang); (b) <code>(2E,4E) + cis-maleonitril → 2</code> (nhưng là <b>2 đồng phân dia dạng <i>meso</i> không quang hoạt</b>: một <i>endo</i> và một <i>exo</i>!); (c) <code>(2E,4Z) + trans-fumaronitril → 4</code> (2 cặp đối quang racemic!), phương pháp đếm nhóm điểm đối xứng của <b>Cách 2</b> giúp phân biệt rạch ròi từng trường hợp trong 30 giây mà không bao giờ vẽ nhầm hình chiếu 3D!</p>
-        `,
-        finalAnswerHtml: "Phản ứng tạo ra đúng <code>2</code> đồng phân lập thể sản phẩm (một cặp đối quang racemic: <code>(3R,4R,5R,6S)</code> và <code>(3S,4S,5S,6R)</code>).",
-        answerCalcHtml: "<code>(2E,4E)-đien (out, out) ⇒ (3,6)-cis</code>; <code>(E)-fumaronitril ⇒ (4,5)-trans</code> (tự cân bằng 1 CN <i>endo</i> + 1 CN <i>exo</i>); sản phẩm thuộc nhóm điểm <code>C₁</code> (phi đối xứng, không <i>meso</i>) ⇒ tồn tại đúng <code>1 cặp đối quang = 2 đồng phân lập thể</code>.",
-        answerVerifyHtml: "Kiểm chứng bằng cấu hình CIP đầy đủ của 4 tâm: đối chiếu gương <code>(3R,4R,5R,6S) ↔ (3S,4S,5S,6R)</code> thấy hai bộ nhãn không trùng nhau dưới phép hoán vị quay trục <code>C₂</code> của khung xiclohexen (quay <code>180°</code> chỉ hoán vị vị trí <code>3↔6, 4↔5</code> giữ nguyên nhãn thành <code>(3S,4R,5R,6R)</code> khác hẳn!), chứng minh chắc chắn có đúng <code>2</code> đồng phân đối quang.",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Các bẫy lập thể không gian cực hiểm ở Bài 2 (Diels–Alder 4 tâm bất đối)</div>
-          <ul>
-            <li><b>Bẫy 1 (Nhân đôi giả tạo cho 2 hướng endo và exo nên ra đáp số sai 4 đồng phân):</b> Học sinh quen thuộc với đienophin <i>cis</i> (như anhiđrit maleic) có hai sản phẩm dia <i>endo ≠ exo</i> nên lấy <code>2 (endo/exo) × 2 (đối quang) = 4</code>! Với đienophin <b><i>trans</i> đối xứng</b> như fumaronitril, hễ một nhóm <code>–CN</code> quay vào <i>endo</i> thì nhóm <code>–CN</code> kia bắt buộc quay ra <i>exo</i>, nên <i>endo</i> ở <code>C4</code> và <i>endo</i> ở <code>C5</code> chỉ là hai đối quang của cùng một cặp duy nhất (đáp số đúng là <code>2</code>, không phải <code>4</code>!).</li>
-            <li><b>Bẫy 2 (Tưởng hai tác chất đều đối xứng nên sản phẩm phải là hợp chất meso duy nhất → đáp số sai 1):</b> Quên mất rằng <code>(3,6)-cis</code> có mặt phẳng gương <code>σ</code>, nhưng <code>(4,5)-trans</code> lại có trục quay <code>C₂</code> (không có mặt phẳng gương <code>σ</code>!) — hai yếu tố đối xứng lệch pha nhau (<code>σ ∩ C₂ = ∅</code>) triệt tiêu sạch cả hai, biến phân tử sản phẩm thành thủ tính (<i>chiral</i>) gồm <code>2</code> đối quang!</li>
-            <li><b>Bẫy 3 (Áp máy móc công thức 2ⁿ = 2⁴ = 16 hoặc 10 đồng phân mà quên tính đặc thù lập thể 100% của cơ chế đồng bộ):</b> Các đồng phân <code>(3,6)-trans</code> hay <code>(4,5)-cis</code> bị cấm hoàn toàn về mặt đối xứng obitan nên không sinh ra một vết nào!</li>
-          </ul>
-        `
-      },
-
-      exam3: {
-        title: "Chuỗi Đóng Vòng Robinson Bất Đối Xứng Xúc Tác L-Proline Tổng Hợp Xeton Wieland–Miescher",
-        exam: "UKChO Round 2 (RSC) & IChO Preparatory",
-        twistSummary: "Theo dõi bảo toàn bộ khung nhị vòng steroid qua chuỗi 2 giai đoạn Cộng hợp liên hợp 1,4-Michael + Ngưng tụ Aldol nội phân tử tách nước (phản ứng Hajos–Parrish–Eder–Sauer–Wiechert).",
-        answerUnit: "g",
-        answerTolerance: {"value": 24.208, "relTol": 0.006, "absTol": 0.1},
-        answerPlaceholder: "Nhập khối lượng xeton Wieland–Miescher theo g (VD: 24.2)...",
-        acceptedAnswers: ["24.2", "24.21"],
-        statementHtml: `
-          <p>Xeton hai vòng <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>, <code>M = 178.0 g/mol</code> — viên gạch nền tảng để tổng hợp toàn phần các hoocmôn steroid và hoạt chất kháng ung thư Taxol) được điều chế từ <code>25.20 g</code> <code>2-metylxiclohexan-1,3-đion</code> (<code>C₇H₁₀O₂</code>, <code>M = 126.0 g/mol</code>) tác dụng với lượng dư metyl vinyl xeton (<code>CH₃–CO–CH=CH₂</code>, <code>MVK</code>) qua chuỗi đóng vòng Robinson hai bước liên tiếp: <b>Bước 1</b> là phản ứng cộng hợp liên hợp 1,4-Michael tạo trixeton trung gian <code>2-metyl-2-(3-oxobutyl)xiclohexan-1,3-đion</code> đạt hiệu suất <code>85.0%</code>; <b>Bước 2</b> là phản ứng ngưng tụ aldol nội phân tử tách một phân tử <code>H₂O</code> dưới xúc tác hữu cơ bất đối xứng amino axit <code>L-proline</code> tạo hệ enon hai vòng <i>Wieland–Miescher</i> đạt hiệu suất tinh chế <code>80.0%</code>.</p>
-          <p>Tính khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được sau hai bước (theo đơn vị <code>g</code>, làm tròn đến 1 chữ số thập phân).</p>
-        `,
-        hints: [
-          "Xác định chất giới hạn: metyl vinyl xeton dùng dư nên mọi phép tính lượng chất phải quy theo <code>2-metylxiclohexan-1,3-đion</code> ban đầu: <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>.",
-          "Kiểm tra tỉ lệ mol hợp thức của chuỗi đóng vòng Robinson: <code>1 mol</code> đixeton (<code>C₇H₁₀O₂</code>) + <code>1 mol MVK (C₄H₆O)</code> → <code>1 mol</code> trixeton trung gian (<code>C₁₁H₁₆O₃</code>) → tách <code>1 mol H₂O</code> cho đúng <code>1 mol</code> xeton <i>Wieland–Miescher</i> (<code>C₁₁H₁₄O₂</code>)!",
-          "Nhân số mol ban đầu <code>n₀</code> với tích hiệu suất hai bước nối tiếp <code>0.850 × 0.800 = 0.680</code> rồi nhân với khối lượng mol sản phẩm <code>M = 178.0 g/mol</code>!"
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Đóng vòng <b>Robinson</b> (<i>Robinson Annulation</i>, phát minh bởi Sir Robert Robinson năm 1935 — Nobel Hóa học 1947) là chiến lược ghép thêm một vòng xiclohexenon 6 cạnh mới lên một vòng xeton có sẵn chỉ bằng hai phản ứng cacbonyl cổ điển nối đuôi nhau: (1) <b>Cộng 1,4-Michael</b> giữa carbanion enolat bền của <code>2-metylxiclohexan-1,3-đion</code> (<code>pKₐ ≈ 5.2</code>, rất dễ tách proton ở giữa hai nhóm <code>C=O</code>!) vào cacbon <code>β</code> thiếu electron của <code>CH₃–CO–CH=CH₂</code>, sinh ra trixeton đối xứng tiền thủ tính <code>C₁₁H₁₆O₃</code>; và (2) <b>Ngưng tụ Aldol nội phân tử tách nước</b>: phân tử xúc tác <code>L-proline</code> kết hợp với nhóm <code>C=O</code> mạch nhánh tạo trung gian enamin rồi chọn lọc tấn công vào <i>một trong hai</i> nhóm <code>C=O</code> đối xứng gương trên vòng 6 cạnh (phản ứng bất đối xứng hóa <i>Hajos–Parrish–Eder–Sauer–Wiechert</i>, nền tảng giải Nobel Hóa học 2021 về xúc tác hữu cơ!), khép vòng tạo <code>(S)-(+)-Wieland–Miescher ketone</code> (<code>C₁₁H₁₄O₂</code>) kèm tách <code>1</code> phân tử <code>H₂O</code>! Sai lầm phổ biến của học sinh là quên trừ khối lượng phân tử nước tách ra ở bước ngưng tụ aldol (lấy nhầm <code>M = 126 + 70 = 196 g/mol</code> thay vì <code>178 g/mol</code>) hoặc cộng trung bình hai hiệu suất thay vì nhân tích hiệu suất nối tiếp!</p>
-          <ol>
-            <li><b>Mở khóa 1 (Thiết lập phương trình hợp thức từng giai đoạn và kiểm chứng bảo toàn nguyên tố C, H, O):</b> Đối chiếu <code>C₇H₁₀O₂ (126.0) + C₄H₆O (70.0) → C₁₁H₁₆O₃ (196.0) → C₁₁H₁₄O₂ (178.0) + H₂O (18.0)</code> để khẳng định tỉ lệ bảo toàn khung cacbon <code>1 : 1 : 1</code>.</li>
-            <li><b>Mở khóa 2 (Tính số mol sản phẩm trung gian và sản phẩm cuối qua hiệu suất nối tiếp):</b> Xuất phát từ chất hết <code>n₀ = 25.20 ÷ 126.0 = 0.2000 mol</code>, áp dụng <code>n₂ = n₀ · η₁ · η₂</code>.</li>
-            <li><b>Mở khóa 3 (Quy ra khối lượng sản phẩm tinh chế và kiểm chứng Độ kinh tế nguyên tử AE):</b> Nhân số mol thực thu với <code>M<sub>WM</sub> = 178.0 g/mol</code> và đối chiếu với khối lượng lý thuyết cực đại khi hiệu suất 100%.</li>
-          </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Kiểm chứng phương trình bảo toàn nguyên tử &amp; Xác định số mol chất giới hạn):</b> Viết chuỗi phương trình hóa học thu gọn của quy trình đóng vòng Robinson hai bước:</p>
-          <ul>
-            <li><b>Giai đoạn 1 (Cộng hợp liên hợp 1,4-Michael, hiệu suất <code>η₁ = 85.0% = 0.850</code>):</b> <code>C₇H₁₀O₂ + C₄H₆O (dư) ⟶ C₁₁H₁₆O₃</code> (trixeton trung gian có <code>M<sub>TG</sub> = 126.0 + 70.0 = 196.0 g/mol</code>).</li>
-            <li><b>Giai đoạn 2 (Ngưng tụ Aldol nội phân tử tách nước xúc tác <code>L-proline</code>, hiệu suất <code>η₂ = 80.0% = 0.800</code>):</b> <code>C₁₁H₁₆O₃ ⟶ C₁₁H₁₄O₂ + H₂O</code> (xeton <i>Wieland–Miescher</i> có <code>M<sub>WM</sub> = 196.0 − 18.0 = 178.0 g/mol</code>, khớp hoàn toàn dữ kiện đề bài).</li>
-            <li><b>Số mol chất đầu giới hạn <code>2-metylxiclohexan-1,3-đion</code>:</b> Vì metyl vinyl xeton được dùng dư nên toàn bộ lượng sản phẩm tính theo <code>C₇H₁₀O₂</code>: <code>n₀ = m₀ ÷ M₀ = 25.20 g ÷ 126.0 g/mol = 0.2000 mol</code>.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Lượng chất đầu giới hạn là <code>n₀(C₇H₁₀O₂) = 0.2000 mol</code> và tỉ lệ hợp thức toàn chuỗi là <code>1 mol C₇H₁₀O₂ : 1 mol C₁₁H₁₆O₃ : 1 mol C₁₁H₁₄O₂</code>.</p>
-
-          <p><b>Bước 2 (Thiết lập hệ thức hiệu suất chuỗi phản ứng nối tiếp &amp; Biểu thức khối lượng sản phẩm):</b> Với chuỗi hai phản ứng nối tiếp có tỉ lệ hợp thức <code>1 : 1</code>, số mol trixeton thu được sau Bước 1 là <code>n₁ = n₀ · η₁</code>, và số mol xeton <i>Wieland–Miescher</i> tinh khiết thu được sau Bước 2 là <code>n₂ = n₁ · η₂ = n₀ · (η₁ · η₂)</code>. Nhân với khối lượng mol <code>M<sub>WM</sub></code>, ta có biểu thức chữ tường minh:</p>
-          <div class="math-block"><code>m<sub>WM</sub> = n₂ · M<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code> = (<span class="m-frac"><span class="num">m₀</span><span class="den">M₀</span></span>) · <code>η₁ · η₂ · M<sub>WM</sub></code></div>
-          <ul>
-            <li>Tích <code>η<sub>tổng</sub> = η₁ · η₂</code> là hiệu suất tổng cộng của chuỗi tổng hợp hai bước.</li>
-            <li>Tỉ số <code>m₀ ÷ M₀ = n₀</code> là số mol cực đại theo lý thuyết nếu cả hai bước đạt hiệu suất <code>100%</code>.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 2:</b> Công thức tính không nhảy bước là <code>m<sub>WM</sub> = n₀ · η₁ · η₂ · M<sub>WM</sub></code>.</p>
-
-          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tuần tự số mol qua từng giai đoạn thực nghiệm rồi nhân với khối lượng mol <code>178.0 g/mol</code>:</p>
-          <div class="math-block"><code>n₁(C₁₁H₁₆O₃)</code> = 0.2000 mol × 0.850 = 0.1700 mol &nbsp; ⇒ &nbsp; <code>n₂(C₁₁H₁₄O₂)</code> = 0.1700 mol × 0.800 = 0.1360 mol</div>
-          <p>(Hoặc qua hiệu suất tổng của chuỗi 2 bước: <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.6800 = 68.0% ⇒ n₂ = 0.2000 × 0.6800 = 0.1360 mol</code>). Khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là:</p>
-          <div class="math-block"><code>m<sub>WM</sub></code> = 0.1360 mol × 178.0 g/mol = 24.208 g ≈ <b>24.2 g</b></div>
-          <p>✅ <b>Chốt Bước 3:</b> Làm tròn đến 1 chữ số thập phân, khối lượng xeton <i>Wieland–Miescher</i> tinh khiết thu được là <code>24.2 g</code>.</p>
-
-          <p><b>Bước 4 (Thử lại vào đề gốc, Kiểm tra cân bằng khối lượng toàn quy trình &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Kiểm tra khối lượng lý thuyết 100% và sự tăng khối lượng khung cacbon:</b> Mặc dù hiệu suất tổng chỉ đạt <code>68.0%</code>, khối lượng sản phẩm <code>24.208 g</code> lại gần xấp xỉ khối lượng chất đầu <code>25.20 g</code> vì mỗi phân tử chất đầu đã gắn thêm mảnh <code>+C₄H₄ (+52.0 g/mol = +70.0 MVK − 18.0 H₂O)</code>, nâng khối lượng lý thuyết <code>100%</code> lên <code>0.2000 × 178.0 = 35.60 g</code> (và <code>24.208 ÷ 35.60 = 0.6800 = 68.0%</code> khớp tuyệt đối!).</li>
-            <li><b>Kiểm tra chỉ số Hóa học xanh (Atom Economy):</b> Độ kinh tế nguyên tử của phản ứng đóng vòng Robinson đạt mức cực cao <code>AE = 178.0 ÷ (126.0 + 70.0) × 100% = 90.82%</code> vì sản phẩm phụ duy nhất tách ra là nước sạch (<code>H₂O</code>), đồng thời xúc tác <code>L-proline</code> chỉ dùng lượng nhỏ (<code>3–5 mol%</code>) mà đạt độ dư đối quang <code>ee &gt; 93%</code>!</li>
-          </ul>
-          <p>Vậy khối lượng xeton <i>Wieland–Miescher</i> tinh chế thu được là <b><code>24.2 g</code></b>.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Thiết lập hệ số phóng đại khối lượng khung vòng bảo toàn M<sub>WM</sub> / M₀ không cần qua số mol trung gian):</b> Vì toàn bộ <code>7</code> nguyên tử cacbon của vòng đixeton đầu đi trọn vẹn vào đúng <code>1</code> phân tử hệ nhị vòng <i>Wieland–Miescher</i> (bảo toàn số khung nhị vòng <code>1 : 1</code>), khối lượng sản phẩm lý thuyết cực đại tỉ lệ thuận trực tiếp với khối lượng chất đầu theo hệ số phân tử khối bất biến <code>k<sub>m</sub> = M<sub>WM</sub> ÷ M₀ = 178.0 ÷ 126.0 = 89 ÷ 63</code>.</p>
-
-          <p><b>Bước 2 (Nhân trực tiếp khối lượng đầu với hệ số phân tử khối và tích hiệu suất hai bước):</b></p>
-          <div class="math-block"><code>m<sub>WM</sub></code> = <code>m₀</code> × (<span class="m-frac"><span class="num">M<sub>WM</sub></span><span class="den">M₀</span></span>) × (<code>η₁ · η₂</code>) = 25.20 g × <span class="m-frac"><span class="num">178.0</span><span class="den">126.0</span></span> × (0.850 × 0.800) = 35.60 g × 0.680 = 24.208 g ≈ <b>24.2 g</b></div>
-
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Phép giản ước <code>25.20 ÷ 126.0 = 0.2000</code> nằm ẩn ngay trong tỉ số khối lượng của <b>Cách 2</b>, trả về cùng đáp số chính xác <code>24.208 g ≈ 24.2 g</code>. Trong các bài thi tổng hợp toàn phần hợp chất thiên nhiên của UKChO và IChO kéo dài 8–12 bước liên tiếp (<i>Total Synthesis of Steroids / Taxol / Strychnine</i>), bạn tuyệt đối không nên tính khối lượng từng chất trung gian ở giữa: chỉ cần kiểm tra bảo toàn tỉ lệ khung vòng <code>1 : 1</code> rồi áp dụng công thức một dòng <code>m<sub>cuối</sub> = m<sub>đầu</sub> · (M<sub>cuối</sub> ÷ M<sub>đầu</sub>) · ∏ η<sub>i</sub></code> của <b>Cách 2</b> là triệt tiêu hoàn toàn sai số làm tròn qua nhiều chặng!</p>
-        `,
-        finalAnswerHtml: "Khối lượng xeton <i>Wieland–Miescher</i> tinh chế được là <code>24.2 g</code> (chính xác <code>24.208 g</code>, hiệu suất tổng <code>68.0%</code>).",
-        answerCalcHtml: "<code>n₀(C₇H₁₀O₂) = 25.20 ÷ 126.0 = 0.2000 mol</code>; <code>η<sub>tổng</sub> = 0.850 × 0.800 = 0.680 ⇒ n(WM) = 0.2000 × 0.680 = 0.1360 mol ⇒ m(WM) = 0.1360 × 178.0 = 24.208 ≈ 24.2 g</code>.",
-        answerVerifyHtml: "Kiểm chứng khối lượng lý thuyết 100%: <code>0.2000 mol × (126.0 + 70.0 − 18.0) g/mol = 35.60 g</code>; qua Bước 1 còn <code>0.1700 mol</code> trixeton (<code>33.32 g</code>), qua Bước 2 tách nước đạt 80% thu <code>0.1360 mol × 178.0 = 24.208 g</code> (tỉ lệ <code>24.208 ÷ 35.60 = 68.0%</code> khớp tuyệt đối).",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Các bẫy tổng hợp hữu cơ thường gặp nhất ở Bài 3 (Đóng vòng Robinson)</div>
-          <ul>
-            <li><b>Bẫy 1 (Quên tách 1 phân tử H₂O ở bước ngưng tụ aldol thành xeton α,β-không no):</b> Nếu học sinh tự tính phân tử khối sản phẩm bằng cách cộng <code>126.0 + 70.0 = 196.0 g/mol</code> (đây mới là sản phẩm cộng aldol β-hiđroxixeton <code>C₁₁H₁₆O₃</code> chưa tách nước!) sẽ ra đáp số sai <code>0.1360 × 196.0 = 26.66 g</code>!</li>
-            <li><b>Bẫy 2 (Áp nhầm hiệu suất trực tiếp lên khối lượng chất đầu 25.20 × 0.680 mà quên đổi theo khối lượng mol):</b> Bấm <code>25.20 × 0.85 × 0.80 = 17.14 g</code> là sai bản chất hóa học vì hiệu suất phản ứng <code>η%</code> luôn được định nghĩa theo tỉ lệ <b>số mol</b> (<code>n<sub>thực</sub> ÷ n<sub>lý thuyết</sub></code>) chứ không phải tỉ lệ gam trực tiếp giữa hai chất có <code>M</code> khác nhau!</li>
-            <li><b>Bẫy 3 (Tưởng xúc tác bất đối xứng L-proline chỉ chuyển hóa tối đa 50% như phân giải động học racemic):</b> Đixeton đầu và trixeton trung gian là phân tử <b>tiền thủ tính đối xứng (<i>achiral meso-like prochiral</i>)</b> chứ không phải hỗn hợp racemic, nên phản ứng khử đối xứng hóa (<i>desymmetrization</i>) có hiệu suất cực đại lý thuyết là <b><code>100%</code></b> (chứ không bị giới hạn ở trần <code>50%</code>)!</li>
-          </ul>
-        `
-      },
-
-      exam4: {
-        title: "Ưu Thế Số Học Của Chiến Lược Tổng Hợp Hội Tụ (Convergent) So Với Tổng Hợp Tuyến Tính (Linear)",
-        exam: "Baltic & Nordic Chemistry Olympiad (BChO / NChO) & IChO",
-        twistSummary: "Chứng minh định lý Chuỗi Tuyến Tính Dài Nhất (Longest Linear Sequence — LLS) của E. J. Corey: dù tổng số phản ứng tăng từ 6 lên 7 bước, sơ đồ hội tụ vẫn nâng hiệu suất thu nhận dược chất từ 26.21% vọt lên 40.96%!",
-        answerUnit: "%",
-        answerTolerance: {"value": 40.96, "relTol": 0.005, "absTol": 0.1},
-        answerPlaceholder: "Nhập hiệu suất tổng theo nguyên liệu đầu M₁ (VD: 40.96)...",
-        acceptedAnswers: ["40.96", "41.0"],
-        statementHtml: `
-          <p>Trong thiết kế tổng hợp ngược (<i>Retrosynthetic Analysis</i> — giải Nobel Hóa học 1990 của E. J. Corey) để điều chế một phân tử dược chất đích <code>T</code>, nếu đi theo sơ đồ <b>tổng hợp tuyến tính</b> gồm <code>6</code> bước nối tiếp nhau (<code>A₀ ⟶ A₁ ⟶ A₂ ⟶ A₃ ⟶ A₄ ⟶ A₅ ⟶ A₆ = T</code>) với hiệu suất mỗi bước đều bằng <code>80.0%</code> thì hiệu suất tổng cộng chỉ đạt <code>0.800⁶ × 100% = 26.21%</code>. Để khắc phục sự hao hụt lũy tiến này, nhà hóa học thiết kế lại theo sơ đồ <b>tổng hợp hội tụ (<i>convergent synthesis</i>)</b>: điều chế song song mảnh <code>X</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code>) và điều chế độc lập mảnh <code>Y</code> qua <code>3</code> bước nối tiếp (hiệu suất <code>80.0%</code> mỗi bước, xuất phát từ <code>1.00 mol</code> nguyên liệu đầu <code>M₂</code>), sau đó ghép hai mảnh <code>X + Y ⟶ T</code> theo đúng tỉ lệ hợp thức <code>1 : 1</code> ở bước cuối cùng với hiệu suất cũng bằng <code>80.0%</code>.</p>
-          <p>Tính hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol</code> nguyên liệu đầu <code>M₁</code> trong sơ đồ tổng hợp hội tụ trên (theo đơn vị <code>%</code>, làm tròn đến 2 chữ số thập phân).</p>
-        `,
-        hints: [
-          "Tính riêng số mol mảnh <code>X</code> thu được ở cuối Nhánh 1 (sau <code>3</code> bước nối tiếp từ <code>1.00 mol M₁</code>): <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>.",
-          "Tính riêng số mol mảnh <code>Y</code> thu được ở cuối Nhánh 2 (sau <code>3</code> bước độc lập từ <code>1.00 mol M₂</code>): <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code> ⇒ Khi ghép <code>X + Y → T</code> tỉ lệ <code>1 : 1</code>, cả hai mảnh vừa khít không mảnh nào bị thiếu!",
-          "Nhân số mol ở nút ghép <code>0.512 mol</code> với hiệu suất bước ghép cuối <code>80.0%</code>: <code>n(T) = 0.512 × 0.800</code> (chú ý <b>tuyệt đối không</b> nhân <code>0.800³ × 0.800³ × 0.800 = 0.800⁷</code>!)."
-        ],
-        thinkingHtml: `
-          <p><b>Giải nghĩa bản chất từ gốc:</b> Vì sao trong công nghiệp hóa dược hiện đại (như tổng hợp thuốc chống HIV <i>Indinavir</i>, kháng thể liên hợp hay tiền chất <i>Halichondrin B / Eribulin</i> dài trên 60 bước!), không một nhà hóa học nào đi nối từng mẩu nhỏ theo một sợi dây thẳng tắp từ đầu đến cuối? Bởi vì trên dây chuyền <b>tuyến tính</b>, một sự hao hụt <code>20%</code> ở bước thứ 5 hay thứ 6 sẽ <b>phá hủy luôn toàn bộ công sức và khối lượng quý giá</b> đã tích lũy qua cả 4–5 bước trước đó (hiệu suất suy giảm theo hàm mũ <code>h<sup>N</sup></code>)! Ngược lại, trong <b>tổng hợp hội tụ</b> (<i>Convergent Synthesis</i>), hai nửa phân tử phức tạp <code>X</code> và <code>Y</code> được chế tạo độc lập trong hai bình cầu song song: sự hao hụt <code>20%/bước</code> khi làm mảnh <code>Y</code> ở Bình 2 hoàn toàn <b>không làm mất một nguyên tử nào</b> của mảnh <code>X</code> đang nằm an toàn ở Bình 1! Cái bẫy lớn nhất mà hơn một nửa thí sinh chưa học lý thuyết đồ thị tổng hợp mắc phải là thấy tổng cộng có <code>3 + 3 + 1 = 7</code> phản ứng hóa học trong phòng thí nghiệm nên nhắm mắt bấm <code>0.800⁷ = 20.97%</code> (thấp hơn cả tổng hợp tuyến tính 6 bước!), quên mất rằng hai nhánh chạy song song độc lập chứ không phải nối tiếp trên cùng một dòng vật chất!</p>
-          <ol>
-            <li><b>Mở khóa 1 (Theo dõi cân bằng số mol độc lập trên hai nhánh song song M₁ → X và M₂ → Y):</b> Tính chính xác lượng chất thực tế đi tới nút hội tụ từ mỗi bình phản ứng: <code>n(X) = 1.00 × 0.800³ = 0.512 mol</code> và <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>.</li>
-            <li><b>Mở khóa 2 (Kiểm tra bài toán chất giới hạn tại nút ghép hội tụ X + Y → T):</b> Với tỉ lệ hợp thức <code>1 : 1</code>, lượng sản phẩm tối đa trước khi nhân hiệu suất bước ghép được quyết định bởi <code>min[n(X), n(Y)] = 0.512 mol</code>, sau đó nhân hiệu suất bước ghép <code>0.800</code>.</li>
-            <li><b>Mở khóa 3 (Khái quát hóa bằng Định lý Chuỗi Tuyến Tính Dài Nhất LLS và định lượng hệ số vượt trội so với sơ đồ tuyến tính):</b> Đối chiếu <code>H<sub>hội tụ</sub> = 0.800⁴ = 40.96%</code> với <code>H<sub>tuyến tính</sub> = 0.800⁶ = 26.21%</code> để làm rõ mức tăng sản lượng gấp <code>1.5625</code> lần.</li>
-          </ol>
-        `,
-        solutionHtml: `
-          <p><b>Bước 1 (Tóm tắt dữ kiện, Phân tách cấu trúc đồ thị cây phản ứng &amp; Kiểm tra lượng nguyên liệu đầu hai nhánh):</b> Sơ đồ tổng hợp hội tụ dược chất đích <code>T</code> gồm hai nhánh điều chế song song độc lập hội tụ về một nút ghép cuối cùng:</p>
-          <ul>
-            <li><b>Nhánh 1 (Điều chế mảnh <code>X</code> từ nguyên liệu chuẩn <code>M₁</code>):</b> Xuất phát từ <code>n₀(M₁) = 1.00 mol</code>, đi qua <code>k₁ = 3</code> bước nối tiếp (<code>M₁ ⟶ X₁ ⟶ X₂ ⟶ X</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
-            <li><b>Nhánh 2 (Điều chế mảnh <code>Y</code> từ nguyên liệu phụ trợ <code>M₂</code>):</b> Xuất phát độc lập từ <code>n₀(M₂) = 1.00 mol</code>, đi qua <code>k₂ = 3</code> bước nối tiếp (<code>M₂ ⟶ Y₁ ⟶ Y₂ ⟶ Y</code>) với hiệu suất mỗi bước <code>h = 80.0% = 0.800</code>.</li>
-            <li><b>Bước ghép hội tụ cuối cùng:</b> Phản ứng <code>X + Y ⟶ T</code> theo tỉ lệ hợp thức <code>1 : 1 : 1</code> với hiệu suất <code>h<sub>ghép</sub> = 80.0% = 0.800</code>.</li>
-          </ul>
-          <p>✅ <b>Chốt Bước 1:</b> Mặc dù toàn sơ đồ thực hiện tổng cộng <code>3 + 3 + 1 = 7</code> phản ứng riêng rẽ, mỗi nguyên tử của nguyên liệu đầu <code>M₁</code> chỉ phải trải qua đúng <code>3 + 1 = 4</code> bước biến đổi hóa học để đi tới phân tử đích <code>T</code>.</p>
-
-          <p><b>Bước 2 (Thiết lập phương trình số mol từng nhánh &amp; Điều kiện chất giới hạn tại nút ghép X + Y ⟶ T):</b> Trên mỗi nhánh đơn tuyến tính riêng biệt, số mol chất thu được bằng số mol đầu nhân tích hiệu suất các bước của riêng nhánh đó. Tại nút ghép tỉ lệ <code>1 : 1</code>, số mol phản ứng lý thuyết bị chặn bởi giá trị nhỏ hơn trong hai lượng <code>n(X)</code> và <code>n(Y)</code>:</p>
-          <div class="math-block"><code>n(X) = n₀(M₁) · h³</code>; &nbsp;&nbsp; <code>n(Y) = n₀(M₂) · h³</code> &nbsp; ⇒ &nbsp; <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code></div>
-          <p>Theo định nghĩa chuẩn IUPAC của hóa tổng hợp hữu cơ, hiệu suất tổng thu nhận dược chất đích <code>T</code> tính trên nguyên liệu đầu <code>M₁</code> (với tỉ lệ hợp thức <code>1 mol M₁</code> cấu thành nên <code>1 mol T</code>) là:</p>
-          <div class="math-block"><code>H<sub>hội tụ</sub>(theo M₁)</code> = <span class="m-frac"><span class="num">n(T)</span><span class="den">n₀(M₁)</span></span> × 100%</div>
-          <p>✅ <b>Chốt Bước 2:</b> Hệ thức tổng quát tại nút ghép hai nhánh song song tỉ lệ <code>1 : 1</code> là <code>n(T) = min[n(X), n(Y)] · h<sub>ghép</sub></code>.</p>
-
-          <p><b>Bước 3 (Biến đổi đại số tuần tự không nhảy bước &amp; Thay số kèm đơn vị):</b> Tính tường minh số mol của mảnh <code>X</code> và mảnh <code>Y</code> đem vào bình ghép cuối cùng:</p>
-          <div class="math-block"><code>n(X)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol<br/><code>n(Y)</code> = 1.00 mol × (0.800)³ = 1.00 × 0.512 = 0.5120 mol</div>
-          <p>Vì <code>n(X) = n(Y) = 0.5120 mol</code> khớp đúng tỉ lệ hợp thức <code>1 : 1</code>, cả hai mảnh cùng phản ứng vừa đủ (<code>min[0.5120, 0.5120] = 0.5120 mol</code>). Nhân với hiệu suất bước ghép <code>h<sub>ghép</sub> = 0.800</code> rồi chia cho <code>n₀(M₁) = 1.00 mol</code>:</p>
-          <div class="math-block"><code>n(T)</code> = 0.5120 mol × 0.800 = 0.4096 mol &nbsp; ⇒ &nbsp; <code>H<sub>hội tụ</sub></code> = <span class="m-frac"><span class="num">0.4096 mol</span><span class="den">1.00 mol</span></span> × 100% = <b>40.96%</b></div>
-          <p>✅ <b>Chốt Bước 3:</b> Hiệu suất tổng thu nhận dược chất <code>T</code> theo nguyên liệu đầu <code>M₁</code> đạt chính xác <code>40.96%</code>.</p>
-
-          <p><b>Bước 4 (Đối chiếu định lượng với sơ đồ tuyến tính, Kiểm tra giới hạn bảo toàn &amp; Kết luận):</b></p>
-          <ul>
-            <li><b>Định lượng lợi ích đột phá của chiến lược hội tụ:</b> So với sơ đồ tuyến tính 6 bước (<code>H<sub>tuyến tính</sub> = 0.800⁶ = 0.262144 = 26.21%</code>), thiết kế hội tụ thu được <code>0.4096 mol</code> thay vì <code>0.2621 mol</code> dược chất <code>T</code> từ cùng <code>1.00 mol M₁</code> — tăng thêm <code>+14.75</code> điểm phần trăm tuyệt đối, tương đương sản lượng thuốc tăng gấp <code>0.4096 ÷ 0.262144 = 1 ÷ 0.800² = 1.5625 lần</code> (tăng <code>+56.25%</code> lượng thuốc thu hồi!).</li>
-            <li><b>Kiểm tra tính đối xứng hai nguyên liệu:</b> Nếu tính hiệu suất theo <code>1.00 mol M₂</code> (hoặc tính theo tổng số cặp mol <code>(M₁, M₂)</code> nạp vào theo đúng hợp thức <code>M₁ + M₂ → T</code>), kết quả cũng đều bằng <code>0.4096 ÷ 1.00 = 40.96%</code>, hoàn toàn nhất quán về mặt bảo toàn khung phân tử.</li>
-          </ul>
-          <p>Vậy hiệu suất tổng thu nhận dược chất <code>T</code> trong sơ đồ hội tụ là <b><code>40.96%</code></b>.</p>
-        `,
-        secondWayHtml: `
-          <p><b>Bước 1 (Áp dụng Định lý Chuỗi Tuyến Tính Dài Nhất — Longest Linear Sequence LLS trên đồ thị cây tổng hợp):</b> Trong lý thuyết đồ thị tổng hợp ngược (<i>Corey Retrosynthetic Tree Theory</i>), một quy trình tổng hợp không chu trình là một cây có gốc tại sản phẩm đích <code>T</code> và các lá là nguyên liệu đầu <code>M₁, M₂...</code>. Khi các nhánh phụ được cung cấp đủ lượng hợp thức không gây thiếu hụt tại nút ghép, hiệu suất tổng tính từ một lá chính <code>M₁</code> tới gốc <code>T</code> <b>chỉ phụ thuộc vào độ sâu đường đi <code>L<sub>LLS</sub></code> nối từ <code>M₁</code> tới <code>T</code></b>, hoàn toàn độc lập với số bước nằm trên các nhánh song song khác!</p>
-
-          <p><b>Bước 2 (Đếm độ dài đường đi L<sub>LLS</sub> từ M₁ tới T và tính lũy thừa phân số tối giản):</b> Đường đi duy nhất của các nguyên tử thuộc <code>M₁</code> là <code>M₁ → X₁ → X₂ → X → T</code> gồm đúng <code>L<sub>LLS</sub> = 3 + 1 = 4</code> cạnh liên tiếp, mỗi cạnh có hệ số truyền <code>h = 4/5 = 0.800</code>:</p>
-          <div class="math-block"><code>H<sub>hội tụ</sub> = h<sup>L<sub>LLS</sub></sup></code> × 100% = (<span class="m-frac"><span class="num">4</span><span class="den">5</span></span>)⁴ × 100% = <span class="m-frac"><span class="num">256</span><span class="den">625</span></span> × 100% = <b>40.96%</b></div>
-
-          <p><b>Bước 3 (Đối chiếu với Cách 1 &amp; Khi nào nên dùng Cách 2):</b> Hai cách cho kết quả trùng khít tuyệt đối <code>256/625 = 40.96%</code>. Trong các đề thi BChO và IChO vẽ sơ đồ tổng hợp toàn phần phức tạp gồm 3–4 nhánh phụ chập vào nhau ở nhiều tầng khác nhau, <b>Định lý LLS của Cách 2</b> cho phép bạn chỉ dùng bút tô đậm đường đi từ nguyên liệu đắt tiền nhất tới sản phẩm cuối, đếm số mũi tên trên đường tô đậm đó để bấm máy trong 5 giây — với một chốt kiểm tra duy nhất là luôn xác nhận nhánh phụ không bị thiếu mol tại nút ghép (như đã kiểm chứng ở Cách 1)!</p>
-        `,
-        finalAnswerHtml: "Hiệu suất tổng thu nhận dược chất <code>T</code> tính theo <code>1.00 mol M₁</code> trong sơ đồ hội tụ là <code>40.96%</code> (cao gấp <code>1.5625</code> lần sơ đồ tuyến tính <code>26.21%</code>).",
-        answerCalcHtml: "<code>n(X) = 1.00 × 0.800³ = 0.512 mol</code>; <code>n(Y) = 1.00 × 0.800³ = 0.512 mol</code>; ghép <code>1 : 1</code> hiệu suất <code>80.0% ⇒ n(T) = 0.512 × 0.800 = 0.4096 mol ⇒ H = (0.4096 ÷ 1.00) × 100% = 40.96%</code>.",
-        answerVerifyHtml: "Kiểm chứng qua Định lý Chuỗi Tuyến Tính Dài Nhất (<code>LLS = 3 + 1 = 4</code> bước từ <code>M₁</code> tới <code>T</code>): <code>H = 0.800⁴ × 100% = (4/5)⁴ × 100% = 256/625 × 100% = 40.96%</code>; tỉ số vượt trội so với tuyến tính 6 bước là <code>0.800⁴ ÷ 0.800⁶ = 1 ÷ 0.64 = 1.5625</code> lần.",
-        altMethodAndTrapHtml: `
-          <div class="trap-title">⚠️ Các bẫy tư duy sơ đồ tổng hợp đa bước thường gặp ở Bài 4</div>
-          <ul>
-            <li><b>Bẫy 1 (Nhân gộp tất cả 7 mũi tên phản ứng của cả hai nhánh song song thành 0.800⁷):</b> Thấy Nhánh 1 có 3 bước, Nhánh 2 có 3 bước và bước ghép cuối là 7 bước nên bấm <code>0.800⁷ × 100% = 20.97%</code>! Sai lầm này coi hai bình phản ứng độc lập như nối tiếp nhau, dẫn tới nghịch lý phi lý là tổng hợp hội tụ lại tệ hơn tổng hợp tuyến tính!</li>
-            <li><b>Bẫy 2 (Quên nhân hiệu suất 80.0% của bước ghép cuối cùng X + Y → T):</b> Dừng lại ở hiệu suất tạo mảnh <code>X</code> là <code>0.800³ × 100% = 51.20%</code> mà quên bước ghép nối thứ tư để tạo ra <code>T</code>.</li>
-            <li><b>Bẫy 3 (Chia nhầm cho tổng số mol M₁ + M₂ = 2.00 mol dẫn tới đáp số sai 20.48%):</b> Phản ứng tổng quát có phương trình hợp thức <code>1 M₁ + 1 M₂ → 1 T</code> (cứ 1 mol <code>M₁</code> và 1 mol <code>M₂</code> tạo tối đa lý thuyết <b><code>1.00 mol T</code></b> chứ không phải <code>2.00 mol T</code>!), nên dù tính theo <code>M₁</code>, theo <code>M₂</code> hay theo <code>n<sub>lý thuyết</sub>(T) = 1.00 mol</code> thì mẫu số vẫn là <code>1.00 mol</code> và hiệu suất vẫn là <code>40.96%</code>!</li>
-          </ul>
-        `
-      }
-    },
-
-    /* ======================================================================
        408: GIẢI MÃ PHỔ CỘNG HƯỞNG TỪ ¹H-NMR & ¹³C-NMR (δ ppm, TÁCH VẠCH & J)
        ====================================================================== */
     {
@@ -2467,7 +2467,7 @@
       domain: "lab",
       curriculumRank: 8,
       traditions: ["intl", "ru_eu", "latam", "vn"],
-      topic: "Dạng 8: Giải Mã Phổ Cộng Hưởng Từ Hạt Nhân ¹H-NMR & ¹³C-NMR (qNMR, Tách Vạch Spin & J-Coupling)",
+      topic: "Chuyên đề 08: Giải Mã Phổ Cộng Hưởng Từ Hạt Nhân ¹H-NMR & ¹³C-NMR (qNMR, Tách Vạch Spin & J-Coupling)",
       shortTitle: "Giải Mã Phổ Cộng Hưởng Từ ¹H-NMR & ¹³C-NMR (δ ppm, Tách Vạch & J)",
       title: "Phân Tích Định Lượng Tuyệt Đối Bằng Cộng Hưởng Từ Hạt Nhân (qNMR) Qua Chuẩn Nội Đimetyl Sunfon",
       exam: "IChO Preparatory & Olimpiada Iberoamericana de Química (OIAQ)",
@@ -2803,7 +2803,7 @@
   ];
 
   /* ========================================================================
-     BÁCH KHOA LÝ THUYẾT & CÔNG THỨC CẤP ĐỘ 4 (401..406)
+     BÁCH KHOA LÝ THUYẾT & CÔNG THỨC CẤP ĐỘ 4 (401..408)
      ======================================================================== */
   window.ENCYCLOPEDIA_LEVEL_4 = {
     401: {
@@ -2824,23 +2824,6 @@
         4: '<b>Bài 4 (CFSE có năng lượng ghép đôi):</b> Nhớ trừ số cặp ghép đôi có sẵn ở ion tự do <code>p₀</code> (với <code>d⁶</code> thì <code>p₀ = 1</code> nên spin thấp chỉ tốn thêm <code>2P</code>).'
       }
     },
-    402: {
-      name: 'Phương Trình Điện Hóa Nernst, Cộng Tính Giản Đồ Latimer & Định Luật Điện Phân Faraday',
-      formulaHtml: `
-        <code>E<sub>pin</sub> = E°<sub>pin</sub></code> − ${frac('R · T', 'n · F')} ln <code>Q</code>; &nbsp;&nbsp;
-        <b>Latimer:</b> <code>n<sub>tổng</sub> E°<sub>tổng</sub> = ∑ n<sub>i</sub> E°<sub>i</sub></code>; &nbsp;&nbsp;
-        <b>Faraday:</b> <code>n<sub>e</sub></code> = ${frac('I · t', 'F')}
-      `,
-      symbolsHtml: '<code>E<sub>pin</sub></code>: sức điện động (V); <code>n</code>: số electron trao đổi trong phương trình hợp thức; <code>Q</code>: thương số phản ứng; <code>F = 96485</code> (hoặc <code>96500</code>) C/mol; tại <code>298.15 K</code>: <code>(RT/F) ln 10 = 0.0592 V</code>.',
-      operationHtml: 'Liên hệ nền tảng <code>ΔG = −nFE</code> biến mọi bài toán thế điện cực thành bài toán năng lượng tự do Gibbs: vì <code>ΔG°</code> có tính cộng tính nên tích số <code>n·E°</code> (chứ không phải bản thân <code>E°</code>!) mới được cộng trừ qua các bậc số oxi hóa. Trong bình điện phân dòng không đổi, tổng số mol electron đi qua catot và anot bằng nhau tại mọi thời điểm <code>t</code> và ưu tiên phóng điện theo trật tự tính oxi hóa (ở catot) và tính khử (ở anot) mạnh nhất trước.',
-      applicationsHtml: 'Thiết kế ắc quy Lithium-ion, pin nhiên liệu PEMFC, mạ điện công nghiệp, tinh luyện đồng điện phân 99.99% và đo <code>pH / pK<sub>sp</sub></code> bằng cảm biến điện thế.',
-      examFormulas: {
-        1: '<b>Bài 1 (Pin Zn–Ag phi chuẩn):</b> Lập <code>Q = [Zn²⁺] / [Ag⁺]²</code> với số mũ hợp thức chính xác và <code>n = 2</code>.',
-        2: '<b>Bài 2 (Điện phân CuSO₄ + NaCl):</b> Tính tổng quỹ <code>n<sub>e</sub> = I·t/F</code> rồi phân bổ độc lập cho chuỗi phản ứng ở Catot và chuỗi phản ứng ở Anot.',
-        3: '<b>Bài 3 (Pin nồng độ đo Ksp):</b> Ghép cân bằng kết tủa <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> / [Cl⁻]</code> vào phương trình Nernst của pin hai điện cực bạc.',
-        4: '<b>Bài 4 (Giản đồ Latimer &amp; Tự phân hủy):</b> Dùng <code>n₃E°₃ = n₁E°₁ − n₂E°₂</code> tìm thế khử trung gian rồi tính <code>log₁₀ K = n<sub>pư</sub> · ΔE° / 0.0592</code> với <code>n<sub>pư</sub> = 1</code>.'
-      }
-    },
     403: {
       name: 'Phương Trình Động Học Tích Phân, Hệ Thức Nhiệt Độ Arrhenius & Xấp Xỉ Trạng Thái Dừng',
       formulaHtml: `
@@ -2859,10 +2842,27 @@
         4: '<b>Bài 4 (Phản ứng bậc 1 song song):</b> Chất đầu giảm theo <code>e⁻⁽ᵏ¹⁺ᵏ²⁾ᵗ</code>, còn lượng chất đầu đã chuyển hóa chia vào hai nhánh theo tỉ lệ <code>k₁ : k₂</code>.'
       }
     },
+    402: {
+      name: 'Phương Trình Điện Hóa Nernst, Cộng Tính Giản Đồ Latimer & Định Luật Điện Phân Faraday',
+      formulaHtml: `
+        <code>E<sub>pin</sub> = E°<sub>pin</sub></code> − ${frac('R · T', 'n · F')} ln <code>Q</code>; &nbsp;&nbsp;
+        <b>Latimer:</b> <code>n<sub>tổng</sub> E°<sub>tổng</sub> = ∑ n<sub>i</sub> E°<sub>i</sub></code>; &nbsp;&nbsp;
+        <b>Faraday:</b> <code>n<sub>e</sub></code> = ${frac('I · t', 'F')}
+      `,
+      symbolsHtml: '<code>E<sub>pin</sub></code>: sức điện động (V); <code>n</code>: số electron trao đổi trong phương trình hợp thức; <code>Q</code>: thương số phản ứng; <code>F = 96485</code> (hoặc <code>96500</code>) C/mol; tại <code>298.15 K</code>: <code>(RT/F) ln 10 = 0.0592 V</code>.',
+      operationHtml: 'Liên hệ nền tảng <code>ΔG = −nFE</code> biến mọi bài toán thế điện cực thành bài toán năng lượng tự do Gibbs: vì <code>ΔG°</code> có tính cộng tính nên tích số <code>n·E°</code> (chứ không phải bản thân <code>E°</code>!) mới được cộng trừ qua các bậc số oxi hóa. Trong bình điện phân dòng không đổi, tổng số mol electron đi qua catot và anot bằng nhau tại mọi thời điểm <code>t</code> và ưu tiên phóng điện theo trật tự tính oxi hóa (ở catot) và tính khử (ở anot) mạnh nhất trước.',
+      applicationsHtml: 'Thiết kế ắc quy Lithium-ion, pin nhiên liệu PEMFC, mạ điện công nghiệp, tinh luyện đồng điện phân 99.99% và đo <code>pH / pK<sub>sp</sub></code> bằng cảm biến điện thế.',
+      examFormulas: {
+        1: '<b>Bài 1 (Pin Zn–Ag phi chuẩn):</b> Lập <code>Q = [Zn²⁺] / [Ag⁺]²</code> với số mũ hợp thức chính xác và <code>n = 2</code>.',
+        2: '<b>Bài 2 (Điện phân CuSO₄ + NaCl):</b> Tính tổng quỹ <code>n<sub>e</sub> = I·t/F</code> rồi phân bổ độc lập cho chuỗi phản ứng ở Catot và chuỗi phản ứng ở Anot.',
+        3: '<b>Bài 3 (Pin nồng độ đo Ksp):</b> Ghép cân bằng kết tủa <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> / [Cl⁻]</code> vào phương trình Nernst của pin hai điện cực bạc.',
+        4: '<b>Bài 4 (Giản đồ Latimer &amp; Tự phân hủy):</b> Dùng <code>n₃E°₃ = n₁E°₁ − n₂E°₂</code> tìm thế khử trung gian rồi tính <code>log₁₀ K = n<sub>pư</sub> · ΔE° / 0.0592</code> với <code>n<sub>pư</sub> = 1</code>.'
+      }
+    },
     404: {
       name: 'Cân Bằng Kết Tủa Dị Thể Ksp, Tích Số Tan Điều Kiện Theo pH & Hòa Tan Tạo Phức',
       formulaHtml: `
-        <code>M<sub>aX b</sub>(r)</code> ${eqRxn('')} <code>aM<sup>b+</sup> + bX<sup>a−</sup></code>: &nbsp; <code>K<sub>sp</sub> = [M<sup>b+</sup>]ᵃ [X<sup>a−</sup>]ᵇ</code>; &nbsp;&nbsp;
+        <code>M<sub>a</sub>X<sub>b</sub>(r)</code> ${eqRxn('')} <code>aM<sup>b+</sup> + bX<sup>a−</sup></code>: &nbsp; <code>K<sub>sp</sub> = [M<sup>b+</sup>]ᵃ [X<sup>a−</sup>]ᵇ</code>; &nbsp;&nbsp;
         <b>Ghép tạo phức:</b> <code>K<sub>hòa tan</sub> = K<sub>sp</sub> · β<sub>n</sub></code>
       `,
       symbolsHtml: '<code>K<sub>sp</sub></code>: tích số tan nhiệt động (chỉ phụ thuộc nhiệt độ); <code>β<sub>n</sub></code>: hằng số bền tổng cộng của phức chất <code>[ML<sub>n</sub>]</code>; hệ số proton hóa anion <code>α<sub>X</sub> = Kₐ / (Kₐ + [H⁺])</code>.',
@@ -2892,22 +2892,6 @@
         4: '<b>Bài 4 (Chuỗi tổng hợp Ibuprofen):</b> Nhân tích hiệu suất 3 bước nối tiếp <code>h₁·h₂·h₃</code> trên số mol khung thơm bảo toàn <code>1 : 1</code>.'
       }
     },
-    406: {
-      name: 'Độ Bất Bão Hòa DBE, Quy Tắc Phân Mảnh Phổ Khối EI-MS & Dao Động Điều Hòa Hồng Ngoại IR',
-      formulaHtml: `
-        <code>DBE = C + 1</code> − ${frac('H + X − N', '2')}; &nbsp;&nbsp;
-        <b>IR Hooke:</b> <code>ν̃</code> = ${frac('1', '2πc')}√${frac('k', 'μ')} &nbsp; với &nbsp; <code>μ</code> = ${frac('m₁m₂', 'm₁ + m₂')}
-      `,
-      symbolsHtml: '<code>DBE</code> (<i>Double Bond Equivalent</i>): tổng số vòng + số liên kết <code>π</code>; <code>m/z</code>: tỉ số khối lượng trên điện tích của ion trên phổ MS; <code>ν̃</code>: số sóng hấp thụ hồng ngoại (<code>cm⁻¹</code>); <code>μ</code>: khối lượng rút gọn của hai nguyên tử liên kết.',
-      operationHtml: 'Phổ hồng ngoại IR đo tần số cộng hưởng của các dao động liên kết có làm biến thiên mô-men lưỡng cực (vùng nhóm chức <code>1500–4000 cm⁻¹</code> như <code>O–H ~3300</code>, <code>C≡N ~2250</code>, <code>C=O ~1680–1750 cm⁻¹</code>). Phổ khối lượng EI-MS bắn chùm electron <code>70 eV</code> tạo ion phân tử <code>M⁺•</code> rồi phân mảnh theo các hướng tạo cation bền nhất (cắt <code>α</code> tạo ion acylium/oxonium, cắt benzylic/allylic tạo tropylium <code>m/z = 91</code>, chuyển vị vòng 6 cạnh McLafferty) cùng chùm vạch đồng vị đặc trưng của <code>Cl, Br</code>.',
-      applicationsHtml: 'Kiểm nghiệm doping thể thao, pháp y độc chất học (GC-MS / LC-MS/MS), giám sát ô nhiễm vi lượng dioxin và xác định cấu trúc hợp chất mới trong phòng thí nghiệm hữu cơ.',
-      examFormulas: {
-        1: '<b>Bài 1 (Tổ hợp DBE + IR + MS của xeton):</b> Kết hợp <code>DBE = 1</code>, đỉnh <code>1718 cm⁻¹</code>, base peak cắt <code>α</code> (<code>m/z = 43</code>) và vạch chuyển vị McLafferty (<code>m/z = 58</code>).',
-        2: '<b>Bài 2 (Cụm đồng vị M / M+2 / M+4):</b> Khai triển tích đa thức đồng vị <code>(3 + x)ᵐ(1 + x)ⁿ</code> cho hợp chất chứa <code>m</code> nguyên tử Clo và <code>n</code> nguyên tử Brom.',
-        3: '<b>Bài 3 (DBE dược chất chứa C, H, Cl, N, O):</b> Cộng halogen cùng <code>H</code>, trừ <code>N</code> và bỏ qua <code>O</code> trong công thức <code>DBE</code>; kiểm chứng bằng Quy tắc Nitơ.',
-        4: '<b>Bài 4 (Dịch chuyển đồng vị IR C–H → C–D):</b> Tính tỉ số căn bậc hai của hai khối lượng rút gọn <code>√(μ<sub>CH</sub> / μ<sub>CD</sub>) = √(7/13)</code>.'
-      }
-    },
     407: {
       name: 'Phản Ứng Quanh Vòng Diels–Alder [4+2] (Endo/Exo, Woodward–Hoffmann), Đóng Vòng Robinson & Tổng Hợp Hội Tụ',
       formulaHtml: `
@@ -2923,6 +2907,22 @@
         2: '<b>Bài 2 (Đối xứng lập thể 4 tâm bất đối):</b> Khóa <code>(3,6)-cis</code> từ đien <code>(2E,4E)</code> và <code>(4,5)-trans</code> từ đienophin <code>(E)</code> tạo phân tử thủ tính nhóm điểm <code>C₁</code> (<code>2</code> đối quang racemic).',
         3: '<b>Bài 3 (Đóng vòng Robinson Wieland–Miescher):</b> Bảo toàn khung <code>1 : 1</code> qua cộng Michael và ngưng tụ aldol tách <code>1 H₂O</code> (<code>M = 126 + 70 − 18 = 178 g/mol</code>).',
         4: '<b>Bài 4 (Tổng hợp Hội tụ vs Tuyến tính):</b> Tính riêng số mol từng nhánh song song tới nút ghép rồi nhân hiệu suất bước ghép (<code>H = h⁴ = 40.96% &gt; h⁶ = 26.21%</code>).'
+      }
+    },
+    406: {
+      name: 'Độ Bất Bão Hòa DBE, Quy Tắc Phân Mảnh Phổ Khối EI-MS & Dao Động Điều Hòa Hồng Ngoại IR',
+      formulaHtml: `
+        <code>DBE = C + 1</code> − ${frac('H + X − N', '2')}; &nbsp;&nbsp;
+        <b>IR Hooke:</b> <code>ν̃</code> = ${frac('1', '2πc')}√${frac('k', 'μ')} &nbsp; với &nbsp; <code>μ</code> = ${frac('m₁m₂', 'm₁ + m₂')}
+      `,
+      symbolsHtml: '<code>DBE</code> (<i>Double Bond Equivalent</i>): tổng số vòng + số liên kết <code>π</code>; <code>m/z</code>: tỉ số khối lượng trên điện tích của ion trên phổ MS; <code>ν̃</code>: số sóng hấp thụ hồng ngoại (<code>cm⁻¹</code>); <code>μ</code>: khối lượng rút gọn của hai nguyên tử liên kết.',
+      operationHtml: 'Phổ hồng ngoại IR đo tần số cộng hưởng của các dao động liên kết có làm biến thiên mô-men lưỡng cực (vùng nhóm chức <code>1500–4000 cm⁻¹</code> như <code>O–H ~3300</code>, <code>C≡N ~2250</code>, <code>C=O ~1680–1750 cm⁻¹</code>). Phổ khối lượng EI-MS bắn chùm electron <code>70 eV</code> tạo ion phân tử <code>M⁺•</code> rồi phân mảnh theo các hướng tạo cation bền nhất (cắt <code>α</code> tạo ion acylium/oxonium, cắt benzylic/allylic tạo tropylium <code>m/z = 91</code>, chuyển vị vòng 6 cạnh McLafferty) cùng chùm vạch đồng vị đặc trưng của <code>Cl, Br</code>.',
+      applicationsHtml: 'Kiểm nghiệm doping thể thao, pháp y độc chất học (GC-MS / LC-MS/MS), giám sát ô nhiễm vi lượng dioxin và xác định cấu trúc hợp chất mới trong phòng thí nghiệm hữu cơ.',
+      examFormulas: {
+        1: '<b>Bài 1 (Tổ hợp DBE + IR + MS của xeton):</b> Kết hợp <code>DBE = 1</code>, đỉnh <code>1718 cm⁻¹</code>, base peak cắt <code>α</code> (<code>m/z = 43</code>) và vạch chuyển vị McLafferty (<code>m/z = 58</code>).',
+        2: '<b>Bài 2 (Cụm đồng vị M / M+2 / M+4):</b> Khai triển tích đa thức đồng vị <code>(3 + x)ᵐ(1 + x)ⁿ</code> cho hợp chất chứa <code>m</code> nguyên tử Clo và <code>n</code> nguyên tử Brom.',
+        3: '<b>Bài 3 (DBE dược chất chứa C, H, Cl, N, O):</b> Cộng halogen cùng <code>H</code>, trừ <code>N</code> và bỏ qua <code>O</code> trong công thức <code>DBE</code>; kiểm chứng bằng Quy tắc Nitơ.',
+        4: '<b>Bài 4 (Dịch chuyển đồng vị IR C–H → C–D):</b> Tính tỉ số căn bậc hai của hai khối lượng rút gọn <code>√(μ<sub>CH</sub> / μ<sub>CD</sub>) = √(7/13)</code>.'
       }
     },
     408: {
@@ -2945,7 +2945,7 @@
   };
 
   /* ========================================================================
-     HỒ SƠ SƯ PHẠM SÂU 6 TRỤ CỘT CẤP ĐỘ 4 (401..406)
+     HỒ SƠ SƯ PHẠM SÂU 6 TRỤ CỘT CẤP ĐỘ 4 (401..408 — THEO LỘ TRÌNH CĐ 01..08)
      ======================================================================== */
   window.DEEP_PEDAGOGY_LEVEL_4 = {
     401: {
@@ -2954,49 +2954,23 @@
       problems: {
         1: {
           howToThinkHtml: 'Nhìn thấy bước sóng <code>λ (nm)</code> của phức <code>d¹</code> (hoặc <code>d⁹</code> như <code>Cu²⁺</code> chỉ có 1 hố electron!): lập tức nhớ hằng số chuyển đổi <code>Δ<sub>o</sub> (kJ/mol) ≈ 119705 ÷ λ(nm)</code> để kiểm chứng kết quả tính chi tiết từ <code>Nₐ·h·c / λ</code>!',
-          theoryApplyHtml: 'Chỉ các ion <code>d¹</code> và <code>d⁹</code> bát diện mới có đúng 1 trạng thái kích thích cùng độ bội spin nên <code>hν = Δ<sub>o</sub></code> trực tiếp không bị nhiễu bởi lực đẩy giữa các electron d (tham số Racah B)!',
+          theoryApplyHtml: 'Phép đồng nhất trực tiếp năng lượng photon hấp thụ cực đại với thông số tách trường bát diện <code>Δ<sub>o</sub> = (Nₐ · h · c) ÷ λ<sub>max</sub></code> chỉ nghiệm đúng chính xác tuyệt đối cho các cấu hình đơn electron hoặc đơn hố <b><code>d¹</code> (như <code>Ti³⁺</code>) và <code>d⁹</code> (như <code>Cu²⁺</code>)</b>: vì chỉ có duy nhất một trạng thái kích thích cùng độ bội spin (<code>²T₂g → ²E<sub>g</sub></code>, <code>ΔS = 0</code>), đỉnh hấp thụ không bị pha trộn bởi lực đẩy tĩnh điện giữa các electron <code>d–d</code> (tham số Racah <code>B</code> trên giản đồ Tanabe–Sugano) như ở các hệ <code>d²..d⁸</code>!',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu thay 6 phối tử <code>H₂O</code> bằng 6 phối tử <code>CN⁻</code> (đứng xa hơn về bên phải dãy quang hóa), đỉnh hấp thụ <code>λ<sub>max</sub></code> sẽ dịch chuyển về phía bước sóng ngắn hơn (tím/UV) hay dài hơn (đỏ)? (Đáp số: <code>Δ<sub>o</sub></code> tăng nên <code>λ<sub>max</sub></code> giảm — dịch chuyển <i>hypsochromic</i> về vùng sóng ngắn!).'
         },
         2: {
           howToThinkHtml: 'Luôn viết cấu hình nguyên tử trung hòa trước rồi bứt electron lớp ngoài cùng <code>4s</code> trước khi bứt <code>3d</code>! Sau đó kiểm tra vị trí phối tử trên dãy quang hóa để quyết định điền Hund toàn bộ 5 obitan trước (trường yếu) hay điền kín 3 obitan <code>t₂g</code> trước (trường mạnh).',
-          theoryApplyHtml: 'Bảng tra nhanh từ <code>n → μ<sub>s</sub></code>: <code>n=1 → 1.73</code>; <code>n=2 → 2.83</code>; <code>n=3 → 3.87</code>; <code>n=4 → 4.90</code>; <code>n=5 → 5.92 μ<sub>B</sub></code> (phần nguyên của <code>μ<sub>s</sub></code> luôn xấp xỉ bằng <code>n</code> hoặc <code>n+0.9</code> — mẹo nhẩm ngược ra <code>n</code> cực nhanh khi đề cho sẵn <code>μ<sub>s</sub></code>!).',
+          theoryApplyHtml: 'Công thức chỉ tính theo spin <code>μ<sub>s</sub> = √[n(n + 2)] μ<sub>B</sub></code> đạt độ chính xác tốt cho phức bát diện kim loại dãy <code>3d</code> vì trường phối tử đã dập tắt phần lớn mô-men động lượng quỹ đạo. Bảng tra nhanh từ <code>n → μ<sub>s</sub></code>: <code>n=1 → 1.73</code>; <code>n=2 → 2.83</code>; <code>n=3 → 3.87</code>; <code>n=4 → 4.90</code>; <code>n=5 → 5.92 μ<sub>B</sub></code> (phần nguyên của <code>μ<sub>s</sub></code> luôn bằng đúng <code>n</code> hoặc xấp xỉ <code>n + 0.9</code> — mẹo đọc ngược ra <code>n</code> tức thì khi đề cho sẵn số đo cân từ Gouy!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Một phức chất bát diện của <code>Co²⁺ (Z = 27)</code> có mô-men từ đo được là <code>1.85 μ<sub>B</sub></code>. Hãy cho biết phức đó thuộc loại spin cao hay spin thấp? (Đáp số: <code>Co²⁺ (3d⁷)</code> spin cao có <code>n = 3 → 3.87 μ<sub>B</sub></code>, còn spin thấp <code>t₂g⁶e<sub>g¹</sub></code> có <code>n = 1 → 1.73 μ<sub>B</sub></code>, vậy phức là <b>spin thấp</b>!).'
         },
         3: {
           howToThinkHtml: 'Trong mọi bài toán định tuổi phóng xạ (<code>¹⁴C</code> thì đo hoạt độ trực tiếp <code>A<sub>t</sub> / A₀</code>, còn <code>U–Pb, K–Ar, Rb–Sr</code> thì đo tỉ số Con/Mẹ hiện tại!), câu hỏi đầu tiên luôn là: <i>"Đề cho Con/Ban đầu hay Con/Còn lại?"</i>. Với Con/Còn lại = <code>R</code> thì <code>N₀ / N<sub>t</sub> = 1 + R</code>!',
-          theoryApplyHtml: 'Kết hợp <code>N₀ = N<sub>t</sub> + N<sub>con</sub></code> với <code>ln(N₀ / N<sub>t</sub>) = (ln 2 / t₁/₂) · t</code>.',
+          theoryApplyHtml: 'Phương trình định tuổi địa chất <code>t = (t₁/₂ ÷ ln 2) · ln[1 + n<sub>t</sub>(²⁰⁶Pb)/n<sub>t</sub>(²³⁸U)]</code> dựa trên 3 điều kiện biên vật lý – hạt nhân nghiêm ngặt của tinh thể Zircon (<code>ZrSiO₄</code>): (1) loại trừ tuyệt đối chì nguyên sinh lúc kết tinh mắc-ma tại <code>t = 0</code> (<code>n₀(²⁰⁶Pb) = 0</code>) và giữ hệ kín địa hóa; (2) đạt trạng thái <b>cân bằng thế kỷ</b> (mọi hạt nhân trung gian trong họ phân rã có <code>t₁/₂ ≤ 2.45 × 10⁵ năm ≪ 4.47 × 10⁹ năm</code> nên không tích tụ đáng kể, bảo đảm <code>n₀(²³⁸U) = n<sub>t</sub>(²³⁸U) + n<sub>t</sub>(²⁰⁶Pb)</code>); và (3) hằng số phân rã <code>λ</code> bất biến với nhiệt độ và áp suất địa tầng.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Các nhà địa chất kiểm tra xem mẫu Zircon có bị rò rỉ chì hay không bằng cách đo đồng thời cặp đồng hồ thứ hai trên cùng tinh thể đó là <code>²³⁵U → ²⁰⁷Pb</code> (<code>t₁/₂ = 0.704 tỷ năm</code>). Với mẫu Zircon <code>1.935 tỷ năm</code> tuổi ở Bài 3, tỉ số <code>n(²⁰⁷Pb) / n(²³⁵U)</code> phải bằng bao nhiêu để hai đồng hồ khớp nhau (đường <i>Concordia</i>)? (Đáp số: <code>exp(1.9353 × ln 2 / 0.704) − 1 = 5.72</code>!).'
         },
         4: {
           howToThinkHtml: 'Khi tính <code>CFSE</code> có năng lượng ghép đôi <code>P</code>, luôn vẽ hai khung 5 ô vuông cạnh nhau: khung trái là ion tự do <code>dⁿ</code> (đếm <code>p₀</code> cặp), khung phải là phức chất <code>t₂gˣe<sub>gʸ</sub></code> (đếm <code>p</code> cặp). Hiệu số <code>(p − p₀)</code> mới là số cặp bị trường tinh thể <i>cưỡng bức</i> ghép thêm!',
-          theoryApplyHtml: 'Với <code>d¹, d², d³</code> và mọi phức spin cao (<code>d⁴..d¹⁰</code>), luôn có <code>p = p₀</code> nên số hạng <code>P</code> bằng <code>0</code>! Số hạng <code>P</code> chỉ khác 0 ở phức spin thấp <code>d⁴ (1P), d⁵ (2P), d⁶ (2P), d⁷ (1P)</code>!',
+          theoryApplyHtml: 'Công thức độ lớn năng lượng bền hóa trường tinh thể bát diện <code>|CFSE| = (0.4x − 0.6y)Δ<sub>o</sub> − (p − p₀)P</code> chọn trạng thái ion tự do đặt trong trường cầu đối xứng (nơi <code>p₀</code> cặp electron vốn đã ghép sẵn theo quy tắc Hund) làm gốc năng lượng <code>0</code>. Do đó, với <code>d¹, d², d³</code> và toàn bộ các phức spin cao (<code>d⁴..d¹⁰</code> khi <code>Δ<sub>o</sub> &lt; P</code>), luôn có <code>p = p₀</code> nên số hạng <code>P</code> triệt tiêu bằng <code>0</code>; chi phí <code>−(p − p₀)P</code> chỉ khác không ở phức bát diện <b>spin thấp</b> (<code>Δ<sub>o</sub> &gt; P</code>) của 4 cấu hình <code>d⁴ (−1P), d⁵ (−2P), d⁶ (−2P vì p = 3, p₀ = 1)</code> và <code>d⁷ (−1P)</code>!',
           extensionHtml: '<b>Bài toán mở rộng:</b> Giải thích bằng <code>CFSE</code> vì sao khi hòa tan <code>CoCl₂</code> vào dung dịch <code>NH₃</code> ngoài không khí, oxy không khí tự động oxi hóa rất dễ dàng <code>[Co(NH₃)₆]²⁺</code> thành <code>[Co(NH₃)₆]³⁺</code> dù <code>[Co(H₂O)₆]²⁺</code> trong nước lại hoàn toàn không bị không khí oxi hóa! (Đáp số: Phức <code>NH₃</code> của <code>Co³⁺</code> nhảy sang <code>d⁶</code> spin thấp thu được món lời <code>CFSE</code> khổng lồ <code>2.4Δ<sub>o</sub> − 2P</code>, làm giảm mạnh thế khử <code>E°(Co³⁺/Co²⁺)</code> từ <code>+1.84 V</code> trong nước xuống chỉ còn <code>+0.10 V</code> trong <code>NH₃</code>!).'
-        }
-      }
-    },
-    402: {
-      theoryConditionsHtml: 'Phương trình Nernst dạng nồng độ giả định dung dịch loãng lý tưởng (hệ số hoạt độ <code>γ<sub>i</sub> = 1</code>) và áp suất khí bằng <code>1 bar</code>. Nếu phản ứng điện cực có mặt ion <code>H⁺</code> hoặc <code>OH⁻</code> (như <code>MnO₄⁻ + 8H⁺ + 5e ⇌ Mn²⁺ + 4H₂O</code> hay điện cực oxy <code>O₂ + 4H⁺ + 4e ⇌ 2H₂O</code>), thế điện cực phụ thuộc cực mạnh vào <b>pH của dung dịch</b> (giảm <code>0.0592 V</code> cho mỗi đơn vị pH khi tỉ lệ <code>H⁺ : e</code> là <code>1 : 1</code>)!',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Giản đồ Pourbaix (đồ thị 2 chiều <code>E</code> theo <code>pH</code> xây dựng trực tiếp từ phương trình Nernst và <code>K<sub>sp</sub> / Kₐ</code>) là cẩm nang bắt buộc của kỹ sư chống ăn mòn tàu biển, đường ống dầu khí và thủy luyện pin xe điện tái chế.',
-      problems: {
-        1: {
-          howToThinkHtml: 'Quy tắc kiểm tra dấu Nernst trong 2 giây: viết phương trình phản ứng tự xảy ra trong pin (<code>E°<sub>pin</sub> &gt; 0</code>). Nếu nồng độ sản phẩm tăng hoặc chất đầu giảm (<code>Q &gt; 1</code>), phản ứng yếu đi nên <code>E<sub>pin</sub> &lt; E°<sub>pin</sub></code>; ngược lại nếu <code>Q &lt; 1</code> thì <code>E<sub>pin</sub> &gt; E°<sub>pin</sub></code>!',
-          theoryApplyHtml: 'Bội chung nhỏ nhất của electron trao đổi giữa <code>Zn → Zn²⁺ + 2e</code> và <code>Ag⁺ + 1e → Ag</code> là <code>n = 2</code>.',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu nhỏ thêm <code>NH₃</code> đặc dư vào riêng ngăn dương <code>Ag⁺</code> của pin Bài 1 để khóa <code>Ag⁺</code> thành phức <code>[Ag(NH₃)₂]⁺</code>, sức điện động của pin tăng hay giảm? (Đáp số: <code>[Ag⁺]</code> tự do giảm hàng chục triệu lần làm <code>Q</code> tăng vọt, khiến <code>E<sub>pin</sub></code> sụt giảm mạnh khoảng <code>0.43 V</code>!).'
-        },
-        2: {
-          howToThinkHtml: 'Không bao giờ viết phương trình phân tử cho điện phân hỗn hợp có từ 2 muối trở lên! Hãy lập hai cột <b>Catot (−)</b> và <b>Anot (+)</b> song song, xếp hàng các ion theo thứ tự ưu tiên phóng điện rồi trừ dần vào tổng quỹ <code>n<sub>e</sub> = I·t / F</code>.',
-          theoryApplyHtml: 'Mọi chất tách khỏi pha lỏng (kim loại bám vào điện cực + khí bay lên khỏi mặt thoáng) đều đóng góp vào độ giảm khối lượng dung dịch <code>Δm</code>.',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu nhúng một thanh <code>Al</code> dư vào dung dịch thu được sau khi dừng điện phân ở Bài 2 (biết <code>Al</code> phản ứng hết với axit dư), thể tích khí <code>H₂</code> (đkc <code>24.79 L/mol</code>) thoát ra thêm là bao nhiêu? (Đáp số: Dung dịch cuối dư <code>0.36 − 0.20 = 0.16 mol H⁺</code> ⇒ sinh thêm <code>0.08 mol H₂ = 1.983 L</code>!).'
-        },
-        3: {
-          howToThinkHtml: 'Khi gặp một điện cực kim loại nhúng trong dung dịch chứa anion tạo kết tủa (hoặc phối tử tạo phức) với chính cation kim loại đó (điện cực loại 2 như <code>Ag/AgCl/Cl⁻</code> hay <code>Hg/Hg₂Cl₂/Cl⁻</code> calomel), cách đơn giản và ít nhầm dấu nhất là dùng luôn cặp gốc <code>E°(Mⁿ⁺/M)</code> rồi thế nồng độ vết <code>[Mⁿ⁺] = K<sub>sp</sub> / [X⁻]ⁿ</code> vào!',
-          theoryApplyHtml: 'Nhờ cả hai cực đều là bạc, <code>E°(Ag⁺/Ag) = +0.800 V</code> tự động triệt tiêu, thậm chí đề không cần cho <code>E°(Ag⁺/Ag)</code> vẫn giải được chính xác!',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Tính thế điện cực chuẩn <code>E°(AgCl/Ag, Cl⁻)</code> ở <code>25 °C</code> từ <code>E°(Ag⁺/Ag) = +0.800 V</code> và <code>pK<sub>sp</sub> = 9.77</code> vừa đo được (Đáp số: <code>0.800 − 0.0592 × 9.77 = +0.222 V</code> — chính là thế chuẩn của điện cực tham chiếu bạc clorua phổ biến nhất trong mọi máy đo pH hiện đại!).'
-        },
-        4: {
-          howToThinkHtml: 'Vẽ sơ đồ tia số oxi hóa giảm dần từ trái sang phải (Latimer): <code>Cu²⁺ —(+0.153 V)→ Cu⁺ —(E°ₓ)→ Cu⁰</code>, và mũi tên bắc cầu ở dưới từ <code>Cu²⁺ —(+0.340 V)→ Cu⁰</code>. Ghi số electron lên từng mũi tên và viết phương trình "tích độ dài × thế": <code>1×0.153 + 1×E°ₓ = 2×0.340</code>!',
-          theoryApplyHtml: 'Quy tắc nhận diện nhanh tự phân hủy trên giản đồ Latimer: hễ <code>E°<sub>phải</sub> &gt; E°<sub>trái</sub></code> thì dạng nằm giữa chắc chắn không bền, tự phân hủy thành hai dạng hai bên!',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Vì sao <code>Cu⁺</code> không bền trong nước tạo <code>CuSO₄ + Cu</code>, nhưng khi có mặt ion <code>I⁻</code> thì ngược lại chính <code>Cu²⁺</code> lại oxi hóa <code>I⁻</code> để về hết kết tủa bền <code>CuI↓</code> của đồng(I)? (Đáp số: Kết tủa <code>CuI</code> có <code>K<sub>sp</sub> ≈ 10⁻¹²</code> cực nhỏ kéo nồng độ <code>[Cu⁺]</code> tự do tụt sâu, đảo ngược chiều thế khử <code>E°(Cu²⁺/CuI)</code> lên tới <code>+0.86 V &gt; E°(I₂/I⁻) = +0.54 V</code>!).'
         }
       }
     },
@@ -3006,23 +2980,49 @@
       problems: {
         1: {
           howToThinkHtml: 'Kiểm tra chiều biến thiên trước và sau khi bấm máy: phản ứng sơ cấp thông thường luôn có <code>E<sub>a</sub> &gt; 0</code> (thường trong khoảng <code>30 – 250 kJ/mol</code>), nghĩa là nhiệt độ cao hơn luôn đi với hằng số tốc độ <code>k</code> lớn hơn!',
-          theoryApplyHtml: 'Viết <code>(1/T₁ − 1/T₂) = (T₂ − T₁)/(T₁T₂)</code> giữ trọn độ chính xác chữ số có nghĩa của máy tính.',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Dự đoán hằng số tốc độ <code>k₃</code> của phản ứng ở Bài 1 khi đun nóng lên <code>67 °C (340 K)</code> (Đáp số: <code>k₃ = 0.385 × exp[(50000/8.314) × (20 / (320×340))] = 1.16 L/(mol·s)</code>).'
+          theoryApplyHtml: 'Phương trình Arrhenius hai điểm nhiệt độ <code>ln(k₂/k₁) = (E<sub>a</sub>/R) · (1/T₁ − 1/T₂)</code> giả định trên dải nhiệt độ khảo sát hẹp (<code>300 K → 320 K</code>, không chuyển cơ chế và không sôi dung môi), cả thừa số tần số va chạm <code>A</code> lẫn năng lượng hoạt hóa <code>E<sub>a</sub></code> đều coi như không đổi. Khi giải số, bắt buộc đổi nhiệt độ sang Kelvin, quy đồng <code>(1/T₁ − 1/T₂) = (T₂ − T₁) ÷ (T₁ · T₂)</code> để triệt tiêu sai số cắt cụt của hai nghịch đảo gần nhau, và đồng bộ <code>R = 8.314 J/(mol·K)</code> trước khi chia <code>1000</code> sang <code>kJ/mol</code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Từ kết quả <code>E<sub>a</sub> = 50.0 kJ/mol</code> ở Bài 1, hãy dự đoán hằng số tốc độ bậc hai <code>k₃</code> của phản ứng xà phòng hóa etyl axetat khi đun nóng lên <code>67 °C (340 K)</code> và tính thừa số tiền mũ Arrhenius <code>A</code> (Đáp số: <code>k₃ = 0.385 × exp[(50000 ÷ 8.314) × 20 ÷ (320 × 340)] = 1.16 L/(mol·s)</code> và thừa số tần số <code>A = k₁ · exp(E<sub>a</sub> / RT₁) ≈ 5.58 × 10⁷ L/(mol·s)</code>!).'
         },
         2: {
-          howToThinkHtml: 'Nhìn đơn vị của hằng số tốc độ <code>k</code> là biết ngay bậc phản ứng kể cả khi đề giấu bậc: <code>s⁻¹</code> là <b>bậc 1</b>; <code>L/(mol·s) = M⁻¹·s⁻¹</code> là <b>bậc 2</b>; <code>mol/(L·s) = M·s⁻¹</code> là <b>bậc 0</b>!',
-          theoryApplyHtml: 'Với phương trình đề cho sẵn <code>−d[C₄H₆]/dt = k[C₄H₆]²</code>, tích phân trực tiếp ra <code>1/[A]<sub>t</sub> − 1/[A]₀ = kt</code> (chú ý nếu đề định nghĩa <code>v = −½ d[C₄H₆]/dt = k′[C₄H₆]²</code> thì <code>k = 2k′</code>, nhưng tỉ số theo <code>t₁/₂</code> vẫn giữ nguyên <code>t = 4·t₁/₂ = 1000 s</code>!).',
+          howToThinkHtml: 'Nhìn vào thứ nguyên của hằng số tốc độ <code>k</code> (hoặc quy luật kéo dài chu kỳ bán hủy) là nhận diện được ngay bậc phản ứng tổng cộng kể cả khi đề cố tình giấu bậc: <code>s⁻¹</code> (<code>t₁/₂</code> cố định) là <b>bậc 1</b>; <code>L/(mol·s) = M⁻¹·s⁻¹</code> (<code>t₁/₂</code> tỉ lệ nghịch với <code>[A]₀</code>, cứ giảm nửa nồng độ thì chu kỳ sau dài gấp đôi!) là <b>bậc 2</b>; còn <code>mol/(L·s) = M·s⁻¹</code> là <b>bậc 0</b>!',
+          theoryApplyHtml: 'Với phương trình đề cho sẵn <code>−d[C₄H₆]/dt = k[C₄H₆]²</code> trong bình đẳng tích – đẳng nhiệt, tích phân trực tiếp ra <code>1/[A]<sub>t</sub> − 1/[A]₀ = kt</code> (chú ý quy ước IUPAC: nếu đề định nghĩa tốc độ phản ứng chuẩn hóa theo hệ số tỉ lượng <code>v = −½ d[C₄H₆]/dt = k′[C₄H₆]²</code> thì <code>k = 2k′</code>, nhưng bất biến không thứ nguyên theo chu kỳ bán hủy <code>t(x) = [x ÷ (1 − x)] · t₁/₂</code> vẫn giữ nguyên <code>t = 4 · t₁/₂ = 1000 s</code>!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu tăng nồng độ ban đầu của <code>C₄H₆</code> ở Bài 2 lên gấp đôi thành <code>0.0400 mol/L</code> ở cùng <code>600 K</code>, thời gian để chuyển hóa <code>80%</code> lúc này là bao nhiêu giây? (Đáp số: Với bậc 2, tăng gấp đôi nồng độ đầu làm rút ngắn một nửa chu kỳ bán hủy còn <code>125 s</code> ⇒ thời gian đạt 80% giảm còn <code>500 s</code>!).'
         },
         3: {
           howToThinkHtml: 'Gặp bất kỳ cơ chế nào có tiểu phân trung gian <code>I</code>: viết tất cả mũi tên đi VÀO <code>I</code> cộng lại ở vế trái, tất cả mũi tên đi RA khỏi <code>I</code> cộng lại ở vế phải! Đừng bao giờ bỏ sót mũi tên nghịch <code>k₋₁</code>!',
-          theoryApplyHtml: 'Khi tổng lượng xúc tác <code>[E]₀</code> cố định và nhỏ, luôn phải dùng phương trình bảo toàn tâm hoạt động <code>[E]₀ = [E]<sub>tự do</sub> + [ES]</code> vì ta không đo được <code>[E]<sub>tự do</sub></code> mà chỉ biết <code>[E]₀</code> lúc pha dung dịch!',
+          theoryApplyHtml: 'Xấp xỉ trạng thái dừng Briggs–Haldane (<code>d[ES]/dt ≈ 0</code>) dẫn tới phương trình Michaelis–Menten <code>v₀ = V<sub>max</sub>[S] ÷ (K<sub>M</sub> + [S])</code> chỉ hợp lệ nghiêm ngặt khi đo <b>tốc độ ban đầu <code>v₀</code></b> (sản phẩm <code>[P] ≈ 0</code> chưa gây phản ứng nghịch) dưới điều kiện dư cơ chất áp đảo <b><code>[S]₀ ≫ [E]₀</code></b> (ở đây <code>[S] = 60,000 × [E]₀</code> giữ <code>[S]</code> tự do không đổi). Đồng thời bắt buộc dùng bảo toàn tổng tâm hoạt động <code>[E]₀ = [E]<sub>tự do</sub> + [ES]</code> với <code>K<sub>M</sub> = (k₋₁ + k₂)/k₁</code> (chỉ xấp xỉ bằng hằng số phân li <code>K<sub>S</sub> = k₋₁/k₁</code> khi <code>k₂ ≪ k₋₁</code>!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Tính hiệu suất xúc tác <code>k<sub>cat</sub> / K<sub>M</sub></code> của enzyme ở Bài 3 và so sánh với giới hạn khuếch tán trong nước (<code>~10⁸–10⁹ M⁻¹·s⁻¹</code>): (Đáp số: <code>k₂ / K<sub>M</sub> = 4000 ÷ (5×10⁻⁴) = 8.0 × 10⁶ M⁻¹·s⁻¹</code> — một enzyme có hiệu quả xúc tác rất cao!).'
         },
         4: {
           howToThinkHtml: 'Khắc ghi nguyên lý <b>Kiểm soát động học (Kinetic Control)</b> của phản ứng song song không thuận nghịch: tỉ số nồng độ hai sản phẩm <code>[B]/[C] = k₁/k₂</code> là hằng số bất biến từ giây đầu tiên cho tới tận khi <code>t → ∞</code>!',
-          theoryApplyHtml: 'Tổng lượng sản phẩm tại thời điểm <code>t</code> là <code>[B]<sub>t</sub> + [C]<sub>t</sub> = [A]₀(1 − e⁻⁽ᵏ¹⁺ᵏ²⁾ᵗ)</code>.',
+          theoryApplyHtml: 'Đối với hệ hai phản ứng <b>cùng bậc nhất</b> cạnh tranh song song và <b>không thuận nghịch</b> từ chung chất đầu <code>A</code> trong bình đẳng nhiệt – đẳng tích (với điều kiện biên chưa có sản phẩm lúc đầu <code>[B]₀ = [C]₀ = 0</code>), tốc độ tiêu thụ <code>A</code> tuân theo hằng số gộp <code>k<sub>tổng</sub> = k₁ + k₂</code>: tổng lượng sản phẩm tại thời điểm <code>t</code> là <code>[B]<sub>t</sub> + [C]<sub>t</sub> = [A]₀(1 − e<sup>−(k₁ + k₂)t</sup>)</code>, còn tỉ số chọn lọc <code>[B]<sub>t</sub> ÷ [C]<sub>t</sub> = k₁ ÷ k₂</code> giữ nguyên bất biến (lưu ý nếu hai nhánh khác bậc phản ứng theo <code>A</code> thì tỉ số sản phẩm sẽ biến thiên theo nồng độ <code>[A]</code>!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu hai nhánh ở Bài 4 là <b>thuận nghịch</b> (có thể quay ngược về <code>A</code> khi để thời gian rất dài hoặc đun nóng), tỉ số <code>[B]/[C]</code> lúc <code>t → ∞</code> còn bằng <code>k₁/k₂</code> nữa không? (Đáp số: Lúc đầu ở thời gian ngắn vẫn bằng <code>k₁/k₂</code> — kiểm soát động học; nhưng khi <code>t → ∞</code> hệ chuyển sang <b>kiểm soát nhiệt động</b> với <code>[B]<sub>∞</sub> / [C]<sub>∞</sub> = K₁ / K₂ = exp[−(G°<sub>B</sub> − G°<sub>C</sub>)/RT]</code> ưu tiên sản phẩm bền hơn!).'
+        }
+      }
+    },
+    402: {
+      theoryConditionsHtml: 'Phương trình Nernst dạng nồng độ giả định dung dịch loãng lý tưởng (hệ số hoạt độ <code>γ<sub>i</sub> = 1</code>) và áp suất khí bằng <code>1 bar</code>. Nếu phản ứng điện cực có mặt ion <code>H⁺</code> hoặc <code>OH⁻</code> (như <code>MnO₄⁻ + 8H⁺ + 5e ⇌ Mn²⁺ + 4H₂O</code> hay điện cực oxy <code>O₂ + 4H⁺ + 4e ⇌ 2H₂O</code>), thế điện cực phụ thuộc cực mạnh vào <b>pH của dung dịch</b> (giảm <code>0.0592 V</code> cho mỗi đơn vị pH khi tỉ lệ <code>H⁺ : e</code> là <code>1 : 1</code>)!',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Giản đồ Pourbaix (đồ thị 2 chiều <code>E</code> theo <code>pH</code> xây dựng trực tiếp từ phương trình Nernst và <code>K<sub>sp</sub> / Kₐ</code>) là cẩm nang bắt buộc của kỹ sư chống ăn mòn tàu biển, đường ống dầu khí và thủy luyện pin xe điện tái chế.',
+      problems: {
+        1: {
+          howToThinkHtml: 'Quy tắc kiểm tra dấu Nernst trong 2 giây: viết phương trình phản ứng tự xảy ra trong pin (<code>E°<sub>pin</sub> &gt; 0</code>). Nếu nồng độ sản phẩm tăng hoặc chất đầu giảm (<code>Q &gt; 1</code>), phản ứng yếu đi nên <code>E<sub>pin</sub> &lt; E°<sub>pin</sub></code>; ngược lại nếu <code>Q &lt; 1</code> thì <code>E<sub>pin</sub> &gt; E°<sub>pin</sub></code>!',
+          theoryApplyHtml: 'Khi ghép bán phản ứng oxi hóa <code>Zn ⟶ Zn²⁺ + 2e</code> với bán phản ứng khử <code>Ag⁺ + 1e ⟶ Ag</code> theo bội chung nhỏ nhất <code>n = 2</code> electron trao đổi, cần phân biệt rạch ròi: năng lượng tự do Gibbs <code>ΔG° = −nFE°</code> là đại lượng quảng tính (nhân theo hệ số phương trình), nhưng thế điện cực chuẩn <code>E°</code> là <b>đại lượng cường độ</b> (<code>J/C = V</code>) nên giữ nguyên không đổi khi nhân đôi phương trình bạc, trong khi thương số phản ứng <code>Q = [Zn²⁺] ÷ [Ag⁺]²</code> bắt buộc bình phương nồng độ <code>[Ag⁺]</code> và gán hoạt độ đơn vị <code>a = 1</code> cho hai kim loại rắn nguyên chất.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu nhỏ thêm <code>NH₃</code> đặc dư vào riêng ngăn dương <code>Ag⁺</code> của pin Bài 1 để khóa <code>Ag⁺</code> thành phức <code>[Ag(NH₃)₂]⁺</code>, sức điện động của pin tăng hay giảm? (Đáp số: <code>[Ag⁺]</code> tự do giảm hàng chục triệu lần làm <code>Q</code> tăng vọt, khiến <code>E<sub>pin</sub></code> sụt giảm mạnh khoảng <code>0.43 V</code>!).'
+        },
+        2: {
+          howToThinkHtml: 'Không bao giờ viết phương trình phân tử cho điện phân hỗn hợp có từ 2 muối trở lên! Hãy lập hai cột <b>Catot (−)</b> và <b>Anot (+)</b> song song, xếp hàng các ion theo thứ tự ưu tiên phóng điện rồi trừ dần vào tổng quỹ <code>n<sub>e</sub> = I·t / F</code>.',
+          theoryApplyHtml: 'Điều kiện biên vật lý của bình điện phân dung dịch hỗn hợp trên <b>điện cực trơ có màng ngăn xốp</b> (ngăn khí <code>Cl₂</code> ở anot phản ứng phụ với <code>OH⁻</code> sinh ra ở catot tạo nước Javen!) với hiệu suất dòng Faraday <code>100%</code> là cả hai cực trao đổi cùng một tổng quỹ <code>n<sub>e</sub> = (I · t) ÷ F = 0.600 mol</code>, nhưng mốc chuyển sang điện phân nước ở hai cực hoàn toàn lệch pha nhau (Anot hết <code>Cl⁻</code> tại <code>0.24 mol e</code>, Catot hết <code>Cu²⁺</code> tại <code>0.40 mol e</code>). Độ giảm khối lượng dung dịch <code>Δm</code> chỉ cộng đúng kim loại bám cực (<code>Cu↓</code>) và các khí thoát khỏi pha lỏng (<code>Cl₂↑, O₂↑, H₂↑</code>).',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Nếu nhúng một thanh <code>Al</code> dư vào dung dịch thu được sau khi dừng điện phân ở Bài 2 (biết <code>Al</code> phản ứng hết với axit dư), thể tích khí <code>H₂</code> (đkc <code>24.79 L/mol</code>) thoát ra thêm là bao nhiêu? (Đáp số: Dung dịch cuối dư <code>0.36 − 0.20 = 0.16 mol H⁺</code> ⇒ sinh thêm <code>0.08 mol H₂ = 1.983 L</code>!).'
+        },
+        3: {
+          howToThinkHtml: 'Khi gặp một điện cực kim loại nhúng trong dung dịch chứa anion tạo kết tủa (hoặc phối tử tạo phức) với chính cation kim loại đó (điện cực loại 2 như <code>Ag/AgCl/Cl⁻</code> hay <code>Hg/Hg₂Cl₂/Cl⁻</code> calomel), cách đơn giản và ít nhầm dấu nhất là dùng luôn cặp gốc <code>E°(Mⁿ⁺/M)</code> rồi thế nồng độ vết <code>[Mⁿ⁺] = K<sub>sp</sub> / [X⁻]ⁿ</code> vào!',
+          theoryApplyHtml: 'Trong pin nồng độ đối xứng gồm hai điện cực bạc (một cực loại 1 <code>Ag⁺/Ag</code> và một cực loại 2 <code>Ag/AgCl(r)/Cl⁻</code> đo ở dòng bằng không trên vôn kế nội trở cao tại <code>25 °C</code>), thế chuẩn <code>E°(Ag⁺/Ag) = +0.800 V</code> tự động triệt tiêu hoàn toàn (<code>E°<sub>pin</sub> = 0 V</code>). Điều kiện hợp lệ để xấp xỉ <code>[Cl⁻]<sub>(−)</sub> ≈ C₀(KCl) = 0.100 M</code> trong <code>[Ag⁺]<sub>(−)</sub> = K<sub>sp</sub> ÷ [Cl⁻]<sub>(−)</sub></code> là hiệu ứng ion chung ép độ tan <code>AgCl</code> xuống siêu vết (<code>1.7 × 10⁻⁹ M ≪ 0.100 M</code>); đồng thời phản ứng toàn pin là <code>Ag⁺<sub>(+)</sub> + Cl⁻<sub>(−)</sub> ⟶ AgCl(r)</code> nên hai nồng độ <code>0.100 M</code> nhân nhau thành <code>10⁻²</code> chứ không khử nhau!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Tính thế điện cực chuẩn <code>E°(AgCl/Ag, Cl⁻)</code> ở <code>25 °C</code> từ <code>E°(Ag⁺/Ag) = +0.800 V</code> và <code>pK<sub>sp</sub> = 9.77</code> vừa đo được (Đáp số: <code>0.800 − 0.0592 × 9.77 = +0.222 V</code> — chính là thế chuẩn của điện cực tham chiếu bạc clorua phổ biến nhất trong mọi máy đo pH hiện đại!).'
+        },
+        4: {
+          howToThinkHtml: 'Vẽ sơ đồ tia số oxi hóa giảm dần từ trái sang phải (Latimer): <code>Cu²⁺ —(+0.153 V)→ Cu⁺ —(E°ₓ)→ Cu⁰</code>, và mũi tên bắc cầu ở dưới từ <code>Cu²⁺ —(+0.340 V)→ Cu⁰</code>. Ghi số electron lên từng mũi tên và viết phương trình "tích độ dài × thế": <code>1×0.153 + 1×E°ₓ = 2×0.340</code>!',
+          theoryApplyHtml: 'Trên giản đồ thế khử chuẩn <b>Latimer</b>, các thế điện cực <code>E°</code> không được cộng trừ trực tiếp khi khác số electron trao đổi vì chỉ có năng lượng tự do Gibbs <code>ΔG° = −nFE°</code> là hàm trạng thái, dẫn tới quy tắc cộng tích điện lượng Luther <code>n<sub>tổng</sub>E°<sub>tổng</sub> = n₁E°₁ + n₂E°₂</code>. Dấu hiệu nhiệt động cần và đủ để tiểu phân trung gian tự phân hủy là <b><code>E°<sub>phải</sub> (+0.527 V) &gt; E°<sub>trái</sub> (+0.153 V)</code></b>; và khi áp dụng <code>log₁₀ K = n<sub>pư</sub> · ΔE° ÷ 0.0592</code> cho phương trình <code>2Cu⁺ ⇌ Cu²⁺ + Cu</code>, phải xác định đúng chỉ có <b><code>n<sub>pư</sub> = 1</code></b> electron truyền từ 1 ion <code>Cu⁺</code> sang 1 ion <code>Cu⁺</code> kia!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Vì sao <code>Cu⁺</code> không bền trong nước tạo <code>CuSO₄ + Cu</code>, nhưng khi có mặt ion <code>I⁻</code> thì ngược lại chính <code>Cu²⁺</code> lại oxi hóa <code>I⁻</code> để về hết kết tủa bền <code>CuI↓</code> của đồng(I)? (Đáp số: Kết tủa <code>CuI</code> có <code>K<sub>sp</sub> ≈ 10⁻¹²</code> cực nhỏ kéo nồng độ <code>[Cu⁺]</code> tự do tụt sâu, đảo ngược chiều thế khử <code>E°(Cu²⁺/CuI)</code> lên tới <code>+0.86 V &gt; E°(I₂/I⁻) = +0.54 V</code>!).'
         }
       }
     },
@@ -3032,22 +3032,22 @@
       problems: {
         1: {
           howToThinkHtml: 'Quy trình 3 bước chuẩn cho mọi bài toán kết tủa phân đoạn 2 ion <code>X, Y</code> bằng thuốc thử <code>R</code>: (1) Tính <code>[R]₁</code> để <code>X</code> bắt đầu kết tủa và <code>[R]₂</code> để <code>Y</code> bắt đầu kết tủa; (2) Chất nào có <code>[R]</code> nhỏ hơn sẽ kết tủa trước; (3) Thay giá trị <code>[R]</code> lớn hơn vào <code>K<sub>sp</sub></code> của chất kết tủa trước để biết lượng còn sót!',
-          theoryApplyHtml: 'Luôn kiểm tra bậc mũ hợp thức trước khi khai căn: muối <code>AB</code> không khai căn, muối <code>A₂B</code> khai căn bậc hai cho <code>A</code>!',
+          theoryApplyHtml: 'Tuyệt đối không so sánh trực tiếp trị số thô của <code>K<sub>sp</sub>(AgCl) = 1.80 × 10⁻¹⁰ (M²)</code> với <code>K<sub>sp</sub>(Ag₂CrO₄) = 1.00 × 10⁻¹² (M³)</code> vì hai muối <b>khác hẳn kiểu hợp thức và thứ nguyên</b>! Quy tắc bắt buộc là quy về ngưỡng nồng độ thuốc thử <code>[Ag⁺]</code> (muối <code>1:1</code> không khai căn cho <code>1.80 × 10⁻⁹ M</code>, muối <code>2:1</code> khai căn bậc hai cho <code>1.00 × 10⁻⁵ M</code>); đồng thời thực nghiệm chuẩn độ Mohr đòi hỏi môi trường <code>6.5 ≤ pH ≤ 9.0</code> (tránh <code>pH &lt; 6.5</code> proton hóa <code>CrO₄²⁻ → HCrO₄⁻/Cr₂O₇²⁻</code> và tránh <code>pH &gt; 9.0</code> tạo kết tủa <code>Ag₂O</code>!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Muốn điểm xuất hiện kết tủa <code>Ag₂CrO₄</code> trùng khít 100% với điểm tương đương lý thuyết của phép chuẩn độ <code>NaCl</code> (nơi <code>[Ag⁺] = [Cl⁻] = √K<sub>sp</sub>(AgCl) = 1.342 × 10⁻⁵ M</code>), nồng độ chỉ thị <code>[CrO₄²⁻]</code> tại điểm tương đương phải được pha bằng bao nhiêu? (Đáp số: <code>[CrO₄²⁻] = 1.00×10⁻¹² ÷ (1.80×10⁻¹⁰) = 5.56 × 10⁻³ M</code>!).'
         },
         2: {
           howToThinkHtml: 'Khi nhân hai hằng số cân bằng <code>K = K<sub>sp</sub> · β₂</code>, hãy nhìn giá trị của <code>K</code> ngay lập tức: nếu <code>K ≪ 1</code> (như <code>2.88 × 10⁻³</code> ở đây) nghĩa là phản ứng hòa tan <b>không tự chạy hết theo tỉ lệ hợp thức 1:2</b> mà cần một lượng lớn phối tử tự do nằm dư lúc cân bằng!',
-          theoryApplyHtml: 'Phương trình bảo toàn phối tử <code>C₀(L) = [L]<sub>tự do</sub> + n · [ML<sub>n</sub>]</code> là chốt kiểm tra cuối cùng bắt buộc.',
+          theoryApplyHtml: 'Khi tổ hợp cân bằng tan với cân bằng tạo phức <code>AgCl(r) + 2NH₃ ⇌ [Ag(NH₃)₂]⁺ + Cl⁻</code> có hằng số nhỏ <code>K = K<sub>sp</sub> · β₂ = 2.88 × 10⁻³ ≪ 1</code>, phản ứng không tự chạy hoàn toàn theo tỉ lệ hợp thức <code>1 : 2</code> mà đòi hỏi một nền phối tử tự do dư lớn (<code>[NH₃]<sub>cb</sub> = 0.559 M</code>) để giữ tích số ion dưới ngưỡng bão hòa. Tại đúng ranh giới vừa tan hết hạt rắn <code>AgCl</code> cuối cùng, bắt buộc phải thỏa mãn đồng thời phương trình cân bằng <code>S² ÷ [NH₃]<sub>cb</sub>² = K</code> (với <code>[Ag⁺]<sub>tự do</sub> ≈ 6 × 10⁻⁹ M ≪ S</code>) và phương trình <b>bảo toàn phối tử</b> <code>C₀(NH₃) = [NH₃]<sub>cb</sub> + 2 · [[Ag(NH₃)₂]⁺]</code>.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Thay <code>AgCl</code> bằng <code>0.0300 mol AgI</code> (<code>K<sub>sp</sub> = 8.5 × 10⁻¹⁷</code>) thì cần dung dịch <code>NH₃</code> nồng độ bao nhiêu mới hòa tan hết trong <code>1.00 L</code>? (Đáp số: <code>K = 1.36 × 10⁻⁹ ⇒ [NH₃] ≈ 813 M</code> — vượt xa nồng độ <code>NH₃</code> đặc bão hòa <code>~15 M</code>, chứng minh định lượng vì sao <code>AgI</code> hoàn toàn không tan trong <code>NH₃</code>!).'
         },
         3: {
           howToThinkHtml: 'Phân biệt cực kỹ 2 dạng đề: Dạng A (như Bài 3) là hòa tan vào <b>dung dịch đệm có pH cố định sẵn</b> (khi đó <code>[H⁺]</code> là hằng số đã biết, giải một dòng ra <code>S</code>); Dạng B là hòa tan vào dung dịch axit mạnh loãng chưa đệm (như <code>HCl 10⁻³ M</code>) — khi đó chính <code>F⁻</code> tan ra sẽ ăn bớt <code>H⁺</code> làm pH tăng lên nên phải viết thêm phương trình bảo toàn proton!',
-          theoryApplyHtml: 'Hệ số khuếch đại độ tan của muối <code>MA₂</code> trong đệm pH cố định là <code>S / S₀ = (1 + [H⁺]/Kₐ)<sup>2/3</sup></code>.',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Tính độ tan của <code>CaF₂</code> trong dung dịch đệm cố định ở <code>pH = 2.00</code> (Đáp số: <code>1 + 10⁻² / 6.5×10⁻⁴ = 16.385 ⇒ S = ∛(3.9×10⁻¹¹ × 16.385² / 4) = 1.38 mmol/L</code> — tăng gấp <code>6.4</code> lần!).'
+          theoryApplyHtml: 'Điều kiện biên then chốt khi hòa tan muối ít tan của axit yếu <code>MA₂</code> (<code>CaF₂</code>) vào <b>dung dịch đệm có đệm năng lớn ghim cố định pH</b> là nồng độ cân bằng <code>[H⁺] = 10<sup>−pH</sup> = 1.00 × 10⁻³ M</code> được khóa không đổi (khác hẳn hòa tan vào axit loãng không đệm nơi <code>F⁻</code> ăn bớt <code>H⁺</code>!). Ghép bảo toàn hợp thức tổng flo <code>C<sub>F</sub> = [F⁻] + [HF] = [F⁻](1 + [H⁺]/Kₐ) = 2S</code> vào <code>K<sub>sp</sub> = [Ca²⁺][F⁻]² = 4S³ ÷ (1 + [H⁺]/Kₐ)²</code> cho hệ số khuếch đại độ tan tổng quát của mọi muối <code>MA₂</code> là <code>S ÷ S₀ = (1 + [H⁺]/Kₐ)<sup>2/3</sup></code>.',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Hãy tính độ tan mol cân bằng <code>S</code> của khoáng vật fluorite <code>CaF₂</code> trong dung dịch đệm cố định ở <code>pH = 2.00</code> (<code>25 °C</code>) và giải thích vì sao kem đánh răng chứa ion <code>F⁻</code> giúp men răng chống ăn mòn axit vượt trội (Đáp số: Tại <code>pH = 2.00</code>, <code>1 + 10⁻² / (6.5×10⁻⁴) = 16.385 ⇒ S = ∛(3.9×10⁻¹¹ × 16.385² / 4) = 1.38 mmol/L</code> — tăng gấp <code>6.4</code> lần; ion <code>F⁻</code> thay thế nhóm <code>OH⁻</code> dễ bị proton hóa của hydroxyapatite thành fluorapatite bền axit hơn hẳn!).'
         },
         4: {
           howToThinkHtml: 'Vẽ trục ngang <code>pH</code> từ <code>0</code> đến <code>14</code> và đánh dấu 4 mốc: <code>[Fe bắt đầu: 2.00] === [Fe xong (10⁻⁶ M): 3.33] ---------- CỬA SỔ TÁCH SẠCH ---------- [Mg bắt đầu: 9.00] === [Mg xong: 10.5]</code>. Bức tranh trục số giúp không bao giờ lấy nhầm mốc!',
-          theoryApplyHtml: 'Tiêu chuẩn phân tích định lượng chuẩn quốc tế cho "kết tủa hoàn toàn" là nồng độ ion còn lại <code>≤ 10⁻⁶ M</code> (hoặc <code>≤ 0.1%</code> nồng độ đầu nếu đề quy định riêng).',
+          theoryApplyHtml: 'Để tách chọn lọc định lượng hoàn toàn cation <code>Fe³⁺</code> khỏi dung dịch chứa <code>Mg²⁺</code> mà không làm thất thoát <code>Mg²⁺</code>, hai biên của cửa sổ hoạt động <code>pH<sub>min</sub> ≤ pH &lt; pH<sub>max</sub></code> phải áp dụng hai tiêu chuẩn nồng độ bất đối xứng: cận dưới <code>pH<sub>min</sub> = 3.33</code> phải tính tại ngưỡng <b>kết tủa hoàn toàn</b> theo quy chuẩn Hóa phân tích quốc tế (<code>[Fe³⁺]<sub>còn lại</sub> = 1.00 × 10⁻⁶ M</code>, không lấy mốc mới chớm vẩn đục <code>pH = 2.00</code>!), còn cận trên <code>pH<sub>max</sub> = 9.00</code> phải tính tại ngưỡng <b>vừa chạm bão hòa</b> của nồng độ gốc nguyên vẹn <code>[Mg²⁺]₀ = 0.100 M</code>.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Có thể tách hoàn toàn <code>Fe²⁺ 0.010 M</code> (<code>K<sub>sp</sub>(Fe(OH)₂) = 8.0 × 10⁻¹⁶</code>) khỏi <code>Mg²⁺ 0.100 M</code> chỉ bằng cách chỉnh pH không? (Đáp số: <code>Fe²⁺</code> kết tủa hoàn toàn tại <code>[OH⁻] = √(8×10⁻¹⁶ / 10⁻⁶) = 2.83×10⁻⁵ M → pH = 9.45 &gt; 9.00</code> — hai vùng chồng lấn nhau nên <b>không tách sạch được</b> nếu không oxi hóa <code>Fe²⁺</code> lên <code>Fe³⁺</code> trước bằng <code>H₂O₂</code> hoặc <code>HNO₃</code>!).'
         }
       }
@@ -3068,39 +3068,13 @@
         },
         3: {
           howToThinkHtml: 'Khi gặp bài toán hỗn hợp hoặc peptit chứa <code>Glu / Asp / Lys</code> tác dụng với <code>NaOH</code> hoặc <code>HCl</code>, cách an toàn và nhanh gấp đôi lập phương trình peptit là <b>quy thẳng về các muối đầu cuối</b> (<code>GlyNa, AlaNa, GluNa₂</code> + kiềm dư) dựa trên bảo toàn từng gốc amino axit và bảo toàn nguyên tố Natri!',
-          theoryApplyHtml: 'Bảo toàn Natri kiểm tra cực nhanh: tổng <code>0.70 mol Na</code> nằm trong <code>0.20 GlyNa + 0.20 AlaNa + 0.10 GluNa₂ (0.20 Na) + 0.10 NaOH dư = 0.70 mol Na</code>!',
+          theoryApplyHtml: 'Trong phản ứng thủy phân kiềm hoàn toàn một <code>n</code>-peptit mạch hở, cứ cắt <code>(n − 1)</code> liên kết peptit tiêu tốn <code>(n − 1) H₂O</code> nhưng trung hòa <code>n</code> đầu C giải phóng <code>n H₂O</code> (tức peptit chỉ gồm amino axit đơn chức luôn tách ròng đúng <code>1 H₂O</code>); mỗi nhóm chức axit mạch nhánh dôi thêm (như <code>–COOH</code> nhánh của <code>Glu, Asp</code> hay <code>–OH</code> phenol của <code>Tyr</code>) sẽ ăn thêm <code>1 NaOH</code> và sinh thêm <code>1 H₂O</code> bay hơi khi cô cạn! Kiểm toán bảo toàn Natri chốt tức khắc: <code>0.20 GlyNa + 0.20 AlaNa + 0.10 GluNa₂ (0.20 Na) + 0.10 NaOH<sub>dư</sub> = 0.70 mol Na</code>.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu thay <code>0.700 mol NaOH</code> ở Bài 3 bằng dung dịch chứa <code>0.700 mol HCl</code> dư rồi cô cạn nhẹ (giả sử <code>HCl</code> dư bay hơi hết khi làm khô chân không), khối lượng muối amoni clorua khan thu được là bao nhiêu? (Đáp số: Cả 5 gốc chỉ có đúng 5 nhóm <code>–NH₂</code> nhận <code>0.500 mol HCl</code>, cộng thêm <code>0.400 mol H₂O</code> thủy phân 4 liên kết peptit: <code>m = 40.30 + 0.400×18 + 0.500×36.5 = 65.75 g</code>!).'
         },
         4: {
           howToThinkHtml: 'Trong bài toán dây chuyền sản xuất hóa dược theo tấn hoặc kilôgam, mẹo giữ đơn vị trong sáng nhất là dùng <b>kilomol (<code>kmol</code>)</b> đi cặp với <b>kilôgam (<code>kg</code>)</b> — mọi con số phân tử khối <code>134, 206</code> giữ nguyên y hệt như tính gam và mol mà không cần nhân chia <code>10³</code> hay <code>10⁶</code>!',
           theoryApplyHtml: 'Theo dõi một "nhãn nguyên tố hoặc khung vòng bảo toàn" (ở đây là vòng benzen <code>C₆H₄</code>: 1 mol chất đầu có 1 vòng benzen → 1 mol Ibuprofen có 1 vòng benzen) giúp bỏ qua hoàn toàn khối lượng phân tử của các chất trung gian!',
           extensionHtml: '<b>Bài toán mở rộng:</b> Ibuprofen có 1 nguyên tử cacbon bất đối ở vị trí α cạnh nhóm <code>–COOH</code>, trong đó chỉ có đồng phân <code>(S)-(+)-Ibuprofen</code> có hoạt tính kháng viêm tức thì (cơ thể người có enzyme isomerase tự chuyển chậm dạng <code>(R)</code> sang <code>(S)</code>!). Hãy xác định cấu hình <code>(S)</code> theo thứ tự ưu tiên CIP của 4 nhóm gắn vào <code>C*</code>: (Đáp số: <code>–COOH (1) &gt; –C₆H₄CH₂CH(CH₃)₂ (2) &gt; –CH₃ (3) &gt; –H (4)</code>!).'
-        }
-      }
-    },
-    406: {
-      theoryConditionsHtml: 'Công thức <code>DBE = C + 1 − (H + X − N)/2</code> giả định các nguyên tố ở trạng thái hóa trị cộng hóa trị tiêu chuẩn thấp nhất (<code>C = 4, N = 3, O/S = 2, H/X = 1</code>). Nếu phân tử chứa nguyên tố ở mức oxi hóa mở rộng bát tử (như <code>S(VI)</code> trong nhóm sunfon <code>–SO₂–</code>, <code>P(V)</code> trong <code>R₃P=O</code> hay muối amoni bậc bốn <code>R₄N⁺Cl⁻</code>), hãy đưa về dạng công thức cấu tạo cộng hóa trị tương đương hoặc đếm trực tiếp từ khung liên kết!',
-      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Kính viễn vọng không gian <b>James Webb (JWST)</b> đang hoạt động ngoài vũ trụ chính là một máy quang phổ hồng ngoại khổng lồ: bằng cách đọc các vạch hấp thụ dao động IR của <code>CH₄, CO₂, H₂O, SO₂</code> và hợp chất lưu huỳnh đi xuyên qua khí quyển các ngoại hành tinh cách Trái Đất hàng trăm năm ánh sáng, các nhà hóa học thiên thể giải mã thành phần khí quyển mà không cần bay tới đó!',
-      problems: {
-        1: {
-          howToThinkHtml: 'Thứ tự chuẩn 3 bước khi mở bất kỳ đề bài phổ tổng hợp nào của UKChO / IChO:<br/><b>Bước 1:</b> Tính ngay <code>DBE</code> từ công thức phân tử (nếu <code>DBE ≥ 4</code> nghi ngờ ngay vòng benzen!).<br/><b>Bước 2:</b> Quét phổ <b>IR</b> ở 3 vùng vàng: <code>3200–3600 (O–H, N–H)</code>, <code>2100–2260 (C≡C, C≡N)</code> và <code>1650–1780 cm⁻¹ (C=O)</code>.<br/><b>Bước 3:</b> Tính hiệu số khối lượng bị mất <code>Δm = M − (m/z)</code> trên phổ <b>MS</b> (mất <code>15 = CH₃</code>, mất <code>18 = H₂O</code>, mất <code>28 = C₂H₄/CO</code>, mất <code>29 = C₂H₅/CHO</code>, mất <code>43 = C₃H₇/CH₃CO</code>)!',
-          theoryApplyHtml: 'Sự có mặt đồng thời của <code>m/z = 43</code> và mảnh chẵn McLafferty <code>m/z = 58</code> khóa cứng duy nhất cấu trúc <i>pentan-2-on</i> trong số mọi đồng phân <code>C₅H₁₀O</code>!',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Đồng phân xeton mạch nhánh <i>3-metylbutan-2-on</i> (<code>CH₃–CO–CH(CH₃)₂</code>) cũng có nhóm <code>CH₃CO–</code> cho vạch <code>m/z = 43</code>; hỏi trên phổ MS của nó có xuất hiện vạch chuyển vị McLafferty <code>m/z = 58</code> hay không? (Đáp số: <b>KHÔNG!</b> Vì mạch isopropyl chỉ dài tới cacbon <code>β</code>, không có cacbon <code>γ</code> nên không thể chuyển vị McLafferty — giúp phân biệt ngay cả <i>pentan-2-on</i> với <i>3-metylbutan-2-on</i>!).'
-        },
-        2: {
-          howToThinkHtml: 'Nhìn cụm peak ion phân tử cách nhau <code>2 đơn vị (M, M+2, M+4...)</code> trên phổ MS là lập tức nghĩ tới <b>Clo (3:1)</b> và <b>Brom (1:1)</b> (vì Flo <code>¹⁹F</code> và Iot <code>¹²⁷I</code> đều chỉ có <b>1 đồng vị tự nhiên duy nhất 100%</b> nên không bao giờ tạo vạch <code>M+2</code>!).',
-          theoryApplyHtml: 'Đa thức <code>(3 + x)ᵐ(1 + x)ⁿ</code> giải được mọi tổ hợp: ví dụ <code>CHCl₃</code> (3 Clo) có <code>(3 + x)³ = 27 : 27 : 9 : 1</code>!',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Một hợp chất hữu cơ chứa brom và clo cho cụm 4 vạch <code>M : M+2 : M+4 : M+6</code> có tỉ lệ cường độ <code>3 : 7 : 5 : 1</code>. Hãy xác định số nguyên tử Cl và Br trong phân tử! (Đáp số: Phân tích nhân tử <code>3 + 7x + 5x² + x³ = (3 + x)(1 + x)²</code> ⇒ chứa <b>1 nguyên tử Cl và 2 nguyên tử Br</b>!).'
-        },
-        3: {
-          howToThinkHtml: 'Sau khi tính xong <code>DBE</code> từ công thức phân tử, nếu đề cho biết các nhóm chức có mặt thì luôn làm phép cộng kiểm tra ngược <code>∑(vòng + liên kết π)</code> để chắc chắn 100% không cộng trừ nhầm!',
-          theoryApplyHtml: 'Quy tắc Nitơ là bộ lọc chống sai số tuyệt vời: số nguyên tử N lẻ ↔ <code>M</code> lẻ; số nguyên tử N chẵn (hoặc bằng 0) ↔ <code>M</code> chẵn.',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Tính độ bất bão hòa <code>DBE</code> của phân tử cafein <code>C₈H₁₀N₄O₂</code> và cho biết khối lượng phân tử danh định của cafein là chẵn hay lẻ (Đáp số: <code>DBE = 8 + 1 − (10 − 4)/2 = 6</code>; có 4 nguyên tử N chẵn nên <code>M = 194</code> là số chẵn!).'
-        },
-        4: {
-          howToThinkHtml: 'Hai quy luật cốt lõi của định luật Hooke hồng ngoại: (1) Liên kết càng bội thì lò xo càng cứng (<code>k<sub>ba</sub> &gt; k<sub>đôi</sub> &gt; k<sub>đơn</sub></code> ⇒ <code>ν̃(C≡C ~2150) &gt; ν̃(C=C ~1650) &gt; ν̃(C–C ~1100 cm⁻¹)</code>); (2) Nguyên tử càng nhẹ thì khối lượng rút gọn <code>μ</code> càng nhỏ nên số sóng càng cao (<code>C–H ~3000 &gt; C–D ~2216 &gt; C–Cl ~750 cm⁻¹</code>)!',
-          theoryApplyHtml: 'Tỉ số <code>√(μ₁ / μ₂)</code> khử sạch mọi hệ số chuyển đổi đơn vị u sang kg hay tốc độ ánh sáng <code>c</code>!',
-          extensionHtml: '<b>Bài toán mở rộng:</b> Liên kết <code>¹²C≡¹⁴N</code> trong hợp chất nitril hấp thụ tại <code>2250 cm⁻¹</code>. Nếu đánh dấu đồng vị kép thành <code>¹³C≡¹⁵N</code> (lấy <code>m = 13.0, 15.0 u</code>), đỉnh hấp thụ IR dịch xuống bao nhiêu <code>cm⁻¹</code>? (Đáp số: <code>μ₁ = 84/13, μ₂ = 195/28 ⇒ ν̃₂ = 2250 × √[(84/13)/(195/28)] = 2167 cm⁻¹</code>!).'
         }
       }
     },
@@ -3115,7 +3089,7 @@
         },
         2: {
           howToThinkHtml: 'Quy trình 3 câu hỏi vàng giải mọi bài toán lập thể Diels–Alder trong 20 giây:<br/>1) Trên <b>đien <i>s-cis</i></b>: hai nhóm thế đầu mạch là <i>(out, out) / (in, in)</i> → <b>cis</b>, hay <i>(out, in)</i> → <b>trans</b>?<br/>2) Trên <b>đienophin</b>: <i>cis (Z)</i> → giữ nguyên <b>cis</b> (có tách cặp <i>endo ≠ exo</i>), hay <i>trans (E)</i> → giữ nguyên <b>trans</b>?<br/>3) Ghép lên vòng 6 cạnh rồi tìm mặt phẳng gương <code>σ</code>: nếu có <code>σ</code> là <b>meso (1 chất)</b>, không có <code>σ</code> là <b>cặp đối quang (2 chất)</b>!',
-          theoryApplyHtml: 'Với đien đối xứng <code>C<sub>2v</sub></code> cộng đienophin <i>trans</i> đối xứng <code>C<sub>2h</sub></code>, hai chế độ tiếp cận <i>endo-trái/exo-phải</i> và <i>exo-trái/endo-phải</i> luôn là hai chất đối quang gương của nhau!',
+          theoryApplyHtml: 'Theo quy tắc bảo toàn đối xứng obitan Woodward–Hoffmann cho đóng vòng nhiệt đồng bộ cùng mặt <code>[π4<sub>s</sub> + π2<sub>s</sub>]</code>, cấu hình tương đối của 4 tâm bất đối mới bị khóa cứng 100%: cặp nhóm metyl <code>(out, out)</code> trên đien phẳng <i>s-cis</i> đối xứng <code>C<sub>2v</sub></code> bắt buộc chuyển thành <code>(3,6)-cis</code>, còn cặp <code>–CN</code> trên đienophin <i>trans</i> đối xứng tâm <code>C<sub>2h</sub></code> bắt buộc giữ nguyên <code>(4,5)-trans</code>. Vì đienophin <i>trans</i> luôn đặt đồng thời 1 nhóm <code>–CN</code> hướng <i>endo</i> và 1 nhóm <code>–CN</code> hướng <i>exo</i> nên hai chế độ tiếp cận không tạo đồng phân dia mà tạo đúng <b>1 cặp đối quang racemic nhóm điểm <code>C₁</code> (<code>2</code> đồng phân)</b>!',
           extensionHtml: '<b>Bài toán mở rộng:</b> Thay <code>(E)-fumaronitril</code> ở Bài 2 bằng đồng phân <i>cis</i> là <code>(Z)-maleonitril</code>, phản ứng với <code>(2E,4E)-hexa-2,4-đien</code> tạo ra bao nhiêu đồng phân lập thể và chúng có tính quang hoạt không? (Đáp số: Vẫn tạo ra <b><code>2</code> đồng phân lập thể</b>, nhưng cả hai đều là hợp chất <b><i>meso</i> không quang hoạt</b> quan hệ đồng phân dia với nhau: một đồng phân <i>endo</i> <code>all-cis</code> và một đồng phân <i>exo</i> <code>cis-anti-cis</code>!).'
         },
         3: {
@@ -3125,8 +3099,34 @@
         },
         4: {
           howToThinkHtml: 'Luôn vẽ sơ đồ nhánh như một "dòng sông hợp lưu": hiệu suất dọc theo cùng một nhánh thì <b>nhân nối tiếp</b>, còn hai nhánh chảy song song tới ngã ba sông thì phải <b>so sánh lượng mol <code>min(n<sub>X</sub>, n<sub>Y</sub>)</code></b> tại ngã ba rồi mới nhân hiệu suất đoạn sông chính cuối cùng!',
-          theoryApplyHtml: 'Định lý <code>H = h<sup>LLS</sup></code> chứng minh vì sao chia một chuỗi tuyến tính <code>2n</code> bước thành 2 nhánh hội tụ cân đối sẽ khuếch đại hiệu suất lên gấp <code>1 ÷ h<sup>n−1</sup></code> lần!',
+          theoryApplyHtml: 'Định lý Chuỗi Tuyến Tính Dài Nhất (<b>Longest Linear Sequence</b>: <code>H<sub>conv</sub> = h<sup>L<sub>LLS</sub></sup></code>) chỉ đạt giá trị cực đại này khi tại mọi nút ghép hội tụ <code>X + Y ⟶ T</code>, các nhánh phụ song song đều cung cấp đủ số mol theo hợp thức (<code>n<sub>Y</sub> ≥ n<sub>X</sub></code> cho ghép <code>1 : 1</code>) để nhánh chứa nguyên liệu chuẩn <code>M₁</code> không bị thiếu tác chất ghép! Khi chia một chuỗi tuyến tính <code>2n</code> bước thành 2 nhánh hội tụ cân đối (giảm độ sâu đường đi từ <code>2n</code> xuống <code>n + 1</code>), hiệu suất tổng được khuếch đại lên gấp <code>h<sup>n+1</sup> ÷ h<sup>2n</sup> = 1 ÷ h<sup>n−1</sup></code> lần (với <code>n = 3, h = 0.80</code> tăng gấp <code>1 ÷ 0.80² = 1.5625</code> lần!).',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu phân tử lớn gồm 4 mảnh ghép đối xứng bậc hai: bước 1 điều chế song song 4 mảnh <code>A, B, C, D</code> (mỗi mảnh tốn 2 bước, <code>80%/bước</code>); bước 2 ghép song song <code>A+B → AB</code> và <code>C+D → CD</code> (<code>80%/bước</code>); bước 3 ghép <code>AB + CD → T</code> (<code>80%</code>). Chuỗi <code>LLS</code> dài mấy bước và hiệu suất đạt bao nhiêu so với tổng hợp tuyến tính 11 bước cùng số phản ứng? (Đáp số: Tổng cộng có tới <code>4×2 + 2 + 1 = 11</code> phản ứng, tuyến tính 11 bước chỉ đạt <code>0.80¹¹ = 8.59%</code>, trong khi sơ đồ hội tụ nhị phân 2 tầng có <code>LLS = 2 + 1 + 1 = 4</code> bước đạt <code>0.80⁴ = 40.96%</code> — cao gấp gần <b><code>4.8</code> lần</b>!).'
+        }
+      }
+    },
+    406: {
+      theoryConditionsHtml: 'Công thức <code>DBE = C + 1 − (H + X − N)/2</code> giả định các nguyên tố ở trạng thái hóa trị cộng hóa trị tiêu chuẩn thấp nhất (<code>C = 4, N = 3, O/S = 2, H/X = 1</code>). Nếu phân tử chứa nguyên tố ở mức oxi hóa mở rộng bát tử (như <code>S(VI)</code> trong nhóm sunfon <code>–SO₂–</code>, <code>P(V)</code> trong <code>R₃P=O</code> hay muối amoni bậc bốn <code>R₄N⁺Cl⁻</code>), hãy đưa về dạng công thức cấu tạo cộng hóa trị tương đương hoặc đếm trực tiếp từ khung liên kết!',
+      applicationsBoostHtml: '<b>Liên hệ kỹ thuật – nghiên cứu hiện đại:</b> Kính viễn vọng không gian <b>James Webb (JWST)</b> đang hoạt động ngoài vũ trụ chính là một máy quang phổ hồng ngoại khổng lồ: bằng cách đọc các vạch hấp thụ dao động IR của <code>CH₄, CO₂, H₂O, SO₂</code> và hợp chất lưu huỳnh đi xuyên qua khí quyển các ngoại hành tinh cách Trái Đất hàng trăm năm ánh sáng, các nhà hóa học thiên thể giải mã thành phần khí quyển mà không cần bay tới đó!',
+      problems: {
+        1: {
+          howToThinkHtml: 'Thứ tự chuẩn 3 bước khi mở bất kỳ đề bài phổ tổng hợp nào của UKChO / IChO:<br/><b>Bước 1:</b> Tính ngay <code>DBE</code> từ công thức phân tử (nếu <code>DBE ≥ 4</code> nghi ngờ ngay vòng benzen!).<br/><b>Bước 2:</b> Quét phổ <b>IR</b> ở 3 vùng vàng: <code>3200–3600 (O–H, N–H)</code>, <code>2100–2260 (C≡C, C≡N)</code> và <code>1650–1780 cm⁻¹ (C=O)</code>.<br/><b>Bước 3:</b> Tính hiệu số khối lượng bị mất <code>Δm = M − (m/z)</code> trên phổ <b>MS</b> (mất <code>15 = CH₃</code>, mất <code>18 = H₂O</code>, mất <code>28 = C₂H₄/CO</code>, mất <code>29 = C₂H₅/CHO</code>, mất <code>43 = C₃H₇/CH₃CO</code>)!',
+          theoryApplyHtml: 'Điều kiện cấu trúc bắt buộc để hợp chất cacbonyl xảy ra <b>chuyển vị McLafferty</b> trên phổ khối <code>EI-MS</code> là mạch nhánh gắn vào nhóm <code>C=O</code> phải đủ dài để chứa <b>ít nhất một nguyên tử hiđro ở cacbon vị trí <code>γ</code></b> (<code>H<sub>γ</sub></code> chuyển sang oxy cacbonyl qua trạng thái chuyển tiếp vòng 6 cạnh đồng thời cắt đứt liên kết <code>C<sub>α</sub>–C<sub>β</sub></code> tách olefin trung hòa). Trong các đồng phân <code>C₅H₁₀O</code> (<code>DBE = 1, IR = 1718 cm⁻¹</code>), sự đồng hiện diện của base peak lẻ cắt <code>α</code> <code>[CH₃C≡O]⁺ (m/z = 43)</code> và mảnh ion-gốc khối lượng chẵn McLafferty <code>[CH₂=C(OH)CH₃]⁺• (m/z = 58)</code> loại trừ tuyệt đối <i>pentan-3-on</i> (không có <code>C<sub>γ</sub></code>), khóa cứng duy nhất <i>pentan-2-on</i> (<code>k = 2</code>)!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Đồng phân xeton mạch nhánh <i>3-metylbutan-2-on</i> (<code>CH₃–CO–CH(CH₃)₂</code>) cũng có nhóm <code>CH₃CO–</code> cho vạch <code>m/z = 43</code>; hỏi trên phổ MS của nó có xuất hiện vạch chuyển vị McLafferty <code>m/z = 58</code> hay không? (Đáp số: <b>KHÔNG!</b> Vì mạch isopropyl chỉ dài tới cacbon <code>β</code>, không có cacbon <code>γ</code> nên không thể chuyển vị McLafferty — giúp phân biệt ngay cả <i>pentan-2-on</i> với <i>3-metylbutan-2-on</i>!).'
+        },
+        2: {
+          howToThinkHtml: 'Nhìn cụm peak ion phân tử cách nhau <code>2 đơn vị (M, M+2, M+4...)</code> trên phổ MS là lập tức nghĩ tới <b>Clo (3:1)</b> và <b>Brom (1:1)</b> (vì Flo <code>¹⁹F</code> và Iot <code>¹²⁷I</code> đều chỉ có <b>1 đồng vị tự nhiên duy nhất 100%</b> nên không bao giờ tạo vạch <code>M+2</code>!).',
+          theoryApplyHtml: 'Phương pháp hàm sinh đa thức đồng vị <code>G(x) = (3 + x)ᵐ(1 + x)ⁿ</code> (với số mũ của <code>x</code> đếm số hạt nhân halogen nặng <code>³⁷Cl</code> hoặc <code>⁸¹Br</code> mỗi hạt tăng <code>+2 u</code>) dựa trên sự phân bố <b>độc lập thống kê</b> của các đồng vị tự nhiên (<code>³⁵Cl : ³⁷Cl ≈ 3 : 1</code>, <code>⁷⁹Br : ⁸¹Br ≈ 1 : 1</code>) và bỏ qua vệ tinh <code>M + 1</code> rất nhỏ của <code>¹³C</code> (<code>1.1%</code> mỗi C). Phép nhân đa thức tự động cộng gộp mọi tổ hợp đồng khối lượng cho bất kỳ phân tử đa halogen nào: <code>C₂H₄BrCl</code> có <code>(3 + x)(1 + x) = 3 + 4x + x² → 3 : 4 : 1</code>, hay <code>CHCl₃</code> (3 Clo) có <code>(3 + x)³ → 27 : 27 : 9 : 1</code>!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Một hợp chất hữu cơ chứa brom và clo cho cụm 4 vạch <code>M : M+2 : M+4 : M+6</code> có tỉ lệ cường độ <code>3 : 7 : 5 : 1</code>. Hãy xác định số nguyên tử Cl và Br trong phân tử! (Đáp số: Phân tích nhân tử <code>3 + 7x + 5x² + x³ = (3 + x)(1 + x)²</code> ⇒ chứa <b>1 nguyên tử Cl và 2 nguyên tử Br</b>!).'
+        },
+        3: {
+          howToThinkHtml: 'Sau khi bấm công thức tính <code>DBE = c + 1 − (h + x − n) ÷ 2</code> từ công thức phân tử của một dược chất đa dị nguyên tử, nếu đề đã mô tả các nhóm chức có mặt (nhân thơm, chức amit, ancol, amin...), hãy luôn thực hiện hai phép kiểm toán độc lập trong 5 giây: cộng trực tiếp <code>∑(số vòng + số liên kết π)</code> trên cấu tạo và kiểm tra tính chẵn/lẻ khối lượng theo <b>Quy tắc Nitơ</b>!',
+          theoryApplyHtml: 'Công thức <code>DBE = c + 1 − (h + x − n) ÷ 2</code> áp dụng cho phân tử cộng hóa trị trung hòa với hóa trị tiêu chuẩn (<code>C = 4, N = 3, O = 2, H = Cl = 1</code>), trong đó <code>DBE</code> bắt buộc là <b>số nguyên không âm</b> — điều kiện này tương đương với việc <code>(h + x − n)</code> luôn chẵn và dẫn trực tiếp tới <b>Quy tắc Nitơ (Nitrogen Rule)</b>: hợp chất chứa <code>C, H, O, S, Halogen</code> có số nguyên tử Nitơ chẵn (như <code>n = 2</code> ở đây) bắt buộc có khối lượng phân tử danh định <code>M</code> là số chẵn (<code>M = 256 u</code> với <code>³⁵Cl</code>), còn có số Nitơ lẻ thì <code>M</code> bắt buộc là số lẻ!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Tính độ bất bão hòa <code>DBE</code> của phân tử cafein <code>C₈H₁₀N₄O₂</code> và cho biết khối lượng phân tử danh định của cafein là chẵn hay lẻ (Đáp số: <code>DBE = 8 + 1 − (10 − 4)/2 = 6</code>; có 4 nguyên tử N chẵn nên <code>M = 194</code> là số chẵn!).'
+        },
+        4: {
+          howToThinkHtml: 'Hai quy luật cốt lõi của định luật Hooke hồng ngoại: (1) Liên kết càng bội thì lò xo càng cứng (<code>k<sub>ba</sub> &gt; k<sub>đôi</sub> &gt; k<sub>đơn</sub></code> ⇒ <code>ν̃(C≡C ~2150) &gt; ν̃(C=C ~1650) &gt; ν̃(C–C ~1100 cm⁻¹)</code>); (2) Nguyên tử càng nhẹ thì khối lượng rút gọn <code>μ</code> càng nhỏ nên số sóng càng cao (<code>C–H ~3000 &gt; C–D ~2216 &gt; C–Cl ~750 cm⁻¹</code>)!',
+          theoryApplyHtml: 'Hệ thức dịch chuyển đồng vị hồng ngoại <code>ν̃₂ ÷ ν̃₁ = √(μ₁ ÷ μ₂)</code> dựa trên hai điều kiện vật lý nền tảng: (1) <b>xấp xỉ đoạn nhiệt Born–Oppenheimer</b> bảo đảm thế năng điện tử và hằng số lực lò xo <code>k</code> không đổi khi thay <code>¹H</code> bằng <code>²D</code> (cùng điện tích hạt nhân <code>Z = 1</code>); và (2) <b>xấp xỉ dao động cục bộ hai vật</b> (tần số kéo–nén <code>C–H / C–D</code> rất cao và <code>H/D</code> nhẹ hơn cụm <code>–CCl₃</code> hàng chục lần nên dao động cô lập trên cặp <code>¹²C–¹H/²D</code>). Lập tỉ số không thứ nguyên <code>√(μ₁/μ₂) = √(7/13)</code> giúp khử sạch mọi hệ số đổi đơn vị <code>u → kg</code> và tốc độ ánh sáng <code>c</code>!',
+          extensionHtml: '<b>Bài toán mở rộng:</b> Liên kết <code>¹²C≡¹⁴N</code> trong hợp chất nitril hấp thụ tại <code>2250 cm⁻¹</code>. Nếu đánh dấu đồng vị kép thành <code>¹³C≡¹⁵N</code> (lấy <code>m = 13.0, 15.0 u</code>), đỉnh hấp thụ IR dịch xuống bao nhiêu <code>cm⁻¹</code>? (Đáp số: <code>μ₁ = 84/13, μ₂ = 195/28 ⇒ ν̃₂ = 2250 × √[(84/13)/(195/28)] = 2167 cm⁻¹</code>!).'
         }
       }
     },
@@ -3136,7 +3136,7 @@
       problems: {
         1: {
           howToThinkHtml: 'Ba bước bất khả chiến bại cho mọi bài toán <code>qNMR</code>: (1) Khoanh tròn đúng nhóm chức tạo ra đỉnh phổ đang xét để đếm chính xác <code>N</code> (đừng lấy tổng H của cả công thức phân tử!); (2) Tính ngay chỉ số "diện tích trên 1H" <code>i = I ÷ N</code> cho từng đỉnh; (3) Tỉ số <code>i<sub>A</sub> : i<sub>B</sub></code> chính là tỉ số mol <code>n<sub>A</sub> : n<sub>B</sub></code>!',
-          theoryApplyHtml: 'Để chọn chất chuẩn nội <code>qNMR</code> lý tưởng (như đimetyl sunfon, axit maleic hoặc 1,3,5-trimetoxibenzen), đỉnh của chuẩn nội phải là vạch đơn <i>singlet</i> nằm ở vùng trống không chồng lấn với bất kỳ đỉnh nào của mẫu phân tích.',
+          theoryApplyHtml: 'Để chọn chất chuẩn nội <code>qNMR</code> lý tưởng (như đimetyl sunfon, axit maleic hoặc 1,3,5-trimetoxibenzen), đỉnh của chuẩn nội phải là vạch đơn <i>singlet</i> nằm ở vùng trống không chồng lấn với bất kỳ đỉnh nào của mẫu phân tích, đồng thời thời gian chờ hồi phục giữa các xung kích thích phải đủ dài (<code>d₁ ≥ 5 T₁</code>) để diện tích tích phân tỉ lệ tuyến tính tuyệt đối với nồng độ mol proton.',
           extensionHtml: '<b>Bài toán mở rộng:</b> Nếu mẫu metyl pivalat đem cân ở Bài 1 có khối lượng cân thực tế trên cân phân tích là <code>90.0 mg</code> (do lẫn một ít muối vô cơ ẩm không có tín hiệu ở <code>1.20 ppm</code> và không ảnh hưởng chuẩn nội), hãy tính độ tinh khiết phần trăm khối lượng của mẫu metyl pivalat đó! (Đáp số: Khối lượng metyl pivalat nguyên chất xác định từ <code>qNMR</code> là <code>87.0 mg ⇒ Độ tinh khiết = (87.0 ÷ 90.0) × 100% = 96.67%</code>!).'
         },
         2: {
