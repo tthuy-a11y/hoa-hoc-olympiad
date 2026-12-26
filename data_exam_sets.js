@@ -1,6 +1,6 @@
 /* ==========================================================================
    HÓA HỌC OLYMPIAD STUDIO — 12 BỘ ĐỀ THI TUYỂN CHỌN ĐA CẤP ĐỘ (96 CÂU HỎI)
-   & HỆ THỐNG SINH PHIẾU LUYỆN BIẾN SỐ ĐỘNG (12 PARAMETRIC DRILL GENERATORS)
+   & HỆ THỐNG SINH PHIẾU LUYỆN BIẾN SỐ ĐỘNG (32 PARAMETRIC DRILL GENERATORS)
    ========================================================================== */
 
 (function () {
@@ -1792,12 +1792,12 @@
   ];
 
   /* ========================================================================
-     PHẦN 2: 12 BỘ SINH BÀI TẬP BIẾN SỐ ĐỘNG (PARAMETRIC DRILL GENERATORS)
-     Phủ 12 chuyên đề trọng tâm xuyên suốt 4 Cấp độ (3 bộ / Cấp độ):
-       • Cấp 1: 101 (Phổ đồng vị), 103 (Pha trộn đường chéo), 108 (Ống đo khí Eudiometer)
-       • Cấp 2: 203 (Đồ thị CO₂ + kiềm), 204 (Đồ thị lưỡng tính Al(OH)₃), 207 (Trắc quang Beer–Lambert)
-       • Cấp 3: 302 (Quy đổi nguyên tử Fe–O), 303 (Hệ đệm Henderson–Hasselbalch), 307 (Nghiệm lạnh Raoult)
-       • Cấp 4: 402 (Điện phân Faraday đa ion), 403 (Động học Arrhenius), 408 (Định lượng phổ qNMR)
+     PHẦN 2: 32 BỘ SINH BÀI TẬP BIẾN SỐ ĐỘNG (PARAMETRIC DRILL GENERATORS)
+     Phủ trọn 100% (32/32 chuyên đề) xuyên suốt 4 Cấp độ (8 bộ / Cấp độ):
+       • Cấp 1 (101–108): Đồng vị, Bảo toàn khối lượng, Đường chéo, Nhiệt phản ứng, Đốt cháy hữu cơ, Chiết KD, Kháng axit pH, Eudiometer
+       • Cấp 2 (201–208): Bảng tuần hoàn, Khử oxit CO, Đồ thị CO₂, Đồ thị Al(OH)₃, Xà phòng hóa este, Muối ngậm nước, Beer–Lambert, Giản đồ TGA
+       • Cấp 3 (301–308): Tinh thể FCC/BCC, Quy đổi Fe–O, Đệm pH, Gibbs–Kp, Quay cực Biot %ee, Chuẩn độ KIO₃, Nghiệm lạnh Raoult, Chu trình Born–Haber
+       • Cấp 4 (401–408): Trường tinh thể CFSE, Điện phân Faraday, Động học Arrhenius, Tách Ksp theo pH, Thủy phân kiềm peptit, Phổ IR Hooke, Diels–Alder Eyring, Phổ qNMR
      ======================================================================== */
   const ensureRng = (rng) => (rng && typeof rng.pick === 'function' && typeof rng.int === 'function')
     ? rng
@@ -1843,6 +1843,43 @@
       };
     },
 
+    // 102: Bảo toàn khối lượng muối clorua khan khi hòa tan hỗn hợp hai kim loại hóa trị II vào HCl
+    102: function (rng) {
+      rng = ensureRng(rng);
+      const pairs = [
+        { m1Sym: 'Mg', m1Name: 'magie', mw1: 24.0, m2Sym: 'Fe', m2Name: 'sắt', mw2: 56.0 },
+        { m1Sym: 'Mg', m1Name: 'magie', mw1: 24.0, m2Sym: 'Zn', m2Name: 'kẽm', mw2: 65.0 },
+        { m1Sym: 'Fe', m1Name: 'sắt', mw1: 56.0, m2Sym: 'Zn', m2Name: 'kẽm', mw2: 65.0 }
+      ];
+      const pr = rng.pick(pairs);
+      const n1 = +(rng.pick([2, 3, 4, 5]) * 0.05).toFixed(2);
+      const n2 = +(rng.pick([2, 3, 4, 5]) * 0.05).toFixed(2);
+      const nH2 = +(n1 + n2).toFixed(2);
+      const mMetal = +(n1 * pr.mw1 + n2 * pr.mw2).toFixed(2);
+      const vH2 = +(nH2 * 24.79).toFixed(4);
+      const vH2Disp = Number(vH2.toFixed(4)).toString();
+      const mCl = +(nH2 * 71.0).toFixed(2);
+      const mSalt = +(mMetal + mCl).toFixed(2);
+      const ansStr = Number.isInteger(mSalt) ? mSalt.toFixed(1) : mSalt.toFixed(2).replace(/0$/, '');
+      const acc = [String(mSalt), ansStr, mSalt.toFixed(2), ansStr.replace('.', ','), mSalt.toFixed(2).replace('.', ',')];
+      return {
+        title: `Bảo Toàn Khối Lượng Muối Clorua Khan Từ Hỗn Hợp (${pr.m1Sym}, ${pr.m2Sym}) + HCl`,
+        statementHtml: `Hòa tan hoàn toàn <code>${mMetal} g</code> hỗn hợp bột gồm hai kim loại <b>${pr.m1Name} (<code>${pr.m1Sym}</code>)</b> và <b>${pr.m2Name} (<code>${pr.m2Sym}</code>)</b> vào dung dịch axit <code>HCl</code> lấy dư. Sau khi phản ứng kết thúc, thu được <code>${vH2Disp} L</code> khí <code>H₂</code> ở đkc (<code>25 °C, 1 bar</code>, thể tích mol khí <code>24.79 L/mol</code>) và dung dịch muối clorua <code>X</code>. Cô cạn cẩn thận dung dịch <code>X</code> trong khí quyển trơ, tính khối lượng hỗn hợp muối clorua khan thu được (cho <code>${pr.m1Sym} = ${pr.mw1}, ${pr.m2Sym} = ${pr.mw2}, H = 1.0, Cl = 35.5</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mSalt, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính <code>n(H₂) = ${vH2Disp} ÷ 24.79 = ${nH2.toFixed(2)} mol</code>. Bảo toàn nguyên tố Hiđro suy ra <code>n(HCl phản ứng) = 2·n(H₂)</code> và áp dụng công thức muối clorua khan: <code>m<sub>muối</sub> = m<sub>KL</sub> + 71.0 · n(H₂)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt dữ kiện &amp; Quy đổi số mol khí chuẩn đkc):</b> Khối lượng hỗn hợp hai kim loại ban đầu là <code>m<sub>KL</sub> = ${mMetal} g</code>. Số mol khí hiđro thoát ra ở đkc (<code>24.79 L/mol</code>) là <code>n(H₂) = ${vH2Disp} ÷ 24.79 = ${nH2.toFixed(2)} mol</code> (khối lượng khí <code>m(H₂) = ${nH2.toFixed(2)} × 2.0 = ${(nH2 * 2).toFixed(2)} g</code>).</p>` +
+          `<p><b>Bước 2 (Bảo toàn nguyên tố Hiđro &amp; Định luật Bảo toàn Khối lượng):</b> Toàn bộ nguyên tử <code>H</code> trong phân tử <code>HCl</code> đã phản ứng chuyển hết thành khí <code>H₂↑</code> (<code>M(HCl) = 1.0 + 35.5 = 36.5 g/mol</code>):</p>` +
+          `<div class="math-block"><code>${pr.m1Sym}, ${pr.m2Sym} + 2HCl</code> ${rxn('')} <code>MCl₂ + H₂↑</code> &nbsp;⇒&nbsp; <code>n(HCl) = 2 · n(H₂)</code> ; <code>n(Cl⁻ trong muối) = 2 · n(H₂)</code><br/><code>m<sub>muối khan</sub> = m<sub>KL</sub> + m(HCl) − m(H₂) = m<sub>KL</sub> + (2 × 36.5 − 2.0) · n(H₂) = m<sub>KL</sub> + 71.0 · n(H₂)</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Thế <code>m<sub>KL</sub> = ${mMetal} g</code> và <code>n(H₂) = ${nH2.toFixed(2)} mol</code> vào biểu thức bảo toàn:</p>` +
+          `<div class="math-block"><code>m(Cl⁻) = 71.0 × ${nH2.toFixed(2)} = ${mCl.toFixed(2)} g</code> &nbsp;⇒&nbsp; <code>m<sub>muối khan</sub> = ${mMetal} + ${mCl.toFixed(2)}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng hệ phương trình thành phần &amp; Bẫy cần tránh):</b> Giải hệ <code>n(${pr.m1Sym}) + n(${pr.m2Sym}) = ${nH2.toFixed(2)}</code> và <code>${pr.mw1}·n(${pr.m1Sym}) + ${pr.mw2}·n(${pr.m2Sym}) = ${mMetal}</code> cho nghiệm dương thực tế <code>n(${pr.m1Sym}) = ${n1.toFixed(2)} mol, n(${pr.m2Sym}) = ${n2.toFixed(2)} mol</code>; tổng khối lượng <code>${pr.m1Sym}Cl₂ + ${pr.m2Sym}Cl₂ = ${n1.toFixed(2)}×${pr.mw1 + 71} + ${n2.toFixed(2)}×${pr.mw2 + 71} = ${ansStr} g</code> (khớp 100%; tránh bẫy cộng nhầm <code>35.5 · n(H₂)</code> do quên hệ số <code>2</code> nguyên tử Clo tương ứng với <code>1</code> phân tử <code>H₂</code>!).</p>`
+      };
+    },
+
     // 103: Quy tắc đường chéo pha trộn dung dịch
     103: function (rng) {
       rng = ensureRng(rng);
@@ -1874,6 +1911,160 @@
           `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Thay <code>m₁ = ${m1} g</code>, <code>C₁% = ${c1}%</code>, <code>C₂% = ${c2}%</code> và <code>C% = ${cTarget}%</code> vào hệ thức đường chéo:</p>` +
           `<div class="math-block">${frac(`${m1}`, 'm₂')} = ${frac(`${c2} − ${cTarget}`, `${cTarget} − ${c1}`)} = ${frac(String(gap2), String(gap1))} &nbsp;⇒&nbsp; <code>m₂</code> = ${m1} × ${frac(String(gap1), String(gap2))} = <b>${ansStr} g</b></div>` +
           `<p><b>Bước 4 (Thử lại bảo toàn chất tan &amp; Bẫy cần tránh):</b> Tổng khối lượng <code>NaCl</code> sau trộn là <code>m<sub>ct</sub> = ${mSolute1} + (${ansStr} × ${c2}%) = ${mSolute1} + ${mSolute2} = ${mSoluteTot} g</code> trên tổng khối lượng dung dịch <code>m<sub>dd</sub> = ${m1} + ${ansStr} = ${mTotal} g</code>, cho nồng độ <code>(${mSoluteTot} ÷ ${mTotal}) × 100% = ${cTarget}%</code> (khớp 100%; tránh bẫy viết thuận tỉ lệ <code>m₁ ÷ m₂ = (C% − C₁%) ÷ (C₂% − C%)</code> bị đảo ngược tử – mẫu!).</p>`
+      };
+    },
+
+    // 104: Nhiệt lượng kế cốc xốp xác định nhiệt độ cuối của dung dịch tỏa nhiệt / thu nhiệt
+    104: function (rng) {
+      rng = ensureRng(rng);
+      const reagents = [
+        { formula: 'CaO', name: 'vôi sống khan', mw: 56.0, dH: -65.0, eq: `<code>CaO(r) + H₂O(l)</code> ${rxn('')} <code>Ca(OH)₂(dd)</code>`, typeLabel: 'tỏa nhiệt' },
+        { formula: 'NaOH', name: 'natri hiđroxit rắn', mw: 40.0, dH: -44.5, eq: `<code>NaOH(r)</code> ${rxn('H₂O')} <code>Na⁺(dd) + OH⁻(dd)</code>`, typeLabel: 'tỏa nhiệt' },
+        { formula: 'NH₄NO₃', name: 'muối amoni nitrat khan', mw: 80.0, dH: 25.6, eq: `<code>NH₄NO₃(r)</code> ${rxn('H₂O')} <code>NH₄⁺(dd) + NO₃⁻(dd)</code>`, typeLabel: 'thu nhiệt' },
+        { formula: 'KCl', name: 'muối kali clorua khan', mw: 74.5, dH: 17.2, eq: `<code>KCl(r)</code> ${rxn('H₂O')} <code>K⁺(dd) + Cl⁻(dd)</code>`, typeLabel: 'thu nhiệt' }
+      ];
+      const rg = rng.pick(reagents);
+      const nMol = rng.pick([0.10, 0.15, 0.20, 0.25]);
+      const mSample = +(nMol * rg.mw).toFixed(2);
+      const t0 = rng.pick([20.0, 22.0, 24.0, 25.0]);
+      const mSol = rng.pick([200, 250, 300, 400]);
+      const cSpec = 4.18;
+      const qSolJ = -nMol * rg.dH * 1000;
+      const dT = qSolJ / (mSol * cSpec);
+      const tFinal = +(t0 + dT).toFixed(1);
+      const ansStr = tFinal.toFixed(1);
+      return {
+        title: `Nhiệt Lượng Kế Cốc Xốp Với Quá Trình Hòa Tan ${rg.formula} (${rg.typeLabel})`,
+        statementHtml: `Cho nhanh <code>${mSample} g</code> <b>${rg.name} (<code>${rg.formula}</code>, <code>M = ${rg.mw.toFixed(1)} g/mol</code>)</b> vào nhiệt lượng kế cốc xốp cách nhiệt lý tưởng chứa nước ở nhiệt độ ban đầu <code>t₀ = ${t0.toFixed(1)} °C</code>, khuấy nhẹ cho tới khi tan hết tạo thành <code>${mSol} g</code> dung dịch đồng nhất. Biết biến thiên enthalpy chuẩn của quá trình là <code>ΔH° = ${rg.dH > 0 ? '+' : '−'}${Math.abs(rg.dH).toFixed(1)} kJ/mol</code> và nhiệt dung riêng của dung dịch thu được là <code>c = 4.18 J/(g·°C)</code>. Tính nhiệt độ cuối cùng <code>t<sub>cuối</sub></code> của dung dịch trong cốc (theo <code>°C</code>, làm tròn đến 1 chữ số thập phân).`,
+        unit: '°C',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: tFinal, relTol: 0.006, absTol: 0.15 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính <code>n(${rg.formula}) = ${mSample} ÷ ${rg.mw.toFixed(1)} = ${nMol.toFixed(2)} mol</code>. Đổi <code>ΔH°</code> ra <code>J/mol</code>, chú ý quy ước dấu nhiệt lượng dung dịch nhận: <code>Q<sub>dd</sub> = −n · ΔH° = m<sub>dd</sub> · c · (t<sub>cuối</sub> − t₀)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt dữ kiện nhiệt lượng kế &amp; Quy đổi đơn vị chuẩn J):</b> Số mol chất rắn đem hòa tan là <code>n(${rg.formula}) = ${mSample} ÷ ${rg.mw.toFixed(1)} = ${nMol.toFixed(2)} mol</code>. Đổi enthalpy mol sang Jun: <code>ΔH° = ${rg.dH > 0 ? '+' : '−'}${Math.abs(rg.dH).toFixed(1)} kJ/mol = ${rg.dH * 1000} J/mol</code>; khối lượng toàn bộ dung dịch nhận/nhường nhiệt là <code>m<sub>dd</sub> = ${mSol} g</code> với <code>c = 4.18 J/(g·°C)</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập phương trình cân bằng nhiệt trong cốc xốp đoạn nhiệt):</b> Xét quá trình ${rg.eq} trong hệ cách nhiệt không thất thoát nhiệt ra ngoài:</p>` +
+          `<div class="math-block"><code>Q<sub>dd</sub> = −Q<sub>pư</sub> = −n · ΔH° = m<sub>dd</sub> · c · Δt</code> &nbsp;⇒&nbsp; <code>Δt</code> = ${frac('−n · ΔH°', 'm<sub>dd</sub> · c')} &nbsp;;&nbsp; <code>t<sub>cuối</sub> = t₀ + Δt</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính nhiệt lượng trao đổi <code>Q<sub>dd</sub></code> (theo <code>J</code>), độ biến thiên nhiệt độ <code>Δt</code> và suy ra <code>t<sub>cuối</sub></code>:</p>` +
+          `<div class="math-block"><code>Q<sub>dd</sub> = −(${nMol.toFixed(2)} mol) × (${rg.dH * 1000} J/mol) = ${qSolJ > 0 ? '+' : ''}${qSolJ.toFixed(0)} J</code><br/><code>Δt</code> = ${frac(`${qSolJ.toFixed(0)} J`, `${mSol} g × 4.18 J/(g·°C)`)} = ${frac(`${qSolJ.toFixed(0)}`, `${(mSol * cSpec).toFixed(1)}`)} = <code>${dT >= 0 ? '+' : ''}${dT.toFixed(2)} °C</code> &nbsp;⇒&nbsp; <code>t<sub>cuối</sub> = ${t0.toFixed(1)} + (${dT.toFixed(2)})</code> ≈ <b>${ansStr} °C</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng quy ước dấu vật lí &amp; Cảnh báo bẫy):</b> Vì <code>ΔH° ${rg.dH < 0 ? '&lt; 0 (quá trình tỏa nhiệt)' : '&gt; 0 (quá trình thu nhiệt)'}</code> nên nhiệt độ dung dịch bắt buộc <b>${rg.dH < 0 ? `tăng lên (${ansStr} °C &gt; ${t0.toFixed(1)} °C)` : `hạ xuống (${ansStr} °C &lt; ${t0.toFixed(1)} °C)`}</b> (tránh bẫy quên đổi <code>kJ</code> sang <code>J</code> làm sai lệch <code>1000</code> lần hoặc quên dấu trừ trong <code>Q<sub>dd</sub> = −n · ΔH°</code>!).</p>`
+      };
+    },
+
+    // 105: Phân tích đốt cháy Liebig hợp chất hữu cơ C, H, O qua dây chuyền bình H2SO4 đặc - KOH
+    105: function (rng) {
+      rng = ensureRng(rng);
+      const organics = [
+        { name: 'axit axetic', formula: 'C₂H₄O₂', c: 2, h: 4, o: 2 },
+        { name: 'ancol etylic', formula: 'C₂H₆O', c: 2, h: 6, o: 1 },
+        { name: 'axeton', formula: 'C₃H₆O', c: 3, h: 6, o: 1 },
+        { name: 'etyl axetat', formula: 'C₄H₈O₂', c: 4, h: 8, o: 2 },
+        { name: 'etylen glicol', formula: 'C₂H₆O₂', c: 2, h: 6, o: 2 },
+        { name: 'metyl fomat', formula: 'C₂H₄O₂', c: 2, h: 4, o: 2 },
+        { name: 'ancol propylic', formula: 'C₃H₈O', c: 3, h: 8, o: 1 }
+      ];
+      const org = rng.pick(organics);
+      const mw = org.c * 12.0 + org.h * 1.0 + org.o * 16.0;
+      const nMol = rng.pick([0.05, 0.06, 0.08, 0.10, 0.12, 0.15]);
+      const mSample = +(nMol * mw).toFixed(2);
+      const nCO2 = +(nMol * org.c).toFixed(3);
+      const nH2O = +(nMol * (org.h / 2)).toFixed(3);
+      const mH2O = +(nH2O * 18.0).toFixed(2);
+      const mCO2 = +(nCO2 * 44.0).toFixed(2);
+      const mC = +(nCO2 * 12.0).toFixed(2);
+      const mH = +(nH2O * 2.0).toFixed(2);
+      const mO = +(nMol * org.o * 16.0).toFixed(2);
+      const ansStr = Number.isInteger(mO) ? mO.toFixed(1) : mO.toFixed(2).replace(/0$/, '');
+      const acc = [String(mO), ansStr, mO.toFixed(2), ansStr.replace('.', ','), mO.toFixed(2).replace('.', ',')];
+      return {
+        title: 'Phân Tích Đốt Cháy Hữu Cơ Liebig & Định Lượng Nguyên Tố Oxy Trong Mẫu',
+        statementHtml: `Đốt cháy hoàn toàn <code>${mSample} g</code> một hợp chất hữu cơ tinh khiết <code>Z</code> (chứa các nguyên tố <code>C, H, O</code>) bằng luồng khí <code>O₂</code> khô dư. Dẫn toàn bộ sản phẩm cháy đi chậm lần lượt qua <b>Bình 1</b> đựng <code>H₂SO₄</code> đặc dư và <b>Bình 2</b> đựng dung dịch <code>KOH</code> đặc dư, thấy khối lượng Bình 1 tăng thêm <code>${mH2O} g</code> và khối lượng Bình 2 tăng thêm <code>${mCO2} g</code>. Cho <code>C = 12.0, H = 1.0, O = 16.0</code>. Tính khối lượng nguyên tố oxy <code>m(O)</code> có sẵn bên trong <code>${mSample} g</code> mẫu chất <code>Z</code> ban đầu (theo đơn vị <code>g</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mO, relTol: 0.004, absTol: 0.03 },
+        answerDisplay: ansStr,
+        hintHtml: `Bình 1 giữ lại <code>H₂O</code> (<code>n(H₂O) = ${mH2O} ÷ 18.0 = ${nH2O} mol ⇒ m(H) = 2 · n(H₂O)</code>); Bình 2 giữ lại <code>CO₂</code> (<code>n(CO₂) = ${mCO2} ÷ 44.0 = ${nCO2} mol ⇒ m(C) = 12 · n(CO₂)</code>). Lấy <code>m(Z) − m(C) − m(H)</code> để tìm <code>m(O)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Nhận diện vai trò dây chuyền bình hấp thụ Liebig &amp; Đổi số mol):</b> Bình 1 đựng <code>H₂SO₄</code> đặc hút chọn lọc toàn bộ hơi nước nên <code>m(H₂O) = ${mH2O} g ⇒ n(H₂O) = ${mH2O} ÷ 18.0 = ${nH2O} mol</code>. Bình 2 đựng <code>KOH</code> đặc hấp thụ toàn bộ khí axit <code>CO₂</code> nên <code>m(CO₂) = ${mCO2} g ⇒ n(CO₂) = ${mCO2} ÷ 44.0 = ${nCO2} mol</code>.</p>` +
+          `<p><b>Bước 2 (Bảo toàn nguyên tố C, H &amp; Cân bằng khối lượng thành phần mẫu Z):</b> Vì khí <code>O₂</code> bơm từ ngoài vào đã tham gia tạo thành <code>CO₂</code> và <code>H₂O</code>, ta <b>không được cộng trực tiếp oxy trong sản phẩm cháy</b> mà phải tách riêng <code>m(C)</code>, <code>m(H)</code> rồi trừ khỏi <code>m(Z)</code>:</p>` +
+          `<div class="math-block"><code>m(C) = 12.0 · n(CO₂)</code> &nbsp;;&nbsp; <code>m(H) = 2.0 · n(H₂O)</code> &nbsp;⇒&nbsp; <code>m(O trong Z) = m(Z) − [m(C) + m(H)]</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính khối lượng cacbon, khối lượng hiđro và suy ra khối lượng nguyên tố oxy trong mẫu <code>Z</code>:</p>` +
+          `<div class="math-block"><code>m(C) = 12.0 × ${nCO2} = ${mC} g</code> &nbsp;;&nbsp; <code>m(H) = 2.0 × ${nH2O} = ${mH} g</code><br/><code>m(O trong Z) = ${mSample} − (${mC} + ${mH}) = ${mSample} − ${(mC + mH).toFixed(2)}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng công thức thực nghiệm &amp; Cảnh báo bẫy):</b> Đổi <code>n(O) = ${ansStr} ÷ 16.0 = ${(nMol * org.o).toFixed(3)} mol</code>; lập tỉ lệ <code>n(C) : n(H) : n(O) = ${nCO2} : ${(2 * nH2O).toFixed(3)} : ${(nMol * org.o).toFixed(3)} = ${org.c} : ${org.h} : ${org.o}</code> khớp khít với ${org.name} (<code>${org.formula}</code>)! <i>Bẫy cần tránh:</i> Quên nhân <code>2</code> khi tính <code>n(H) = 2 · n(H₂O)</code> hoặc gán ngược Bình 1 hấp thụ <code>CO₂</code>.</p>`
+      };
+    },
+
+    // 106: Chiết lỏng - lỏng lặp lại nhiều bậc trong phễu chiết theo hệ số phân bố KD
+    106: function (rng) {
+      rng = ensureRng(rng);
+      const systems = [
+        { solute: 'iot (I₂)', orgSolv: 'cacbon tetraclorua (CCl₄)', kdList: [8, 12, 16] },
+        { solute: 'axit benzoic (C₆H₅COOH)', orgSolv: 'đietyl ete ((C₂H₅)₂O)', kdList: [6, 9, 14] },
+        { solute: 'caffein', orgSolv: 'điclometan (CH₂Cl₂)', kdList: [4, 8, 10] }
+      ];
+      const sys = rng.pick(systems);
+      const kd = rng.pick(sys.kdList);
+      const vAq = 100;
+      const vOrg = rng.pick([25, 50]);
+      const nSteps = rng.pick([2, 3]);
+      const m0Mg = rng.pick([400, 500, 600, 800, 1000]);
+      const q = vAq / (vAq + kd * vOrg);
+      const mRem = m0Mg * Math.pow(q, nSteps);
+      const singleQ = vAq / (vAq + kd * (nSteps * vOrg));
+      const mSingle = m0Mg * singleQ;
+      const ansVal = +mRem.toFixed(2);
+      const ansStr = Number.isInteger(ansVal) ? ansVal.toFixed(1) : ansVal.toFixed(2).replace(/0$/, '');
+      const acc = [String(ansVal), ansStr, mRem.toFixed(1), mRem.toFixed(2), ansStr.replace('.', ','), mRem.toFixed(2).replace('.', ',')];
+      return {
+        title: `Chiết Lỏng – Lỏng ${nSteps} Bậc Liên Tiếp Trong Phễu Chiết Với ${sys.solute}`,
+        statementHtml: `Một mẫu dung dịch nước thể tích <code>V<sub>nước</sub> = ${vAq} mL</code> hòa tan <code>m₀ = ${m0Mg} mg</code> <b>${sys.solute}</b>. Học sinh tiến hành chiết tách chất tan trong phễu chiết ở nhiệt độ không đổi bằng dung môi hữu cơ <b>${sys.orgSolv}</b> (không tan lẫn với nước, hệ số phân bố nồng độ <code>K<sub>D</sub> = C<sub>hc</sub> ÷ C<sub>nước</sub> = ${kd}</code>) theo quy trình <b>chiết lặp <code>n = ${nSteps}</code> lần liên tiếp</b>, mỗi lần đều dùng đúng <code>V<sub>hc</sub> = ${vOrg} mL</code> dung môi hữu cơ mới tinh khiết. Tính khối lượng ${sys.solute} còn sót lại trong pha nước sau <code>${nSteps}</code> lần chiết (theo đơn vị <code>mg</code>, làm tròn đến 2 chữ số thập phân nếu lẻ).`,
+        unit: 'mg',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mRem, relTol: 0.008, absTol: 0.15 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính phân số chất tan còn lại trong nước sau mỗi lần chiết: <code>q = V<sub>nước</sub> ÷ (V<sub>nước</sub> + K<sub>D</sub> · V<sub>hc</sub>) = ${vAq} ÷ (${vAq} + ${kd} × ${vOrg}) = ${q.toFixed(4)}</code>, rồi nhân lũy thừa <code>m<sub>còn</sub> = m₀ · q<sup>${nSteps}</sup></code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt thông số phễu chiết &amp; Định nghĩa hệ số phân bố Nernst):</b> Khối lượng chất tan ban đầu trong <code>V<sub>nước</sub> = ${vAq} mL</code> là <code>m₀ = ${m0Mg} mg</code>; mỗi bậc chiết dùng <code>V<sub>hc</sub> = ${vOrg} mL</code> dung môi mới với hệ số phân bố cân bằng <code>K<sub>D</sub> = C<sub>hc</sub> ÷ C<sub>nước</sub> = ${kd}</code> qua <code>n = ${nSteps}</code> lần chiết độc lập.</p>` +
+          `<p><b>Bước 2 (Thiết lập công thức phân số chất tan còn lại sau <code>n</code> bậc chiết):</b> Tại bậc chiết thứ nhất, bảo toàn khối lượng <code>m₀ = m₁(nước) + m₁(hc)</code> kết hợp với <code>(m₁(hc) ÷ V<sub>hc</sub>) ÷ (m₁(nước) ÷ V<sub>nước</sub>) = K<sub>D</sub></code> cho tỉ số còn lại không đổi ở mỗi bậc:</p>` +
+          `<div class="math-block"><code>q</code> = ${frac('m<sub>sau</sub>', 'm<sub>trước</sub>')} = ${frac('V<sub>nước</sub>', 'V<sub>nước</sub> + K<sub>D</sub> · V<sub>hc</sub>')} &nbsp;⇒&nbsp; <code>m<sub>còn(${nSteps})</sub> = m₀ · q<sup>${nSteps}</sup></code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính hệ số lưu lại <code>q</code> của một bậc chiết rồi nâng lên lũy thừa bậc <code>${nSteps}</code>:</p>` +
+          `<div class="math-block"><code>q</code> = ${frac(`${vAq}`, `${vAq} + ${kd} × ${vOrg}`)} = ${frac(`${vAq}`, `${vAq + kd * vOrg}`)} ≈ <code>${q.toFixed(5)}</code><br/><code>m<sub>còn(${nSteps})</sub> = ${m0Mg} mg × (${q.toFixed(5)})<sup>${nSteps}</sup></code> = <b>${ansStr} mg</b></div>` +
+          `<p><b>Bước 4 (Đối chiếu ưu thế chia nhỏ dung môi &amp; Cảnh báo bẫy):</b> Nếu đổ gộp cả <code>${nSteps} × ${vOrg} = ${nSteps * vOrg} mL</code> dung môi hữu cơ vào chiết <b>1 lần duy nhất</b>, lượng chất còn sót trong nước sẽ là <code>${m0Mg} × [${vAq} ÷ (${vAq} + ${kd * nSteps * vOrg})] = ${mSingle.toFixed(2)} mg</code> (lớn hơn hẳn mức <code>${ansStr} mg</code> của chiết <code>${nSteps}</code> lần!). <i>Bẫy cần tránh:</i> Gộp thể tích dung môi chiết 1 lần hoặc đặt nhầm <code>K<sub>D</sub> · V<sub>hc</sub></code> lên tử số.</p>`
+      };
+    },
+
+    // 107: Dung lượng trung hòa proton H+ của viên thuốc kháng axit dạ dày hỗn hợp (Antacid)
+    107: function (rng) {
+      rng = ensureRng(rng);
+      const bases = [
+        { formula: 'Mg(OH)₂', name: 'magie hiđroxit', mw: 58.0, z: 2, rxnStr: 'Mg(OH)₂ + 2H⁺ ⟶ Mg²⁺ + 2H₂O' },
+        { formula: 'Al(OH)₃', name: 'nhôm hiđroxit', mw: 78.0, z: 3, rxnStr: 'Al(OH)₃ + 3H⁺ ⟶ Al³⁺ + 3H₂O' },
+        { formula: 'CaCO₃', name: 'canxi cacbonat', mw: 100.0, z: 2, rxnStr: 'CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O' }
+      ];
+      const b1 = rng.pick(bases);
+      const n1 = rng.pick([3.0, 4.0, 5.0, 6.0, 7.5]);
+      const n2 = rng.pick([3.0, 4.0, 5.0, 6.0, 8.0]);
+      const m1Mg = +(n1 * b1.mw).toFixed(1);
+      const m2Mg = +(n2 * 84.0).toFixed(1);
+      const nH1 = +(b1.z * n1).toFixed(2);
+      const nH2 = +(1 * n2).toFixed(2);
+      const nTot = +(nH1 + nH2).toFixed(2);
+      const ansStr = Number.isInteger(nTot) ? String(nTot) : nTot.toFixed(1);
+      return {
+        title: `Dung Lượng Trung Hòa Dịch Vị HCl Của Viên Kháng Axit (${b1.formula} + NaHCO₃)`,
+        statementHtml: `Một viên thuốc kháng axit dạ dày (<i>Antacid</i>) điều trị hội chứng trào ngược dịch vị chứa đồng thời hai hoạt chất kiềm: <code>${m1Mg} mg</code> <b>${b1.name} (<code>${b1.formula}</code>, <code>M₁ = ${b1.mw.toFixed(1)} g/mol</code>)</b> và <code>${m2Mg} mg</code> <b>natri hiđrocacbonat (<code>NaHCO₃</code>, <code>M₂ = 84.0 g/mol</code>)</b>, phần còn lại là tá dược tinh bột trơ không phản ứng với axit. Tính tổng số milimol (<code>mmol</code>) axit <code>HCl</code> trong dịch vị dạ dày được trung hòa tối đa bởi đúng <code>1</code> viên thuốc trên.`,
+        unit: 'mmol',
+        acceptedAnswers: Array.from(new Set([ansStr, nTot.toFixed(1), ansStr.replace('.', ','), nTot.toFixed(1).replace('.', ',')])),
+        tolerance: { value: nTot, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Dùng trực tiếp hệ đơn vị đồng nhất <code>mg ÷ (mg/mmol) = mmol</code>: <code>n(${b1.formula}) = ${m1Mg} ÷ ${b1.mw.toFixed(1)} = ${n1} mmol</code> (mỗi phân tử nhận <code>${b1.z} H⁺</code>) và <code>n(NaHCO₃) = ${m2Mg} ÷ 84.0 = ${n2} mmol</code> (mỗi phân tử nhận <code>1 H⁺</code>).`,
+        solutionHtml:
+          `<p><b>Bước 1 (Quy đổi trực tiếp khối lượng hoạt chất sang milimol):</b> Vì <code>1 g/mol = 1 mg/mmol</code>, số milimol từng bazơ trong một viên thuốc là <code>n₁(${b1.formula}) = ${m1Mg} mg ÷ ${b1.mw.toFixed(1)} mg/mmol = ${n1.toFixed(1)} mmol</code> và <code>n₂(NaHCO₃) = ${m2Mg} mg ÷ 84.0 mg/mmol = ${n2.toFixed(1)} mmol</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập các phương trình ion thu gọn &amp; Bảo toàn điện tích proton):</b> Xác định đúng hệ số đương lượng axit <code>H⁺</code> mà mỗi hoạt chất tiêu thụ hoàn toàn trong dịch vị dạ dày:</p>` +
+          `<div class="math-block"><code>${b1.rxnStr}</code> &nbsp; (tỉ lệ <code>1 : ${b1.z}</code>)<br/><code>HCO₃⁻ + H⁺ ⟶ CO₂↑ + H₂O</code> &nbsp; (tỉ lệ <code>1 : 1</code>) &nbsp;⇒&nbsp; <code>n(HCl) = ${b1.z} · n₁ + 1 · n₂</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Cộng gộp dung lượng nhận proton của cả hai hoạt chất kháng axit:</p>` +
+          `<div class="math-block"><code>n(HCl) = ${b1.z} × ${n1.toFixed(1)} mmol + 1 × ${n2.toFixed(1)} mmol = ${nH1} + ${nH2}</code> = <b>${ansStr} mmol</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng ý nghĩa sinh lý &amp; Cảnh báo bẫy):</b> Dung lượng <code>${ansStr} mmol HCl</code> tương đương trung hòa hoàn toàn <code>${(nTot / 0.10).toFixed(0)} mL</code> dịch vị dạ dày nồng độ <code>HCl 0.10 M (pH = 1.0)</code>! <i>Bẫy cần tránh:</i> Quên nhân hệ số hóa trị bazơ <code>z₁ = ${b1.z}</code> của <code>${b1.formula}</code> (tính sót chỉ ra <code>${(n1 + n2).toFixed(1)} mmol</code>) hoặc nhân nhầm hệ số <code>2</code> cho <code>NaHCO₃</code> như muối cacbonat <code>Na₂CO₃</code>.</p>`
       };
     },
 
@@ -1917,6 +2108,83 @@
           `<p><b>Bước 3 (Biến đổi từng bước &amp; Thay số tường minh):</b> Đổi áp suất khí khô sang <code>atm</code> (chia cho <code>760.0 mmHg/atm</code>) rồi tính số mol và nhân <code>1000</code> sang <code>mmol</code>:</p>` +
           `<div class="math-block"><code>P(${gas} khô) = ${pTotMm.toFixed(1)} − ${tp.pH2O.toFixed(1)} = ${pc.mm.toFixed(1)} mmHg</code> = ${frac(`${pc.mm.toFixed(1)}`, '760.0')} = <code>${pc.atm.toFixed(3)} atm</code><br/><code>n(${gas})</code> = ${frac(`${pc.atm.toFixed(3)} atm × ${vL} L`, `0.0820 × ${tp.TK}`)} = ${frac(`${(pc.atm * vL).toFixed(5)}`, `${rtProd}`)} = <code>${nMol} mol</code> = <b>${ansStr} mmol</b></div>` +
           `<p><b>Bước 4 (Kiểm chứng kết quả &amp; Cảnh báo bẫy):</b> Thử lại <code>V = (${nMol} × ${rtProd}) ÷ ${pc.atm.toFixed(3)} = ${vL} L = ${vMl} mL</code> (khớp tuyệt đối; tránh bẫy quên trừ áp suất hơi nước <code>${tp.pH2O.toFixed(1)} mmHg</code> dẫn tới kết quả phóng đại sai <code>${wrongWet} mmol</code>!).</p>`
+      };
+    },
+
+    // 201: Biện luận phi kim qua oxit cao nhất và phần trăm Hiđro trong hợp chất khí với hiđro
+    201: function (rng) {
+      rng = ensureRng(rng);
+      const nonMetals = [
+        { sym: 'C', name: 'Cacbon', mw: 12.0, oxForm: 'RO₂', nVal: 4, oxR: 1, oxO: 2, hydForm: 'RH₄' },
+        { sym: 'Si', name: 'Silic', mw: 28.0, oxForm: 'RO₂', nVal: 4, oxR: 1, oxO: 2, hydForm: 'RH₄' },
+        { sym: 'N', name: 'Nitơ', mw: 14.0, oxForm: 'R₂O₅', nVal: 5, oxR: 2, oxO: 5, hydForm: 'RH₃' },
+        { sym: 'P', name: 'Photpho', mw: 31.0, oxForm: 'R₂O₅', nVal: 5, oxR: 2, oxO: 5, hydForm: 'RH₃' },
+        { sym: 'As', name: 'Asen', mw: 75.0, oxForm: 'R₂O₅', nVal: 5, oxR: 2, oxO: 5, hydForm: 'RH₃' },
+        { sym: 'S', name: 'Lưu huỳnh', mw: 32.0, oxForm: 'RO₃', nVal: 6, oxR: 1, oxO: 3, hydForm: 'RH₂' },
+        { sym: 'Se', name: 'Selen', mw: 79.0, oxForm: 'RO₃', nVal: 6, oxR: 1, oxO: 3, hydForm: 'RH₂' },
+        { sym: 'Cl', name: 'Clo', mw: 35.5, oxForm: 'R₂O₇', nVal: 7, oxR: 2, oxO: 7, hydForm: 'RH' }
+      ];
+      const el = rng.pick(nonMetals);
+      const hVal = 8 - el.nVal;
+      const pctH = (hVal * 1.0) / (el.mw + hVal * 1.0) * 100;
+      const pctHStr = pctH.toFixed(2);
+      const mwOx = el.oxR * el.mw + el.oxO * 16.0;
+      const nOx = rng.pick([0.05, 0.10, 0.15, 0.20, 0.25]);
+      const mOx = +(nOx * mwOx).toFixed(2);
+      const ansStr = Number.isInteger(mOx) ? mOx.toFixed(1) : mOx.toFixed(2).replace(/0$/, '');
+      const acc = [String(mOx), ansStr, mOx.toFixed(2), ansStr.replace('.', ','), mOx.toFixed(2).replace('.', ',')];
+      const realOx = el.oxForm.replace('R', el.sym);
+      const realHyd = el.hydForm.replace('R', el.sym);
+      return {
+        title: `Biện Luận Hóa Trị Cao Nhất ${el.oxForm} – Hiđrua Khí & Định Lượng Oxit`,
+        statementHtml: `Nguyên tố phi kim <code>R</code> (thuộc nhóm A trong Bảng tuần hoàn) tạo được oxit cao nhất có công thức dạng <code>${el.oxForm}</code>. Trong hợp chất khí với hiđro của <code>R</code>, nguyên tố hiđro chiếm <code>${pctHStr}%</code> về khối lượng (cho <code>H = 1.0, O = 16.0</code>; lấy nguyên tử khối chuẩn của <code>R</code> đến <code>0.5</code> đơn vị). Tính khối lượng <code>m</code> (theo đơn vị <code>g</code>) của <code>${nOx.toFixed(2)} mol</code> oxit cao nhất <code>${el.oxForm}</code>.`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mOx, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Từ oxit cao nhất <code>${el.oxForm}</code> suy ra hóa trị cao nhất với oxy là <code>${el.nVal}</code>, nên hóa trị với hiđro là <code>8 − ${el.nVal} = ${hVal}</code> (công thức <code>${el.hydForm}</code>). Giải <code>M<sub>R</sub></code> từ <code>%H = ${pctHStr}%</code> rồi tính <code>m = ${nOx.toFixed(2)} · M(${el.oxForm})</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Biện luận quy tắc hóa trị 8 của Mendeleev):</b> Vì oxit cao nhất có dạng <code>${el.oxForm}</code> (oxy hóa trị II), nguyên tố phi kim <code>R</code> có hóa trị cao nhất với oxy bằng <code>a = ${el.nVal}</code> (thuộc nhóm <code>${el.nVal === 4 ? 'IVA' : el.nVal === 5 ? 'VA' : el.nVal === 6 ? 'VIA' : 'VIIA'}</code>). Theo quy tắc tổng hóa trị <code>a + b = 8</code>, hóa trị của <code>R</code> trong hợp chất khí với hiđro là <code>b = 8 − ${el.nVal} = ${hVal}</code>, ứng với công thức <code>${el.hydForm}</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập phương trình phần trăm khối lượng Hiđro tìm <code>M<sub>R</sub></code>):</b> Biểu diễn phần trăm khối lượng của <code>${hVal}</code> nguyên tử <code>H</code> trong phân tử <code>${el.hydForm}</code>:</p>` +
+          `<div class="math-block"><code>%H</code> = ${frac(`${hVal} × 1.0`, `M<sub>R</sub> + ${hVal} × 1.0`)} × 100% = <code>${pctHStr}%</code> &nbsp;⇒&nbsp; <code>M<sub>R</sub></code> = ${frac(`${hVal} × (100 − ${pctHStr})`, `${pctHStr}`)}</div>` +
+          `<p><b>Bước 3 (Giải nguyên tử khối <code>M<sub>R</sub></code> &amp; Tính khối lượng mẫu oxit cao nhất):</b> Thay số tìm nguyên tố thực và nhân số mol <code>${nOx.toFixed(2)} mol</code>:</p>` +
+          `<div class="math-block"><code>M<sub>R</sub> ≈ ${el.mw} g/mol</code> (${el.name}, <code>${el.sym}</code>; hiđrua <code>${realHyd}</code>) &nbsp;⇒&nbsp; <code>M(${realOx}) = ${el.oxR} × ${el.mw} + ${el.oxO} × 16.0 = ${mwOx.toFixed(1)} g/mol</code><br/><code>m(${realOx}) = ${nOx.toFixed(2)} mol × ${mwOx.toFixed(1)} g/mol</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng chéo &amp; Cảnh báo bẫy):</b> Kiểm tra lại <code>%H(${realHyd}) = (${hVal} ÷ ${(el.mw + hVal).toFixed(1)}) × 100% = ${pctHStr}%</code> (khớp tuyệt đối; tránh bẫy lấy nhầm hóa trị với hiđro bằng đúng hóa trị với oxy <code>${el.nVal}</code> khi <code>a ≥ 5</code>!).</p>`
+      };
+    },
+
+    // 202: Khử chọn lọc hỗn hợp oxit kim loại có oxit bền (MgO / Al2O3) bằng khí CO dư
+    202: function (rng) {
+      rng = ensureRng(rng);
+      const inerts = [
+        { formula: 'MgO', name: 'magie oxit', mList: [4.0, 6.0, 8.0] },
+        { formula: 'Al₂O₃', name: 'nhôm oxit', mList: [5.1, 10.2] }
+      ];
+      const inOx = rng.pick(inerts);
+      const mInert = rng.pick(inOx.mList);
+      const nCuO = rng.pick([0.05, 0.10, 0.15, 0.20]);
+      const nFe2O3 = rng.pick([0.05, 0.10, 0.15]);
+      const mX = +(mInert + 80.0 * nCuO + 160.0 * nFe2O3).toFixed(2);
+      const nO = +(nCuO + 3 * nFe2O3).toFixed(2);
+      const dmO = +(16.0 * nO).toFixed(2);
+      const mSolid = +(mX - dmO).toFixed(2);
+      const mPpt = +(100.0 * nO).toFixed(1);
+      const ansStr = Number.isInteger(mPpt) ? String(mPpt) : mPpt.toFixed(1);
+      return {
+        title: `Khử Chọn Lọc Hỗn Hợp (${inOx.formula}, CuO, Fe₂O₃) Bằng Khí CO Dư`,
+        statementHtml: `Thổi một luồng khí <code>CO</code> dư đi chậm qua ống sứ nung nóng đựng <code>${mX} g</code> hỗn hợp bột rắn <code>X</code> gồm <code>${inOx.formula}, CuO</code> và <code>Fe₂O₃</code>. Sau khi các phản ứng khử xảy ra hoàn toàn, thu được <code>${mSolid} g</code> hỗn hợp chất rắn <code>Y</code> trong ống sứ. Dẫn toàn bộ hỗn hợp khí thoát ra khỏi ống sứ sục vào bình đựng dung dịch nước vôi trong <code>Ca(OH)₂</code> lấy dư. Cho <code>C = 12, O = 16, Ca = 40, Fe = 56, Cu = 64</code>. Tính khối lượng kết tủa <code>CaCO₃</code> thu được.`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set([ansStr, mPpt.toFixed(1), ansStr.replace('.', ','), mPpt.toFixed(1).replace('.', ',')])),
+        tolerance: { value: mPpt, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Oxit bền <code>${inOx.formula}</code> không bị <code>CO</code> khử. Độ giảm khối lượng chất rắn <code>Δm = ${mX} − ${mSolid} = ${dmO} g</code> chính là khối lượng nguyên tử <code>O</code> bị <code>CO</code> lấy đi để biến thành <code>CO₂</code>, từ đó <code>n(CaCO₃) = n(CO₂) = n(O bị khử)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Phân tích tính chọn lọc nhiệt luyện &amp; Độ giảm khối lượng rắn):</b> Khí <code>CO</code> chỉ khử được oxit của kim loại đứng sau <code>Al</code> (<code>CuO ⟶ Cu</code>, <code>Fe₂O₃ ⟶ 2Fe</code>), còn <b>${inOx.name} (<code>${inOx.formula}</code>) bền nhiệt nằm nguyên trong rắn <code>Y</code></b>. Độ hụt khối lượng chất rắn <code>Δm = m<sub>X</sub> − m<sub>Y</sub> = ${mX} − ${mSolid} = ${dmO} g</code> chính là khối lượng nguyên tử oxy bị tách khỏi các oxit sắt và đồng.</p>` +
+          `<p><b>Bước 2 (Bảo toàn nguyên tố Oxy chuyển từ oxit sang <code>CO₂</code> và kết tủa):</b> Mỗi phân tử <code>CO</code> nhận đúng <code>1</code> nguyên tử <code>O</code> của oxit để sinh ra <code>1</code> phân tử <code>CO₂</code>, sau đó hấp thụ hết vào <code>Ca(OH)₂</code> dư (khí <code>CO</code> dư không phản ứng với nước vôi trong):</p>` +
+          `<div class="math-block"><code>CO(k) + O(oxit)</code> ${rxn('t°')} <code>CO₂(k)</code> &nbsp;;&nbsp; <code>CO₂ + Ca(OH)₂(dư)</code> ${rxn('')} <code>CaCO₃↓ + H₂O</code><br/>⇒&nbsp; <code>n(CaCO₃↓) = n(CO₂) = n(O bị khử)</code> = ${frac('m<sub>X</sub> − m<sub>Y</sub>', '16.0')}</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính số mol nguyên tử oxy bị khử và nhân với <code>M(CaCO₃) = 40 + 12 + 48 = 100.0 g/mol</code>:</p>` +
+          `<div class="math-block"><code>n(O bị khử)</code> = ${frac(`${mX} − ${mSolid}`, '16.0')} = ${frac(`${dmO}`, '16.0')} = <code>${nO.toFixed(2)} mol</code><br/><code>m(CaCO₃↓) = ${nO.toFixed(2)} mol × 100.0 g/mol</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng thành phần thực tế &amp; Cảnh báo bẫy):</b> Hỗn hợp thực gồm <code>${mInert} g ${inOx.formula}</code> không đổi, <code>${nCuO.toFixed(2)} mol CuO</code> và <code>${nFe2O3.toFixed(2)} mol Fe₂O₃</code> nhường tổng cộng <code>${nCuO.toFixed(2)} + 3 × ${nFe2O3.toFixed(2)} = ${nO.toFixed(2)} mol O</code> (khớp 100%; tránh bẫy chia <code>Δm</code> cho <code>32</code> của phân tử <code>O₂</code> thay vì <code>16</code> của nguyên tử <code>O</code>!).</p>`
       };
     },
 
@@ -1980,6 +2248,113 @@
       };
     },
 
+    // 205: Bảo toàn khối lượng xà phòng hóa este đơn chức với kiềm NaOH lấy dư
+    205: function (rng) {
+      rng = ensureRng(rng);
+      const esters = [
+        { name: 'etyl fomat', formula: 'C₃H₆O₂', struct: 'HCOOC₂H₅', mwE: 74.0, mwSalt: 68.0, alc: 'C₂H₅OH', mwAlc: 46.0 },
+        { name: 'metyl axetat', formula: 'C₃H₆O₂', struct: 'CH₃COOCH₃', mwE: 74.0, mwSalt: 82.0, alc: 'CH₃OH', mwAlc: 32.0 },
+        { name: 'etyl axetat', formula: 'C₄H₈O₂', struct: 'CH₃COOC₂H₅', mwE: 88.0, mwSalt: 82.0, alc: 'C₂H₅OH', mwAlc: 46.0 },
+        { name: 'metyl propionat', formula: 'C₄H₈O₂', struct: 'C₂H₅COOCH₃', mwE: 88.0, mwSalt: 96.0, alc: 'CH₃OH', mwAlc: 32.0 },
+        { name: 'propyl fomat', formula: 'C₄H₈O₂', struct: 'HCOOC₃H₇', mwE: 88.0, mwSalt: 68.0, alc: 'C₃H₇OH', mwAlc: 60.0 },
+        { name: 'etyl propionat', formula: 'C₅H₁₀O₂', struct: 'C₂H₅COOC₂H₅', mwE: 102.0, mwSalt: 96.0, alc: 'C₂H₅OH', mwAlc: 46.0 },
+        { name: 'propyl axetat', formula: 'C₅H₁₀O₂', struct: 'CH₃COOC₃H₇', mwE: 102.0, mwSalt: 82.0, alc: 'C₃H₇OH', mwAlc: 60.0 }
+      ];
+      const es = rng.pick(esters);
+      const nE = rng.pick([0.10, 0.12, 0.15, 0.20, 0.25]);
+      const nEx = rng.pick([0.04, 0.05, 0.08, 0.10]);
+      const nNaOH = +(nE + nEx).toFixed(2);
+      const mE = +(nE * es.mwE).toFixed(2);
+      const mNaOH = +(nNaOH * 40.0).toFixed(2);
+      const mSolid = +(nE * es.mwSalt + nEx * 40.0).toFixed(2);
+      const mAlc = +(nE * es.mwAlc).toFixed(2);
+      const ansStr = Number.isInteger(mAlc) ? mAlc.toFixed(1) : mAlc.toFixed(2).replace(/0$/, '');
+      const acc = [String(mAlc), ansStr, mAlc.toFixed(2), ansStr.replace('.', ','), mAlc.toFixed(2).replace('.', ',')];
+      return {
+        title: `Bảo Toàn Khối Lượng Xà Phòng Hóa Este ${es.formula} Với Kiềm NaOH Dư`,
+        statementHtml: `Đun nóng hoàn toàn <code>${mE} g</code> một este no, đơn chức, mạch hở <code>E</code> có công thức phân tử <code>${es.formula}</code> (<code>M = ${es.mwE.toFixed(1)} g/mol</code>) với dung dịch chứa <code>${nNaOH.toFixed(2)} mol NaOH</code> (lấy dư). Sau khi phản ứng xà phòng hóa kết thúc, chưng cất thu hồi toàn bộ ancol đơn chức <code>R′OH</code> và cô cạn phần dung dịch còn lại thu được <code>${mSolid} g</code> chất rắn khan. Cho <code>H = 1, C = 12, O = 16, Na = 23</code>. Tính khối lượng ancol <code>R′OH</code> thu được (theo đơn vị <code>g</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mAlc, relTol: 0.004, absTol: 0.04 },
+        answerDisplay: ansStr,
+        hintHtml: `Chú ý <code>${mSolid} g</code> chất rắn khan chứa cả muối <code>RCOONa</code> lẫn <code>NaOH</code> còn dư! Áp dụng Định luật Bảo toàn Khối lượng toàn hệ: <code>m(este) + m(NaOH ban đầu) = m(rắn khan) + m(ancol)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt số mol &amp; Xác định chất giới hạn):</b> Số mol este đơn chức <code>E</code> là <code>n(E) = ${mE} ÷ ${es.mwE.toFixed(1)} = ${nE.toFixed(2)} mol &lt; n(NaOH) = ${nNaOH.toFixed(2)} mol</code>, nên este phản ứng hết và kiềm dư <code>n(NaOH dư) = ${(nNaOH - nE).toFixed(2)} mol</code>. Tổng khối lượng kiềm ban đầu là <code>m(NaOH) = ${nNaOH.toFixed(2)} × 40.0 = ${mNaOH.toFixed(2)} g</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập Bảo toàn Khối lượng cho phản ứng xà phòng hóa có kiềm dư):</b> Khi cô cạn dung dịch sau chưng cất ancol, toàn bộ lượng <code>NaOH</code> dư không bay hơi nằm gọn trong <code>${mSolid} g</code> chất rắn khan cùng với muối <code>RCOONa</code>:</p>` +
+          `<div class="math-block"><code>RCOOR′ + NaOH</code> ${rxn('t°')} <code>RCOONa + R′OH</code> &nbsp; (+ <code>NaOH</code> dư)<br/><code>m(este) + m(NaOH ban đầu) = m(rắn khan) + m(R′OH)</code> &nbsp;⇒&nbsp; <code>m(R′OH) = m(este) + m(NaOH) − m(rắn khan)</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Thế các khối lượng đã biết vào phương trình bảo toàn:</p>` +
+          `<div class="math-block"><code>m(R′OH) = ${mE} + ${mNaOH.toFixed(2)} − ${mSolid}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Định danh cấu tạo este – ancol &amp; Cảnh báo bẫy):</b> Vì <code>n(R′OH) = n(E) = ${nE.toFixed(2)} mol</code>, suy ra <code>M(R′OH) = ${ansStr} ÷ ${nE.toFixed(2)} = ${es.mwAlc.toFixed(1)} g/mol</code> (chính là <code>${es.alc}</code>, còn este là ${es.name} <code>${es.struct}</code>!). <i>Bẫy cần tránh:</i> Chỉ tính <code>m(NaOH phản ứng) = ${(nE * 40).toFixed(2)} g</code> mà quên phần <code>NaOH</code> dư nằm trong bã rắn khan!</p>`
+      };
+    },
+
+    // 206: Giải mã muối ngậm nước qua nung tách nước hoặc kết tủa lưỡng tính từ phèn chua
+    206: function (rng) {
+      rng = ensureRng(rng);
+      const mode = rng.pick(['hydrate_n', 'alum_ppt']);
+      if (mode === 'hydrate_n') {
+        const salts = [
+          { anh: 'BaCl₂', name: 'bari clorua ngậm nước', mwAnh: 208.0, n: 2 },
+          { anh: 'CaSO₄', name: 'thạch cao sống', mwAnh: 136.0, n: 2 },
+          { anh: 'CuSO₄', name: 'phèn xanh đồng(II) sunfat', mwAnh: 160.0, n: 5 },
+          { anh: 'CoCl₂', name: 'coban(II) clorua ngậm nước', mwAnh: 130.0, n: 6 },
+          { anh: 'MgSO₄', name: 'muối Epsom magie sunfat', mwAnh: 120.0, n: 7 },
+          { anh: 'ZnSO₄', name: 'kẽm sunfat ngậm nước', mwAnh: 161.0, n: 7 },
+          { anh: 'Na₂CO₃', name: 'soda tinh thể natri cacbonat', mwAnh: 106.0, n: 10 }
+        ];
+        const st = rng.pick(salts);
+        const nMol = rng.pick([0.04, 0.05, 0.06, 0.08, 0.10, 0.12, 0.15]);
+        const mwHyd = st.mwAnh + 18.0 * st.n;
+        const mHyd = +(nMol * mwHyd).toFixed(2);
+        const mAnh = +(nMol * st.mwAnh).toFixed(2);
+        const mH2O = +(mHyd - mAnh).toFixed(2);
+        const nH2O = +(nMol * st.n).toFixed(3);
+        const ansStr = String(st.n);
+        return {
+          title: `Xác Định Chỉ Số Nước Kết Tinh n Của Tinh Thể ${st.anh}·nH₂O`,
+          statementHtml: `Cân chính xác <code>${mHyd} g</code> tinh thể <b>${st.name}</b> tinh khiết có công thức <code>${st.anh}·nH₂O</code> cho vào chén sứ rồi sấy ở <code>260 °C</code> đến khối lượng không đổi, thu được <code>${mAnh} g</code> muối khan <code>${st.anh}</code> (<code>M = ${st.mwAnh.toFixed(1)} g/mol</code>; cho <code>H = 1.0, O = 16.0</code>). Xác định giá trị nguyên của chỉ số nước kết tinh <code>n</code>.`,
+          unit: '',
+          acceptedAnswers: [ansStr],
+          tolerance: { value: st.n, relTol: 0.001, absTol: 0.01 },
+          answerDisplay: ansStr,
+          hintHtml: `Khối lượng nước bay hơi là <code>m(H₂O) = ${mHyd} − ${mAnh} = ${mH2O.toFixed(2)} g</code>. Lập tỉ số mol <code>n = n(H₂O) ÷ n(${st.anh} khan)</code>.`,
+          solutionHtml:
+            `<p><b>Bước 1 (Tóm tắt dữ kiện sấy nhiệt &amp; Bảo toàn khối lượng):</b> Khi nung tách nước hoàn toàn mà chưa phân hủy gốc muối, toàn bộ độ giảm khối lượng là hơi nước thoát ra: <code>m(H₂O) = m(tinh thể) − m(muối khan) = ${mHyd} − ${mAnh} = ${mH2O.toFixed(2)} g</code>.</p>` +
+            `<p><b>Bước 2 (Thiết lập phương trình tách nước &amp; Tỉ lệ hợp thức tinh thể):</b> Theo phương trình nhiệt phân <code>${st.anh}·nH₂O(r)</code> ${rxn('260 °C')} <code>${st.anh}(r) + n H₂O(h)↑</code>:</p>` +
+            `<div class="math-block"><code>n(${st.anh})</code> = ${frac('m(muối khan)', `M(${st.anh})`)} &nbsp;;&nbsp; <code>n(H₂O)</code> = ${frac('m(H₂O)', '18.0')} &nbsp;⇒&nbsp; <code>n</code> = ${frac('n(H₂O)', `n(${st.anh})`)}</div>` +
+            `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính số mol muối khan và số mol nước kết tinh rồi chia tỉ lệ:</p>` +
+            `<div class="math-block"><code>n(${st.anh})</code> = ${frac(`${mAnh}`, `${st.mwAnh.toFixed(1)}`)} = <code>${nMol} mol</code> &nbsp;;&nbsp; <code>n(H₂O)</code> = ${frac(`${mH2O.toFixed(2)}`, '18.0')} = <code>${nH2O} mol</code><br/><code>n</code> = ${frac(`${nH2O}`, `${nMol}`)} = <b>${ansStr}</b> &nbsp; (công thức <code>${st.anh}·${ansStr}H₂O</code>)</div>` +
+            `<p><b>Bước 4 (Kiểm chứng khối lượng mol tinh thể &amp; Cảnh báo bẫy):</b> Kiểm tra <code>M(${st.anh}·${ansStr}H₂O) = ${st.mwAnh.toFixed(1)} + ${ansStr} × 18.0 = ${mwHyd.toFixed(1)} g/mol</code> và <code>${nMol} × ${mwHyd.toFixed(1)} = ${mHyd} g</code> (khớp 100%; tránh bẫy chia nhầm <code>m(H₂O)</code> cho tổng khối lượng tinh thể ban đầu thay vì <code>n(${st.anh})</code>!).</p>`
+        };
+      }
+      const nAlum = rng.pick([0.04, 0.05, 0.06, 0.08, 0.10]);
+      const fracStep = rng.pick([1.60, 1.70, 1.75, 1.80, 1.90]);
+      const nBa = +(nAlum * fracStep).toFixed(3);
+      const mAlum = +(nAlum * 474.0).toFixed(2);
+      const nAlOH3 = +(4 * nAlum - 2 * nBa).toFixed(3);
+      const mBaSO4 = +(nBa * 233.0).toFixed(3);
+      const mAlOH3 = +(nAlOH3 * 78.0).toFixed(3);
+      const mTot = +(mBaSO4 + mAlOH3).toFixed(2);
+      const ansStr = Number.isInteger(mTot) ? mTot.toFixed(1) : mTot.toFixed(2).replace(/0$/, '');
+      const acc = [String(mTot), ansStr, mTot.toFixed(2), ansStr.replace('.', ','), mTot.toFixed(2).replace('.', ',')];
+      return {
+        title: 'Kết Tủa Kép BaSO₄ + Al(OH)₃ Khi Nhỏ Ba(OH)₂ Vào Dung Dịch Phèn Chua',
+        statementHtml: `Hòa tan hoàn toàn <code>${mAlum} g</code> tinh thể phèn chua tinh khiết <code>KAl(SO₄)₂·12H₂O</code> (<code>M = 474.0 g/mol</code>) vào nước cất thu được dung dịch <code>X</code>. Nhỏ từ từ đến hết dung dịch chứa <code>${nBa} mol Ba(OH)₂</code> vào dung dịch <code>X</code> và khuấy đều đến khi phản ứng hoàn toàn. Cho <code>H = 1, O = 16, Al = 27, S = 32, K = 39, Ba = 137</code>. Tính tổng khối lượng kết tủa thu được (theo đơn vị <code>g</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mTot, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính <code>n(phèn) = ${mAlum} ÷ 474.0 = ${nAlum.toFixed(2)} mol</code>. Phải cộng <b>cả hai kết tủa</b>: <code>n(BaSO₄) = min[n(Ba²⁺), 2·n(phèn)]</code> và <code>n(Al(OH)₃) = 4·n(Al³⁺) − n(OH⁻)</code> với <code>n(OH⁻) = 2·n(Ba(OH)₂)</code>!`,
+        solutionHtml:
+          `<p><b>Bước 1 (Phân li ion toàn phần của phèn chua &amp; Kiềm bari):</b> Ta có <code>n(phèn) = ${mAlum} ÷ 474.0 = ${nAlum.toFixed(2)} mol</code>, phân li ra <code>n(K⁺) = ${nAlum.toFixed(2)} mol</code>, <code>n(Al³⁺) = ${nAlum.toFixed(2)} mol</code> và <code>n(SO₄²⁻) = ${(2 * nAlum).toFixed(2)} mol</code>. Lượng <code>Ba(OH)₂</code> thêm vào cung cấp <code>n(Ba²⁺) = ${nBa} mol</code> và <code>n(OH⁻) = 2 × ${nBa} = ${(2 * nBa).toFixed(3)} mol</code>.</p>` +
+          `<p><b>Bước 2 (Tách hai cân bằng kết tủa song song độc lập):</b> Xét riêng cặp kết tủa bền <code>BaSO₄</code> (<code>M = 233.0 g/mol</code>) và cặp kết tủa lưỡng tính <code>Al(OH)₃</code> (<code>M = 78.0 g/mol</code>, vì <code>3·n(Al³⁺) &lt; n(OH⁻) &lt; 4·n(Al³⁺)</code>):</p>` +
+          `<div class="math-block"><code>Ba²⁺ + SO₄²⁻ ⟶ BaSO₄↓</code> &nbsp;⇒&nbsp; <code>n(BaSO₄↓) = min[n(Ba²⁺), n(SO₄²⁻)]</code><br/><code>n(Al(OH)₃↓) = 4 · n(Al³⁺) − n(OH⁻)</code> &nbsp;;&nbsp; <code>m<sub>↓tổng</sub> = 233.0 · n(BaSO₄) + 78.0 · n(Al(OH)₃)</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính riêng khối lượng từng kết tủa rồi cộng tổng:</p>` +
+          `<div class="math-block"><code>n(BaSO₄↓) = min[${nBa}, ${(2 * nAlum).toFixed(2)}] = ${nBa} mol</code> &nbsp;⇒&nbsp; <code>m(BaSO₄) = ${nBa} × 233.0 = ${mBaSO4} g</code><br/><code>n(Al(OH)₃↓) = 4 × ${nAlum.toFixed(2)} − ${(2 * nBa).toFixed(3)} = ${nAlOH3} mol</code> &nbsp;⇒&nbsp; <code>m(Al(OH)₃) = ${nAlOH3} × 78.0 = ${mAlOH3} g</code><br/><code>m<sub>↓tổng</sub> = ${mBaSO4} + ${mAlOH3}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng bảo toàn điện tích nước lọc &amp; Cảnh báo bẫy):</b> Nước lọc còn <code>${nAlum.toFixed(2)} mol K⁺</code> cân bằng điện tích với <code>${(2 * nAlum - nBa).toFixed(3)} mol SO₄²⁻</code> dư và <code>${(nAlum - nAlOH3).toFixed(3)} mol [Al(OH)₄]⁻</code>: <code>2×${(2 * nAlum - nBa).toFixed(3)} + ${(nAlum - nAlOH3).toFixed(3)} = ${nAlum.toFixed(2)} mol</code>! <i>Bẫy cần tránh:</i> Quên tính khối lượng kết tủa <code>BaSO₄</code> hoặc quên nhân <code>2</code> cho <code>n(SO₄²⁻)</code> trong phèn chua.</p>`
+      };
+    },
+
     // 207: Định luật quang phổ hấp thụ Beer-Lambert kèm hệ số pha loãng định mức
     207: function (rng) {
       rng = ensureRng(rng);
@@ -2013,6 +2388,80 @@
           `<p><b>Bước 3 (Thay số từng bước &amp; Quy đổi đơn vị sang <code>mM</code>):</b> Tính <code>c₂</code> theo <code>mol/L</code>, đổi sang <code>mM</code> (<code>1 mol/L = 1000 mM</code>) và nhân hệ số pha loãng <code>${df}</code>:</p>` +
           `<div class="math-block"><code>c₂</code> = ${frac(`${A.toFixed(3)}`, `${sp.eps} × ${lCm.toFixed(2)}`)} = <code>${c2uM} × 10<sup>−6</sup> mol/L = ${(c2uM / 1000).toFixed(3)} mM</code><br/><code>c₀ = ${(c2uM / 1000).toFixed(3)} mM × ${df}</code> = <b>${ansStr} mM</b></div>` +
           `<p><b>Bước 4 (Kiểm chứng ngược &amp; Cảnh báo bẫy):</b> Từ <code>c₀ = ${ansStr} mM</code> pha loãng <code>${df}</code> lần thu được <code>c₂ = ${c2uM} μM</code>, cho <code>A = ${sp.eps} × ${lCm.toFixed(2)} × ${c2uM} × 10<sup>−6</sup> = ${A.toFixed(3)}</code> (khớp 100%; tránh bẫy quên nhân hệ số pha loãng <code>${df}</code> hoặc quên chia cho quang trình <code>l = ${lCm.toFixed(2)} cm</code>).</p>`
+      };
+    },
+
+    // 208: Phân tích nhiệt trọng lượng hai thềm TGA (550 °C - 900 °C) của khoáng vật MgCO3 - CaCO3
+    208: function (rng) {
+      rng = ensureRng(rng);
+      const nMg = rng.pick([0.05, 0.08, 0.10, 0.12, 0.15, 0.20]);
+      const nCa = rng.pick([0.05, 0.08, 0.10, 0.12, 0.15, 0.20]);
+      const m0 = +(84.0 * nMg + 100.0 * nCa).toFixed(2);
+      const dm1 = +(44.0 * nMg).toFixed(2);
+      const m1 = +(m0 - dm1).toFixed(2);
+      const dm2 = +(44.0 * nCa).toFixed(2);
+      const m2 = +(40.0 * nMg + 56.0 * nCa).toFixed(2);
+      const ansStr = Number.isInteger(m2) ? m2.toFixed(1) : m2.toFixed(2).replace(/0$/, '');
+      const acc = [String(m2), ansStr, m2.toFixed(2), ansStr.replace('.', ','), m2.toFixed(2).replace('.', ',')];
+      return {
+        title: 'Giản Đồ Nhiệt Trọng Lượng Hai Thềm TGA Của Khoáng Cacbonat (MgCO₃, CaCO₃)',
+        statementHtml: `Nung <code>${m0.toFixed(2)} g</code> mẫu khoáng vật cacbonat tự nhiên chỉ gồm <code>MgCO₃</code> (<code>M = 84.0 g/mol</code>) và <code>CaCO₃</code> (<code>M = 100.0 g/mol</code>, không chứa tạp chất trơ) trên vi cân phân tích nhiệt trọng lượng (<code>TGA</code>). Ở thềm đẳng nhiệt thứ nhất <code>550 °C</code> (tại đó toàn bộ <code>MgCO₃</code> đã phân hủy hoàn toàn thành <code>MgO + CO₂↑</code> còn <code>CaCO₃</code> chưa bị phân hủy), vi cân ghi nhận khối lượng mẫu dừng ổn định ở <code>m₁ = ${m1.toFixed(2)} g</code>. Tiếp tục nâng nhiệt độ lò lên thềm thứ hai <code>900 °C</code> cho đến khi khối lượng không đổi (toàn bộ <code>CaCO₃</code> phân hủy hết thành <code>CaO + CO₂↑</code>). Cho <code>C = 12, O = 16, Mg = 24, Ca = 40</code>. Tính khối lượng bã rắn cuối cùng <code>m₂</code> tại <code>900 °C</code> (theo đơn vị <code>g</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: m2, relTol: 0.004, absTol: 0.04 },
+        answerDisplay: ansStr,
+        hintHtml: `Từ độ hụt khối lượng ở thềm <code>550 °C</code>: <code>Δm₁ = ${m0.toFixed(2)} − ${m1.toFixed(2)} = ${dm1.toFixed(2)} g CO₂ ⇒ n(MgCO₃) = Δm₁ ÷ 44.0</code>. Tính khối lượng <code>MgCO₃</code>, trừ khỏi <code>${m0.toFixed(2)} g</code> để suy ra <code>n(CaCO₃)</code> và độ hụt <code>Δm₂</code> ở <code>900 °C</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Giải mã thềm TGA thứ nhất ở <code>550 °C</code>):</b> Độ giảm khối lượng ở thềm <code>550 °C</code> chỉ do <code>MgCO₃</code> nhiệt phân thoát khí <code>CO₂</code> (<code>M = 44.0 g/mol</code>): <code>Δm₁ = m₀ − m₁ = ${m0.toFixed(2)} − ${m1.toFixed(2)} = ${dm1.toFixed(2)} g</code>, suy ra <code>n(MgCO₃) = n₁(CO₂) = ${dm1.toFixed(2)} ÷ 44.0 = ${nMg.toFixed(2)} mol</code>.</p>` +
+          `<p><b>Bước 2 (Xác định thành phần <code>CaCO₃</code> trong mẫu khoáng ban đầu):</b> Tách khối lượng <code>MgCO₃</code> khỏi tổng khối lượng mẫu ban đầu <code>m₀</code> để tìm số mol <code>CaCO₃</code> phân hủy ở thềm <code>900 °C</code>:</p>` +
+          `<div class="math-block"><code>m(MgCO₃) = 84.0 · n(MgCO₃)</code> &nbsp;⇒&nbsp; <code>n(CaCO₃)</code> = ${frac('m₀ − m(MgCO₃)', '100.0')}<br/>Ở <code>900 °C</code>: <code>CaCO₃(r)</code> ${rxn('900 °C')} <code>CaO(r) + CO₂(k)↑</code> &nbsp;⇒&nbsp; <code>m₂ = m₁ − 44.0 · n(CaCO₃)</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính lượng <code>CaCO₃</code>, lượng <code>CO₂</code> thoát thêm ở thềm thứ hai và khối lượng hỗn hợp oxit <code>(MgO + CaO)</code> cuối cùng:</p>` +
+          `<div class="math-block"><code>m(MgCO₃) = 84.0 × ${nMg.toFixed(2)} = ${(84 * nMg).toFixed(2)} g</code> &nbsp;⇒&nbsp; <code>m(CaCO₃) = ${m0.toFixed(2)} − ${(84 * nMg).toFixed(2)} = ${(100 * nCa).toFixed(2)} g</code> (<code>${nCa.toFixed(2)} mol</code>)<br/><code>Δm₂ = 44.0 × ${nCa.toFixed(2)} = ${dm2.toFixed(2)} g CO₂</code> &nbsp;⇒&nbsp; <code>m₂ = ${m1.toFixed(2)} − ${dm2.toFixed(2)}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng trực tiếp từ bã oxit &amp; Cảnh báo bẫy):</b> Cộng trực tiếp bã rắn cuối: <code>m(MgO) + m(CaO) = ${nMg.toFixed(2)} × 40.0 + ${nCa.toFixed(2)} × 56.0 = ${(40 * nMg).toFixed(2)} + ${(56 * nCa).toFixed(2)} = ${ansStr} g</code> (khớp tuyệt đối; tránh bẫy mặc định khoáng vật luôn có tỉ lệ mol <code>1 : 1</code> như dolomit lý tưởng mà không kiểm tra <code>m₀</code>!).</p>`
+      };
+    },
+
+    // 301: Khối lượng riêng mạng tinh thể lập phương tâm diện (FCC) và tâm khối (BCC)
+    301: function (rng) {
+      rng = ensureRng(rng);
+      const metals = [
+        { sym: 'Cu', name: 'Đồng', mw: 63.55, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [127, 128, 129] },
+        { sym: 'Ag', name: 'Bạc', mw: 107.87, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [143, 144, 145] },
+        { sym: 'Au', name: 'Vàng', mw: 196.97, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [143, 144, 145] },
+        { sym: 'Al', name: 'Nhôm', mw: 26.98, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [142, 143, 144] },
+        { sym: 'Ni', name: 'Niken', mw: 58.69, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [124, 125, 126] },
+        { sym: 'Pt', name: 'Platin', mw: 195.08, type: 'FCC', typeVi: 'lập phương tâm diện (FCC)', z: 4, rList: [138, 139, 140] },
+        { sym: 'α-Fe', name: 'Sắt α', mw: 55.85, type: 'BCC', typeVi: 'lập phương tâm khối (BCC)', z: 2, rList: [123, 124, 125] },
+        { sym: 'Cr', name: 'Crom', mw: 52.00, type: 'BCC', typeVi: 'lập phương tâm khối (BCC)', z: 2, rList: [124, 125, 126] },
+        { sym: 'Mo', name: 'Molipđen', mw: 95.95, type: 'BCC', typeVi: 'lập phương tâm khối (BCC)', z: 2, rList: [135, 136, 137] },
+        { sym: 'W', name: 'Vonfram', mw: 183.84, type: 'BCC', typeVi: 'lập phương tâm khối (BCC)', z: 2, rList: [136, 137, 138] }
+      ];
+      const mt = rng.pick(metals);
+      const rPm = rng.pick(mt.rList);
+      const isFcc = mt.type === 'FCC';
+      const aPm = isFcc ? (4 * rPm) / Math.SQRT2 : (4 * rPm) / Math.sqrt(3);
+      const aCm = aPm * 1e-10;
+      const vCellCm3 = Math.pow(aCm, 3);
+      const NA = 6.022e23;
+      const rho = (mt.z * mt.mw) / (NA * vCellCm3);
+      const ansStr = rho.toFixed(2);
+      const diagEq = isFcc ? 'a√2 = 4r' : 'a√3 = 4r';
+      const aFormula = isFcc ? frac('4r', '√2') : frac('4r', '√3');
+      return {
+        title: `Khối Lượng Riêng Tinh Thể Kim Loại ${mt.name} (${mt.sym}) Mạng ${mt.type}`,
+        statementHtml: `Phép nhiễu xạ tia X cho thấy kim loại <b>${mt.name} (<code>${mt.sym}</code>, <code>M = ${mt.mw.toFixed(2)} g/mol</code>)</b> kết tinh theo kiểu mạng <b>${mt.typeVi}</b> với bán kính nguyên tử hiệu dụng <code>r = ${rPm} pm</code> (<code>1 pm = 10⁻¹⁰ cm</code>). Cho hằng số Avogadro <code>N<sub>A</sub> = 6.022 × 10²³ mol⁻¹</code>. Tính khối lượng riêng lí thuyết <code>ρ</code> của tinh thể ${mt.name} (theo đơn vị <code>g/cm³</code>, làm tròn đến 2 chữ số thập phân).`,
+        unit: 'g/cm³',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: rho, relTol: 0.005, absTol: 0.03 },
+        answerDisplay: ansStr,
+        hintHtml: `Mạng <code>${mt.type}</code> có số nguyên tử trong 1 ô mạng cơ sở là <code>Z = ${mt.z}</code> và liên hệ hằng số mạng <code>${diagEq} ⇒ a = ${aPm.toFixed(2)} pm = ${(aPm * 1e-10).toExponential(4)} cm</code>. Thay vào <code>ρ = (Z · M) ÷ (N<sub>A</sub> · a³)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Xác định số quả cầu <code>Z</code> trong một ô mạng &amp; Đổi đơn vị <code>pm → cm</code>):</b> Trong ô mạng ${mt.typeVi}, số nguyên tử thuộc riêng một ô mạng cơ sở là <code>Z = ${isFcc ? '8 × (1/8) + 6 × (1/2) = 4' : '8 × (1/8) + 1 = 2'}</code>. Bán kính nguyên tử <code>r = ${rPm} pm = ${rPm} × 10<sup>−10</sup> cm</code>.</p>` +
+          `<p><b>Bước 2 (Liên hệ hình học tiếp xúc cầu &amp; Công thức khối lượng riêng ô mạng):</b> Các quả cầu nguyên tử tiếp xúc khít dọc theo ${isFcc ? 'đường chéo mặt' : 'đường chéo chính của khối lập phương'} (<code>${diagEq}</code>):</p>` +
+          `<div class="math-block"><code>a</code> = ${aFormula} &nbsp;;&nbsp; <code>ρ</code> = ${frac('Z · M', 'N<sub>A</sub> · a³')}</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính cạnh ô mạng <code>a</code>, thể tích ô mạng <code>a³</code> (theo <code>cm³</code>) và khối lượng riêng <code>ρ</code>:</p>` +
+          `<div class="math-block"><code>a</code> = ${frac(`4 × ${rPm} pm`, isFcc ? '√2' : '√3')} = <code>${aPm.toFixed(2)} pm = ${(aCm * 1e8).toFixed(4)} × 10<sup>−8</sup> cm</code> &nbsp;⇒&nbsp; <code>a³ = ${(vCellCm3 * 1e24).toFixed(3)} × 10<sup>−24</sup> cm³</code><br/><code>ρ</code> = ${frac(`${mt.z} × ${mt.mw.toFixed(2)}`, `(6.022 × 10²³) × (${(vCellCm3 * 1e24).toFixed(3)} × 10⁻²⁴)`)} ≈ <b>${ansStr} g/cm³</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng độ đặc khít &amp; Cảnh báo bẫy):</b> Hệ số đặc khít mạng <code>${mt.type}</code> luôn cố định bằng <code>${isFcc ? '74.05%' : '68.02%'}</code>. <i>Bẫy thường gặp:</i> Gán nhầm <code>Z</code> giữa <code>FCC (Z = 4)</code> và <code>BCC (Z = 2)</code>, hoặc đổi sai <code>1 pm = 10<sup>−12</sup> m = 10<sup>−10</sup> cm</code>!</p>`
       };
     },
 
@@ -2082,6 +2531,116 @@
       };
     },
 
+    // 304: Liên hệ nhiệt động ΔrG° = -RT ln Kp và độ phân li cân bằng α của N2O4 ⇌ 2NO2
+    304: function (rng) {
+      rng = ensureRng(rng);
+      const states = [
+        { T: 295, dG: 5.20 },
+        { T: 298, dG: 4.73 },
+        { T: 303, dG: 3.85 },
+        { T: 308, dG: 2.95 },
+        { T: 315, dG: 1.72 },
+        { T: 323, dG: 0.30 }
+      ];
+      const st = rng.pick(states);
+      const pBar = rng.pick([0.50, 0.80, 1.00, 1.25, 1.60, 2.00]);
+      const dGJ = st.dG * 1000;
+      const kp = Math.exp(-dGJ / (8.314 * st.T));
+      const alpha = Math.sqrt(kp / (4 * pBar + kp));
+      const alphaPct = alpha * 100;
+      const ansStr = alphaPct.toFixed(1);
+      return {
+        title: `Nhiệt Động Gibbs ΔG° & Độ Phân Li Cân Bằng α Của N₂O₄ ⇌ 2NO₂ Ở ${st.T} K`,
+        statementHtml: `Ở nhiệt độ <code>T = ${st.T} K</code>, cân bằng phân li pha khí <code>N₂O₄(k)</code> ${eqRxn('')} <code>2NO₂(k)</code> có biến thiên năng lượng tự do Gibbs chuẩn (quy chiếu áp suất chuẩn <code>P° = 1.00 bar</code>) là <code>Δ<sub>r</sub>G° = +${st.dG.toFixed(2)} kJ/mol</code>. Nạp khí <code>N₂O₄</code> tinh khiết vào bình có thành di động giữ ở nhiệt độ không đổi <code>${st.T} K</code> và tổng áp suất cân bằng không đổi <code>P = ${pBar.toFixed(2)} bar</code>. Cho <code>R = 8.314 J/(mol·K)</code>. Tính độ phân li cân bằng <code>α</code> của <code>N₂O₄</code> (theo đơn vị <code>%</code>, làm tròn đến 1 chữ số thập phân).`,
+        unit: '%',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: alphaPct, relTol: 0.008, absTol: 0.15 },
+        answerDisplay: ansStr,
+        hintHtml: `Đổi <code>Δ<sub>r</sub>G° = +${dGJ.toFixed(0)} J/mol</code> để tính <code>K<sub>p</sub> = e<sup>−ΔG°/(RT)</sup> = ${kp.toFixed(4)}</code>. Thiết lập phương trình áp suất riêng phần <code>K<sub>p</sub> = [4α² ÷ (1 − α²)] · (P / P°)</code> rồi rút <code>α</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Đổi đơn vị chuẩn SI &amp; Tính hằng số cân bằng nhiệt động <code>K<sub>p</sub></code>):</b> Đổi <code>Δ<sub>r</sub>G° = +${st.dG.toFixed(2)} kJ/mol = +${dGJ.toFixed(0)} J/mol</code> đồng nhất với <code>R = 8.314 J/(mol·K)</code> tại <code>T = ${st.T} K</code>:</p>` +
+          `<div class="math-block"><code>Δ<sub>r</sub>G° = −R · T · ln K<sub>p</sub></code> &nbsp;⇒&nbsp; <code>K<sub>p</sub> = exp</code>${frac(`−${dGJ.toFixed(0)}`, `8.314 × ${st.T}`)} = <code>${kp.toFixed(4)}</code></div>` +
+          `<p><b>Bước 2 (Thiết lập bảng phân số mol cân bằng theo độ phân li <code>α</code>):</b> Xét <code>1 mol N₂O₄</code> ban đầu, khi cân bằng còn <code>(1 − α) mol N₂O₄</code> và sinh ra <code>2α mol NO₂</code>, tổng số mol khí là <code>n<sub>tổng</sub> = (1 − α) + 2α = 1 + α</code>:</p>` +
+          `<div class="math-block"><code>P(NO₂)</code> = ${frac('2α', '1 + α')}<code>P</code> &nbsp;;&nbsp; <code>P(N₂O₄)</code> = ${frac('1 − α', '1 + α')}<code>P</code> &nbsp;⇒&nbsp; <code>K<sub>p</sub></code> = ${frac('4α²', '1 − α²')} · ${frac('P', 'P°')}</div>` +
+          `<p><b>Bước 3 (Giải phương trình bậc hai rút <code>α</code> &amp; Thay số):</b> Biến đổi <code>4(P/P°)α² = K<sub>p</sub>(1 − α²) ⇔ [4(P/P°) + K<sub>p</sub>]α² = K<sub>p</sub></code>:</p>` +
+          `<div class="math-block"><code>α</code> = √${frac('K<sub>p</sub>', '4(P/P°) + K<sub>p</sub>')} = √${frac(`${kp.toFixed(4)}`, `4 × ${pBar.toFixed(2)} + ${kp.toFixed(4)}`)} = <code>${alpha.toFixed(4)}</code> ≈ <b>${ansStr}%</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng nguyên lý Le Chatelier &amp; Cảnh báo bẫy):</b> Thay ngược <code>α = ${alpha.toFixed(4)}</code> cho <code>[4 × ${(alpha * alpha).toFixed(5)} ÷ ${(1 - alpha * alpha).toFixed(5)}] × ${pBar.toFixed(2)} = ${kp.toFixed(4)} = K<sub>p</sub></code> (khớp 100%; tránh bẫy quên tổng số mol khí tại cân bằng là <code>1 + α</code> chứ không phải <code>1</code>!).` +
+          `</p>`
+      };
+    },
+
+    // 305: Định luật quay cực Biot và độ dư đối quang (%ee) của hỗn hợp đồng phân quang học
+    305: function (rng) {
+      rng = ensureRng(rng);
+      const chirals = [
+        { name: 'ibuprofen', major: '(S)-(+)-ibuprofen', alpha0: 54.5 },
+        { name: 'naproxen', major: '(S)-(+)-naproxen', alpha0: 66.0 },
+        { name: 'limonen', major: '(R)-(+)-limonen', alpha0: 125.0 },
+        { name: 'mentol', major: '(1R,2S,5R)-(−)-mentol', alpha0: -50.0 },
+        { name: '2-xianobutan', major: '(S)-(+)-2-xianobutan', alpha0: 23.0 },
+        { name: 'butan-2-ol', major: '(S)-(+)-butan-2-ol', alpha0: 13.5 }
+      ];
+      const ch = rng.pick(chirals);
+      const lDm = rng.pick([1.00, 2.00]);
+      const vMl = rng.pick([25.0, 50.0]);
+      const mG = rng.pick([2.00, 2.50, 3.00, 4.00]);
+      const ee = rng.pick([40, 48, 55, 60, 65, 72, 80, 85, 90]);
+      const cGmL = mG / vMl;
+      const alphaObs = ch.alpha0 * lDm * cGmL * (ee / 100);
+      const alphaObsDisp = (alphaObs >= 0 ? '+' : '−') + Math.abs(alphaObs).toFixed(3) + '°';
+      const alphaSpecObs = alphaObs / (lDm * cGmL);
+      const pctMajor = (100 + ee) / 2;
+      const ansStr = String(ee);
+      return {
+        title: `Định Luật Biot & Độ Dư Đối Quang (%ee) Của Mẫu ${ch.name}`,
+        statementHtml: `Hòa tan hoàn toàn <code>${mG.toFixed(2)} g</code> một mẫu <b>${ch.name}</b> (hỗn hợp hai đồng phân đối quang <code>R</code> và <code>S</code>, không chứa tạp chất lạ) vào dung môi thích hợp trong bình định mức để thu được <code>${vMl.toFixed(1)} mL</code> dung dịch. Đem dung dịch đo trên phân cực kế ở vạch D natri (<code>20 °C</code>) với ống đo dài <code>l = ${lDm.toFixed(2)} dm</code>, ghi nhận góc quay mặt phẳng ánh sáng phân cực là <code>α = ${alphaObsDisp}</code>. Biết đồng phân tinh khiết quang học <b>${ch.major}</b> có góc quay cực riêng chuẩn <code>[α]<sub>D</sub>° = ${ch.alpha0 > 0 ? '+' : '−'}${Math.abs(ch.alpha0).toFixed(1)}°·mL·g⁻¹·dm⁻¹</code> (theo hệ thức Biot <code>[α] = α ÷ (l · c)</code> với <code>l</code> tính bằng <code>dm</code> và <code>c</code> tính bằng <code>g/mL</code>). Tính độ dư đối quang <code>%ee</code> (<i>enantiomeric excess</i>) của mẫu trên (theo <code>%</code>).`,
+        unit: '%',
+        acceptedAnswers: [ansStr, ee.toFixed(1), ee.toFixed(1).replace('.', ',')],
+        tolerance: { value: ee, relTol: 0.005, absTol: 0.3 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính nồng độ khối lượng chuẩn Biot <code>c = ${mG.toFixed(2)} ÷ ${vMl.toFixed(1)} = ${cGmL.toFixed(4)} g/mL</code>, suy ra góc quay cực riêng biểu kiến <code>[α]<sub>mẫu</sub> = α ÷ (l · c)</code> rồi lấy <code>%ee = (|[α]<sub>mẫu</sub>| ÷ |[α]<sub>D</sub>°|) × 100%</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt thông số phân cực kế &amp; Quy đổi nồng độ chuẩn Biot):</b> Nồng độ khối lượng của mẫu trong ống phân cực kế là <code>c = m ÷ V = ${mG.toFixed(2)} g ÷ ${vMl.toFixed(1)} mL = ${cGmL.toFixed(4)} g/mL</code>; chiều dài quang trình ống đo <code>l = ${lDm.toFixed(2)} dm</code>; góc quay đo được <code>α = ${alphaObsDisp}</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập Định luật Biot &amp; Công thức độ dư đối quang <code>%ee</code>):</b> Vì hai đối quang <code>R</code> và <code>S</code> triệt tiêu góc quay của nhau từng cặp <code>1 : 1</code> (phần raxemic không quay cực), góc quay quan sát được chỉ do lượng dư của đối quang trội gây ra:</p>` +
+          `<div class="math-block"><code>[α]<sub>mẫu</sub></code> = ${frac('α', 'l · c')} &nbsp;;&nbsp; <code>%ee</code> = ${frac('|[α]<sub>mẫu</sub>|', '|[α]<sub>D</sub>°|')} × 100%</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính góc quay cực riêng của mẫu và chia cho chuẩn tinh khiết quang học <code>100%</code>:</p>` +
+          `<div class="math-block"><code>[α]<sub>mẫu</sub></code> = ${frac(`${alphaObs.toFixed(3)}°`, `${lDm.toFixed(2)} dm × ${cGmL.toFixed(4)} g/mL`)} = <code>${alphaSpecObs >= 0 ? '+' : '−'}${Math.abs(alphaSpecObs).toFixed(2)}°</code><br/><code>%ee</code> = ${frac(`${Math.abs(alphaSpecObs).toFixed(2)}`, `${Math.abs(ch.alpha0).toFixed(1)}`)} × 100% = <b>${ansStr}%</b></div>` +
+          `<p><b>Bước 4 (Suy ra thành phần hai đối quang &amp; Cảnh báo bẫy):</b> Với <code>%ee = ${ansStr}%</code> cùng dấu với ${ch.major}, hỗn hợp thực chứa <code>${pctMajor.toFixed(1)}%</code> đồng phân trội và <code>${(100 - pctMajor).toFixed(1)}%</code> đối quang nghịch (hiệu số <code>${pctMajor.toFixed(1)}% − ${(100 - pctMajor).toFixed(1)}% = ${ansStr}%</code>). <i>Bẫy cần tránh:</i> Dùng <code>c</code> theo <code>g/L</code> thay vì <code>g/mL</code> hoặc nhầm lẫn giữa <code>%ee (${ansStr}%)</code> với phần trăm đồng phân chính (<code>${pctMajor.toFixed(1)}%</code>)!</p>`
+      };
+    },
+
+    // 306: Chuẩn độ oxi hóa - khử iot (KIO3 - KI) định lượng Vitamin C với hệ số bình định mức
+    306: function (rng) {
+      rng = ensureRng(rng);
+      const vFlask = rng.pick([100.0, 200.0, 250.0]);
+      const vPipet = rng.pick([20.0, 25.0]);
+      const df = +(vFlask / vPipet).toFixed(2);
+      const cKIO3 = rng.pick([0.0040, 0.0050, 0.0060, 0.0080, 0.0100]);
+      const vKIO3 = rng.pick([12.50, 15.00, 16.00, 18.00, 20.00]);
+      const nKIO3Mmol = +(cKIO3 * vKIO3).toFixed(5);
+      const nI2Mmol = +(3 * nKIO3Mmol).toFixed(5);
+      const nVitCTotMmol = +(nI2Mmol * df).toFixed(4);
+      const mVitCMg = +(nVitCTotMmol * 176.0).toFixed(2);
+      const ansStr = Number.isInteger(mVitCMg) ? mVitCMg.toFixed(1) : mVitCMg.toFixed(2).replace(/0$/, '');
+      const acc = [String(mVitCMg), ansStr, mVitCMg.toFixed(1), mVitCMg.toFixed(2), ansStr.replace('.', ','), mVitCMg.toFixed(2).replace('.', ',')];
+      return {
+        title: 'Định Lượng Vitamin C (Axit Ascorbic) Bằng Hệ Chuẩn Độ KIO₃ – KI Dư',
+        statementHtml: `Để kiểm nghiệm hàm lượng Vitamin C (axit L-ascorbic, <code>C₆H₈O₆</code>, <code>M = 176.0 g/mol</code>) trong một viên sủi dược phẩm, học sinh hòa tan hoàn toàn <code>1</code> viên sủi vào nước cất đã đun sôi để nguội trong bình định mức <code>${vFlask.toFixed(1)} mL</code> rồi định mức tới vạch. Dùng pipet bầu hút chính xác <code>${vPipet.toFixed(1)} mL</code> dung dịch này cho vào bình nón chứa sẵn lượng dư <code>KI</code>, axit <code>H₂SO₄</code> loãng và vài giọt hồ tinh bột, rồi chuẩn độ bằng dung dịch chuẩn <code>KIO₃ ${cKIO3.toFixed(4)} M</code> thì tiêu tốn đúng <code>V = ${vKIO3.toFixed(2)} mL</code> tại điểm tương đương xanh tím bền. Biết trong môi trường axit: <code>IO₃⁻ + 5I⁻ + 6H⁺ ⟶ 3I₂ + 3H₂O</code> và <code>C₆H₈O₆ + I₂ ⟶ C₆H₆O₆ + 2H⁺ + 2I⁻</code>. Tính khối lượng Vitamin C có trong viên sủi ban đầu (theo đơn vị <code>mg</code>).`,
+        unit: 'mg',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mVitCMg, relTol: 0.004, absTol: 0.5 },
+        answerDisplay: ansStr,
+        hintHtml: `Mỗi <code>1 mol KIO₃</code> sinh ra <code>3 mol I₂</code>, oxi hóa đúng <code>3 mol C₆H₈O₆</code>! Nhân thêm hệ số chia mẫu <code>DF = ${vFlask.toFixed(1)} ÷ ${vPipet.toFixed(1)} = ${df}</code> và nhân <code>176.0 mg/mmol</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt số milimol chất chuẩn <code>KIO₃</code> &amp; Hệ số lấy mẫu định mức):</b> Lượng <code>KIO₃</code> tiêu tốn trên buret cho một lần chuẩn độ là <code>n(KIO₃) = C · V = ${cKIO3.toFixed(4)} M × ${vKIO3.toFixed(2)} mL = ${nKIO3Mmol} mmol</code>. Hệ số quy đổi từ phần hút pipet về toàn bộ bình định mức là <code>DF = ${vFlask.toFixed(1)} ÷ ${vPipet.toFixed(1)} = ${df}</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập bảo toàn electron nối tiếp qua trung gian <code>I₂</code>):</b> Ghép nối hai phản ứng oxi hóa – khử định lượng hoàn toàn trước khi <code>I₂</code> dư đầu tiên làm xanh hồ tinh bột:</p>` +
+          `<div class="math-block"><code>IO₃⁻ + 5I⁻ + 6H⁺ ⟶ 3I₂ + 3H₂O</code> &nbsp;;&nbsp; <code>3C₆H₈O₆ + 3I₂ ⟶ 3C₆H₆O₆ + 6H⁺ + 6I⁻</code><br/>⇒&nbsp; <code>n(C₆H₈O₆ trong pipet) = n(I₂) = 3 · n(KIO₃)</code> &nbsp;;&nbsp; <code>n(C₆H₈O₆ viên sủi) = 3 · n(KIO₃) ·</code> ${frac('V<sub>đm</sub>', 'V<sub>pipet</sub>')}</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính tổng số milimol Vitamin C trong toàn bộ viên sủi và nhân với <code>M = 176.0 mg/mmol</code>:</p>` +
+          `<div class="math-block"><code>n(C₆H₈O₆ pipet) = 3 × ${nKIO3Mmol} = ${nI2Mmol} mmol</code> &nbsp;⇒&nbsp; <code>n(C₆H₈O₆ viên) = ${nI2Mmol} × ${df} = ${nVitCTotMmol} mmol</code><br/><code>m(Vitamin C) = ${nVitCTotMmol} mmol × 176.0 mg/mmol</code> = <b>${ansStr} mg</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng bảo toàn electron trực tiếp &amp; Cảnh báo bẫy):</b> Trong <code>IO₃⁻ ⟶ I⁻</code> (<code>I<sup>+5</sup> + 6e ⟶ I<sup>−1</sup></code>), mỗi <code>IO₃⁻</code> nhận <code>6e</code>, trong khi mỗi phân tử Vitamin C nhường <code>2e</code>, nên tỉ lệ bắt buộc là <code>6 ÷ 2 = 3 : 1</code>! <i>Bẫy cần tránh:</i> Nhầm tỉ lệ <code>1 : 1</code> giữa <code>KIO₃</code> và Vitamin C hoặc quên nhân hệ số bình định mức <code>${df}</code>.</p>`
+      };
+    },
+
     // 307: Nghiệm lạnh xác định khối lượng mol phân tử chất hữu cơ không điện ly
     307: function (rng) {
       rng = ensureRng(rng);
@@ -2115,6 +2674,99 @@
           `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính nồng độ molan <code>b = ΔT<sub>f</sub> ÷ K<sub>f</sub> = ${dTfDisp} ÷ ${sv.kf} = ${b.toFixed(2)} mol/kg</code>, suy ra số mol chất tan và khối lượng mol phân tử <code>M</code>:</p>` +
           `<div class="math-block"><code>n<sub>X</sub> = b · m<sub>dm</sub> = ${b.toFixed(2)} × ${mSolvKg} = ${nMol} mol</code> &nbsp;⇒&nbsp; <code>M</code> = ${frac(`${mSoluteG} g`, `${nMol} mol`)} = <b>${ansStr} g/mol</b></div>` +
           `<p><b>Bước 4 (Kiểm chứng kết quả &amp; Cảnh báo bẫy):</b> Thử lại vào phương trình gốc: <code>ΔT<sub>f</sub> = ${sv.kf} × [${mSoluteG} ÷ (${ansStr} × ${mSolvKg})] = ${sv.kf} × ${b.toFixed(2)} = ${dTfDisp} °C</code> (khớp 100%; tránh bẫy quên đổi <code>${mSolvG} g</code> dung môi sang <code>${mSolvKg} kg</code> khiến kết quả sai lệch đúng <code>1000</code> lần!).</p>`
+      };
+    },
+
+    // 308: Chu trình nhiệt động học Born-Haber tính năng lượng phân ly mạng lưới tinh thể ion UL
+    308: function (rng) {
+      rng = ensureRng(rng);
+      const crystals = [
+        { formula: 'NaCl', kind: 'MX', mSym: 'Na', xSym: 'Cl', sub: 108, ie1: 496, ie2: 0, eb: 242, eg1: -349, eg2: 0, dfH: -411 },
+        { formula: 'LiF', kind: 'MX', mSym: 'Li', xSym: 'F', sub: 161, ie1: 520, ie2: 0, eb: 158, eg1: -328, eg2: 0, dfH: -617 },
+        { formula: 'KBr', kind: 'MX', mSym: 'K', xSym: 'Br', sub: 89, ie1: 419, ie2: 0, eb: 193, eg1: -325, eg2: 0, dfH: -394 },
+        { formula: 'MgCl₂', kind: 'MX2', mSym: 'Mg', xSym: 'Cl', sub: 148, ie1: 738, ie2: 1451, eb: 242, eg1: -349, eg2: 0, dfH: -642 },
+        { formula: 'CaF₂', kind: 'MX2', mSym: 'Ca', xSym: 'F', sub: 178, ie1: 590, ie2: 1145, eb: 158, eg1: -328, eg2: 0, dfH: -1220 },
+        { formula: 'MgO', kind: 'MO', mSym: 'Mg', xSym: 'O', sub: 148, ie1: 738, ie2: 1451, eb: 498, eg1: -141, eg2: 798, dfH: -602 }
+      ];
+      const cr = rng.pick(crystals);
+      const shiftSub = rng.pick([-2, 0, 2, 4]);
+      const shiftDf = rng.pick([-3, -1, 0, 2, 4]);
+      const sub = cr.sub + shiftSub;
+      const dfH = cr.dfH + shiftDf;
+      let gasIonPeak = 0;
+      let dataDesc = '';
+      let cycleEq = '';
+      let calcStep = '';
+      if (cr.kind === 'MX') {
+        gasIonPeak = sub + cr.ie1 + 0.5 * cr.eb + cr.eg1;
+        dataDesc = `nhiệt thăng hoa <code>Δ<sub>sub</sub>H°(${cr.mSym}) = +${sub} kJ/mol</code>; năng lượng ion hóa thứ nhất <code>I₁(${cr.mSym}) = +${cr.ie1} kJ/mol</code>; năng lượng phân ly liên kết <code>E<sub>b</sub>(${cr.xSym}–${cr.xSym}, k) = +${cr.eb} kJ/mol</code>; enthalpy gắn electron <code>Δ<sub>eg</sub>H°(${cr.xSym}) = ${cr.eg1} kJ/mol</code>; và nhiệt tạo thành chuẩn <code>Δ<sub>f</sub>H°(${cr.formula}, r) = ${dfH} kJ/mol</code>`;
+        cycleEq = `<code>U<sub>L</sub> = Δ<sub>sub</sub>H° + I₁ + ½E<sub>b</sub>(${cr.xSym}₂) + Δ<sub>eg</sub>H°(${cr.xSym}) − Δ<sub>f</sub>H°(${cr.formula})</code>`;
+        calcStep = `<code>U<sub>L</sub> = ${sub} + ${cr.ie1} + ½(${cr.eb}) + (${cr.eg1}) − (${dfH}) = ${gasIonPeak} − (${dfH})</code>`;
+      } else if (cr.kind === 'MX2') {
+        gasIonPeak = sub + cr.ie1 + cr.ie2 + cr.eb + 2 * cr.eg1;
+        dataDesc = `nhiệt thăng hoa <code>Δ<sub>sub</sub>H°(${cr.mSym}) = +${sub} kJ/mol</code>; năng lượng ion hóa <code>I₁(${cr.mSym}) = +${cr.ie1} kJ/mol</code>, <code>I₂(${cr.mSym}) = +${cr.ie2} kJ/mol</code>; năng lượng phân ly liên kết <code>E<sub>b</sub>(${cr.xSym}–${cr.xSym}, k) = +${cr.eb} kJ/mol</code>; enthalpy gắn electron <code>Δ<sub>eg</sub>H°(${cr.xSym}) = ${cr.eg1} kJ/mol</code>; và nhiệt tạo thành chuẩn <code>Δ<sub>f</sub>H°(${cr.formula}, r) = ${dfH} kJ/mol</code>`;
+        cycleEq = `<code>U<sub>L</sub> = Δ<sub>sub</sub>H° + I₁ + I₂ + 1·E<sub>b</sub>(${cr.xSym}₂) + 2·Δ<sub>eg</sub>H°(${cr.xSym}) − Δ<sub>f</sub>H°(${cr.formula})</code>`;
+        calcStep = `<code>U<sub>L</sub> = ${sub} + ${cr.ie1} + ${cr.ie2} + ${cr.eb} + 2×(${cr.eg1}) − (${dfH}) = ${gasIonPeak} − (${dfH})</code>`;
+      } else {
+        gasIonPeak = sub + cr.ie1 + cr.ie2 + 0.5 * cr.eb + cr.eg1 + cr.eg2;
+        dataDesc = `nhiệt thăng hoa <code>Δ<sub>sub</sub>H°(Mg) = +${sub} kJ/mol</code>; năng lượng ion hóa <code>I₁(Mg) = +${cr.ie1} kJ/mol</code>, <code>I₂(Mg) = +${cr.ie2} kJ/mol</code>; năng lượng phân ly liên kết đôi <code>E<sub>b</sub>(O=O, k) = +${cr.eb} kJ/mol</code>; enthalpy gắn electron nấc 1 <code>Δ<sub>eg1</sub>H°(O) = ${cr.eg1} kJ/mol</code> và nấc 2 <code>Δ<sub>eg2</sub>H°(O⁻) = +${cr.eg2} kJ/mol</code>; nhiệt tạo thành chuẩn <code>Δ<sub>f</sub>H°(MgO, r) = ${dfH} kJ/mol</code>`;
+        cycleEq = `<code>U<sub>L</sub> = Δ<sub>sub</sub>H° + I₁ + I₂ + ½E<sub>b</sub>(O₂) + Δ<sub>eg1</sub>H° + Δ<sub>eg2</sub>H° − Δ<sub>f</sub>H°(MgO)</code>`;
+        calcStep = `<code>U<sub>L</sub> = ${sub} + ${cr.ie1} + ${cr.ie2} + ½(${cr.eb}) + (${cr.eg1}) + ${cr.eg2} − (${dfH}) = ${gasIonPeak} − (${dfH})</code>`;
+      }
+      const uL = gasIonPeak - dfH;
+      const ansStr = String(uL);
+      return {
+        title: `Chu Trình Nhiệt Động Born–Haber Tính Năng Lượng Mạng Lưới ${cr.formula}(r)`,
+        statementHtml: `Xét chu trình nhiệt động Born–Haber ở <code>298 K</code> cho tinh thể ion <code>${cr.formula}(r)</code> với các dữ kiện thực nghiệm sau: ${dataDesc}. Tính <b>năng lượng phân ly mạng lưới tinh thể</b> <code>U<sub>L</sub></code> (theo quy ước dấu dương cho quá trình tách hoàn toàn <code>1 mol</code> tinh thể rắn thành các ion tự do ở pha khí, đơn vị <code>kJ/mol</code>).`,
+        unit: 'kJ/mol',
+        acceptedAnswers: [ansStr, '+' + ansStr],
+        tolerance: { value: uL, relTol: 0.002, absTol: 1.0 },
+        answerDisplay: ansStr,
+        hintHtml: `Áp dụng Định luật Hess khép kín vòng từ trạng thái chuẩn đơn chất lên đỉnh các ion khí tự do (<code>+${gasIonPeak} kJ/mol</code>) rồi trừ đi mức năng lượng tinh thể <code>Δ<sub>f</sub>H° = ${dfH} kJ/mol</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Xác định hợp thức chu trình Born–Haber từ đơn chất chuẩn):</b> Phản ứng tạo thành <code>1 mol ${cr.formula}(r)</code> từ các đơn chất bền ở <code>298 K</code> có enthalpy <code>Δ<sub>f</sub>H° = ${dfH} kJ/mol &lt; 0</code>; quá trình ngược tách mạng lưới <code>${cr.formula}(r) ⟶ ion(k)</code> thu năng lượng <code>U<sub>L</sub> &gt; 0</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập phương trình Định luật Hess khép kín chu trình):</b> Tổng enthalpy đi từ đơn chất qua các bước nguyên tử hóa + ion hóa để tạo các ion tự do ở pha khí rồi ngưng tụ xuống tinh thể (<code>−U<sub>L</sub></code>) bằng đúng <code>Δ<sub>f</sub>H°</code>:</p>` +
+          `<div class="math-block">${cycleEq}</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết kèm dấu từng nấc năng lượng):</b> Tính tổng năng lượng đỉnh trạng thái ion khí (<code>+${gasIonPeak} kJ/mol</code>) rồi trừ đi <code>Δ<sub>f</sub>H°</code>:</p>` +
+          `<div class="math-block">${calcStep} = <b>${ansStr} kJ/mol</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng khép kín vòng Hess &amp; Cảnh báo bẫy):</b> Thử lại <code>Δ<sub>f</sub>H° = +${gasIonPeak} − ${ansStr} = ${dfH} kJ/mol</code> (khớp 100%; tránh bẫy hệ số <code>½</code> hay <code>1</code> trước <code>E<sub>b</sub></code>, hệ số <code>2</code> trước <code>Δ<sub>eg</sub>H°</code> ở muối <code>MX₂</code>, hoặc nhầm dấu của <code>Δ<sub>f</sub>H°</code> âm!).</p>`
+      };
+    },
+
+    // 401: Năng lượng tách trường tinh thể bát diện Δo và |CFSE| từ phổ hấp thụ UV-Vis
+    401: function (rng) {
+      rng = ensureRng(rng);
+      const complexes = [
+        { formula: '[Ti(H₂O)₆]³⁺', ion: 'Ti³⁺ (3d¹)', spin: '1 electron d duy nhất', nt2g: 1, neg: 0, cfseFactor: 0.4, lamList: [490, 495, 500, 505, 510] },
+        { formula: '[Cr(H₂O)₆]³⁺', ion: 'Cr³⁺ (3d³)', spin: 'bán bão hòa mức t₂g', nt2g: 3, neg: 0, cfseFactor: 1.2, lamList: [570, 575, 580, 585] },
+        { formula: '[Fe(H₂O)₆]²⁺', ion: 'Fe²⁺ (3d⁶)', spin: 'spin cao (trường yếu H₂O)', nt2g: 4, neg: 2, cfseFactor: 0.4, lamList: [960, 975, 990, 1000] },
+        { formula: '[Cu(H₂O)₆]²⁺', ion: 'Cu²⁺ (3d⁹)', spin: 'lỗ trống mức e_g', nt2g: 6, neg: 3, cfseFactor: 0.6, lamList: [780, 790, 800, 810] },
+        { formula: '[Co(CN)₆]³⁻', ion: 'Co³⁺ (3d⁶)', spin: 'spin thấp (trường mạnh CN⁻)', nt2g: 6, neg: 0, cfseFactor: 2.4, lamList: [305, 310, 315, 320] }
+      ];
+      const cx = rng.pick(complexes);
+      const lamNm = rng.pick(cx.lamList);
+      const h = 6.626e-34;
+      const c = 3.00e8;
+      const NA = 6.022e23;
+      const deltaOkJ = (NA * h * c) / (lamNm * 1e-9) / 1000;
+      const cfseKj = cx.cfseFactor * deltaOkJ;
+      const ansStr = cfseKj.toFixed(1);
+      return {
+        title: `Năng Lượng Bền Hóa Trường Tinh Thể |CFSE| Của Phức Bát Diện ${cx.formula}`,
+        statementHtml: `Phức chất bát diện <code>${cx.formula}</code> chứa ion trung tâm <code>${cx.ion}</code> ở trạng thái <b>${cx.spin}</b> cho dải hấp thụ chuyển mức <code>d–d</code> ứng trực tiếp với năng lượng tách trường tinh thể <code>Δ<sub>o</sub></code> tại bước sóng cực đại <code>λ<sub>max</sub> = ${lamNm} nm</code>. Cho <code>h = 6.626 × 10⁻³⁴ J·s</code>, <code>c = 3.00 × 10⁸ m/s</code> và <code>N<sub>A</sub> = 6.022 × 10²³ mol⁻¹</code>. Tính độ lớn năng lượng bền hóa trường tinh thể <code>|CFSE|</code> (chưa trừ năng lượng ghép đôi <code>P</code>) của phức <code>${cx.formula}</code> (theo đơn vị <code>kJ/mol</code>, làm tròn đến 1 chữ số thập phân).`,
+        unit: 'kJ/mol',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: cfseKj, relTol: 0.006, absTol: 0.3 },
+        answerDisplay: ansStr,
+        hintHtml: `Đổi <code>λ = ${lamNm} × 10⁻⁹ m</code> để tính <code>Δ<sub>o</sub> = (N<sub>A</sub> · h · c) ÷ λ = ${deltaOkJ.toFixed(2)} kJ/mol</code>. Điền cấu hình <code>t₂g<sup>${cx.nt2g}</sup> e<sub>g</sub><sup>${cx.neg}</sup></code> vào <code>|CFSE| = |−0.4·${cx.nt2g} + 0.6·${cx.neg}| · Δ<sub>o</sub> = ${cx.cfseFactor} · Δ<sub>o</sub></code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Quy đổi bước sóng sang đơn vị SI &amp; Tính năng lượng tách <code>Δ<sub>o</sub></code> theo mol):</b> Đổi <code>λ<sub>max</sub> = ${lamNm} nm = ${lamNm} × 10<sup>−9</sup> m</code>. Năng lượng của <code>1 mol</code> photon hấp thụ kích thích electron từ <code>t₂g</code> lên <code>e<sub>g</sub></code> là:</p>` +
+          `<div class="math-block"><code>Δ<sub>o</sub></code> = ${frac('N<sub>A</sub> · h · c', 'λ<sub>max</sub>')} = ${frac('(6.022 × 10²³) × (6.626 × 10⁻³⁴) × (3.00 × 10⁸)', `${lamNm} × 10⁻⁹`)} = <code>${(deltaOkJ * 1000).toFixed(0)} J/mol = ${deltaOkJ.toFixed(2)} kJ/mol</code></div>` +
+          `<p><b>Bước 2 (Xác lập cấu hình phân tách bát diện <code>t₂g / e<sub>g</sub></code> &amp; Hệ số <code>|CFSE|</code>):</b> Với <code>${cx.ion}</code> (${cx.spin}), các electron phân bố thành <code>t₂g<sup>${cx.nt2g}</sup> e<sub>g</sub><sup>${cx.neg}</sup></code>:</p>` +
+          `<div class="math-block"><code>|CFSE| = |−0.4 · n(t₂g) + 0.6 · n(e<sub>g</sub>)| · Δ<sub>o</sub> = |−0.4 × ${cx.nt2g} + 0.6 × ${cx.neg}| · Δ<sub>o</sub> = ${cx.cfseFactor.toFixed(1)} · Δ<sub>o</sub></code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Nhân hệ số <code>${cx.cfseFactor.toFixed(1)}</code> với giá trị <code>Δ<sub>o</sub> = ${deltaOkJ.toFixed(2)} kJ/mol</code>:</p>` +
+          `<div class="math-block"><code>|CFSE| = ${cx.cfseFactor.toFixed(1)} × ${deltaOkJ.toFixed(2)} kJ/mol</code> ≈ <b>${ansStr} kJ/mol</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng thứ nguyên &amp; Cảnh báo bẫy):</b> Tích hằng số <code>N<sub>A</sub> · h · c ≈ 1.1963 × 10⁵ kJ·nm/mol</code>, chia cho <code>${lamNm} nm</code> cho ngay <code>Δ<sub>o</sub> ≈ ${deltaOkJ.toFixed(2)} kJ/mol</code> (tránh bẫy dừng lại ở <code>Δ<sub>o</sub></code> mà quên nhân hệ số <code>${cx.cfseFactor.toFixed(1)}</code> hoặc quên nhân hằng số Avogadro <code>N<sub>A</sub></code>!).</p>`
       };
     },
 
@@ -2181,6 +2833,153 @@
           `<p><b>Bước 3 (Thay số chi tiết &amp; Đổi đơn vị từ <code>J/mol</code> sang <code>kJ/mol</code>):</b> Với <code>ln(${(k2 / k1).toFixed(2)}) = ${lnRatio.toFixed(4)}</code> và tích nhiệt độ <code>T₁ · T₂ = ${T1 * T2} K²</code>:</p>` +
           `<div class="math-block"><code>E<sub>a</sub></code> = ${frac(`8.314 × ${T1} × ${T2}`, `${T2} − ${T1}`)} × ${lnRatio.toFixed(4)} = <code>${eaJ.toFixed(0)} J/mol</code> ≈ <b>${ansStr} kJ/mol</b></div>` +
           `<p><b>Bước 4 (Thử lại vào hàm mũ &amp; Cảnh báo bẫy):</b> Kiểm tra ngược <code>e<sup>(${eaJ.toFixed(0)} × ${dT}) ÷ (8.314 × ${T1 * T2})</sup> = e<sup>${lnRatio.toFixed(4)}</sup> = ${(k2 / k1).toFixed(2)} = k₂ ÷ k₁</code> (khớp 100%; tránh bẫy quên chia <code>1000</code> đổi <code>J/mol</code> sang <code>kJ/mol</code> hoặc bấm nhầm <code>log₁₀</code> thập phân thay vì <code>ln</code> tự nhiên).</p>`
+      };
+    },
+
+    // 404: Độ rộng cửa sổ pH tách chọn lọc hoàn toàn hiđroxit M(OH)3 ra khỏi dung dịch M'2+
+    404: function (rng) {
+      rng = ensureRng(rng);
+      const pairs = [
+        { m3: 'Fe³⁺', h3: 'Fe(OH)₃', ksp3Str: '4.0 × 10⁻³⁸', ksp3: 4.0e-38, m2: 'Mg²⁺', h2: 'Mg(OH)₂', ksp2Str: '1.8 × 10⁻¹¹', ksp2: 1.8e-11 },
+        { m3: 'Al³⁺', h3: 'Al(OH)₃', ksp3Str: '1.3 × 10⁻³³', ksp3: 1.3e-33, m2: 'Mg²⁺', h2: 'Mg(OH)₂', ksp2Str: '1.8 × 10⁻¹¹', ksp2: 1.8e-11 },
+        { m3: 'Fe³⁺', h3: 'Fe(OH)₃', ksp3Str: '4.0 × 10⁻³⁸', ksp3: 4.0e-38, m2: 'Mn²⁺', h2: 'Mn(OH)₂', ksp2Str: '1.9 × 10⁻¹³', ksp2: 1.9e-13 },
+        { m3: 'Cr³⁺', h3: 'Cr(OH)₃', ksp3Str: '6.3 × 10⁻³¹', ksp3: 6.3e-31, m2: 'Ca²⁺', h2: 'Ca(OH)₂', ksp2Str: '5.5 × 10⁻⁶', ksp2: 5.5e-6 }
+      ];
+      const pr = rng.pick(pairs);
+      const c2 = rng.pick([0.020, 0.050, 0.100, 0.200]);
+      const remExp = rng.pick([5, 6]);
+      const c3Rem = Math.pow(10, -remExp);
+      const ohMin = Math.cbrt(pr.ksp3 / c3Rem);
+      const phMin = 14.0 + Math.log10(ohMin);
+      const ohMax = Math.sqrt(pr.ksp2 / c2);
+      const phMax = 14.0 + Math.log10(ohMax);
+      const dPh = phMax - phMin;
+      const ansStr = dPh.toFixed(2);
+      return {
+        title: `Cửa Sổ pH Kết Tủa Phân Đoạn Tách Chọn Lọc ${pr.m3} Khỏi ${pr.m2}`,
+        statementHtml: `Một dung dịch thủy luyện quặng ở <code>25 °C</code> (<code>K<sub>w</sub> = 1.00 × 10⁻¹⁴</code>) chứa đồng thời cation <code>${pr.m3}</code> và cation <code>${pr.m2} ${c2.toFixed(3)} M</code>. Biết tích số tan <code>K<sub>sp</sub>(${pr.h3}) = ${pr.ksp3Str}</code> và <code>K<sub>sp</sub>(${pr.h2}) = ${pr.ksp2Str}</code> (bỏ qua sự tạo phức hiđroxo tan). Khi điều chỉnh pH để tách chọn lọc: <code>${pr.m3}</code> được coi là kết tủa định lượng hoàn toàn tại <code>pH<sub>min</sub></code> khi nồng độ còn lại <code>[${pr.m3}] ≤ 1.0 × 10<sup>−${remExp}</sup> M</code>, trong khi <code>${pr.m2}</code> chưa bị kết tủa chừng nào <code>pH &lt; pH<sub>max</sub></code> (ngưỡng bắt đầu xuất hiện <code>${pr.h2}↓</code>). Tính độ rộng cửa sổ pH tách chọn lọc <code>ΔpH = pH<sub>max</sub> − pH<sub>min</sub></code> (làm tròn đến 2 chữ số thập phân).`,
+        unit: '',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: dPh, relTol: 0.006, absTol: 0.03 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính <code>[OH⁻]<sub>min</sub> = ∛(K<sub>sp</sub>(${pr.h3}) ÷ 10<sup>−${remExp}</sup>) ⇒ pH<sub>min</sub> = 14 + log₁₀[OH⁻]<sub>min</sub></code>; và <code>[OH⁻]<sub>max</sub> = √(K<sub>sp</sub>(${pr.h2}) ÷ ${c2.toFixed(3)}) ⇒ pH<sub>max</sub> = 14 + log₁₀[OH⁻]<sub>max</sub></code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Thiết lập ngưỡng <code>pH<sub>min</sub></code> kết tủa hoàn toàn <code>${pr.m3}</code>):</b> Tại ngưỡng kết tủa hoàn toàn <code>[${pr.m3}] = 1.0 × 10<sup>−${remExp}</sup> M</code>, điều kiện tích số tan <code>[${pr.m3}][OH⁻]³ = K<sub>sp</sub>(${pr.h3})</code> cho:</p>` +
+          `<div class="math-block"><code>[OH⁻]<sub>min</sub></code> = ³√${frac(pr.ksp3Str, `1.0 × 10<sup>−${remExp}</sup>`)} = <code>${ohMin.toExponential(3)} M</code> &nbsp;⇒&nbsp; <code>pH<sub>min</sub> = 14.00 + log₁₀[OH⁻]<sub>min</sub> = ${phMin.toFixed(3)}</code></div>` +
+          `<p><b>Bước 2 (Thiết lập ngưỡng trần <code>pH<sub>max</sub></code> trước khi <code>${pr.m2}</code> bắt đầu kết tủa):</b> Với <code>[${pr.m2}] = ${c2.toFixed(3)} M</code> và <code>[${pr.m2}][OH⁻]² = K<sub>sp</sub>(${pr.h2})</code>:</p>` +
+          `<div class="math-block"><code>[OH⁻]<sub>max</sub></code> = √${frac(pr.ksp2Str, `${c2.toFixed(3)}`)} = <code>${ohMax.toExponential(3)} M</code> &nbsp;⇒&nbsp; <code>pH<sub>max</sub> = 14.00 + log₁₀[OH⁻]<sub>max</sub> = ${phMax.toFixed(3)}</code></div>` +
+          `<p><b>Bước 3 (Tính độ rộng vùng đệm pH tách chọn lọc <code>ΔpH</code>):</b> Lấy hiệu số giữa ngưỡng trần và ngưỡng sàn:</p>` +
+          `<div class="math-block"><code>ΔpH = pH<sub>max</sub> − pH<sub>min</sub> = ${phMax.toFixed(3)} − ${phMin.toFixed(3)}</code> ≈ <b>${ansStr}</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng tỉ số <code>[OH⁻]</code> &amp; Cảnh báo bẫy):</b> Kiểm tra trực tiếp <code>ΔpH = log₁₀([OH⁻]<sub>max</sub> ÷ [OH⁻]<sub>min</sub>) = ${ansStr} &gt; 0</code> chứng tỏ tách chọn lọc hoàn toàn khả thi! <i>Bẫy cần tránh:</i> Khai căn bậc hai thay vì <b>căn bậc ba</b> cho hiđroxit hóa trị III <code>${pr.h3}</code>, hoặc dùng nồng độ đầu của <code>${pr.m3}</code> thay vì ngưỡng hoàn toàn <code>10<sup>−${remExp}</sup> M</code>.</p>`
+      };
+    },
+
+    // 405: Bảo toàn khối lượng thủy phân hoàn toàn peptit chứa gốc Glu trong dung dịch NaOH dư
+    405: function (rng) {
+      rng = ensureRng(rng);
+      const aGly = rng.pick([1, 2, 3]);
+      const bAla = rng.pick([1, 2]);
+      const dGlu = rng.pick([1, 2]);
+      const kTot = aGly + bAla + dGlu;
+      const nPep = rng.pick([0.05, 0.08, 0.10, 0.12, 0.15]);
+      const nEx = rng.pick([0.00, 0.05, 0.10]);
+      const nNaOHNeed = +(nPep * (kTot + dGlu)).toFixed(3);
+      const nNaOH = +(nNaOHNeed + nEx).toFixed(3);
+      const mwPep = aGly * 75.0 + bAla * 89.0 + dGlu * 147.0 - (kTot - 1) * 18.0;
+      const mPep = +(nPep * mwPep).toFixed(2);
+      const nH2OOut = +(nPep * (1 + dGlu)).toFixed(3);
+      const mSolid = +(mPep + nNaOH * 40.0 - nH2OOut * 18.0).toFixed(2);
+      const ansStr = Number.isInteger(mSolid) ? mSolid.toFixed(1) : mSolid.toFixed(2).replace(/0$/, '');
+      const acc = [String(mSolid), ansStr, mSolid.toFixed(2), ansStr.replace('.', ','), mSolid.toFixed(2).replace('.', ',')];
+      const pepName = kTot === 3 ? 'tripeptit' : kTot === 4 ? 'tetrapeptit' : kTot === 5 ? 'pentapeptit' : kTot === 6 ? 'hexapeptit' : 'heptapeptit';
+      return {
+        title: `Bảo Toàn Khối Lượng Thủy Phân Kiềm ${pepName.toUpperCase()} Chứa Gốc Axit Glutamic`,
+        statementHtml: `Đun nóng hoàn toàn <code>${nPep.toFixed(2)} mol</code> một <b>${pepName} mạch hở <code>P</code></b> được cấu tạo từ <code>${aGly}</code> gốc glyxin (<code>Gly, M = 75.0</code>), <code>${bAla}</code> gốc alanin (<code>Ala, M = 89.0</code>) và <code>${dGlu}</code> gốc axit glutamic (<code>Glu, M = 147.0</code> — chứa <code>2</code> nhóm <code>–COOH</code>) với dung dịch chứa đúng <code>${nNaOH} mol NaOH</code>. Sau khi phản ứng thủy phân kết thúc hoàn toàn, cô cạn dung dịch đến khô kiệt (chỉ có hơi nước bay hơi). Cho <code>H = 1, O = 16, Na = 23</code>. Tính khối lượng chất rắn khan thu được (theo đơn vị <code>g</code>).`,
+        unit: 'g',
+        acceptedAnswers: Array.from(new Set(acc)),
+        tolerance: { value: mSolid, relTol: 0.004, absTol: 0.05 },
+        answerDisplay: ansStr,
+        hintHtml: `Mỗi phân tử <code>P</code> có <code>${kTot}</code> gốc (chứa <code>${dGlu}</code> gốc <code>Glu</code> hai chức axit) nên phản ứng với <code>${kTot} + ${dGlu} = ${kTot + dGlu}</code> phân tử <code>NaOH</code> và giải phóng ròng <code>1 + ${dGlu} = ${1 + dGlu}</code> phân tử <code>H₂O</code>! Hoặc cộng trực tiếp khối lượng muối <code>GlyNa (97), AlaNa (111), GluNa₂ (191)</code> và <code>NaOH</code> dư.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tính phân tử khối peptit mạch hở <code>P</code> &amp; Kiểm tra lượng <code>NaOH</code>):</b> Peptit <code>P</code> gồm <code>k = ${aGly} + ${bAla} + ${dGlu} = ${kTot}</code> mắt xích (có <code>${kTot - 1}</code> liên kết peptit), nên <code>M(P) = ${aGly}×75.0 + ${bAla}×89.0 + ${dGlu}×147.0 − ${kTot - 1}×18.0 = ${mwPep.toFixed(1)} g/mol ⇒ m(P) = ${nPep.toFixed(2)} × ${mwPep.toFixed(1)} = ${mPep.toFixed(2)} g</code>. Lượng kiềm cần vừa đủ là <code>(${kTot} + ${dGlu}) × ${nPep.toFixed(2)} = ${nNaOHNeed} mol ≤ ${nNaOH} mol</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập phương trình thủy phân kiềm tổng quát &amp; Cân bằng <code>H₂O</code> ròng):</b> Thủy phân cần <code>(k − 1) H₂O</code> nhưng trung hòa <code>(k + d)</code> nhóm <code>–COOH</code> lại sinh ra <code>(k + d) H₂O</code>, nên số phân tử nước ròng thoát ra khi cô cạn là <code>(k + d) − (k − 1) = 1 + d = ${1 + dGlu}</code>:</p>` +
+          `<div class="math-block"><code>P + ${kTot + dGlu} NaOH</code> ${rxn('t°')} <code>${aGly} GlyNa + ${bAla} AlaNa + ${dGlu} GluNa₂ + ${1 + dGlu} H₂O</code> &nbsp; (+ <code>NaOH</code> dư)<br/><code>m<sub>rắn khan</sub> = m(P) + m(NaOH ban đầu) − (1 + ${dGlu}) · n(P) · 18.0</code></div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Với <code>n(H₂O bay hơi) = ${1 + dGlu} × ${nPep.toFixed(2)} = ${nH2OOut} mol</code>:</p>` +
+          `<div class="math-block"><code>m<sub>rắn khan</sub> = ${mPep.toFixed(2)} + (${nNaOH} × 40.0) − (${nH2OOut} × 18.0) = ${mPep.toFixed(2)} + ${(nNaOH * 40).toFixed(2)} − ${(nH2OOut * 18).toFixed(2)}</code> = <b>${ansStr} g</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng độc lập bằng tổng khối lượng muối natri &amp; Cảnh báo bẫy):</b> Cộng trực tiếp các chất rắn sau cô cạn: <code>${nPep.toFixed(2)} × (${aGly}×97.0 + ${bAla}×111.0 + ${dGlu}×191.0) + ${nEx.toFixed(2)} × 40.0 = ${ansStr} g</code> (khớp tuyệt đối 100%!). <i>Bẫy kinh điển:</i> Tưởng chỉ sinh <code>1 H₂O</code> như amino axit đơn chức mà quên mỗi gốc <code>Glu</code> có thêm <code>1</code> nhóm <code>–COOH</code> tự do tạo thêm <code>1 H₂O</code> nữa!</p>`
+      };
+    },
+
+    // 406: Định luật Hooke trong phổ hồng ngoại IR và hiệu ứng dịch chuyển đồng vị Deuteri (X-H -> X-D)
+    406: function (rng) {
+      rng = ensureRng(rng);
+      const bonds = [
+        { label: 'C(sp³)–H trong CHCl₃ → CDCl₃', xSym: 'C', mX: 12.0, nuList: [3010, 3020, 3030] },
+        { label: 'C(sp²)–H thơm trong C₆H₆ → C₆D₆', xSym: 'C', mX: 12.0, nuList: [3050, 3060, 3070] },
+        { label: 'C(sp)–H ankin đầu mạch RC≡CH → RC≡CD', xSym: 'C', mX: 12.0, nuList: [3300, 3310, 3320] },
+        { label: 'O–H tự do của phenol ArOH → ArOD', xSym: 'O', mX: 16.0, nuList: [3610, 3620, 3630, 3640] },
+        { label: 'N–H amit thứ cấp RCONHR′ → RCONDR′', xSym: 'N', mX: 14.0, nuList: [3340, 3360, 3380, 3400] },
+        { label: 'S–H đặc trưng của thiol RSH → RSD', xSym: 'S', mX: 32.0, nuList: [2560, 2570, 2580] },
+        { label: 'phân tử khí H³⁵Cl → D³⁵Cl', xSym: '³⁵Cl', mX: 35.0, nuList: [2886, 2890] }
+      ];
+      const bd = rng.pick(bonds);
+      const nuH = rng.pick(bd.nuList);
+      const muH = (bd.mX * 1.0) / (bd.mX + 1.0);
+      const muD = (bd.mX * 2.0) / (bd.mX + 2.0);
+      const ratio = Math.sqrt(muH / muD);
+      const nuD = Math.round(nuH * ratio);
+      const ansStr = String(nuD);
+      return {
+        title: `Định Luật Hooke Phổ IR & Độ Dịch Chuyển Đồng Vị Deuteri (${bd.xSym}–H → ${bd.xSym}–D)`,
+        statementHtml: `Trên phổ hồng ngoại (<code>IR</code>), dao động hóa trị kéo – nén dọc trục liên kết <b>${bd.label}</b> cho đỉnh hấp thụ mạnh tại số sóng <code>ν̃(${bd.xSym}–H) = ${nuH} cm⁻¹</code>. Khi thay thế đồng vị hiđro thường <code>¹H</code> (<code>m<sub>H</sub> = 1.00 u</code>) bằng đồng vị nặng đơteri <code>²D</code> (<code>m<sub>D</sub> = 2.00 u</code>; biết <code>m(${bd.xSym}) = ${bd.mX.toFixed(1)} u</code>) mà hằng số lực liên kết <code>k</code> giữ nguyên không đổi theo xấp xỉ Born–Oppenheimer, hãy tính số sóng hấp thụ <code>ν̃(${bd.xSym}–D)</code> theo mô hình dao động tử điều hòa Hooke (đơn vị <code>cm⁻¹</code>, làm tròn đến hàng đơn vị).`,
+        unit: 'cm⁻¹',
+        acceptedAnswers: [ansStr],
+        tolerance: { value: nuD, relTol: 0.002, absTol: 2.0 },
+        answerDisplay: ansStr,
+        hintHtml: `Tính khối lượng rút gọn <code>μ<sub>H</sub> = (${bd.mX.toFixed(1)} × 1.00) ÷ (${bd.mX.toFixed(1)} + 1.00) = ${muH.toFixed(4)} u</code> và <code>μ<sub>D</sub> = (${bd.mX.toFixed(1)} × 2.00) ÷ (${bd.mX.toFixed(1)} + 2.00) = ${muD.toFixed(4)} u</code>, rồi nhân <code>ν̃(${bd.xSym}–D) = ${nuH} · √(μ<sub>H</sub> ÷ μ<sub>D</sub>)</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Thiết lập khối lượng rút gọn <code>μ</code> của hai dao động tử đồng vị):</b> Trong dao động hai vật gắn lò xo liên kết cộng hóa trị <code>${bd.xSym}–H</code> và <code>${bd.xSym}–D</code>, khối lượng rút gọn tính theo đơn vị khối lượng nguyên tử <code>u</code> là:</p>` +
+          `<div class="math-block"><code>μ(${bd.xSym}–H)</code> = ${frac(`${bd.mX.toFixed(1)} × 1.00`, `${bd.mX.toFixed(1)} + 1.00`)} = <code>${muH.toFixed(4)} u</code> &nbsp;;&nbsp; <code>μ(${bd.xSym}–D)</code> = ${frac(`${bd.mX.toFixed(1)} × 2.00`, `${bd.mX.toFixed(1)} + 2.00`)} = <code>${muD.toFixed(4)} u</code></div>` +
+          `<p><b>Bước 2 (Áp dụng Định luật Hooke khử hằng số lực điện tử <code>k</code>):</b> Vì <code>ν̃ = [1 ÷ (2πc)] · √(k ÷ μ)</code> và mặt thế năng điện tử không đổi giữa hai đồng vị (<code>k<sub>H</sub> = k<sub>D</sub></code>), lập tỉ số hai số sóng triệt tiêu toàn bộ hằng số vật lí:</p>` +
+          `<div class="math-block">${frac(`ν̃(${bd.xSym}–D)`, `ν̃(${bd.xSym}–H)`)} = √${frac(`μ(${bd.xSym}–H)`, `μ(${bd.xSym}–D)`)} &nbsp;⇒&nbsp; <code>ν̃(${bd.xSym}–D) = ν̃(${bd.xSym}–H) ·</code> √${frac(`${bd.mX.toFixed(1)} + 2.00`, `2.00 × (${bd.mX.toFixed(1)} + 1.00)`)}</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính hệ số tỉ lệ căn bậc hai và nhân với <code>${nuH} cm⁻¹</code>:</p>` +
+          `<div class="math-block"><code>ν̃(${bd.xSym}–D) = ${nuH} cm⁻¹ ×</code> √${frac(muH.toFixed(4), muD.toFixed(4))} = <code>${nuH} × ${ratio.toFixed(5)} = ${(nuH * ratio).toFixed(1)} cm⁻¹</code> ≈ <b>${ansStr} cm⁻¹</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng giới hạn vật lí &amp; Cảnh báo bẫy):</b> Hệ số dịch chuyển thực tế <code>${ratio.toFixed(4)}</code> luôn lớn hơn nhẹ so với xấp xỉ thô <code>1 ÷ √2 ≈ 0.7071</code> (sai lầm coi nguyên tử <code>${bd.xSym}</code> đứng yên tuyệt đối có khối lượng vô hạn, nếu chia thô <code>${nuH} ÷ √2</code> sẽ ra kết quả sai <code>${Math.round(nuH / Math.SQRT2)} cm⁻¹</code>!).</p>`
+      };
+    },
+
+    // 407: Chọn lọc lập thể động học Endo/Exo theo phương trình Eyring trong đóng vòng Diels-Alder [4+2]
+    407: function (rng) {
+      rng = ensureRng(rng);
+      const pairs = [
+        { diene: 'xiclopenta-1,3-đien', dienophile: 'anhiđrit maleic' },
+        { diene: 'xiclopenta-1,3-đien', dienophile: 'metyl acrylat' },
+        { diene: 'xiclohexa-1,3-đien', dienophile: 'acrolein' },
+        { diene: 'xiclopenta-1,3-đien', dienophile: 'N-phenylmaleimit' }
+      ];
+      const pr = rng.pick(pairs);
+      const TK = rng.pick([250, 273, 298, 300, 310, 325, 350]);
+      const ddG = rng.pick([2.80, 3.50, 4.20, 4.90, 5.48, 6.20, 7.00]);
+      const ddGJ = ddG * 1000;
+      const rt = 8.314 * TK;
+      const kRatio = Math.exp(ddGJ / rt);
+      const pctEndo = (kRatio / (kRatio + 1)) * 100;
+      const ansStr = pctEndo.toFixed(1);
+      return {
+        title: 'Chọn Lọc Động Học Endo / Exo Theo Phương Trình Eyring Trong Đóng Vòng Diels–Alder',
+        statementHtml: `Trong phản ứng đóng vòng Diels–Alder <code>[4+2]</code> dưới sự <b>kiểm soát động học</b> không thuận nghịch giữa <b>${pr.diene}</b> và <b>${pr.dienophile}</b> ở nhiệt độ <code>T = ${TK} K</code>, tương tác xen phủ obitan thứ cấp làm trạng thái chuyển tiếp <i>endo</i> bền hơn trạng thái chuyển tiếp <i>exo</i> một khoảng năng lượng tự do hoạt hóa là <code>ΔΔG<sup>‡</sup> = ΔG<sup>‡</sup><sub>exo</sub> − ΔG<sup>‡</sup><sub>endo</sub> = ${ddG.toFixed(2)} kJ/mol</code>. Cho <code>R = 8.314 J/(mol·K)</code> và giả thiết hệ số truyền <code>κ = 1</code> như nhau cho hai hướng. Tính phần trăm mol sản phẩm <b><i>endo</i></b> trong hỗn hợp sản phẩm thu được (theo <code>%</code>, làm tròn đến 1 chữ số thập phân).`,
+        unit: '%',
+        acceptedAnswers: [ansStr, ansStr.replace('.', ',')],
+        tolerance: { value: pctEndo, relTol: 0.005, absTol: 0.15 },
+        answerDisplay: ansStr,
+        hintHtml: `Đổi <code>ΔΔG<sup>‡</sup> = ${ddGJ.toFixed(0)} J/mol</code>. Theo phương trình trạng thái chuyển tiếp Eyring: <code>r = k<sub>endo</sub> ÷ k<sub>exo</sub> = exp[ΔΔG<sup>‡</sup> ÷ (R · T)] = ${kRatio.toFixed(3)}</code>, từ đó <code>%endo = [r ÷ (r + 1)] × 100%</code>.`,
+        solutionHtml:
+          `<p><b>Bước 1 (Tóm tắt hiệu rào thế hoạt hóa &amp; Đổi đơn vị chuẩn SI):</b> Dưới kiểm soát động học (phản ứng một chiều song song cùng bậc từ chung cặp chất đầu), tỉ lệ mol hai đồng phân lập thể đúng bằng tỉ số hằng số tốc độ <code>n<sub>endo</sub> ÷ n<sub>exo</sub> = k<sub>endo</sub> ÷ k<sub>exo</sub></code>. Ta có <code>ΔΔG<sup>‡</sup> = ${ddG.toFixed(2)} kJ/mol = ${ddGJ.toFixed(0)} J/mol</code> và tích nhiệt năng <code>R · T = 8.314 × ${TK} = ${rt.toFixed(1)} J/mol</code>.</p>` +
+          `<p><b>Bước 2 (Thiết lập tỉ số tốc độ từ Phương trình Eyring):</b> Chia hai phương trình Eyring <code>k = (k<sub>B</sub>T / h) · e<sup>−ΔG‡/(RT)</sup></code> của hướng <i>endo</i> và hướng <i>exo</i> để triệt tiêu thừa số tiền mũ <code>k<sub>B</sub>T / h</code>:</p>` +
+          `<div class="math-block"><code>r</code> = ${frac('k<sub>endo</sub>', 'k<sub>exo</sub>')} = <code>exp</code>${frac('ΔG<sup>‡</sup><sub>exo</sub> − ΔG<sup>‡</sup><sub>endo</sub>', 'R · T')} = <code>exp</code>${frac('ΔΔG<sup>‡</sup>', 'R · T')} &nbsp;;&nbsp; <code>%endo</code> = ${frac('r', 'r + 1')} × 100%</div>` +
+          `<p><b>Bước 3 (Thay số chi tiết từng bước):</b> Tính tỉ số chọn lọc tốc độ <code>r</code> rồi quy ra phần trăm sản phẩm <i>endo</i>:</p>` +
+          `<div class="math-block"><code>r = exp</code>${frac(`${ddGJ.toFixed(0)}`, `${rt.toFixed(1)}`)} = <code>exp(${(ddGJ / rt).toFixed(4)}) = ${kRatio.toFixed(3)}</code><br/><code>%endo</code> = ${frac(`${kRatio.toFixed(3)}`, `${kRatio.toFixed(3)} + 1`)} × 100% ≈ <b>${ansStr}%</b></div>` +
+          `<p><b>Bước 4 (Kiểm chứng tổng thành phần &amp; Cảnh báo bẫy):</b> Sản phẩm phụ <i>exo</i> chiếm <code>${(100 - pctEndo).toFixed(1)}%</code>, tỉ số <code>${ansStr} ÷ ${(100 - pctEndo).toFixed(1)} ≈ ${kRatio.toFixed(2)} : 1</code>! <i>Bẫy cần tránh:</i> Nhầm tỉ số <code>k<sub>endo</sub> ÷ k<sub>exo</sub> = ${kRatio.toFixed(2)}</code> thành phần trăm hoặc quên đổi <code>kJ/mol</code> sang <code>J/mol</code> (khiến <code>exp ≈ 1.00</code> cho kết quả sai <code>50.0%</code>!).</p>`
       };
     },
 

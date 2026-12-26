@@ -2863,11 +2863,11 @@
     stage4Banner: 'Z = 4, a = 3.620 × 10⁻⁸ cm ⇒ Khối lượng riêng tinh thể đồng ρ = 8.96 g/cm³'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_301_vsepr = [
-    '🖼️ <b>Hình 3D ban đầu (Bước 0/4):</b> Ô mạng lập phương tâm diện (FCC) của đồng (<code>Cu</code>) với <code>r = 128 pm</code>; kéo thanh trượt góc xoay 3D để quan sát.',
-    '👣 <b>Bước 1/4:</b> Tính số nguyên tử thuộc riêng 1 ô cơ sở: <code>8</code> đỉnh góp <code>1</code> + <code>6</code> tâm mặt góp <code>3</code> ⇒ <code>Z = 4</code> nguyên tử/ô.',
-    '🔎 <b>Bước 2/4:</b> Bật đường chéo mặt đỏ: các quả cầu chỉ tiếp xúc dọc đường chéo mặt <code>a√2 = 4r ⇒ a ≈ 362.04 pm</code>.',
-    '📐 <b>Bước 3/4:</b> Đổi <code>a = 3.6204 × 10⁻⁸ cm</code> tạo thể tích ô <code>a³ ≈ 4.745 × 10⁻²³ cm³</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng riêng của tinh thể đồng là <b>ρ = 8.96 g/cm³</b> (độ đặc khít 74.05%)!'
+    '🖼️ <b>Hình 3D ban đầu (Bước 0/4):</b> Ô mạng lập phương tâm diện (FCC) của đồng (<code>Cu</code>) với bán kính <code>r = 128 pm</code>; kéo thanh trượt góc xoay 3D để quan sát.',
+    '👣 <b>Bước 1/4:</b> Tính số nguyên tử thuộc riêng 1 ô mạng cơ sở: <code>8</code> đỉnh góp <code>8 × (1/8) = 1</code> cộng <code>6</code> tâm mặt góp <code>6 × (1/2) = 3</code> ⇒ <code>Z = 4</code> nguyên tử/ô.',
+    '🔎 <b>Bước 2/4:</b> Bật đường chéo mặt màu đỏ: ba quả cầu tiếp xúc khít dọc đường chéo mặt cho hệ thức <code>a√2 = 4r ⇒ a = 512 ÷ √2 ≈ 362.04 pm</code>.',
+    '📐 <b>Bước 3/4:</b> Đổi cạnh ô mạng sang đơn vị chuẩn <code>a = 3.6204 × 10⁻⁸ cm</code> rồi nâng lũy thừa bậc ba được thể tích ô <code>a³ ≈ 4.745 × 10⁻²³ cm³</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thay vào <code>ρ = (Z · M) ÷ (Nₐ · a³)</code> thu được khối lượng riêng tinh thể đồng là <b>ρ = 8.96 g/cm³</b> (đặc khít 74.05%)!'
   ];
 
   // 302-1: Fe + O2 -> X + HNO3 -> Fe(NO3)3 + NO
@@ -2891,11 +2891,11 @@
     stage4Banner: 'n(O) = 0.30 mol ⇒ Khối lượng hỗn hợp X: m = 16.8 + 0.30 × 16 = 21.6 g'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_302_redox = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan hỗn hợp <code>X</code> (từ <code>16.8 g Fe</code> oxi hóa dở) vào <code>HNO₃</code> dư giải phóng <code>0.10 mol NO</code>.',
-    '👣 <b>Bước 1/4:</b> Quy đổi toàn trình: <code>0.30 mol Fe⁰ → Fe³⁺</code> nhường tổng cộng <code>0.90 mol e</code>.',
-    '🔎 <b>Bước 2/4:</b> Khấu trừ kênh nhận của khí <code>NO</code>: <code>0.10 × 3 = 0.30 mol e</code>.',
-    '⚖️ <b>Bước 3/4:</b> Cân bằng electron cho oxy trong oxit: <code>2·n(O) = 0.90 − 0.30 = 0.60 ⇒ n(O) = 0.30 mol</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Bảo toàn khối lượng <b>m = 16.8 + 0.30 × 16 = 21.6 g</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan hỗn hợp rắn <code>X</code> (tạo từ <code>16.8 g Fe</code> đốt dở trong không khí) vào dung dịch <code>HNO₃</code> loãng dư thoát <code>0.10 mol NO</code>.',
+    '👣 <b>Bước 1/4:</b> Quy đổi hỗn hợp <code>X</code> về nguyên tử <code>Fe</code> và <code>O</code>: xét toàn trình <code>0.30 mol Fe⁰ ⟶ Fe³⁺ + 3e</code> nhường tổng cộng <code>0.90 mol</code> electron.',
+    '🔎 <b>Bước 2/4:</b> Kiểm toán kênh nhận electron thứ nhất ở bình thu khí: quá trình khử <code>N⁺⁵ + 3e ⟶ N⁺²(NO)</code> đã nhận mất <code>0.10 × 3 = 0.30 mol</code> electron.',
+    '⚖️ <b>Bước 3/4:</b> Bảo toàn electron toàn trình cho lượng nguyên tử oxy nằm trong <code>X</code> (<code>O⁰ + 2e ⟶ O⁻²</code>): <code>2 · n(O) = 0.90 − 0.30 = 0.60 ⇒ n(O) = 0.30 mol</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng khối lượng hai nguyên tố quy đổi thu được khối lượng hỗn hợp oxit sắt là <b>m(X) = 16.8 + 0.30 × 16 = 21.6 g</b>!'
   ];
 
   // 303-1: Acetate buffer + NaOH
@@ -2923,11 +2923,11 @@
     stage4Banner: 'Sau khi thêm 0.050 mol NaOH, hệ đệm ổn định tại pH = 4.98 (chỉ tăng +0.22 đơn vị)'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_303_titrat = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình đệm chứa <code>0.200 M CH₃COOH</code> và <code>0.200 M CH₃COONa</code> có <code>pH₀ = pKₐ = 4.76</code>.',
-    '👣 <b>Bước 1/4:</b> Kiềm mạnh <code>OH⁻</code> thêm vào bị thành phần axit <code>CH₃COOH</code> khóa gọn thành <code>CH₃COO⁻</code>.',
-    '🔎 <b>Bước 2/4:</b> Tại mốc <code>0.050 mol NaOH</code>: nồng độ sau phản ứng là <code>0.150 M HA</code> và <code>0.250 M A⁻</code>.',
-    '📐 <b>Bước 3/4:</b> Đường cong vùng đệm gần như nằm ngang nhờ hàm logarit tỉ số <code>5 : 3</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phương trình Henderson–Hasselbalch cho <b>pH = 4.76 + 0.22 = 4.98</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình dung dịch đệm thể tích <code>1.00 L</code> chứa đồng thời <code>0.200 M CH₃COOH</code> và <code>0.200 M CH₃COONa</code> đang cân bằng tại <code>pH₀ = pKₐ = 4.76</code>.',
+    '👣 <b>Bước 1/4:</b> Khi thêm kiềm mạnh vào bình, toàn bộ ion <code>OH⁻</code> bị thành phần axit yếu <code>CH₃COOH</code> bắt giữ hoàn toàn để chuyển hóa thành <code>CH₃COO⁻ + H₂O</code>.',
+    '🔎 <b>Bước 2/4:</b> Tại mốc thêm <code>0.050 mol NaOH</code>: nồng độ axit giảm còn <code>[HA] = 0.200 − 0.050 = 0.150 M</code>, còn bazơ liên hợp tăng lên <code>[A⁻] = 0.250 M</code>.',
+    '📐 <b>Bước 3/4:</b> Quan sát điểm làm việc nằm giữa vùng đệm phẳng trên đồ thị: tỉ số cặp liên hợp đạt <code>[A⁻] ÷ [HA] = 0.250 ÷ 0.150 = 5 ÷ 3</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thay vào phương trình Henderson–Hasselbalch được <b>pH = 4.76 + log₁₀(5/3) = 4.76 + 0.22 = 4.98</b>!'
   ];
 
   // 304-1: CaCO3 Gibbs dG(T)
@@ -2957,11 +2957,11 @@
     stage4Banner: 'Giao điểm ΔG°(T) = 0 đạt tại T(min) = 178300 ÷ 160.5 ≈ 1111 K (≈ 838 °C)'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_304_thermo = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát lò nung <code>CaCO₃</code> tại <code>600 K</code> (<code>ΔG° &gt; 0</code>, chưa tự phân hủy ở <code>1 bar</code>).',
-    '👣 <b>Bước 1/4:</b> Đồng nhất đơn vị hệ SI: <code>ΔH° = +178300 J/mol</code> và <code>ΔS° = +160.5 J/(mol·K)</code>.',
-    '🔎 <b>Bước 2/4:</b> Tăng nhiệt độ lên <code>1050 K</code> — đường thẳng <code>ΔG°(T)</code> tiến sát vạch mốc cân bằng <code>ΔG° = 0</code>.',
-    '📐 <b>Bước 3/4:</b> Vượt lên <code>1250 K</code> (<code>ΔG° = −22.3 kJ/mol &lt; 0</code>) — phản ứng tự diễn biến hoàn toàn.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Ngưỡng tự diễn biến tối thiểu là <b>T = 178300 ÷ 160.5 ≈ 1111 K</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị biến thiên năng lượng tự do <code>ΔG°(T)</code> của lò nung đá vôi <code>CaCO₃(r) ⇌ CaO(r) + CO₂(k)</code> khởi đầu ở <code>600 K (ΔG° &gt; 0)</code>.',
+    '👣 <b>Bước 1/4:</b> Đồng nhất hệ đơn vị chuẩn SI trước khi ghép phương trình Gibbs–Helmholtz: <code>ΔH° = +178300 J/mol</code> và <code>ΔS° = +160.5 J/(mol·K)</code>.',
+    '🔎 <b>Bước 2/4:</b> Nâng nhiệt độ lò lên <code>1050 K</code>: số hạng entropy <code>−TΔS°</code> âm dần kéo đường thẳng <code>ΔG°(T)</code> đi xuống sát trục hoành cân bằng <code>ΔG° = 0</code>.',
+    '📐 <b>Bước 3/4:</b> Khi vượt sang vùng <code>1250 K (ΔG° = −22.3 kJ/mol &lt; 0)</code>, áp suất phân hủy <code>CO₂</code> vượt <code>1 bar</code> làm phản ứng nung vôi tự diễn biến mạnh mẽ.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Giao điểm cắt trục <code>ΔG° = 0</code> xác định nhiệt độ nung vôi tối thiểu là <b>T = 178300 ÷ 160.5 ≈ 1111 K</b>!'
   ];
 
   // 305-1: 6-chlorohept-3-en-2-ol stereoisomers
@@ -2990,11 +2990,11 @@
     stage4Banner: 'n = 3 đơn vị lập thể độc lập trên khung bất đối xứng ⇒ Tổng N = 2³ = 8 đồng phân'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_305_stereo = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khung phân tử <i>6-clohept-3-en-2-ol</i> từ <code>C1</code> đến <code>C7</code>.',
-    '👣 <b>Bước 1/4:</b> Xác định 3 đơn vị lập thể: <code>C2*</code>, liên kết đôi <code>C3=C4</code> và <code>C6*</code> (riêng <code>C5</code> là <code>–CH₂–</code> không bất đối).',
-    '🔎 <b>Bước 2/4:</b> Hai đầu phân tử bất đối xứng hoàn toàn nên không có sự trùng lặp đồng phân <i>meso</i>.',
-    '📐 <b>Bước 3/4:</b> Nhân tổ hợp độc lập 2 lựa chọn tại mỗi đơn vị lập thể.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Có tất cả <b>2³ = 8 đồng phân lập thể</b> (4 cặp đối quang)!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mô hình cấu trúc mạch cacbon <i>6-clohept-3-en-2-ol</i> đánh số từ <code>C1</code> đến <code>C7</code> làm nổi bật các tâm lập thể trên phân tử.',
+    '👣 <b>Bước 1/4:</b> Nhận diện đủ 3 đơn vị sinh đồng phân lập thể độc lập: cacbon bất đối <code>C2*(OH)</code>, nối đôi cứng nhắc <code>C3=C4 (E/Z)</code> và cacbon bất đối <code>C6*(Cl)</code>.',
+    '🔎 <b>Bước 2/4:</b> So sánh hai nửa phân tử trên hình chiếu: đầu <code>–CH(OH)CH₃</code> khác hoàn toàn đầu <code>–CH₂CH(Cl)CH₃</code> nên phân tử tuyệt đối không có đồng phân <i>meso</i>.',
+    '📐 <b>Bước 3/4:</b> Vì mỗi đơn vị lập thể có đúng <code>2</code> cấu hình độc lập (<code>R/S</code> tại <code>C2</code>, <code>E/Z</code> tại nối đôi, <code>R/S</code> tại <code>C6</code>), ta áp dụng quy tắc nhân tổ hợp.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng số đồng phân lập thể tối đa của hợp chất là <b>2 × 2 × 2 = 2³ = 8 đồng phân</b> (gồm 4 cặp đối quang)!'
   ];
 
   // 306-1: Winkler DO Titration
@@ -3023,11 +3023,11 @@
     stage4Banner: 'V(Na₂S₂O₃) = 10.50 mL ⇒ n(O₂) = 2.625 × 10⁻⁵ mol ⇒ DO = 8.40 mg/L'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_306_redoxtit = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình Winkler <code>100.0 mL</code> giải phóng lượng <code>I₂</code> tương đương oxy hòa tan.',
-    '👣 <b>Bước 1/4:</b> Bảo toàn electron xuyên trung gian <code>Mn, I</code> cho tỉ lệ vàng <code>n(O₂) = ¼ n(Na₂S₂O₃)</code>.',
-    '🔎 <b>Bước 2/4:</b> Khi màu nâu nhạt sang vàng rơm, nhỏ hồ tinh bột tạo phức hấp phụ màu xanh tím nhạy.',
-    '📐 <b>Bước 3/4:</b> Sát điểm tương đương — tính khối lượng <code>O₂</code> trong <code>0.1000 L</code> mẫu nước.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Điểm cuối mất màu tại <code>10.50 mL</code> ⇒ <b>DO = 8.40 mg/L</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình chuyên dụng Winkler chứa <code>100.0 mL</code> mẫu nước hồ cố định oxy qua kết tủa mangan rồi axit hóa giải phóng lượng <code>I₂</code> tương đương.',
+    '👣 <b>Bước 1/4:</b> Bảo toàn electron xuyên qua hai chất trung gian (<code>1 O₂</code> nhận <code>4e</code>, mỗi <code>S₂O₃²⁻</code> nhường <code>1e</code>) thiết lập tỉ lệ vàng <code>n(O₂) = ¼ · n(Na₂S₂O₃)</code>.',
+    '🔎 <b>Bước 2/4:</b> Nhỏ dung dịch <code>Na₂S₂O₃ 0.0100 M</code> từ buret tới khi màu nâu iot nhạt sang vàng rơm thì thêm chỉ thị hồ tinh bột tạo màu xanh tím sắc nét.',
+    '📐 <b>Bước 3/4:</b> Chuẩn độ chậm từng giọt sát điểm tương đương và quy đổi lượng oxy hòa tan trong <code>V = 0.1000 L</code> mẫu ra đơn vị sinh thái <code>mg/L</code> (<code>M(O₂) = 32000 mg/mol</code>).',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Mất màu xanh tím hoàn toàn tại <code>10.50 mL</code> thiosunfat ⇒ Hàm lượng oxy hòa tan đạt <b>DO = 8.40 mg/L</b>!'
   ];
 
   // 401-1: [Ti(H2O)6]3+ Crystal Field Splitting
@@ -3058,11 +3058,11 @@
     stage4Banner: 'Tại λ(max) = 498 nm ⇒ Năng lượng tách trường tinh thể bát diện Δo = 240.4 kJ/mol'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_401_complex = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hệ 5 obitan <code>3d</code> của <code>[Ti(H₂O)₆]³⁺</code> tách thành hai phân mức <code>t₂g</code> và <code>eg</code>.',
-    '👣 <b>Bước 1/4:</b> Xác nhận <code>Ti³⁺</code> có đúng 1 electron <code>3d¹</code> nằm ở trạng thái cơ bản <code>t₂g¹ eg⁰</code>.',
-    '🔎 <b>Bước 2/4:</b> Chùm photon tại <code>λ(max) = 498 nm</code> kích thích chuyển mức <code>t₂g¹ eg⁰ → t₂g⁰ eg¹</code>.',
-    '📐 <b>Bước 3/4:</b> Quy năng lượng lên 1 mol ion phức: <code>Δo = (Nₐ · h · c) ÷ (498 × 10⁻⁹ m)</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Năng lượng tách trường tinh thể đạt <b>Δo = 240.4 kJ/mol</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Trường tĩnh điện bát diện của 6 phối tử <code>H₂O</code> tách 5 obitan <code>3d</code> suy biến của <code>[Ti(H₂O)₆]³⁺</code> thành mức thấp <code>t₂g</code> và mức cao <code>eg</code>.',
+    '👣 <b>Bước 1/4:</b> Từ số hiệu <code>Z(Ti) = 22</code>, xác nhận cation trung tâm <code>Ti³⁺</code> có cấu hình đơn giản nhất <code>3d¹</code> với duy nhất 1 electron ở trạng thái cơ bản <code>t₂g¹ eg⁰</code>.',
+    '🔎 <b>Bước 2/4:</b> Trên phổ hấp thụ UV–Vis bên phải, photon ánh sáng lục lam tại đỉnh <code>λ(max) = 498 nm</code> bị hấp thụ kích thích electron nhảy lên <code>t₂g⁰ eg¹</code>.',
+    '📐 <b>Bước 3/4:</b> Đổi bước sóng sang mét (<code>498 × 10⁻⁹ m</code>) và nhân hằng số Avogadro để tính năng lượng tách trên 1 mol phức: <code>Δo = (Nₐ · h · c) ÷ λ</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thay các hằng số vật lý chuẩn và chia <code>1000</code> thu được năng lượng tách trường tinh thể <b>Δo = 240.4 kJ/mol</b>!'
   ];
 
   // 402-1: Nernst Zn-Ag Galvanic Cell
@@ -3128,11 +3128,11 @@
     stage4Banner: 'Năng lượng hoạt hóa Arrhenius của phản ứng là Ea = 50.0 kJ/mol'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_403_kinetics = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đường cong tăng tốc hàm mũ <code>k(T)</code> của phản ứng xà phòng hóa etyl axetat.',
-    '👣 <b>Bước 1/4:</b> Đánh dấu mốc <code>T₁ = 300 K (k₁ = 0.110)</code> và tỉ số tăng tốc <code>k₂ / k₁ = 3.500</code>.',
-    '🔎 <b>Bước 2/4:</b> Đánh dấu mốc <code>T₂ = 320 K (k₂ = 0.385)</code> với <code>1/T₁ − 1/T₂ = 1/4800 K⁻¹</code>.',
-    '📐 <b>Bước 3/4:</b> Thay vào phương trình Arrhenius <code>Ea = R · ln(3.500) ÷ (1/4800)</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Năng lượng hoạt hóa xác định được là <b>Ea = 50.0 kJ/mol</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đường cong tăng trưởng hàm mũ <code>k(T)</code> và đường thẳng tuyến tính hóa <code>ln k – 1/T</code> của phản ứng xà phòng hóa etyl axetat.',
+    '👣 <b>Bước 1/4:</b> Đánh dấu trạng thái thực nghiệm thứ nhất tại <code>T₁ = 300 K (k₁ = 0.110 L·mol⁻¹·s⁻¹)</code> và lập tỉ số tăng tốc độ <code>k₂ ÷ k₁ = 0.385 ÷ 0.110 = 3.500</code>.',
+    '🔎 <b>Bước 2/4:</b> Đánh dấu trạng thái thứ hai tại <code>T₂ = 320 K</code>; tính hiệu nghịch đảo nhiệt độ tuyệt đối trên trục hoành <code>1/T₁ − 1/T₂ = 20 ÷ (300 × 320) = 1/4800 K⁻¹</code>.',
+    '📐 <b>Bước 3/4:</b> Thay độ dốc vào phương trình Arrhenius hai nhiệt độ: <code>Ea = R · ln(k₂/k₁) ÷ (1/T₁ − 1/T₂) = 8.314 × ln(3.500) × 4800 (J/mol)</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Quy đổi từ <code>J/mol</code> sang <code>kJ/mol</code> xác định năng lượng hoạt hóa của phản ứng bằng <b>Ea = 50.0 kJ/mol</b>!'
   ];
 
   // 404-1: Mohr Fractional Precipitation Cl- vs CrO4^2-
@@ -3163,11 +3163,11 @@
     stage4Banner: 'Khi Ag₂CrO₄ đỏ gạch xuất hiện (pAg = 5.00), [Cl⁻] còn lại chỉ là 18.0 μM (kết tủa 99.982%)'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_404_ksp = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Dung dịch chứa <code>0.100 M Cl⁻</code> và <code>0.0100 M CrO₄²⁻</code> trước khi chạm ngưỡng kết tủa.',
-    '👣 <b>Bước 1/4:</b> Kết tủa trắng <code>AgCl</code> xuất hiện trước từ <code>pAg = 8.74</code> (<code>[Ag⁺] = 1.8 × 10⁻⁹ M</code>).',
-    '🔎 <b>Bước 2/4:</b> Do bậc bình phương trong <code>[Ag⁺]²[CrO₄²⁻]</code>, chỉ thị <code>Ag₂CrO₄</code> đợi tới tận <code>pAg = 5.00</code> mới kết tủa.',
-    '📐 <b>Bước 3/4:</b> Đọc giao điểm đường xanh <code>log[Cl⁻]</code> tại sát vạch <code>pAg = 5.00</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ <code>Cl⁻</code> còn sót lại là <b>18.0 μM</b> (<code>1.80 × 10⁻⁵ M</code>)!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình nón chuẩn độ Mohr chứa đồng thời <code>0.100 M Cl⁻</code> và chỉ thị <code>0.0100 M CrO₄²⁻</code> trước khi nhỏ <code>AgNO₃</code> từ buret.',
+    '👣 <b>Bước 1/4:</b> Gióng trên giản đồ logarit <code>pAg</code>: kết tủa trắng <code>AgCl</code> tách pha rất sớm ngay từ <code>pAg = 8.74</code> (tức <code>[Ag⁺] = 1.80 × 10⁻⁹ M</code>).',
+    '🔎 <b>Bước 2/4:</b> Nhờ số mũ bậc hai trong biểu thức <code>Ksp(Ag₂CrO₄) = [Ag⁺]²[CrO₄²⁻]</code>, kết tủa đỏ gạch chỉ bắt đầu xuất hiện khi <code>[Ag⁺]</code> dâng lên tới <code>1.00 × 10⁻⁵ M (pAg = 5.00)</code>.',
+    '📐 <b>Bước 3/4:</b> Tại đúng vạch dừng chuẩn độ đỏ gạch <code>[Ag⁺] = 1.00 × 10⁻⁵ M</code>, cân bằng <code>AgCl(r)</code> vẫn duy trì tích số tan <code>[Cl⁻] = Ksp(AgCl) ÷ [Ag⁺]</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ ion clorua còn sót lại chưa kết tủa ở điểm cuối chỉ là <b>1.80 × 10⁻⁵ M = 18.0 μM</b> (kết tủa 99.98%)!'
   ];
 
   // 405-1: Hexapeptide Sequencing
@@ -3187,11 +3187,11 @@
     stage4Banner: 'Trình tự hoàn chỉnh: Val–Phe–Lys–Ala–Glu–Gly ⇒ Mã 6 chữ số: 364251'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_405_peptid = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khung hexapeptit 6 vị trí từ đầu N (trái) đến đầu C (phải).',
-    '👣 <b>Bước 1/4:</b> Thoái phân Edman khóa cứng vị trí đầu N: <code>#1 = Val (3)</code>.',
-    '🔎 <b>Bước 2/4:</b> Nhát cắt Trypsin sau <code>Lys</code> tạo 2 mảnh tripeptit khóa vị trí <code>#3 = Lys (4)</code>.',
-    '📐 <b>Bước 3/4:</b> Nhát cắt Chymotrypsin khóa <code>#2 = Phe (6)</code> và chồng lấp mảnh <code>T₂</code> ra <code>Ala–Glu–Gly (251)</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chuỗi <code>Val–Phe–Lys–Ala–Glu–Gly</code> có mã số <b>364251</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Sơ đồ băng lắp ghép chuỗi hexapeptit mạch hở gồm 6 ô vị trí đánh số từ đầu N (<code>–NH₂</code> bên trái) tới đầu C (<code>–COOH</code> bên phải).',
+    '👣 <b>Bước 1/4:</b> Phép thoái phân Edman bằng <code>PITC</code> cắt đặc hiệu mắt xích đầu N duy nhất, khóa cứng ô số 1 trên băng là <code>#1 = Val (mã số 3)</code>.',
+    '🔎 <b>Bước 2/4:</b> Enzyme Trypsin cắt liên kết peptit phía đầu C của gốc kiềm <code>Lys</code> sinh ra hai mảnh tripeptit bằng nhau (<code>3 + 3</code>), khóa cứng <code>#3 = Lys (mã số 4)</code>.',
+    '📐 <b>Bước 3/4:</b> Chymotrypsin cắt sau <code>Phe</code> giải phóng đipeptit chứa <code>Val</code> ⇒ <code>#2 = Phe (6)</code>; đối chiếu các mảnh thủy phân còn lại khóa đuôi <code>#4–#5–#6 = Ala–Glu–Gly (251)</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Trình tự hoàn chỉnh <code>Val–Phe–Lys–Ala–Glu–Gly</code> ghép thành mã định danh sáu chữ số là <b>364251</b>!'
   ];
 
   // 406-1: Combined MS + IR of Pentan-2-one
@@ -3211,11 +3211,11 @@
     stage4Banner: 'Pentan-2-on (k = 2), DBE = 1, m/z(McLafferty) = 58 ⇒ Tổng S = 1 + 58 + 2 = 61'
   });
   window.VIZ_STAGE_CAPTIONS_EXT.chem_406_spec = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Tổ hợp phổ truyền qua hồng ngoại IR và phổ vạch khối lượng EI-MS của chất <code>X</code>.',
-    '👣 <b>Bước 1/4:</b> Lập công thức phân tử <code>C₅H₁₀O</code> từ <code>M = 86</code> ⇒ Tính được <code>DBE = 1</code>.',
-    '🔎 <b>Bước 2/4:</b> Đỉnh IR <code>1718 cm⁻¹</code> và base peak cắt α tại <code>m/z = 43</code> (<code>[CH₃CO]⁺</code>) xác nhận <i>pentan-2-on</i> (<code>k = 2</code>).',
-    '📐 <b>Bước 3/4:</b> Nhờ có <code>H(γ)</code> ở <code>C5</code>, chuyển vị McLafferty tách <code>C₂H₄ (28)</code> tạo mảnh chẵn <code>m(Mc) = 58</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng đặc trưng phổ học <b>S = 1 + 58 + 2 = 61</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Màn hình đối chiếu đồng bộ phổ hồng ngoại truyền qua <code>IR</code> và phổ khối lượng va chạm electron <code>EI-MS</code> của hợp chất đơn chức <code>X</code>.',
+    '👣 <b>Bước 1/4:</b> Từ thành phần phần trăm nguyên tố và đỉnh ion phân tử <code>M⁺• = 86</code> xác lập công thức <code>C₅H₁₀O</code> có độ bất bão hòa <code>DBE = 5 + 1 − 10/2 = 1</code>.',
+    '🔎 <b>Bước 2/4:</b> Đỉnh hấp thụ <code>C=O</code> mạnh tại <code>1718 cm⁻¹</code> cùng đỉnh cơ sở cắt mạch α tại <code>m/z = 43 ([CH₃CO]⁺)</code> định danh chính xác <i>pentan-2-on</i> (cacbonyl ở <code>k = 2</code>).',
+    '📐 <b>Bước 3/4:</b> Vì mạch propyl có nguyên tử <code>H(γ)</code> tại <code>C5</code>, trạng thái chuyển tiếp vòng 6 cạnh McLafferty tách phân tử trung hòa <code>C₂H₄ (28 u)</code> sinh mảnh <code>m/z = 58</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng ba thông số đặc trưng phổ học <code>S = DBE + m(Mc) + k</code> thu được kết quả <b>1 + 58 + 2 = 61</b>!'
   ];
 
   /* ========================================================================
@@ -3226,12 +3226,13 @@
   window.VARIANT_VIZ_REGISTRY['301-2'] = createXeVseprLab;
   window.VARIANT_STAGE_CAPTIONS['301-2'] = {
     title: 'Mô Hình Cặp Electron Không Liên Kết VSEPR Của XeF₂, XeF₄ Và XeO₃',
+    guide: 'Kéo thanh trượt hoặc nhấn nút chọn phân tử (<code>XeF₂, XeF₄, XeO₃</code>) để quan sát sự phân bố 8 electron hóa trị của Xenon thành liên kết và các cặp electron tự do VSEPR.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ba phân tử cộng hóa trị của Xenon (<code>8</code> electron hóa trị); nhấp nút hoặc kéo thanh trượt để soi từng phân tử.',
-      '👣 <b>Bước 1/4:</b> <code>XeF₂</code> dùng 2e tạo 2 liên kết đơn, còn 6e = <code>3</code> cặp tự do <code>E₁ = 3</code> (<code>AX₂E₃</code>, dạng thẳng).',
-      '🔎 <b>Bước 2/4:</b> <code>XeF₄</code> dùng 4e tạo 4 liên kết đơn, còn 4e = <code>2</code> cặp tự do <code>E₂ = 2</code> (<code>AX₄E₂</code>, vuông phẳng).',
-      '📐 <b>Bước 3/4:</b> <code>XeO₃</code> dùng 6e tạo 3 nối đôi với oxy, còn 2e = <code>1</code> cặp tự do <code>E₃ = 1</code> (<code>AX₃E₁</code>, chóp tam giác).',
-      '🎯 <b>Bước 4/4:</b> Ghép mã <code>S = 100·E₁ + 10·E₂ + E₃ = <b>321</b></code>!'
+      '🖼️ <b>Bước 0/4:</b> Mô hình VSEPR không gian của ba phân tử cộng hóa trị Xenon (<code>8</code> electron hóa trị); nhấp nút hoặc kéo thanh trượt để soi từng cấu trúc.',
+      '👣 <b>Bước 1/4:</b> Phân tử <code>XeF₂</code> dùng <code>2e</code> tạo 2 liên kết đơn với Flo, còn <code>6e = 3</code> cặp tự do <code>E₁ = 3</code> nằm ở mặt phẳng xích đạo (<code>AX₂E₃</code>, hình học thẳng).',
+      '🔎 <b>Bước 2/4:</b> Phân tử <code>XeF₄</code> dùng <code>4e</code> tạo 4 liên kết đơn, còn <code>4e = 2</code> cặp tự do <code>E₂ = 2</code> đối diện dọc trục thẳng đứng (<code>AX₄E₂</code>, hình học vuông phẳng).',
+      '📐 <b>Bước 3/4:</b> Phân tử <code>XeO₃</code> dùng <code>6e</code> tạo 3 liên kết đôi <code>Xe=O</code>, còn lại <code>2e = 1</code> cặp tự do <code>E₃ = 1</code> trên đỉnh (<code>AX₃E₁</code>, hình học chóp tam giác).',
+      '🎯 <b>Bước 4/4:</b> Ghép ba số đếm cặp electron tự do theo biểu thức <code>S = 100·E₁ + 10·E₂ + E₃</code> thu được mã cấu trúc <b>321</b>!'
     ]
   };
 
@@ -3261,12 +3262,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['301-3'] = {
     title: 'Ô Mạng Lập Phương Tâm Khối (BCC) & Đường Chéo Chính Tiếp Xúc Của Sắt α-Fe',
+    guide: 'Kéo thanh trượt góc xoay không gian 3D <code>φ</code> để quan sát quả cầu tâm khối chạm trực tiếp 8 quả cầu đỉnh dọc theo đường chéo chính <code>a√3 = 4r</code> của mạng BCC <code>α-Fe</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ô mạng BCC của <code>α-Fe</code> cạnh <code>a = 286.6 pm</code>.',
-      '👣 <b>Bước 1/4:</b> Mỗi ô cơ sở BCC chứa <code>Z = 2</code> nguyên tử sắt.',
-      '🔎 <b>Bước 2/4:</b> Quả cầu tâm khối chạm hai đỉnh đối diện dọc đường chéo chính <code>a√3 = 4r</code>.',
-      '📐 <b>Bước 3/4:</b> Thiết lập phép tính <code>r = (286.6 × √3) ÷ 4</code>.',
-      '🎯 <b>Bước 4/4:</b> Bán kính nguyên tử sắt là <b>r = 124.1 pm</b>!'
+      '🖼️ <b>Bước 0/4:</b> Phối cảnh 3D ô mạng lập phương tâm khối (BCC) của thù hình sắt <code>α-Fe</code> với hằng số mạng đo bằng nhiễu xạ tia X là <code>a = 286.6 pm</code>.',
+      '👣 <b>Bước 1/4:</b> Đếm đóng góp các nút mạng trên hình lập phương: <code>8</code> quả cầu ở đỉnh góp <code>8 × (1/8) = 1</code> cộng <code>1</code> quả cầu nằm trọn ở tâm khối cho <code>Z = 2</code> nguyên tử.',
+      '🔎 <b>Bước 2/4:</b> Quan sát đường chéo chính xuyên qua tâm khối: quả cầu trung tâm tiếp xúc khít với hai đỉnh đối diện tạo hệ thức hình học <code>D = a√3 = 4r</code>.',
+      '📐 <b>Bước 3/4:</b> Rút biểu thức bán kính hiệu dụng và thay số liệu thực nghiệm: <code>r = (a × √3) ÷ 4 = (286.6 pm × 1.73205) ÷ 4</code>.',
+      '🎯 <b>Bước 4/4:</b> Bán kính nguyên tử kim loại của sắt <code>α-Fe</code> trong mạng lập phương tâm khối bằng <b>r = 124.1 pm</b> (độ đặc khít 68.02%)!'
     ]
   };
 
@@ -3296,12 +3298,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['301-4'] = {
     title: 'Ô Mạng Lập Phương Kiểu Kim Cương & Hốc Tứ Diện Xen Kẽ Của Bán Dẫn Silic',
+    guide: 'Kéo thanh trượt góc xoay 3D <code>φ</code> để quan sát khung FCC lồng thêm 4 nguyên tử Silic màu tím tại 4 hốc tứ diện xen kẽ tạo nên cấu trúc lập phương kiểu kim cương.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ô mạng tinh thể Silic kiểu kim cương với 4 hốc tứ diện màu tím được điền đầy.',
-      '👣 <b>Bước 1/4:</b> Cộng khung FCC (<code>4</code>) và <code>4</code> hốc nội khối được <code>Z = 8</code> nguyên tử/ô.',
-      '🔎 <b>Bước 2/4:</b> Liên kết cộng hóa trị ngắn nhất dài bằng <code>1/4</code> đường chéo chính: <code>r = a√3 / 8</code>.',
-      '📐 <b>Bước 3/4:</b> Rút gọn đại số <code>a³</code> còn hằng số hình học thuần túy <code>π√3 / 16</code>.',
-      '🎯 <b>Bước 4/4:</b> Độ đặc khít không gian của Silic đạt <b>P = 34.0%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Phối cảnh 3D ô mạng tinh thể bán dẫn Silic (<code>Si</code>) kiểu kim cương gồm bộ khung FCC màu xanh lồng thêm 4 hốc tứ diện màu tím xen kẽ.',
+      '👣 <b>Bước 1/4:</b> Kiểm đếm số nguyên tử thuộc 1 ô mạng cơ sở: cộng <code>4</code> nguyên tử của khung FCC với <code>4</code> nguyên tử nằm trọn ở 4 hốc tứ diện nội khối được <code>Z = 8</code>.',
+      '🔎 <b>Bước 2/4:</b> Hạt ở tâm khối con <code>(a/4, a/4, a/4)</code> chạm đỉnh gốc <code>(0, 0, 0)</code> ở đúng <code>1/4</code> đường chéo chính: <code>2r = a√3 ÷ 4 ⇒ r = a√3 ÷ 8</code>.',
+      '📐 <b>Bước 3/4:</b> Lập tỉ số tổng thể tích 8 hình cầu trên thể tích ô lập phương: <code>P = [8 × (4/3)π(a√3 / 8)³] ÷ a³ = π√3 ÷ 16</code> (triệt tiêu hoàn toàn <code>a³</code>!).',
+      '🎯 <b>Bước 4/4:</b> Độ đặc khít không gian của mạng cộng hóa trị tứ diện <code>sp³</code> Silic đạt chính xác <b>P = (π√3 ÷ 16) × 100% = 34.0%</b>!'
     ]
   };
 
@@ -3330,12 +3333,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['302-2'] = {
     title: 'Quy Đổi Hỗn Hợp Sunfua {Fe, Cu, S} & Kiểm Toán Electron Với H₂SO₄ Đặc Nóng',
+    guide: 'Kéo thanh trượt tiến độ hòa tan và trao đổi electron để theo dõi quy đổi hỗn hợp sunfua về ba nguyên tố nguyên tử <code>{Fe, Cu, S}</code> nhường electron cho <code>H₂SO₄</code> đặc nóng.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Hòa tan <code>25.6 g</code> hỗn hợp sunfua <code>Y</code> trong <code>H₂SO₄</code> đặc nóng.',
-      '👣 <b>Bước 1/4:</b> Tìm được <code>n(S) = 0.25 mol</code>; tính electron nhường của <code>Fe (0.60)</code>, <code>Cu (0.20)</code>, <code>S (1.50)</code>.',
-      '🔎 <b>Bước 2/4:</b> Tổng nguồn nhường lên mức <code>+6</code> đạt <code>2.30 mol e</code>.',
-      '📐 <b>Bước 3/4:</b> Mọi phân tử <code>SO₂</code> thoát ra ứng với <code>S⁺⁶</code> nhận <code>2e</code>.',
-      '🎯 <b>Bước 4/4:</b> Tổng lượng khí thoát ra là <b>n(SO₂) = 1.15 mol</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ bình phản ứng hòa tan hoàn toàn <code>25.6 g</code> hỗn hợp sunfua <code>Y {Fe, Cu, S}</code> trong dung dịch <code>H₂SO₄</code> đặc nóng dư giải phóng khí <code>SO₂</code>.',
+      '👣 <b>Bước 1/4:</b> Bảo toàn khối lượng tìm được <code>n(S trong Y) = 0.25 mol</code>; kiểm toán từng kênh nhường lên mức oxi hóa cao nhất: <code>Fe→Fe³⁺ (0.60)</code>, <code>Cu→Cu²⁺ (0.20)</code>, <code>S→S⁺⁶ (1.50)</code>.',
+      '🔎 <b>Bước 2/4:</b> Trên thanh cân bằng oxy hóa – khử, cộng cả ba nguồn nhường electron thu được tổng lượng electron cung cấp là <code>∑n(e nhường) = 0.60 + 0.20 + 1.50 = 2.30 mol</code>.',
+      '📐 <b>Bước 3/4:</b> Khi đã quy cả lưu huỳnh trong hỗn hợp lên mức <code>S⁺⁶</code>, mọi phân tử khí <code>SO₂</code> thoát ra đều tương ứng đồng nhất với quá trình <code>S⁺⁶ + 2e ⟶ S⁺⁴(SO₂)</code>.',
+      '🎯 <b>Bước 4/4:</b> Áp dụng bảo toàn electron <code>2 · n(SO₂) = 2.30 mol</code> chốt tổng số mol khí thoát ra bằng <b>n(SO₂) = 2.30 ÷ 2 = 1.15 mol</b>!'
     ]
   };
 
@@ -3363,12 +3367,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['302-3'] = {
     title: 'Phát Hiện Độ Hụt Electron & Muối NH₄NO₃ Ẩn Trong Dung Dịch Nitrat',
+    guide: 'Kéo thanh trượt tiến độ trao đổi electron để đối chiếu tổng electron kim loại <code>(Mg, Zn)</code> nhường với lượng electron khí <code>(NO, N₂O)</code> nhận và phát hiện muối <code>NH₄NO₃</code> ẩn.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Hòa tan <code>0.20 mol Mg</code> và <code>6.5 g Zn</code> vào <code>HNO₃</code> loãng.',
-      '👣 <b>Bước 1/4:</b> Tổng số mol electron kim loại nhường đạt <code>0.60 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Khí <code>NO</code> và <code>N₂O</code> chỉ nhận <code>0.44 mol e</code> — phát hiện độ hụt <code>0.16 mol e</code>!',
-      '📐 <b>Bước 3/4:</b> Lượng hụt tạo đúng <code>0.02 mol NH₄NO₃</code> (<code>1.6 g</code>) ẩn trong dung dịch <code>Z</code>.',
-      '🎯 <b>Bước 4/4:</b> Tổng khối lượng muối khan là <b>m = 50.1 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Hòa tan hết <code>0.20 mol Mg (4.8 g)</code> và <code>6.5 g Zn (0.10 mol)</code> vào dung dịch <code>HNO₃</code> loãng dư thu được hỗn hợp khí <code>(NO, N₂O)</code> và dung dịch muối <code>Z</code>.',
+      '👣 <b>Bước 1/4:</b> Quan sát cột electron bên trái: hai kim loại hóa trị II nhường tổng số mol electron cố định là <code>∑n(e nhường) = 2 × 0.20 + 2 × 0.10 = 0.60 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Đối chiếu cột khí thoát ra (<code>0.04 mol NO</code> và <code>0.04 mol N₂O</code>): tổng electron khí nhận mới chỉ đạt <code>3(0.04) + 8(0.04) = 0.44 mol &lt; 0.60 mol</code>!',
+      '📐 <b>Bước 3/4:</b> Độ hụt <code>0.60 − 0.44 = 0.16 mol e</code> chứng minh đã sinh muối amoni ẩn trong dung dịch theo <code>N⁺⁵ + 8e ⟶ N⁻³(NH₄NO₃) ⇒ n(NH₄NO₃) = 0.16 ÷ 8 = 0.02 mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Cộng muối nitrat kim loại (<code>m<sub>KL</sub> + 62 × 0.60 = 48.5 g</code>) với <code>0.02 × 80 = 1.6 g NH₄NO₃</code> chốt tổng muối khan <b>m = 50.1 g</b>!'
     ]
   };
 
@@ -3397,12 +3402,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['302-4'] = {
     title: 'Kiểm Toán H⁺ Dư Tái Sinh NO & Bảo Toàn Electron Toàn Trình Hai Giai Đoạn',
+    guide: 'Kéo thanh trượt tiến độ phản ứng hai giai đoạn để theo dõi lượng <code>H⁺</code> còn dư sau khi hòa tan oxit gặp ion <code>NO₃⁻</code> từ <code>AgNO₃</code> sinh thêm khí <code>NO</code> trước khi kết tủa bạc.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Quá trình 2 giai đoạn nối tiếp: hòa tan bằng <code>1.40 mol HCl</code> rồi nhỏ <code>AgNO₃</code> dư.',
-      '👣 <b>Bước 1/4:</b> Tổng electron hỗn hợp đầu nhường lên <code>Fe³⁺, Cu²⁺</code> là <code>0.47 mol e</code>.',
-      '🔎 <b>Bước 2/4:</b> <code>0.04 mol H⁺ dư</code> trong <code>X</code> gặp <code>NO₃⁻</code> từ <code>AgNO₃</code> sinh thêm <code>0.01 mol NO</code> (tổng <code>0.11 mol NO</code>).',
-      '📐 <b>Bước 3/4:</b> Số mol bạc kim loại thực tế chỉ còn <code>n(Ag) = 0.47 − 0.33 = 0.14 mol</code> cùng <code>1.40 mol AgCl</code>.',
-      '🎯 <b>Bước 4/4:</b> Tổng khối lượng kết tủa thu được là <b>m = 216.02 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ hai giai đoạn nối tiếp: hòa tan hỗn hợp <code>(Fe, Fe₃O₄, Cu)</code> bằng <code>1.40 mol HCl</code> thu dung dịch <code>X</code>, sau đó rót <code>AgNO₃</code> dư vào <code>X</code>.',
+      '👣 <b>Bước 1/4:</b> Kiểm toán giai đoạn 1 từ lượng oxi trong oxit và khí <code>H₂</code>: dung dịch <code>X</code> vẫn còn dư <code>0.04 mol H⁺</code>, còn tổng electron hỗn hợp đầu nhường lên <code>Fe³⁺, Cu²⁺</code> là <code>0.47 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Bẫy chí mạng khi rót <code>AgNO₃</code> dư: <code>0.04 mol H⁺</code> dư lập tức kết hợp với <code>NO₃⁻</code> oxi hóa <code>Fe²⁺</code> giải phóng thêm <code>0.04 ÷ 4 = 0.01 mol NO↑</code> (nhận mất <code>0.03 mol e</code>)!',
+      '📐 <b>Bước 3/4:</b> Bảo toàn electron xuyên suốt toàn trình hai giai đoạn xác định lượng bạc kim loại tách ra là <code>n(Ag↓) = 0.47 − 0.30 − 0.03 = 0.14 mol</code> đi kèm <code>1.40 mol AgCl↓</code>.',
+      '🎯 <b>Bước 4/4:</b> Cộng khối lượng hai kết tủa trong cốc: <code>1.40 × 143.5 + 0.14 × 108</code> chốt tổng kết tủa bằng <b>200.90 + 15.12 = 216.02 g</b>!'
     ]
   };
 
@@ -3436,12 +3442,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['303-2'] = {
     title: 'Đường Cong Chuẩn Độ HCOOH Bằng NaOH & Bước Nhảy Thủy Phân Tại Điểm Tương Đương',
+    guide: 'Kéo thanh trượt thể tích dung dịch <code>NaOH</code> nhỏ từ buret để quan sát điểm uốn vùng đệm nửa tương đương và bước nhảy pH thủy phân muối <code>HCOONa</code> sang miền kiềm.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Chuẩn độ <code>25.0 mL HCOOH 0.100 M</code> bằng <code>NaOH 0.100 M</code>.',
-      '👣 <b>Bước 1/4:</b> Đi qua vùng đệm fomat với tâm điểm nửa tương đương <code>pH = 3.74</code>.',
-      '🔎 <b>Bước 2/4:</b> Chú ý hiệu ứng pha loãng đôi thể tích tại <code>V = 25.0 mL</code>: <code>C(HCOO⁻) = 0.0500 M</code>.',
-      '📐 <b>Bước 3/4:</b> Thủy phân <code>HCOO⁻</code> làm bước nhảy vọt qua <code>pH &gt; 7</code>, đổi màu hồng phenolphtalein.',
-      '🎯 <b>Bước 4/4:</b> Giá trị chính xác tại điểm tương đương là <b>pH = 8.22</b>!'
+      '🖼️ <b>Bước 0/4:</b> Hệ buret – máy đo pH chuẩn độ <code>25.0 mL</code> dung dịch axit fomic <code>HCOOH 0.100 M (pKₐ = 3.74)</code> bằng dung dịch kiềm mạnh <code>NaOH 0.100 M</code>.',
+      '👣 <b>Bước 1/4:</b> Trên sườn thoải vùng đệm (<code>0 &lt; V &lt; 25.0 mL</code>), điểm nửa tương đương <code>V = 12.5 mL</code> có <code>[HCOOH] = [HCOO⁻]</code> nên đồ thị đi qua đúng <code>pH = pKₐ = 3.74</code>.',
+      '🔎 <b>Bước 2/4:</b> Chạm điểm tương đương <code>V = 25.0 mL</code>: tổng thể tích dung dịch tăng gấp đôi lên <code>50.0 mL</code> làm nồng độ muối natri fomat bị pha loãng còn <code>C = 0.0500 M</code>!',
+      '📐 <b>Bước 3/4:</b> Do bazơ liên hợp <code>HCOO⁻</code> thủy phân <code>HCOO⁻ + H₂O ⇌ HCOOH + OH⁻ (Kb = 10⁻¹⁰·²⁶)</code>, bước nhảy vọt qua miền kiềm làm phenolphtalein hóa hồng.',
+      '🎯 <b>Bước 4/4:</b> Từ <code>[OH⁻] = √(0.0500 × 10⁻¹⁰·²⁶) = 1.66 × 10⁻⁶ M</code> xác định chính xác tâm điểm tương đương tại <b>pH = 8.22</b>!'
     ]
   };
 
@@ -3470,12 +3477,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['303-3'] = {
     title: 'Thiết Kế Tỉ Lệ Cặp Muối NaH₂PO₄ / Na₂HPO₄ Cho Hệ Đệm Sinh Lý pH 7.40',
+    guide: 'Kéo thanh trượt thay đổi phần trăm mol dạng bazơ liên hợp <code>Na₂HPO₄</code> để quan sát giá trị <code>pH</code> dịch chuyển quanh <code>pKₐ₂ = 7.20</code> tiến tới chuẩn sinh lý máu người.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát <code>pH</code> của hệ đệm photphat nấc 2 quanh <code>pKₐ₂ = 7.20</code>.',
-      '👣 <b>Bước 1/4:</b> Định mức <code>0.500 L × 0.200 M</code> cần tổng cộng <code>0.1000 mol</code> hai muối.',
-      '🔎 <b>Bước 2/4:</b> Tỉ số mol bazơ / axit để đạt <code>pH = 7.40</code> là <code>10⁰·²⁰ = 1.5849</code>.',
-      '📐 <b>Bước 3/4:</b> Tính số mol <code>Na₂HPO₄</code> chiếm <code>61.31%</code> (<code>0.06131 mol</code>).',
-      '🎯 <b>Bước 4/4:</b> Nhân với <code>M = 142.0 g/mol</code> được khối lượng cân <b>m = 8.71 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị đường cong <code>pH</code> của hệ đệm photphat nấc hai <code>H₂PO₄⁻ / HPO₄²⁻</code> quay quanh tâm đệm <code>pKₐ₂ = 7.20</code> trong bình định mức <code>500.0 mL</code>.',
+      '👣 <b>Bước 1/4:</b> Với tổng nồng độ photphat yêu cầu <code>0.200 M</code> trong <code>V = 0.500 L</code>, tổng số mol hai muối phải thỏa mãn <code>n(NaH₂PO₄) + n(Na₂HPO₄) = 0.1000 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Áp dụng phương trình Henderson–Hasselbalch tại <code>pH = 7.40</code>: <code>log₁₀([HPO₄²⁻]/[H₂PO₄⁻]) = 7.40 − 7.20 = 0.20 ⇒ tỉ số mol = 10⁰·²⁰ ≈ 1.5849</code>.',
+      '📐 <b>Bước 3/4:</b> Giải hệ tổng – tỉ trên bảng hiển thị: phân số mol dạng bazơ liên hợp <code>Na₂HPO₄</code> chiếm <code>1.5849 ÷ 2.5849 = 61.31%</code>, ứng với <code>0.06131 mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Nhân số mol với khối lượng mol muối khan <code>M(Na₂HPO₄) = 142.0 g/mol</code> chốt lượng cân chính xác là <b>m = 8.71 g</b>!'
     ]
   };
 
@@ -3510,12 +3518,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['303-4'] = {
     title: 'Đường Cong Chuẩn Độ Hai Bước Nhảy Warder (NaOH + Na₂CO₃) Với Hai Chỉ Thị',
+    guide: 'Kéo thanh trượt tổng thể tích dung dịch <code>HCl 0.100 M</code> nhỏ từ buret để quan sát hai bước nhảy pH liên tiếp ứng với điểm đổi màu phenolphtalein và metyl da cam (phương pháp Warder).',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Mẫu kiềm hỗn hợp có màu hồng của phenolphtalein ở vùng <code>pH &gt; 10</code>.',
-      '👣 <b>Bước 1/4:</b> Mất màu hồng tại <code>V₁ = 30.0 mL</code> (<code>pH ≈ 8.3</code>): <code>n(NaOH) + n(Na₂CO₃) = 3.00 mmol</code>.',
-      '🔎 <b>Bước 2/4:</b> Thêm metyl da cam, nhỏ thêm <code>V₂ = 12.0 mL</code> tới <code>42.0 mL</code>: <code>n(Na₂CO₃) = 1.20 mmol</code>.',
-      '📐 <b>Bước 3/4:</b> Hiệu số thể tích <code>V₁ − V₂ = 18.0 mL</code> tách riêng lượng <code>NaOH = 1.80 mmol</code>.',
-      '🎯 <b>Bước 4/4:</b> Chia cho <code>25.0 mL</code> mẫu thu được <b>[NaOH] = 0.072 M</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đường cong chuẩn độ hai bước nhảy phương pháp Warder cho <code>25.0 mL</code> mẫu chứa hỗn hợp <code>(NaOH + Na₂CO₃)</code> bằng dung dịch <code>HCl 0.100 M</code>.',
+      '👣 <b>Bước 1/4:</b> Bước nhảy thứ nhất tại <code>V₁ = 30.0 mL (pH ≈ 8.3</code>, mất màu hồng phenolphtalein): <code>HCl</code> đã trung hòa hết <code>NaOH</code> và chuyển vừa đủ <code>CO₃²⁻ → HCO₃⁻ (3.00 mmol)</code>.',
+      '🔎 <b>Bước 2/4:</b> Nhỏ tiếp chỉ thị metyl da cam và chuẩn độ thêm <code>V₂ = 12.0 mL</code> (tới tổng <code>42.0 mL, pH ≈ 4.0</code>): chỉ riêng <code>HCO₃⁻ + H⁺ → CO₂↑ + H₂O</code> nên <code>n(Na₂CO₃) = 1.20 mmol</code>.',
+      '📐 <b>Bước 3/4:</b> Trừ hai thể tích giữa hai nấc chỉ thị <code>V(NaOH) = V₁ − V₂ = 30.0 − 12.0 = 18.0 mL</code> tách riêng lượng xút ăn da <code>n(NaOH) = 1.80 mmol</code>.',
+      '🎯 <b>Bước 4/4:</b> Chia lượng chất tan cho thể tích mẫu ban đầu <code>25.0 mL</code> xác định nồng độ xút trong mẫu bằng <b>[NaOH] = 1.80 ÷ 25.0 = 0.072 M</b>!'
     ]
   };
 
@@ -3537,12 +3546,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['304-2'] = {
     title: 'Giản Đồ Bậc Thang Enthalpy Chu Trình Hess: C(graphit) → CO(k) → CO₂(k)',
+    guide: 'Kéo thanh trượt chuyển qua từng nhánh trên chu trình bậc thang enthalpy Định luật Hess để quan sát phép đảo dấu phản ứng đốt cháy <code>CO</code> khử chất trung gian <code>CO₂</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Hai phản ứng đốt cháy thực nghiệm của than chì và khí <code>CO</code> về cùng mức đáy <code>CO₂</code>.',
-      '👣 <b>Bước 1/4:</b> Xác định mũi tên mục tiêu tạo thành 1 mol <code>CO(k)</code> từ đơn chất bền.',
-      '🔎 <b>Bước 2/4:</b> Đảo ngược chiều mũi tên (2) thành <code>CO₂ → CO + ½ O₂</code> (<code>+283.0 kJ/mol</code>).',
-      '📐 <b>Bước 3/4:</b> Khử trung gian <code>CO₂</code> theo tính chất hàm trạng thái của Enthalpy.',
-      '🎯 <b>Bước 4/4:</b> Giá trị cần tìm là <b>ΔfH°₂₉₈(CO) = −110.5 kJ/mol</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ bậc thang enthalpy so sánh hai phép đo nhiệt lượng kế đốt cháy hoàn toàn <code>C(graphit)</code> và khí <code>CO(k)</code> về cùng mức sản phẩm bền <code>CO₂(k)</code>.',
+      '👣 <b>Bước 1/4:</b> Xác định vectơ mục tiêu trên giản đồ: enthalpy tạo thành chuẩn <code>ΔfH°₂₉₈(CO, k)</code> ứng với mũi tên đi từ mức <code>C(gr) + O₂</code> xuống <code>CO(k) + ½O₂</code>.',
+      '🔎 <b>Bước 2/4:</b> Đảo ngược chiều phản ứng đốt cháy <code>CO</code> thứ hai trên sơ đồ thành <code>CO₂(k) ⟶ CO(k) + ½O₂(k)</code> làm đổi dấu enthalpy thành <code>+283.0 kJ/mol</code>.',
+      '📐 <b>Bước 3/4:</b> Khép kín chu trình Định luật Hess đi vòng qua đáy <code>CO₂(k)</code>: <code>ΔfH°(CO) = ΔcH°(C, graphit) − ΔcH°(CO) = (−393.5) + (+283.0)</code>.',
+      '🎯 <b>Bước 4/4:</b> Enthalpy tạo thành chuẩn ở <code>298 K</code> của khí cacbon monoxit xác định gián tiếp bằng <b>ΔfH°₂₉₈(CO) = −110.5 kJ/mol</b>!'
     ]
   };
 
@@ -3573,12 +3583,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['304-3'] = {
     title: 'Xi-lanh Khí Đẳng Nhiệt N₂O₄ ⇌ 2NO₂ & Đường Cong Độ Phân Li α Theo Áp Suất P',
+    guide: 'Kéo thanh trượt thay đổi áp suất tổng <code>P</code> đè lên piston đẳng nhiệt <code>298 K</code> để quan sát sự dịch chuyển cân bằng <code>N₂O₄ ⇌ 2NO₂</code> và đường cong độ phân li <code>α(P)</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát xi-lanh khí <code>N₂O₄ ⇌ 2NO₂</code> ở <code>P = 2.20 bar</code>.',
-      '👣 <b>Bước 1/4:</b> Đổi <code>ΔrG° = +4730 J/mol</code> sang <code>Kp = e⁻¹·⁹⁰⁹ = 0.1482</code>.',
-      '🔎 <b>Bước 2/4:</b> Lập phân áp suất theo tổng mol khí <code>1 + α</code> thu được <code>Kp = 4α²P / (1 − α²)</code>.',
-      '📐 <b>Bước 3/4:</b> Kiểm tra sự tăng vọt độ phân li khi hạ áp suất xuống <code>0.50 bar</code>.',
-      '🎯 <b>Bước 4/4:</b> Đưa piston về đúng <code>P = 1.00 bar</code> chốt <b>α = 18.9%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Mô hình piston khí đẳng nhiệt <code>298 K</code> chứa cân bằng <code>N₂O₄(k, không màu) ⇌ 2NO₂(k, nâu đỏ)</code> đồng bộ với đường cong độ phân li <code>α(P)</code>.',
+      '👣 <b>Bước 1/4:</b> Quy đổi <code>ΔrG° = +4.73 kJ/mol = +4730 J/mol</code> sang hằng số cân bằng áp suất: <code>Kp = exp[−4730 ÷ (8.314 × 298)] = e⁻¹·⁹⁰⁹¹ = 0.1482</code>.',
+      '🔎 <b>Bước 2/4:</b> Từ <code>1 mol</code> đầu phân li còn <code>(1 − α) N₂O₄</code> và <code>2α NO₂</code> (tổng <code>1 + α</code> mol khí!), biểu diễn phân áp suất thu được <code>Kp = [4α² ÷ (1 − α²)] · (P/P°)</code>.',
+      '📐 <b>Bước 3/4:</b> Quan sát màu nâu đỏ trong xi-lanh đậm lên rõ rệt khi kéo giảm áp suất <code>P</code> đúng theo nguyên lý chuyển dịch cân bằng Le Chatelier.',
+      '🎯 <b>Bước 4/4:</b> Tại áp suất chuẩn <code>P = 1.00 bar</code>, giải <code>α = √[0.1482 ÷ (4 + 0.1482)]</code> chốt độ phân li cân bằng đạt <b>α = 18.9%</b>!'
     ]
   };
 
@@ -3609,12 +3620,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['304-4'] = {
     title: 'Hệ Thức Chuyển Đổi Kp = Kc · (RT)⁻² Trong Tháp Tổng Hợp Amoniac Haber–Bosch',
+    guide: 'Kéo thanh trượt nhiệt độ tuyệt đối <code>T</code> của tháp tổng hợp amoniac Haber–Bosch để theo dõi sự biến thiên của thừa số chuyển đổi <code>(RT)^Δn = (RT)⁻²</code> giữa <code>Kc</code> và <code>Kp</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát nhân tử chuyển đổi <code>(RT)⁻²</code> theo nhiệt độ tuyệt đối <code>T</code>.',
-      '👣 <b>Bước 1/4:</b> Biến thiên số mol pha khí của phương trình là <code>Δn = 2 − 4 = −2</code>.',
-      '🔎 <b>Bước 2/4:</b> Đổi <code>500 °C = 773 K</code> và dùng <code>R = 0.08314 L·bar/(mol·K)</code>.',
-      '📐 <b>Bước 3/4:</b> Chia <code>Kc = 0.0600</code> cho <code>(64.267)² = 4130.3</code>.',
-      '🎯 <b>Bước 4/4:</b> Tại <code>773 K</code> thu được <code>Kp = 1.45 × 10⁻⁵ bar⁻²</code> ⇒ <b>a = 1.45</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị biến thiên nhân tử chuyển đổi <code>(RT)^Δn</code> theo nhiệt độ tuyệt đối <code>T</code> của cân bằng tổng hợp <code>N₂(k) + 3H₂(k) ⇌ 2NH₃(k)</code>.',
+      '👣 <b>Bước 1/4:</b> Đếm độ biến thiên số mol các cấu tử pha khí trên phương trình hợp thức: <code>Δn(khí) = 2 − (1 + 3) = −2</code> (phản ứng giảm số mol khí).',
+      '🔎 <b>Bước 2/4:</b> Để khớp với áp suất chuẩn <code>bar</code> và nồng độ <code>mol/L</code>, đổi nhiệt độ sang <code>T = 500 + 273 = 773 K</code> và chọn đúng <code>R = 0.08314 L·bar/(mol·K)</code>!',
+      '📐 <b>Bước 3/4:</b> Tính tích số <code>R · T = 0.08314 × 773 = 64.267 L·bar/mol</code> rồi thay vào công thức <code>Kp = Kc · (RT)⁻² = 0.0600 ÷ (64.267)²</code>.',
+      '🎯 <b>Bước 4/4:</b> Tại <code>773 K</code> thu được <code>Kp = 1.45 × 10⁻⁵</code>, vậy hệ số chuẩn hóa <code>a</code> trong biểu diễn khoa học bằng <b>1.45</b>!'
     ]
   };
 
@@ -3635,12 +3647,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['305-2'] = {
     title: 'Cơ Chế Nghịch Đảo Chiếc Ô Walden Sₙ2 & Độ Dư Đối Quang ee Trên Phân Cực Kế',
+    guide: 'Kéo thanh trượt tọa độ phản ứng <code>ξ (%)</code> để quan sát tác nhân <code>CN⁻</code> tấn công từ phía sau làm lật ngược cấu hình chiếc ô Walden qua trạng thái chuyển tiếp lưỡng tháp tam giác.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Phân tử <code>(R)-2-bromobutan</code> và tác nhân nucleophin <code>CN⁻</code> tiến vào từ phía đối diện.',
-      '👣 <b>Bước 1/4:</b> Đỉnh rào năng lượng <code>ξ = 50%</code>: trạng thái chuyển tiếp lưỡng tháp tam giác phẳng.',
-      '🔎 <b>Bước 2/4:</b> Hoàn tất lật ô Walden sang cấu hình <code>(S)-2-metylbutanenitril</code>.',
-      '📐 <b>Bước 3/4:</b> Tách <code>92% Sₙ2</code> + <code>8% racemic</code> cho <code>96% (S) : 4% (R) ⇒ ee = 92.0%</code>.',
-      '🎯 <b>Bước 4/4:</b> Góc quay cực riêng của hỗn hợp sản phẩm là <b>[α] = +23.0°</b>!'
+      '🖼️ <b>Bước 0/4:</b> Phối cảnh 3D phân tử quang hoạt <code>(R)-2-bromobutan</code> khi tác nhân nucleophin <code>CN⁻</code> bắt đầu tiến vào hướng đối diện liên kết <code>C–Br</code> trong dung môi <code>DMSO</code>.',
+      '👣 <b>Bước 1/4:</b> Tại đỉnh rào thế <code>ξ = 50%</code>, ba nhóm thế <code>(–H, –CH₃, –C₂H₅)</code> duỗi phẳng trên mặt phẳng trung tâm của trạng thái chuyển tiếp lưỡng tháp tam giác.',
+      '🔎 <b>Bước 2/4:</b> Khi nhóm xuất <code>Br⁻</code> rời đi ở <code>ξ = 100%</code>, chiếc ô cấu hình Walden lật hoàn toàn sang sản phẩm đối nghịch <code>(S)-2-metylbutanenitril ([α]° = +25.0°)</code>.',
+      '📐 <b>Bước 3/4:</b> Kết hợp <code>92%</code> hướng <code>SN2</code> nghịch đảo với <code>8%</code> raxemic hóa (<code>4% S + 4% R</code>) cho tỉ lệ <code>96% (S) : 4% (R) ⇒ độ dư đối quang ee = 92.0%</code>.',
+      '🎯 <b>Bước 4/4:</b> Phân cực kế ghi nhận góc quay cực riêng của hỗn hợp sản phẩm bằng <b>[α] = +25.0° × 0.920 = +23.0°</b>!'
     ]
   };
 
@@ -3670,12 +3683,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['305-3'] = {
     title: 'Phân Tích Đối Xứng Nội Phân Tử & Tâm Giả Bất Đối C3 (3r / 3s)',
+    guide: 'Kéo thanh trượt quét mặt phẳng kiểm tra đối xứng nội phân tử qua cacbon trung tâm <code>C3</code> để phân biệt cặp đối quang hoạt động quang học với hai đồng phân <i>meso</i> giả bất đối.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khung 5 cacbon đối xứng hai đầu <code>–CHO</code>.',
-      '👣 <b>Bước 1/4:</b> Cặp cùng cấu hình <code>(2R, 4R)</code> và <code>(2S, 4S)</code> làm <code>C3</code> mất tính bất đối ⇒ cho <code>2</code> đối quang.',
-      '🔎 <b>Bước 2/4:</b> Mặt phẳng đối xứng gương <code>σ</code> đi qua chính giữa <code>C3</code> khi hai bên trái cấu hình <code>(2R, 4S)</code>.',
-      '📐 <b>Bước 3/4:</b> Tâm giả bất đối <code>C3</code> tách thành hai cấu hình <i>meso</i> riêng biệt <code>3r</code> và <code>3s</code>.',
-      '🎯 <b>Bước 4/4:</b> Tổng cộng có chính xác <b>4 đồng phân lập thể</b>!'
+      '🖼️ <b>Hình ban đầu (Khởi đầu):</b> Mô hình chiếu Fischer của khung năm nguyên tử cacbon đối xứng hai đầu anđehit <code>OHC–CH(OH)–CH(OH)–CH(OH)–CHO</code>.',
+      '👣 <b>Bước 1/4:</b> Khi hai tâm ngoài cùng đồng cấu hình <code>(2R, 4R)</code> hoặc <code>(2S, 4S)</code>, hai nhánh gắn vào <code>C3</code> trở nên đồng nhất làm <code>C3</code> không bất đối ⇒ sinh <code>1</code> cặp đối quang (<code>2</code> chất).',
+      '🔎 <b>Bước 2/4:</b> Khi hai tâm ngoài trái dấu <code>(2R, 4S)</code>, mặt phẳng phản xạ gương nội phân tử <code>σ</code> đi xuyên qua chính giữa nguyên tử <code>C3</code> triệt tiêu tính quang hoạt.',
+      '📐 <b>Bước 3/4:</b> Tuy nhiên nhóm <code>–OH</code> tại tâm giả bất đối <code>C3</code> có thể hướng cùng phía hoặc ngược phía trên hình chiếu tạo hai đồng phân <i>meso</i> khác biệt (<code>3r</code> và <code>3s</code>)!',
+      '🎯 <b>Bước 4/4:</b> Cộng một cặp đối quang hoạt động quang học với hai dạng <i>meso</i> không quang hoạt thu được chính xác <b>4 đồng phân lập thể</b>!'
     ]
   };
 
@@ -3695,12 +3709,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['305-4'] = {
     title: 'Giản Đồ Năng Lượng Hai Hố Thế Carbocation & Chuyển Vị 1,2-Hiđrua',
+    guide: 'Kéo thanh trượt tiến trình phản ứng dọc mặt cắt thế năng hai hố carbocation để quan sát bước chuyển vị <code>1,2-hiđrua</code> siêu nhanh từ carbocation bậc hai sang bậc ba bền vững.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Anken <i>3-metylbut-1-en</i> tiếp nhận proton <code>H⁺</code> ở bước mở đầu.',
-      '👣 <b>Bước 1/4:</b> Hình thành carbocation bậc hai <code>(CH₃)₂CH–C⁺H–CH₃</code>.',
-      '🔎 <b>Bước 2/4:</b> Chuyển vị <code>1,2-H⁻</code> vượt rào thấp sang carbocation bậc ba bền vững.',
-      '📐 <b>Bước 3/4:</b> Phân chia động học <code>3 : 1</code> cho <code>0.300 mol</code> sản phẩm chuyển vị.',
-      '🎯 <b>Bước 4/4:</b> Khối lượng <i>2-clo-2-metylbutan</i> thu được là <b>31.95 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ mặt cắt năng lượng hai hố thế carbocation khi cho <code>0.400 mol</code> anken phân nhánh <i>3-metylbut-1-en</i> cộng hợp với <code>0.400 mol HCl</code> khan.',
+      '👣 <b>Bước 1/4:</b> Bước cộng proton <code>H⁺</code> tuân theo quy tắc Markovnikov vào đầu nối đôi <code>=CH₂</code> tạo ra hố trung gian thứ nhất là carbocation bậc hai <code>(CH₃)₂CH–C⁺H–CH₃</code>.',
+      '🔎 <b>Bước 2/4:</b> Nguyên tử hiđro cùng cặp electron ở cacbon bậc ba kế cận trượt <code>1,2-H⁻</code> vượt rào thế rất thấp rơi xuống hố thế sâu bền vững của carbocation bậc ba <code>(CH₃)₂C⁺–CH₂CH₃</code>!',
+      '📐 <b>Bước 3/4:</b> Với tỉ số tốc độ bắt giữ ion <code>Cl⁻</code> giữa sản phẩm chuyển vị và sản phẩm thường là <code>3 : 1</code>, lượng dẫn xuất bậc ba chiếm <code>(3/4) × 0.400 = 0.300 mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Nhân với <code>M(C₅H₁₁Cl) = 106.5 g/mol</code> thu được khối lượng sản phẩm chính <i>2-clo-2-metylbutan</i> là <b>0.300 × 106.5 = 31.95 g</b>!'
     ]
   };
 
@@ -3731,12 +3746,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['306-2'] = {
     title: 'Hệ Thống Định Mức 100 mL – Trích Mẫu 20 mL & Chuẩn Độ Tự Chỉ Thị KMnO₄',
+    guide: 'Kéo thanh trượt thể tích dung dịch <code>KMnO₄</code> nhỏ từ buret vào phần trích bình nón để quan sát thời điểm xuất hiện ánh hồng nhạt tự chỉ thị bền đầu tiên sau khi hết <code>Fe²⁺</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Quy trình pha mẫu <code>1.960 g</code> thành <code>100.0 mL</code> và hút <code>20.00 mL</code> vào bình nón.',
-      '👣 <b>Bước 1/4:</b> Tỉ lệ hợp thức chuẩn độ permanganat: <code>n(Fe²⁺) = 5 · n(KMnO₄)</code>.',
-      '🔎 <b>Bước 2/4:</b> Nhân hệ số pha loãng <code>× 5</code> để quy từ phần trích lên toàn mẫu.',
-      '📐 <b>Bước 3/4:</b> Khối lượng phân tử muối Mohr <code>M = 392.0 g/mol</code>.',
-      '🎯 <b>Bước 4/4:</b> Điểm cuối hồng nhạt tại <code>23.50 mL</code> chốt độ tinh khiết <b>94.0%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ định mức <code>1.960 g</code> mẫu muối Mohr vào bình <code>100.0 mL</code> rồi dùng pipet bầu trích <code>20.00 mL</code> sang bình nón có axit <code>H₂SO₄</code> loãng.',
+      '👣 <b>Bước 1/4:</b> Trong môi trường axit mạnh, <code>MnO₄⁻</code> bị khử sâu về <code>Mn²⁺</code> không màu (<code>+5e</code>) và oxi hóa <code>Fe²⁺ → Fe³⁺ (+1e)</code> theo tỉ lệ hợp thức <code>n(Fe²⁺) = 5 · n(KMnO₄)</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì phần trích <code>20.00 mL</code> chỉ bằng <code>1/5</code> dung tích bình định mức <code>100.0 mL</code>, tổng số mol muối Mohr nguyên chất trong mẫu cân gấp <code>5</code> lần lượng trong bình nón!',
+      '📐 <b>Bước 3/4:</b> Kết hợp hai hệ số: <code>n(muối Mohr toàn mẫu) = 5 × 5 × C(KMnO₄) × V(KMnO₄)</code> với khối lượng mol phân tử <code>M = 392.0 g/mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Giọt dư tự chỉ thị hồng nhạt xuất hiện tại <code>23.50 mL KMnO₄ 0.00800 M</code> ⇒ Độ tinh khiết mẫu đạt <b>(4.70 mmol × 0.392) ÷ 1.960 = 94.0%</b>!'
     ]
   };
 
@@ -3766,12 +3782,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['306-3'] = {
     title: 'Kỹ Thuật Chuẩn Độ Ngược Quặng Pyrolusit (MnO₂) Ở 60–70 °C',
+    guide: 'Kéo thanh trượt thể tích <code>KMnO₄</code> chuẩn độ ngược lượng axit oxalic <code>H₂C₂O₄</code> còn dư ở <code>60–70 °C</code> để xác định gián tiếp lượng quặng rắn <code>MnO₂</code> đã phản ứng.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Dùng <code>50.00 mL H₂C₂O₄ 0.120 M</code> (<code>6.00 mmol</code>) hòa tan hết mẫu quặng rắn.',
-      '👣 <b>Bước 1/4:</b> Thiết lập bảo toàn electron giữa tổng <code>H₂C₂O₄</code> với <code>MnO₂</code> và <code>KMnO₄</code>.',
-      '🔎 <b>Bước 2/4:</b> Chuẩn độ phần <code>H₂C₂O₄</code> còn thừa theo tỉ lệ <code>5 : 2</code>.',
-      '📐 <b>Bước 3/4:</b> Tìm được <code>n(MnO₂) = 6.00 − 1.00 = 5.00 mmol</code>.',
-      '🎯 <b>Bước 4/4:</b> Khối lượng <code>0.435 g / 0.500 g</code> cho hàm lượng <b>MnO₂ = 87.0%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Hòa tan nóng ở <code>60–70 °C</code> mẫu <code>0.500 g</code> quặng pyrolusit bằng lượng dư chính xác <code>50.00 mL</code> dung dịch chuẩn <code>H₂C₂O₄ 0.120 M (6.00 mmol)</code>.',
+      '👣 <b>Bước 1/4:</b> Bảo toàn electron toàn hệ: toàn bộ <code>6.00 mmol H₂C₂O₄</code> (mỗi phân tử nhường <code>2e</code> lên <code>2CO₂</code>) được chia cho hai tác nhân nhận là <code>MnO₂ (+2e)</code> và <code>KMnO₄ (+5e)</code>.',
+      '🔎 <b>Bước 2/4:</b> Chuẩn độ ngược phần <code>H₂C₂O₄</code> còn thừa bằng <code>KMnO₄ 0.0200 M</code> theo tỉ lệ <code>5 H₂C₂O₄ : 2 KMnO₄</code> tiêu tốn đúng <code>20.00 mL (0.400 mmol KMnO₄)</code>.',
+      '📐 <b>Bước 3/4:</b> Khấu trừ lượng axit oxalic dư <code>(5/2) × 0.400 = 1.00 mmol</code> suy ra số mol <code>MnO₂</code> trong mẫu quặng là <code>n(MnO₂) = 6.00 − 1.00 = 5.00 mmol</code>.',
+      '🎯 <b>Bước 4/4:</b> Với <code>m(MnO₂) = 5.00 mmol × 87.0 mg/mmol = 0.435 g</code> trên <code>0.500 g</code> quặng, hàm lượng pyrolusit đạt <b>87.0%</b>!'
     ]
   };
 
@@ -3801,12 +3818,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['306-4'] = {
     title: 'Sinh Iot In-Situ Từ KIO₃ – KI & Chuẩn Độ Hàm Lượng Viên Sủi Vitamin C',
+    guide: 'Kéo thanh trượt thể tích chất chuẩn <code>KIO₃</code> nhỏ vào bình nón chứa dịch chiết viên sủi Vitamin C và <code>KI</code> dư để quan sát điểm bật màu xanh tím nhạy của phức iot – hồ tinh bột.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Trích <code>25.00 mL</code> (tức <code>1/10</code> viên sủi) có sẵn <code>KI</code> dư và hồ tinh bột không màu.',
-      '👣 <b>Bước 1/4:</b> <code>IO₃⁻</code> sinh <code>3 I₂</code> tại chỗ và bị Vitamin C khử ngay tức khắc.',
-      '🔎 <b>Bước 2/4:</b> Thiết lập tỉ lệ <code>n(C₆H₈O₆) = 3 · n(KIO₃)</code> (trao đổi <code>6e</code> trên mỗi <code>KIO₃</code>).',
-      '📐 <b>Bước 3/4:</b> Quy lên bình <code>250.0 mL</code> (<code>× 10</code>) với <code>M = 176.0 g/mol</code>.',
-      '🎯 <b>Bước 4/4:</b> Bật màu xanh tím tại <code>19.00 mL</code> ⇒ Viên sủi chứa <b>1003.2 mg</b> Vitamin C!'
+      '🖼️ <b>Bước 0/4:</b> Trích <code>25.00 mL</code> từ bình định mức <code>250.0 mL</code> hòa tan 1 viên sủi Vitamin C cho vào bình nón chứa sẵn lượng dư <code>KI</code>, axit loãng và hồ tinh bột.',
+      '👣 <b>Bước 1/4:</b> Mỗi giọt <code>KIO₃</code> nhỏ xuống phản ứng tức thời <code>IO₃⁻ + 5I⁻ + 6H⁺ ⟶ 3I₂ + 3H₂O</code> sinh iot <i>in-situ</i> và bị axit ascorbic khử ngay về <code>I⁻</code> không màu.',
+      '🔎 <b>Bước 2/4:</b> Ghép nối hai phương trình (hoặc bảo toàn <code>6e</code> trên mỗi <code>KIO₃</code> chia cho <code>2e</code> trên mỗi phân tử <code>C₆H₈O₆</code>) cho tỉ lệ <code>n(Vitamin C) = 3 · n(KIO₃)</code>.',
+      '📐 <b>Bước 3/4:</b> Nhân hệ số lấy mẫu định mức <code>250.0 ÷ 25.00 = 10</code> lần và nhân khối lượng mol <code>M(C₆H₈O₆) = 176.0 mg/mmol</code>.',
+      '🎯 <b>Bước 4/4:</b> Phức xanh tím bật sáng tại đúng <code>19.00 mL KIO₃ 0.0100 M</code> ⇒ Hàm lượng Vitamin C trong viên sủi là <b>3 × 0.190 × 10 × 176.0 = 1003.2 mg</b>!'
     ]
   };
 
@@ -3839,12 +3857,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['401-2'] = {
     title: 'Bước Nhảy Spin Cao ↔ Spin Thấp Của Phức Bát Diện Fe(II) 3d⁶ & Mô-men Từ',
+    guide: 'Kéo thanh trượt tăng tỉ số độ mạnh trường phối tử <code>Δo / P</code> của ion <code>Fe²⁺ (3d⁶)</code> để quan sát bước nhảy ghép đôi electron từ trạng thái spin cao thuận từ sang spin thấp nghịch từ.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát phân bố 6 electron <code>3d</code> của <code>Fe²⁺</code> theo tỉ số <code>Δo / P</code>.',
-      '👣 <b>Bước 1/4:</b> Phức <code>[Fe(H₂O)₆]²⁺</code> spin cao (<code>t₂g⁴ eg²</code>) có <code>n₁ = 4</code> electron độc thân.',
-      '🔎 <b>Bước 2/4:</b> Vượt qua <code>Δo &gt; P</code>: phức <code>[Fe(CN)₆]⁴⁻</code> dồn thành <code>t₂g⁶ eg⁰</code> nghịch từ (<code>n₂ = 0</code>).',
-      '📐 <b>Bước 3/4:</b> Áp dụng công thức <code>μs = √[n(n + 2)] = √24 μB</code>.',
-      '🎯 <b>Bước 4/4:</b> Độ giảm mô-men từ spin là <b>Δμs = 4.90 μB</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ tách mức bát diện của ion trung tâm <code>Fe²⁺ (Z = 26, cấu hình 3d⁶)</code> khi quét tỉ số năng lượng tách trường phối tử trên năng lượng ghép đôi <code>Δo / P</code>.',
+      '👣 <b>Bước 1/4:</b> Với phối tử trường yếu <code>H₂O (Δo &lt; P)</code>, phức <code>[Fe(H₂O)₆]²⁺</code> tuân theo quy tắc Hund tạo trạng thái spin cao <code>t₂g⁴ eg²</code> có <code>n₁ = 4</code> electron độc thân.',
+      '🔎 <b>Bước 2/4:</b> Khi thay bằng phối tử trường mạnh <code>CN⁻ (Δo &gt; P)</code>, phức <code>[Fe(CN)₆]⁴⁻</code> dồn toàn bộ 6 electron xuống lấp kín phân mức dưới <code>t₂g⁶ eg⁰</code> nghịch từ (<code>n₂ = 0</code>)!',
+      '📐 <b>Bước 3/4:</b> Tính mô-men từ chỉ do spin cho hai phức bằng công thức <code>μs = √[n(n + 2)] μB</code>: từ <code>μs₁ = √[4(4 + 2)] = √24 ≈ 4.90 μB</code> tụt xuống <code>μs₂ = 0 μB</code>.',
+      '🎯 <b>Bước 4/4:</b> Độ sụt giảm mô-men từ spin khi chuyển từ trường yếu sang trường mạnh bằng <b>Δμs = 4.90 − 0 = 4.90 μB</b>!'
     ]
   };
 
@@ -3865,12 +3884,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['401-3'] = {
     title: 'Đường Cong Phân Rã Mẹ ²³⁸U – Tích Lũy Con ²⁰⁶Pb Trong Tinh Thể Zircon',
+    guide: 'Kéo thanh trượt thời gian địa chất <code>t (tỷ năm)</code> để theo dõi đường phân rã hàm mũ của hạt nhân mẹ <code>²³⁸U</code> giao với sự tích lũy hạt nhân con <code>²⁰⁶Pb</code> trong khoáng Zircon.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Sự phân rã mũ bậc nhất của <code>²³⁸U</code> song hành với sự tích lũy <code>²⁰⁶Pb</code> trong Zircon.',
-      '👣 <b>Bước 1/4:</b> Khôi phục lượng mẹ ban đầu: <code>N₀ / N(t) = 1 + n(Pb)/n(U) = 1.350</code>.',
-      '🔎 <b>Bước 2/4:</b> Đối chiếu vùng thời gian quanh 1–3 tỷ năm trên đồ thị.',
-      '📐 <b>Bước 3/4:</b> Tính <code>t = (4.47 / 0.69315) × 0.3001</code>.',
-      '🎯 <b>Bước 4/4:</b> Chốt điểm cắt <code>Pb/U = 0.350</code> tại tuổi <b>t = 1.94 tỷ năm</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị phân rã phóng xạ bậc nhất của đồng vị mẹ <code>²³⁸U (t₁/₂ = 4.47 tỷ năm)</code> đối xứng với đường tích lũy đồng vị con bền <code>²⁰⁶Pb</code> trong mạng tinh thể Zircon.',
+      '👣 <b>Bước 1/4:</b> Do Zircon lúc mới kết tinh hoàn toàn không chứa chì sơ sinh, bảo toàn tổng số hạt nhân cho <code>N₀(U) = N(U, t) + N(Pb, t) ⇒ N₀/N(t) = 1 + 0.350 = 1.350</code>.',
+      '🔎 <b>Bước 2/4:</b> Kẻ đường ngang tỉ số nguyên tử đo được <code>n(²⁰⁶Pb) ÷ n(²³⁸U) = 0.350</code> cắt đường cong đồng hồ địa chất trong miền thời gian Tiền Cambri.',
+      '📐 <b>Bước 3/4:</b> Thay vào phương trình định tuổi phóng xạ: <code>t = [t₁/₂ ÷ ln 2] · ln(1.350) = (4.47 ÷ 0.69315) × 0.30010</code>.',
+      '🎯 <b>Bước 4/4:</b> Tuổi kết tinh địa chất của mẫu khoáng vật Zircon cổ đại xác định được là <b>t = 1.94 tỷ năm</b>!'
     ]
   };
 
@@ -3902,12 +3922,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['401-4'] = {
     title: 'Kiểm Toán Năng Lượng Bền Hóa CFSE & Số Cặp Ghép Đôi (p − p₀) Của Cr³⁺ Và Co³⁺',
+    guide: 'Kéo thanh trượt chuyển đổi giữa hai phức bát diện <code>[Cr(NH₃)₆]³⁺ (3d³)</code> và <code>[Co(NH₃)₆]³⁺ (3d⁶)</code> để kiểm toán mức hạ năng lượng <code>t₂g</code> và số cặp ghép đôi tăng thêm <code>(p − p₀)</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát mức <code>t₂g</code> của <code>[Cr(NH₃)₆]³⁺</code> và <code>[Co(NH₃)₆]³⁺</code>.',
-      '👣 <b>Bước 1/4:</b> Cấu hình <code>3d³</code> không tốn năng lượng ghép đôi: <code>|CFSE₁| = 25920 cm⁻¹</code>.',
-      '🔎 <b>Bước 2/4:</b> Phát hiện bẫy của <code>3d⁶</code>: ion tự do vốn đã có <code>p₀ = 1</code> cặp ghép đôi nên <code>p − p₀ = 2</code>!',
-      '📐 <b>Bước 3/4:</b> Tính được <code>|CFSE₂| = 54960 − 42000 = 12960 cm⁻¹</code>.',
-      '🎯 <b>Bước 4/4:</b> Tổng độ lớn bền hóa đạt <b>38880 cm⁻¹</b>!'
+      '🖼️ <b>Bước 0/4:</b> So sánh trực quan giản đồ điền electron mức <code>t₂g – eg</code> của hai ion phức bát diện amin: <code>[Cr(NH₃)₆]³⁺ (Cr³⁺: 3d³)</code> và <code>[Co(NH₃)₆]³⁺ (Co³⁺: 3d⁶</code> spin thấp).',
+      '👣 <b>Bước 1/4:</b> Ở <code>[Cr(NH₃)₆]³⁺ (t₂g³ eg⁰)</code>, ba electron đứng độc thân như ở ion tự do (<code>p − p₀ = 0</code>) nên <code>|CFSE₁| = 1.2 × Δo₁ = 1.2 × 21600 = 25920 cm⁻¹</code>.',
+      '🔎 <b>Bước 2/4:</b> Bẫy kinh điển ở <code>Co³⁺ (3d⁶)</code>: ion tự do trường cầu <code>3d⁶</code> vốn đã bắt buộc có sẵn <code>p₀ = 1</code> cặp ghép đôi, nên lên <code>t₂g⁶ (p = 3)</code> chỉ phát sinh thêm <code>p − p₀ = 2</code> cặp mới!',
+      '📐 <b>Bước 3/4:</b> Khấu trừ đúng chi phí ghép đôi ròng cho phức coban: <code>|CFSE₂| = 2.4 × 22900 − 2 × 21000 = 54960 − 42000 = 12960 cm⁻¹</code>.',
+      '🎯 <b>Bước 4/4:</b> Tổng độ lớn năng lượng bền hóa trường tinh thể của hai phức bằng <b>25920 + 12960 = 38880 cm⁻¹</b>!'
     ]
   };
 
@@ -3929,12 +3950,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['402-2'] = {
     title: 'Đồ Thị Ba Đoạn Tuyến Tính Δm(t) Khi Điện Phân Hỗn Hợp CuSO₄ + NaCl',
+    guide: 'Kéo thanh trượt thời gian điện phân <code>t (giây)</code> để quan sát hai điểm gãy khúc đổi độ dốc trên đồ thị độ giảm khối lượng dung dịch <code>Δm(t)</code> khi lần lượt cạn <code>Cl⁻</code> và <code>Cu²⁺</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Đoạn đầu tiên (<code>nₑ ≤ 0.24 mol</code>) chỉ thoát <code>Cu</code> ở catot và <code>Cl₂</code> ở anot (độ dốc lớn nhất).',
-      '👣 <b>Bước 1/4:</b> Chạm điểm gãy thứ nhất tại <code>4632 s</code> (<code>nₑ = 0.24 mol</code>): hết <code>Cl⁻</code>, anot bắt đầu thoát <code>O₂</code>.',
-      '🔎 <b>Bước 2/4:</b> Chạm điểm gãy thứ hai tại <code>7720 s</code> (<code>nₑ = 0.40 mol</code>): hết <code>Cu²⁺</code>, catot bắt đầu thoát <code>H₂</code>.',
-      '📐 <b>Bước 3/4:</b> Từ <code>0.40 → 0.60 mol e</code> là đoạn điện phân nước thuần túy.',
-      '🎯 <b>Bước 4/4:</b> Tại <code>t = 11580 s</code>, tổng độ giảm khối lượng dung dịch là <b>Δm = 24.4 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị độ giảm khối lượng dung dịch <code>Δm(t)</code> gồm 3 đoạn thẳng gãy khúc nối tiếp khi điện phân dung dịch <code>(0.20 mol CuSO₄ + 0.24 mol NaCl)</code> với dòng <code>I = 5.00 A</code>.',
+      '👣 <b>Bước 1/4:</b> Đoạn I có độ dốc lớn nhất (thoát đồng thời <code>Cu</code> và <code>Cl₂</code>) kết thúc tại điểm gãy thứ nhất <code>nₑ = 0.24 mol (t₁ = 4632 s)</code> khi ion <code>Cl⁻</code> vừa cạn sạch ở anot.',
+      '🔎 <b>Bước 2/4:</b> Đoạn II (catot vẫn thoát <code>Cu</code>, anot chuyển sang điện phân nước thoát <code>O₂</code>) kéo dài tới điểm gãy thứ hai <code>nₑ = 2 × 0.20 = 0.40 mol (t₂ = 7720 s)</code> khi hết <code>Cu²⁺</code>.',
+      '📐 <b>Bước 3/4:</b> Tại thời điểm kết thúc <code>t = 11580 s</code> ứng với tổng <code>nₑ = (5.00 × 11580) ÷ 96500 = 0.60 mol</code>: catot thu <code>0.20 Cu + 0.10 H₂</code>; anot thoát <code>0.12 Cl₂ + 0.09 O₂</code>.',
+      '🎯 <b>Bước 4/4:</b> Cộng toàn bộ các đơn chất đã tách khỏi pha dung dịch: <code>12.80 + 0.20 + 8.52 + 2.88</code> chốt <b>Δm = 24.4 g</b>!'
     ]
   };
 
@@ -3963,12 +3985,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['402-3'] = {
     title: 'Pin Nồng Độ Hai Điện Cực Bạc Đo Trực Tiếp Chỉ Số Tích Số Tan pKsp(AgCl)',
+    guide: 'Kéo thanh trượt thử chỉ số tích số tan <code>pKsp(AgCl)</code> để quan sát nồng độ vết <code>[Ag⁺]</code> tại cực âm và số chỉ sức điện động trên vôn kế của pin nồng độ bạc.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Sơ đồ pin nồng độ <code>Ag/AgCl</code> đối đầu <code>Ag/Ag⁺ (0.100 M)</code>.',
-      '👣 <b>Bước 1/4:</b> Hiệu thế chuẩn bằng <code>0 V</code> với <code>n = 1</code> electron trao đổi.',
-      '🔎 <b>Bước 2/4:</b> Kết tủa <code>AgCl</code> khóa <code>[Ag⁺](−) = 10 · Ksp</code>.',
-      '📐 <b>Bước 3/4:</b> Tránh bẫy triệt tiêu <code>0.100</code>: xuất hiện số hạng <code>pKsp − 2.00</code>.',
-      '🎯 <b>Bước 4/4:</b> Đạt đúng <code>E = 0.460 V</code> tại <b>pKsp = 9.77</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ pin nồng độ gồm hai thanh bạc giống hệt nhau: cực âm nhúng trong <code>NaCl 0.100 M</code> bão hòa kết tủa <code>AgCl(r)</code>, cực dương nhúng trong <code>AgNO₃ 0.100 M</code>.',
+      '👣 <b>Bước 1/4:</b> Vì hai bán nguyên tố cùng dựa trên cặp oxi hóa – khử <code>Ag⁺ + 1e ⇌ Ag(r)</code>, hiệu thế điện cực chuẩn bằng đúng <code>E°(pin) = 0.000 V</code> với <code>n = 1</code>.',
+      '🔎 <b>Bước 2/4:</b> Tại khoang anot bên trái, dư <code>[Cl⁻] = 0.100 M</code> ép nồng độ bạc tự do xuống cực thấp <code>[Ag⁺](−) = Ksp ÷ 0.100 = 10 · Ksp</code>.',
+      '📐 <b>Bước 3/4:</b> Thay vào phương trình Nernst ở <code>298 K</code> (cẩn thận không triệt tiêu nhầm hai số <code>0.100</code> ở tử và mẫu!): <code>E = 0.0592 · log₁₀[0.100 ÷ (10 · Ksp)] = 0.0592 · (pKsp − 2.00)</code>.',
+      '🎯 <b>Bước 4/4:</b> Vôn kế chỉ chính xác <code>E = 0.460 V</code> xác định chỉ số tích số tan của bạc clorua là <b>pKsp = 2.00 + (0.460 ÷ 0.0592) = 9.77</b>!'
     ]
   };
 
@@ -3989,12 +4012,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['402-4'] = {
     title: 'Giản Đồ Thế Khử Latimer & Cân Bằng Tự Phân Hủy 2Cu⁺ ⇌ Cu²⁺ + Cu',
+    guide: 'Kéo thanh trượt qua từng chặng phân tích giản đồ thế khử Latimer của Đồng để kiểm chứng quy tắc cộng thế năng Gibbs <code>nFE°</code> và hằng số cân bằng tự phân hủy của ion <code>Cu⁺</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Hai dữ kiện thế khử chuẩn trên giản đồ Latimer của nguyên tố Đồng.',
-      '👣 <b>Bước 1/4:</b> Dùng <code>2 × 0.340 − 0.153</code> tìm ra thế khử <code>E°(Cu⁺/Cu) = +0.527 V</code>.',
-      '🔎 <b>Bước 2/4:</b> Thế bên phải lớn hơn bên trái chứng tỏ <code>Cu⁺</code> tự phân hủy với <code>ΔE° = +0.374 V</code> (<code>n = 1</code>!).',
-      '📐 <b>Bước 3/4:</b> Thiết lập <code>log₁₀ K = (1 × 0.374) ÷ 0.0592</code>.',
-      '🎯 <b>Bước 4/4:</b> Hằng số cân bằng tự phân hủy có <b>log₁₀ K = 6.32</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ thế khử chuẩn Latimer của nguyên tố Đồng ở <code>298 K</code> hiển thị thế khử hai electron <code>E°(Cu²⁺/Cu) = +0.340 V</code> và một electron <code>E°(Cu²⁺/Cu⁺) = +0.153 V</code>.',
+      '👣 <b>Bước 1/4:</b> Áp dụng tính cộng tính hàm trạng thái Gibbs <code>ΔG° = −nFE°</code> (quy tắc tích volt-đương lượng) để tìm thế chặng còn lại: <code>E°(Cu⁺/Cu) = 2 × 0.340 − 1 × 0.153 = +0.527 V</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì thế khử bên phải của <code>Cu⁺ (+0.527 V)</code> lớn hơn thế khử bên trái (<code>+0.153 V</code>), ion <code>Cu⁺(aq)</code> không bền tự phân hủy theo <code>2Cu⁺ ⇌ Cu²⁺ + Cu(r)</code>!',
+      '📐 <b>Bước 3/4:</b> Ghép hai bán phản ứng <code>1e</code> cho sức điện động chuẩn <code>ΔE° = 0.527 − 0.153 = +0.374 V</code> với số electron trao đổi của phương trình cân bằng là <code>n = 1</code> (tránh bẫy <code>n = 2</code>!).',
+      '🎯 <b>Bước 4/4:</b> Từ hệ thức <code>log₁₀ K = (n · ΔE°) ÷ 0.0592 = (1 × 0.374) ÷ 0.0592</code> thu được giá trị <b>log₁₀ K = 6.32</b> (<code>K ≈ 2.1 × 10⁶</code>)!'
     ]
   };
 
@@ -4031,12 +4055,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['403-2'] = {
     title: 'Đường Cong Suy Giảm Hypebol Động Học Bậc 2 & Sự Kéo Dài Chu Kỳ Bán Hủy',
+    guide: 'Kéo thanh trượt thời gian phản ứng <code>t (s)</code> để quan sát đường suy giảm hypebol bậc hai tách dần khỏi đường hàm mũ bậc nhất do chu kỳ bán hủy sau luôn dài gấp đôi chu kỳ trước.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Đường cong <code>[C₄H₆](t)</code> bậc 2 tách dần lên phía trên đường mũ bậc 1 sau mốc 250 s.',
-      '👣 <b>Bước 1/4:</b> Mốc chuyển hóa 50% đầu tiên tại <code>t₁/₂ = 250 s</code>.',
-      '🔎 <b>Bước 2/4:</b> Mốc chuyển hóa 75% cần tới <code>250 + 500 = 750 s</code> vì tần suất va chạm đôi giảm mạnh.',
-      '📐 <b>Bước 3/4:</b> Công thức tỉ lệ bậc 2: <code>t = [x / (1 − x)] · t₁/₂</code> với <code>x = 0.80</code>.',
-      '🎯 <b>Bước 4/4:</b> Thời gian chuyển hóa 80% là <b>t = 1000 s</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị suy giảm nồng độ đime hóa pha khí <code>2 C₄H₆(k) ⟶ C₈H₁₂(k)</code> cho thấy đường hypebol bậc hai nằm cao hơn hẳn đường hàm mũ bậc nhất ở vùng thời gian dài.',
+      '👣 <b>Bước 1/4:</b> Đánh dấu chu kỳ bán hủy đầu tiên trên đồ thị (chuyển hóa <code>50%</code> từ <code>C₀</code> về <code>C₀/2</code>): theo phương trình bậc hai <code>t₁/₂ = 1 ÷ (k · C₀) = 250 s</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì chu kỳ bán hủy bậc hai tỉ lệ nghịch với nồng độ đầu mỗi chặng, chặng giảm tiếp từ <code>50%</code> còn <code>25%</code> kéo dài gấp đôi (<code>500 s</code>, tổng <code>750 s</code> cho <code>75%</code>)!',
+      '📐 <b>Bước 3/4:</b> Thiết lập phương trình tích phân bậc hai khi đã phản ứng <code>80%</code> (còn lại <code>C = 0.20 C₀</code>): <code>1/(0.20 C₀) − 1/C₀ = 4/C₀ = k · t ⇒ t = 4 · t₁/₂</code>.',
+      '🎯 <b>Bước 4/4:</b> Thời gian cần thiết để chuyển hóa <code>80.0%</code> lượng buta-1,3-đien ban đầu là <b>t = 4 × 250 s = 1000 s</b>!'
     ]
   };
 
@@ -4069,12 +4094,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['403-3'] = {
     title: 'Đường Cong Bão Hòa Enzyme Michaelis–Menten Từ Xấp Xỉ Trạng Thái Dừng',
+    guide: 'Kéo thanh trượt tăng nồng độ cơ chất <code>[S] (mM)</code> để quan sát tốc độ xúc tác enzyme chuyển dần từ miền tuyến tính bậc nhất sang miền bão hòa tiệm cận ngang <code>Vmax</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Vùng nồng độ thấp <code>[S] = 0.2 mM</code> khi phần lớn tâm enzyme còn trống.',
-      '👣 <b>Bước 1/4:</b> Tại <code>[S] = KM = 0.50 mM</code>, tốc độ đạt đúng một nửa <code>Vmax</code>.',
-      '🔎 <b>Bước 2/4:</b> Đường tiệm cận ngang đỏ biểu diễn <code>Vmax = 100.0 μM/s</code>.',
-      '📐 <b>Bước 3/4:</b> Khảo sát vùng bão hòa cao <code>[S] = 2.0 mM</code>.',
-      '🎯 <b>Bước 4/4:</b> Đưa về đúng <code>[S] = 1.5 mM</code> chốt <b>v₀ = 75.0 μM/s</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đường cong động học bão hòa Michaelis–Menten <code>v₀([S])</code> khởi đầu ở vùng nồng độ cơ chất thấp <code>[S] = 0.20 mM</code> khi phần lớn tâm hoạt động enzyme còn trống.',
+      '👣 <b>Bước 1/4:</b> Từ giả thiết trạng thái dừng Briggs–Haldane <code>d[ES]/dt = 0</code>, tại hoành độ <code>[S] = KM = 0.50 mM</code> tốc độ phản ứng đạt đúng <code>50%</code> tốc độ cực đại.',
+      '🔎 <b>Bước 2/4:</b> Đường tiệm cận ngang nét đứt phía trên biểu diễn ngưỡng bão hòa toàn bộ tâm enzyme <code>Vmax = k₂ · [E]₀ = 100.0 μM/s</code>.',
+      '📐 <b>Bước 3/4:</b> Thay nồng độ cơ chất khảo sát <code>[S] = 1.50 mM</code> (bằng đúng <code>3 · KM</code>) vào phân thức <code>v₀ = Vmax · [S] ÷ (KM + [S]) = 100.0 × 1.50 ÷ (0.50 + 1.50)</code>.',
+      '🎯 <b>Bước 4/4:</b> Tại <code>[S] = 1.50 mM</code>, tốc độ tạo sản phẩm ban đầu của enzyme đạt chính xác <b>v₀ = 100.0 × (3/4) = 75.0 μM/s</b>!'
     ]
   };
 
@@ -4108,12 +4134,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['403-4'] = {
     title: 'Đồ Thị Nồng Độ Phản Ứng Bậc Nhất Song Song & Tỉ Số Phân Nhánh Bất Biến k₁ : k₂',
+    guide: 'Kéo thanh trượt thời gian phản ứng <code>t (phút)</code> để quan sát chất đầu <code>A</code> phân nhánh đồng thời thành <code>B</code> và <code>C</code> với tỉ số nồng độ <code>[B] : [C] = k₁ : k₂</code> bất biến.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Sự suy giảm đồng thời của <code>[A]</code> và tăng trưởng song hành của <code>[B], [C]</code>.',
-      '👣 <b>Bước 1/4:</b> Tốc độ cạn bể chứa <code>A</code> quyết định bởi tổng <code>k₁ + k₂ = 0.030 phút⁻¹</code>.',
-      '🔎 <b>Bước 2/4:</b> Tỉ số <code>[B] / [C] = 3 / 2</code> giữ nguyên không đổi ở mọi thời điểm.',
-      '📐 <b>Bước 3/4:</b> Tại <code>t = 23.105 phút = t₁/₂</code>, tổng sản phẩm <code>[B] + [C] = 0.250 M</code>.',
-      '🎯 <b>Bước 4/4:</b> Nhánh chính thu được <b>[B] = 0.150 M</b> (và <code>[C] = 0.100 M</code>)!'
+      '🖼️ <b>Bước 0/4:</b> Đồ thị động học phản ứng bậc nhất phân nhánh song song từ <code>[A]₀ = 0.500 M</code> đồng thời tạo thành hai sản phẩm <code>B (k₁ = 0.018 phút⁻¹)</code> và <code>C (k₂ = 0.012 phút⁻¹)</code>.',
+      '👣 <b>Bước 1/4:</b> Tốc độ tiêu hao tổng cộng của chất đầu <code>−d[A]/dt = (k₁ + k₂)[A]</code> tuân theo bậc nhất với hằng số gộp <code>k = 0.018 + 0.012 = 0.030 phút⁻¹</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì hai kênh xuất phát từ cùng bậc của <code>[A]</code>, tỉ số nồng độ hai sản phẩm luôn giữ bất biến tại mọi thời điểm: <code>[B] ÷ [C] = k₁ ÷ k₂ = 18 ÷ 12 = 3 ÷ 2</code>!',
+      '📐 <b>Bước 3/4:</b> Tại thời điểm <code>t = ln 2 ÷ 0.030 = 23.105 phút</code> (đúng 1 chu kỳ bán hủy tổng của <code>A</code>), lượng <code>A</code> đã chuyển hóa thành tổng sản phẩm là <code>[B] + [C] = 0.250 M</code>.',
+      '🎯 <b>Bước 4/4:</b> Chia tổng sản phẩm <code>0.250 M</code> theo tỉ lệ động học <code>3 : 2</code> chốt nồng độ sản phẩm nhánh chính đạt <b>[B] = (3/5) × 0.250 = 0.150 M</b>!'
     ]
   };
 
@@ -4148,12 +4175,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['404-2'] = {
     title: 'Cân Bằng Ghép Ksp × β₂ & Bẫy Bảo Toàn Phối Tử Khi Hòa Tan AgCl Bằng NH₃',
+    guide: 'Kéo thanh trượt tăng tổng nồng độ <code>NH₃</code> ban đầu <code>C₀</code> để quan sát cân bằng ghép <code>Ksp · β₂</code> hòa tan dần lớp kết tủa trắng <code>AgCl</code> dưới đáy cốc thành phức tan <code>[Ag(NH₃)₂]⁺</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ở <code>C₀ = 0.24 M</code>, một phần lớn kết tủa <code>AgCl</code> vẫn nằm lại dưới đáy cốc.',
-      '👣 <b>Bước 1/4:</b> Tích hằng số cân bằng <code>K = Ksp · β₂ = 2.88 × 10⁻³</code>.',
-      '🔎 <b>Bước 2/4:</b> Tại <code>C₀ = 0.56 M</code> (bẫy quên cộng lượng <code>NH₃</code> tạo phức!), kết tủa vẫn chưa tan hết!',
-      '📐 <b>Bước 3/4:</b> Vượt lên <code>0.76 M</code> dung dịch trong suốt hoàn toàn.',
-      '🎯 <b>Bước 4/4:</b> Ngưỡng tối thiểu vừa tan sạch <code>0.030 mol AgCl</code> là <b>C₀ = 0.62 M</b>!'
+      '🖼️ <b>Bước 0/4:</b> Mô phỏng cốc dung dịch <code>1.00 L</code> khi thêm dần <code>NH₃ (tổng nồng độ C₀)</code> để hòa tan <code>0.030 mol</code> kết tủa <code>AgCl(r)</code> thành phức tan <code>[Ag(NH₃)₂]⁺</code>.',
+      '👣 <b>Bước 1/4:</b> Nhân ghép hai cân bằng <code>AgCl(r) ⇌ Ag⁺ + Cl⁻ (Ksp = 1.80×10⁻¹⁰)</code> và <code>Ag⁺ + 2NH₃ ⇌ [Ag(NH₃)₂]⁺ (β₂ = 1.60×10⁷)</code> được <code>K = Ksp · β₂ = 2.88 × 10⁻³</code>.',
+      '🔎 <b>Bước 2/4:</b> Tại ngưỡng vừa tan hết <code>0.030 mol AgCl</code>: <code>[[Ag(NH₃)₂]⁺] ≈ [Cl⁻] = 0.030 M</code>, đòi hỏi lượng <code>NH₃</code> tự do tại cân bằng phải đạt <code>[NH₃] = 0.030 ÷ √K = 0.559 M</code>.',
+      '📐 <b>Bước 3/4:</b> Tránh bẫy dừng ở <code>0.56 M</code>: bảo toàn phối tử bắt buộc phải cộng thêm phần <code>NH₃</code> đã nằm sẵn bên trong ion phức <code>2 × 0.030 = 0.060 M</code>!',
+      '🎯 <b>Bước 4/4:</b> Tổng nồng độ amoniac tối thiểu cần dùng để dung dịch vừa trong suốt hoàn toàn là <b>C₀ = 0.559 + 0.060 ≈ 0.62 M</b>!'
     ]
   };
 
@@ -4187,12 +4215,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['404-3'] = {
     title: 'Đường Cong Tăng Độ Tan Khoáng Vật Fluorite (CaF₂) Trong Môi Trường Đệm Axit',
+    guide: 'Kéo thanh trượt hạ dần giá trị <code>pH</code> của dung dịch đệm để quan sát cân bằng proton hóa <code>F⁻ + H⁺ ⇌ HF</code> kéo độ tan mol <code>S</code> của khoáng fluorite <code>CaF₂</code> tăng vọt.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ở vùng <code>pH = 5.5</code>, đường độ tan nằm sát đường nền trong nước <code>0.214 mmol/L</code>.',
-      '👣 <b>Bước 1/4:</b> Hạ xuống <code>pH = 4.0</code> — cân bằng phụ <code>F⁻ + H⁺ ⇌ HF</code> bắt đầu kéo kết tủa tan thêm.',
-      '🔎 <b>Bước 2/4:</b> Ở vùng <code>pH &lt; 3</code>, đường cong <code>S(pH)</code> bứt tốc dốc đứng lên trên.',
-      '📐 <b>Bước 3/4:</b> Chú ý hệ số <code>4S³</code> do mỗi phân tử <code>CaF₂</code> tan ra <code>2</code> tiểu phân chứa Flo.',
-      '🎯 <b>Bước 4/4:</b> Tại vạch <code>pH = 3.00</code> thu được độ tan <b>S = 0.398 mmol/L</b>!'
+      '🖼️ <b>Bước 0/4:</b> Đường cong độ tan mol <code>S (mmol/L)</code> của khoáng vật fluorite <code>CaF₂ (Ksp = 3.90 × 10⁻¹¹)</code> theo giá trị <code>pH</code> cố định của dung dịch đệm.',
+      '👣 <b>Bước 1/4:</b> Khi hạ pH xuống vùng axit, cân bằng cộng proton của bazơ liên hợp <code>F⁻ + H⁺ ⇌ HF (Kₐ = 6.50 × 10⁻⁴)</code> rút bớt <code>F⁻</code> tự do, kéo kết tủa <code>CaF₂</code> tan thêm.',
+      '🔎 <b>Bước 2/4:</b> Tại <code>pH = 3.00 ([H⁺] = 1.00 × 10⁻³ M)</code>, phân số <code>F⁻</code> tự do chỉ chiếm <code>α(F⁻) = Kₐ ÷ ([H⁺] + Kₐ) = 6.50×10⁻⁴ ÷ 1.65×10⁻³ = 0.39394</code>.',
+      '📐 <b>Bước 3/4:</b> Vì hòa tan <code>S (mol/L) CaF₂</code> sinh <code>[Ca²⁺] = S</code> và tổng <code>C(Flo) = 2S ⇒ [F⁻] = 2S · α(F⁻)</code>, thay vào tích số tan được <code>Ksp = S · [2S · α(F⁻)]² = 4 · α² · S³</code>.',
+      '🎯 <b>Bước 4/4:</b> Khai căn bậc ba <code>S = ∛[3.90×10⁻¹¹ ÷ (4 × 0.39394²)] = 3.98 × 10⁻⁴ M</code>, tức độ tan tăng lên đạt <b>S = 0.398 mmol/L</b>!'
     ]
   };
 
@@ -4234,12 +4263,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['404-4'] = {
     title: 'Giản Đồ Cửa Sổ pH Tách Chọn Lọc Hoàn Toàn Fe(OH)₃ Khỏi Dung Dịch Mg²⁺',
+    guide: 'Kéo thanh trượt điều chỉnh <code>pH</code> dung dịch thủy luyện từ môi trường axit mạnh sang kiềm để xác định cửa sổ lọc sạch kết tủa nâu đỏ <code>Fe(OH)₃</code> mà chưa làm vẩn đục <code>Mg(OH)₂</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ở <code>pH = 1.80</code>, cả hai ion <code>Fe³⁺</code> và <code>Mg²⁺</code> đều nằm hoàn toàn trong pha lỏng.',
-      '👣 <b>Bước 1/4:</b> Tránh bẫy <code>pH = 2.00</code>: phải lên tới <code>pH(min) = 3.33</code> thì <code>[Fe³⁺]</code> mới giảm xuống <code>10⁻⁶ M</code>.',
-      '🔎 <b>Bước 2/4:</b> Miền xanh lá từ <code>3.33</code> đến <code>9.00</code> là cửa sổ vàng lọc bỏ sạch <code>Fe(OH)₃</code>.',
-      '📐 <b>Bước 3/4:</b> Quá ngưỡng <code>pH(max) = 9.00</code> xuất hiện kết tủa <code>Mg(OH)₂</code>.',
-      '🎯 <b>Bước 4/4:</b> Độ rộng cửa sổ tách chọn lọc đạt <b>ΔpH = 9.00 − 3.33 = 5.67</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ phân bố pha theo <code>pH</code> của dung dịch thủy luyện chứa <code>0.0100 M Fe³⁺ (Ksp = 1.0×10⁻³⁸)</code> và <code>0.100 M Mg²⁺ (Ksp = 1.0×10⁻¹¹)</code> ở <code>25 °C</code>.',
+      '👣 <b>Bước 1/4:</b> Tránh bẫy lấy mốc bắt đầu vẩn đục <code>pH = 2.00</code>: để lọc tách định lượng hoàn toàn <code>Fe³⁺</code> còn <code>≤ 1.0×10⁻⁶ M</code>, cần nâng tới <code>[OH⁻]₁ = ∛(10⁻³⁸/10⁻⁶) = 10⁻¹⁰·⁶⁷ ⇒ pH(min) = 3.33</code>.',
+      '🔎 <b>Bước 2/4:</b> Quan sát dải cửa sổ màu xanh lá trên đồ thị: trong toàn vùng <code>pH &gt; 3.33</code> đến sát <code>9.00</code>, sắt(III) đã kết tủa sạch <code>99.99%</code> dưới dạng bùn <code>Fe(OH)₃↓</code>.',
+      '📐 <b>Bước 3/4:</b> Tính giới hạn trần trước khi magie bị hao hụt theo bùn: <code>Mg(OH)₂</code> bắt đầu kết tủa tại <code>[OH⁻]₂ = √(10⁻¹¹ ÷ 0.100) = 1.0 × 10⁻⁵ M ⇒ pH(max) = 9.00</code>.',
+      '🎯 <b>Bước 4/4:</b> Độ rộng cửa sổ pH an toàn để tách chọn lọc hoàn toàn hai cation là <b>ΔpH = 9.00 − 3.33 = 5.67</b>!'
     ]
   };
 
@@ -4261,12 +4291,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['405-2'] = {
     title: 'Vòng Haworth Hai Anome α / β D-Glucopiranozơ & Phân Cực Kế Quay Hỗ Biến',
+    guide: 'Kéo thanh trượt thay đổi phần trăm cấu dạng anome <code>β-D-glucopiranozơ</code> để quan sát sự biến thiên góc quay cực riêng trung bình tiến về giá trị cân bằng quay hỗ biến trong nước.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Công thức Haworth 6 cạnh của hai anome <code>α</code> và <code>β</code> cùng số chỉ phân cực kế.',
-      '👣 <b>Bước 1/4:</b> Nhóm <code>–OH</code> ở <code>C1</code> chuyển từ hướng xuống (<code>α</code>) sang hướng lên (<code>β</code>) qua vết anđehit hở.',
-      '🔎 <b>Bước 2/4:</b> Thử mốc <code>50% : 50%</code> cho <code>+65.5° &gt; +52.7°</code> chứng tỏ dạng <code>β</code> phải chiếm trên <code>50%</code>.',
-      '📐 <b>Bước 3/4:</b> Giải <code>93.5x = 59.5</code> tìm tỉ phần chính xác của dạng <code>β</code>.',
-      '🎯 <b>Bước 4/4:</b> Tại cân bằng, dạng <code>β-D-glucopiranozơ</code> chiếm <b>63.6%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Công thức chiếu vòng 6 cạnh Haworth của hai đồng phân anome <code>α-D-glucopiranozơ (+112.2°)</code> và <code>β-D-glucopiranozơ (+18.7°)</code> đặt cạnh phân cực kế.',
+      '👣 <b>Bước 1/4:</b> Trong nước, vòng bán axetal mở thuận nghịch qua một lượng vết dạng anđehit mạch hở trung gian để lật hướng nhóm <code>–OH</code> hemiaxetal tại cacbon anome <code>C1</code>.',
+      '🔎 <b>Bước 2/4:</b> Gióng góc quay cân bằng thực nghiệm <code>[α]cb = +52.7°</code> lên thước trộn tuyến tính: vì <code>52.7°</code> thấp hơn trung điểm <code>65.45°</code>, dạng <code>β</code> bền (nhóm <code>–OH</code> xích đạo) phải chiếm ưu thế!',
+      '📐 <b>Bước 3/4:</b> Thiết lập phương trình cộng tính góc quay cực riêng cho phân số mol <code>x</code> của anome <code>β</code>: <code>112.2(1 − x) + 18.7x = 52.7 ⇔ 93.5x = 59.5</code>.',
+      '🎯 <b>Bước 4/4:</b> Giải tỉ số đòn bẩy <code>59.5 ÷ 93.5</code> xác định tại cân bằng quay hỗ biến dạng <code>β-D-glucopiranozơ</code> chiếm <b>63.6%</b>!'
     ]
   };
 
@@ -4287,12 +4318,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['405-3'] = {
     title: 'Kiểm Toán Nhóm –COOH Mạch Nhánh Glu & Bảo Toàn Khối Lượng Thủy Phân Kiềm',
+    guide: 'Kéo thanh trượt qua các bước kiểm toán khối lượng để theo dõi sự cắt đứt 4 liên kết peptit kèm phản ứng trung hòa nhóm <code>–COOH</code> mạch nhánh của gốc <code>Glu</code> giải phóng hơi nước.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Thành phần phản ứng gồm <code>0.100 mol (Gly)₂(Ala)₂Glu</code> và <code>0.700 mol NaOH</code>.',
-      '👣 <b>Bước 1/4:</b> Khối lượng của <code>0.100 mol</code> pentapeptit là <code>40.30 g</code>.',
-      '🔎 <b>Bước 2/4:</b> Nhờ thêm 1 nhóm <code>–COOH</code> nhánh của <code>Glu</code>, phản ứng tách ra <code>0.200 mol H₂O</code>.',
-      '📐 <b>Bước 3/4:</b> Khấu trừ hơi nước bay hơi khỏi tổng khối lượng chất tham gia.',
-      '🎯 <b>Bước 4/4:</b> Khối lượng chất rắn khan thu được là <b>m = 64.7 g</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ cân bằng vật chất khi đun thủy phân hoàn toàn <code>0.100 mol</code> pentapeptit mạch hở <code>P [(Gly)₂(Ala)₂Glu]</code> bằng dung dịch chứa <code>0.700 mol NaOH</code>.',
+      '👣 <b>Bước 1/4:</b> Tính khối lượng phân tử pentapeptit (trừ <code>4</code> phân tử nước tạo 4 liên kết peptit): <code>M(P) = 2(75) + 2(89) + 147 − 4(18) = 403.0 g/mol ⇒ m(P) = 40.30 g</code>.',
+      '🔎 <b>Bước 2/4:</b> Điểm mấu chốt của gốc <code>Glu</code> hai chức axit: cắt 4 liên kết peptit cần <code>4 H₂O</code>, nhưng trung hòa tổng cộng <code>5 + 1 = 6</code> nhóm <code>–COOH</code> lại sinh <code>6 H₂O</code> ⇒ Dư ròng <code>2 H₂O</code>/phân tử!',
+      '📐 <b>Bước 3/4:</b> Với <code>0.100 mol P</code> phản ứng cùng <code>0.700 mol NaOH (28.00 g, dư 0.100 mol)</code>, lượng hơi nước thoát đi khi cô cạn là <code>0.200 mol H₂O (3.60 g)</code>.',
+      '🎯 <b>Bước 4/4:</b> Bảo toàn khối lượng <code>40.30 + 28.00 − 3.60</code> chốt tổng khối lượng chất rắn khan sau cô cạn bằng <b>m = 64.7 g</b>!'
     ]
   };
 
@@ -4313,12 +4345,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['405-4'] = {
     title: 'Dây Chuyền Tổng Hợp Xanh BHC 3 Giai Đoạn Sản Xuất Hoạt Chất Ibuprofen',
+    guide: 'Kéo thanh trượt duyệt qua 3 thiết bị phản ứng xúc tác nối tiếp của quy trình xanh BHC để theo dõi sự nhân gộp hiệu suất chuyển hóa từ isobutylbenzen thành dược chất Ibuprofen.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Sơ đồ dòng 3 thiết bị phản ứng nối tiếp từ <code>1.000 kmol</code> isobutylbenzen.',
-      '👣 <b>Bước 1/4:</b> Hiệu suất acyl hóa đạt <code>90.0%</code>.',
-      '🔎 <b>Bước 2/4:</b> Cộng hợp <code>H₂</code> kinh tế nguyên tử 100% đạt hiệu suất <code>98.0%</code>.',
-      '📐 <b>Bước 3/4:</b> Cacbonyl hóa bằng <code>CO</code> (<code>96.0%</code>) cho hiệu suất tích gộp <code>84.672%</code>.',
-      '🎯 <b>Bước 4/4:</b> Khối lượng dược chất tinh khiết thu được là <b>174.42 kg</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ dây chuyền công nghiệp hóa học xanh BHC gồm 3 lò phản ứng xúc tác nối tiếp chuyển hóa <code>1.000 kmol</code> nguyên liệu đầu isobutylbenzen thành Ibuprofen.',
+      '👣 <b>Bước 1/4:</b> Lò 1 thực hiện phản ứng acyl hóa Friedel–Crafts trong <code>HF</code> lỏng thu hồi tuần hoàn với anhiđrit axetic đạt hiệu suất <code>η₁ = 90.0% (0.900 kmol trung gian)</code>.',
+      '🔎 <b>Bước 2/4:</b> Lò 2 khử chọn lọc nhóm xeton thành ancol bậc hai bằng khí <code>H₂</code> trên xúc tác niken Raney (kinh tế nguyên tử 100%) đạt hiệu suất <code>η₂ = 98.0% (0.882 kmol)</code>.',
+      '📐 <b>Bước 3/4:</b> Lò 3 cacbonyl hóa trực tiếp ancol bằng khí <code>CO</code> trên xúc tác phức <code>Pd</code> đạt <code>η₃ = 96.0%</code>, nâng hiệu suất tích gộp toàn dây chuyền lên <code>0.90×0.98×0.96 = 84.672%</code>.',
+      '🎯 <b>Bước 4/4:</b> Nhân <code>0.84672 kmol</code> sản phẩm với khối lượng mol Ibuprofen <code>M(C₁₃H₁₈O₂) = 206.0 kg/kmol</code> thu được <b>174.42 kg</b> dược chất!'
     ]
   };
 
@@ -4340,12 +4373,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['406-2'] = {
     title: 'Phổ Cụm Đồng Vị Ion Phân Tử M : (M+2) : (M+4) Của Dẫn Xuất C₂H₄BrCl',
+    guide: 'Kéo thanh trượt qua các bước khai triển đa thức đồng vị của <code>³⁵Cl/³⁷Cl (3:1)</code> và <code>⁷⁹Br/⁸¹Br (1:1)</code> để quan sát sự hình thành tỉ lệ chiều cao cụm 3 vạch <code>M : (M+2) : (M+4)</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ba vị trí khối lượng <code>142, 144, 146</code> của ion phân tử <code>C₂H₄BrCl⁺•</code>.',
-      '👣 <b>Bước 1/4:</b> Xác suất cặp đồng vị nhẹ nhất tại vạch <code>M</code> là <code>3/8</code>.',
-      '🔎 <b>Bước 2/4:</b> Vạch giữa <code>M + 2</code> cộng gộp 2 hoán vị đồng vị vươn lên cực đại <code>4/8</code>!',
-      '📐 <b>Bước 3/4:</b> Vạch nặng nhất <code>M + 4</code> chiếm xác suất <code>1/8</code>.',
-      '🎯 <b>Bước 4/4:</b> Tỉ lệ cường độ <code>3 : 4 : 1</code> ứng với mã số <b>341</b>!'
+      '🖼️ <b>Bước 0/4:</b> Cụm vạch đồng vị ion phân tử <code>C₂H₄BrCl⁺•</code> trên phổ khối EI-MS xuất hiện tại ba vị trí cách nhau 2 đơn vị khối lượng: <code>m/z = 142 (M), 144 (M+2), 146 (M+4)</code>.',
+      '👣 <b>Bước 1/4:</b> Với độ phổ biến tự nhiên <code>³⁵Cl : ³⁷Cl = 3 : 1</code> và <code>⁷⁹Br : ⁸¹Br = 1 : 1</code>, tổ hợp nhẹ nhất <code>(³⁵Cl, ⁷⁹Br)</code> tại vạch <code>M</code> có trọng số <code>3 × 1 = 3</code> phần.',
+      '🔎 <b>Bước 2/4:</b> Đỉnh trung tâm <code>M + 2</code> cộng gộp hai tổ hợp đồng khối lượng là <code>(³⁵Cl, ⁸¹Br)</code> và <code>(³⁷Cl, ⁷⁹Br)</code> nên đạt tổng trọng số cực đại <code>3×1 + 1×1 = 4</code> phần!',
+      '📐 <b>Bước 3/4:</b> Đỉnh nặng nhất <code>M + 4</code> chỉ ứng với duy nhất tổ hợp hai đồng vị nặng <code>(³⁷Cl, ⁸¹Br)</code> có trọng số <code>1 × 1 = 1</code> phần (khai triển <code>(3 + t)(1 + t) = 3 + 4t + 1t²</code>).',
+      '🎯 <b>Bước 4/4:</b> Tỉ lệ chiều cao nguyên tối giản của cụm ba vạch <code>M : (M+2) : (M+4) = 3 : 4 : 1</code> mã hóa thành số tự nhiên <b>341</b>!'
     ]
   };
 
@@ -4366,12 +4400,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['406-3'] = {
     title: 'Kiểm Toán Độ Bất Bão Hòa Tổng Quát DBE & Cấu Trúc Nhóm Chức C₁₂H₁₇ClN₂O₂',
+    guide: 'Kéo thanh trượt qua các bước kiểm toán hóa trị nguyên tố của <code>C₁₂H₁₇ClN₂O₂</code> để đối chiếu công thức đại số <code>DBE</code> với tổng số vòng benzen và liên kết đôi <code>C=O</code> trên cấu trúc.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Phân loại hóa trị từng nguyên tố trong <code>C₁₂H₁₇ClN₂O₂</code>.',
-      '👣 <b>Bước 1/4:</b> Xử lý đúng dấu của halogen (<code>+1</code>) và nitơ (<code>−2</code>) trong số hiđro tương đương.',
-      '🔎 <b>Bước 2/4:</b> Thiết lập phép tính <code>DBE = 12 + 1 − 16/2</code>.',
-      '📐 <b>Bước 3/4:</b> Đối chiếu khớp hoàn toàn với 1 vòng benzen (<code>4</code>) + 1 nhóm cacbonyl amit (<code>1</code>).',
-      '🎯 <b>Bước 4/4:</b> Độ bất bão hòa của hợp chất là <b>DBE = 5</b>!'
+      '🖼️ <b>Hình ban đầu (Khởi đầu):</b> Sơ đồ phân loại hóa trị nguyên tử của dược chất chuyển hóa <code>C₁₂H₁₇ClN₂O₂</code> để thiết lập phương trình độ bất bão hòa tổng quát <code>DBE</code>.',
+      '👣 <b>Bước 1/4:</b> Quy chuẩn các dị nguyên tố về hiđro tương đương: nguyên tử <code>Cl</code> hóa trị I cộng chung với <code>H (+1)</code>; hai nguyên tử <code>N</code> hóa trị III trừ bớt <code>(−2)</code>; hai nguyên tử <code>O</code> hóa trị II triệt tiêu (<code>0</code>).',
+      '🔎 <b>Bước 2/4:</b> Thay các chỉ số nguyên tử <code>c = 12, h = 17, x = 1, n = 2</code> vào công thức: <code>DBE = c + 1 − (h + x − n) ÷ 2 = 12 + 1 − (17 + 1 − 2) ÷ 2</code>.',
+      '📐 <b>Bước 3/4:</b> Rút gọn biểu thức số học <code>13 − 16 ÷ 2</code> đồng thời kiểm chứng trên cấu trúc phân tử gồm <code>1</code> nhân thơm benzen (<code>1 vòng + 3π = 4</code>) và <code>1</code> nhóm cacbonyl amit (<code>1π</code>).',
+      '🎯 <b>Bước 4/4:</b> Tổng số vòng và liên kết <code>π</code> (độ bất bão hòa) của hợp chất bằng chính xác <b>DBE = 13 − 8 = 5</b>!'
     ]
   };
 
@@ -4392,12 +4427,13 @@
   });
   window.VARIANT_STAGE_CAPTIONS['406-4'] = {
     title: 'Dao Động Tử Điều Hòa Định Luật Hooke & Dịch Chuyển Đỉnh Phổ IR Từ C–H Sang C–D',
+    guide: 'Kéo thanh trượt tăng khối lượng hạt nhân đồng vị hiđro từ <code>¹H (1.00 u)</code> sang <code>²D (2.00 u)</code> để quan sát tần số dao động lò xo liên kết Hooke và sự dịch đỏ đỉnh hấp thụ IR.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Lò xo liên kết <code>¹²C–¹H</code> dao động tại số sóng gốc <code>3020 cm⁻¹</code>.',
-      '👣 <b>Bước 1/4:</b> Xác định hai khối lượng rút gọn <code>μ₁ = 12/13 u</code> và <code>μ₂ = 12/7 u</code>.',
-      '🔎 <b>Bước 2/4:</b> Tỉ số tần số phụ thuộc vào <code>√(μ₁ / μ₂) = √(7 / 13)</code>.',
-      '📐 <b>Bước 3/4:</b> Quan sát đỉnh hấp thụ trượt dần về vùng số sóng thấp hơn khi tăng khối lượng đồng vị.',
-      '🎯 <b>Bước 4/4:</b> Tại <code>m = 2.00 u (²D)</code>, đỉnh phổ dừng tại <b>ν̃₂ = 2216 cm⁻¹</b>!'
+      '🖼️ <b>Bước 0/4:</b> Mô hình dao động tử điều hòa hai khối cầu nối lò xo liên kết <code>¹²C–¹H</code> trong phân tử cloroform <code>CHCl₃</code> hấp thụ hồng ngoại tại <code>ν̃₁ = 3020 cm⁻¹</code>.',
+      '👣 <b>Bước 1/4:</b> Tính chính xác khối lượng rút gọn của hai hệ đồng vị: <code>μ(C–H) = (12×1)÷(12+1) = 12/13 u</code> và <code>μ(C–D) = (12×2)÷(12+2) = 24/14 = 12/7 u</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì cấu trúc điện tử liên kết không đổi khi thay đồng vị (hằng số lực <code>k</code> bất biến), Định luật Hooke cho tỉ số <code>ν̃₂ ÷ ν̃₁ = √[μ(C–H) ÷ μ(C–D)] = √(7 ÷ 13)</code>.',
+      '📐 <b>Bước 3/4:</b> Quan sát đỉnh hấp thụ trên phổ IR dịch chuyển mạnh sang vùng số sóng thấp hơn với hệ số <code>√(7/13) ≈ 0.73380</code> (lớn hơn xấp xỉ thô <code>1/√2 = 0.7071</code>!).',
+      '🎯 <b>Bước 4/4:</b> Khi thay hoàn toàn bằng đơteri trong dung môi <code>CDCl₃</code>, đỉnh dao động hóa trị nằm tại <b>ν̃(C–D) = 3020 × 0.73380 ≈ 2216 cm⁻¹</b>!'
     ]
   };
 
@@ -6162,82 +6198,88 @@
   window.VARIANT_VIZ_REGISTRY['307-2'] = createOsmometer307Lab;
   window.VARIANT_STAGE_CAPTIONS['307-2'] = {
     title: 'Thẩm Thấu Kế Màng Bán Thấm Xác Định Khối Lượng Phân Tử Enzyme (Π = cRT)',
+    guide: 'Kéo thanh trượt thử giá trị khối lượng mol đại phân tử enzyme <code>M (kDa)</code> để quan sát sự chênh lệch cột áp suất thẩm thấu <code>Π = cRT</code> giữa hai nhánh màng bán thấm.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Ống chữ U ngăn bằng màng bán thấm chứa <code>1.80 g</code> enzyme trong <code>100.0 mL</code> dung dịch ở <code>300 K</code>.',
-      '👣 <b>Bước 1/4:</b> Từ <code>Π = 0.0123 atm</code> và <code>RT = 24.60 L·atm/mol</code> tìm được <code>c = 5.00 × 10⁻⁴ mol/L</code>.',
-      '🔎 <b>Bước 2/4:</b> Tính số mol đại phân tử enzyme trong <code>0.100 L</code>: <code>n = 5.00 × 10⁻⁵ mol</code>.',
-      '📐 <b>Bước 3/4:</b> Lập tỉ số khối lượng mol <code>M = 1.80 ÷ (5.00 × 10⁻⁵) = 36000 g/mol</code>.',
-      '🎯 <b>Bước 4/4:</b> Quy đổi sang kilodalton thu được <b>M = 36.0 kDa</b>!'
+      '🖼️ <b>Bước 0/4:</b> Thẩm thấu kế chữ U ngăn cách bởi màng bán thấm chỉ cho nước đi qua, nhánh phải chứa <code>1.80 g</code> enzyme tinh khiết trong <code>100.0 mL</code> dung dịch ở <code>300 K</code>.',
+      '👣 <b>Bước 1/4:</b> Đọc độ chênh áp suất thủy tĩnh cân bằng <code>Π = 0.0123 atm</code>; với <code>R·T = 0.0820 × 300 = 24.60 L·atm/mol</code>, tính được <code>c = Π ÷ (RT) = 5.00 × 10⁻⁴ mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Nhân nồng độ mol rất loãng vừa tìm được với thể tích mẫu <code>V = 0.1000 L</code> thu được số mol đại phân tử protein <code>n = 5.00 × 10⁻⁵ mol</code>.',
+      '📐 <b>Bước 3/4:</b> Chia khối lượng cân thực nghiệm cho số mol chất tan: <code>M = m ÷ n = 1.80 g ÷ (5.00 × 10⁻⁵ mol) = 36000 g/mol (36000 Da)</code>.',
+      '🎯 <b>Bước 4/4:</b> Quy đổi sang đơn vị chuẩn hóa sinh (<code>1 kDa = 1000 g/mol</code>) xác định khối lượng phân tử enzyme bằng <b>M = 36.0 kDa</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['307-3'] = createWeakAcidCryo307Lab;
   window.VARIANT_STAGE_CAPTIONS['307-3'] = {
     title: 'Xác Định Độ Điện Ly α Của Axit Yếu HA Qua Độ Hạ Điểm Đông Đặc Van \'t Hoff',
+    guide: 'Kéo thanh trượt thay đổi độ điện ly <code>α (%)</code> của axit yếu <code>HA</code> để quan sát hệ số Van \'t Hoff <code>i = 1 + α</code> kéo điểm đông đặc của dung dịch hạ thấp hơn mốc không phân ly.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát sự phân ly một phần <code>HA ⇌ H⁺ + A⁻</code> ở nồng độ molan <code>b = 0.200 mol/kg</code>.',
-      '👣 <b>Bước 1/4:</b> Mốc giả định chưa phân ly (<code>α = 0</code>) cho <code>ΔTf° = 1.86 × 0.200 = 0.3720 °C</code>.',
-      '🔎 <b>Bước 2/4:</b> Thực nghiệm đo được <code>ΔTf = 0.3906 °C</code> ứng với hệ số Van \'t Hoff <code>i = 0.3906 ÷ 0.3720 = 1.050</code>.',
-      '📐 <b>Bước 3/4:</b> Với axit đơn chức phân ly thành <code>2</code> ion, <code>i = 1 + α ⇒ α = 1.050 − 1 = 0.050</code>.',
-      '🎯 <b>Bước 4/4:</b> Độ điện ly của axit yếu <code>HA</code> bằng <b>α = 5.0%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Sơ đồ vi mô dung dịch nước nồng độ molan <code>b = 0.200 mol/kg</code> của axit yếu đơn chức <code>HA</code> phân ly một phần theo cân bằng <code>HA ⇌ H⁺ + A⁻</code>.',
+      '👣 <b>Bước 1/4:</b> Tính mốc hạ điểm đông đặc lý thuyết nếu chất tan hoàn toàn không phân ly (<code>i = 1</code>): <code>ΔTf° = Kf · b = 1.86 × 0.200 = 0.3720 °C</code>.',
+      '🔎 <b>Bước 2/4:</b> Nhiệt kế Beckmann thực tế đo được <code>ΔTf = 0.3906 °C</code>, suy ra hệ số tăng tổng số hạt tiểu phân Van \'t Hoff là <code>i = 0.3906 ÷ 0.3720 = 1.050</code>.',
+      '📐 <b>Bước 3/4:</b> Với chất điện ly nhị nguyên <code>(ν = 2)</code>, cứ <code>1</code> phân tử phân ly độ <code>α</code> sinh ra <code>(1 − α) + α + α = 1 + α</code> hạt ⇒ <code>α = i − 1 = 0.050</code>.',
+      '🎯 <b>Bước 4/4:</b> Đổi sang phần trăm chốt độ điện ly thực nghiệm của axit yếu <code>HA</code> ở nồng độ này bằng <b>α = 5.0%</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['307-4'] = createDimerCryo307Lab;
   window.VARIANT_STAGE_CAPTIONS['307-4'] = {
     title: 'Đime Hóa Vòng Liên Kết Hiđro Kép Của CH₃COOH Trong Benzen (i = 1 − β/2)',
+    guide: 'Kéo thanh trượt phần trăm đime hóa <code>β (%)</code> của axit axetic trong dung môi benzen khan để quan sát sự sụt giảm tổng số hạt tự do (<code>i = 1 − β/2</code>) và độ hạ điểm đông đặc.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Cấu trúc vòng đime 8 cạnh <code>(CH₃COOH)₂</code> bền hóa nhờ hai cầu liên kết hiđro trong benzen khan.',
-      '👣 <b>Bước 1/4:</b> Nồng độ molan danh định <code>b₀ = (6.00/60.0) ÷ 0.200 = 0.500 mol/kg ⇒ ΔTf° = 2.560 °C</code>.',
-      '🔎 <b>Bước 2/4:</b> Độ hạ điểm đông đặc thực tế chỉ đạt <code>1.408 °C</code> ⇒ <code>i = 1.408 ÷ 2.560 = 0.550</code>.',
-      '📐 <b>Bước 3/4:</b> Cứ <code>2</code> phân tử gộp thành <code>1</code> đime nên <code>i = 1 − β/2 = 0.550 ⇒ β/2 = 0.450</code>.',
-      '🎯 <b>Bước 4/4:</b> Phần trăm axit axetic tham gia đime hóa đạt <b>β = 90%</b>!'
+      '🖼️ <b>Bước 0/4:</b> Mô hình liên kết hiđro kép nối hai phân tử axit axetic thành vòng 8 cạnh khép kín <code>(CH₃COOH)₂</code> trong dung môi không phân cực benzen khan.',
+      '👣 <b>Bước 1/4:</b> Tính nồng độ molan danh định của <code>6.00 g CH₃COOH (0.100 mol)</code> trong <code>0.200 kg</code> benzen: <code>b₀ = 0.500 mol/kg ⇒ ΔTf°(không tụ hợp) = 5.12 × 0.500 = 2.560 °C</code>.',
+      '🔎 <b>Bước 2/4:</b> Do các phân tử bắt cặp làm giảm số tiểu phân chuyển động độc lập, độ hạ điểm đông đặc thực đo chỉ còn <code>1.408 °C ⇒ i = 1.408 ÷ 2.560 = 0.550</code>.',
+      '📐 <b>Bước 3/4:</b> Khi phân số <code>β</code> tham gia ghép đôi <code>2 HA ⇌ (HA)₂</code>, tổng số mol hạt còn <code>(1 − β) + β/2 = 1 − β/2 = i ⇒ β/2 = 1 − 0.550 = 0.450</code>.',
+      '🎯 <b>Bước 4/4:</b> Nhân đôi kết quả xác định phần trăm phân tử axit axetic đã đime hóa trong benzen đạt tới <b>β = 90.0%</b>!'
     ]
   };
 
   // --- TOPIC 308 ---
   window.VIZ_REGISTRY.chem_308_moborn = createDioxygenMOLab;
   window.VIZ_STAGE_CAPTIONS_EXT.chem_308_moborn = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ năng lượng MO của ion đioxyl <code>O₂⁺</code> (<code>11</code> e hóa trị, <code>BO = 2.5</code>) để làm mốc đối chiếu.',
-    '👣 <b>Bước 1/4:</b> Chuyển sang phân tử <code>O₂</code> trung hòa (<code>12</code> e hóa trị): có <code>2</code> electron độc thân trên mức phản liên kết <code>π*₂p</code> (<code>BO = 2.0</code>).',
-    '🔎 <b>Bước 2/4:</b> Chuyển sang ion superoxit <code>O₂⁻</code> (<code>13</code> e hóa trị): electron thứ <code>13</code> điền vào tạo cấu hình <code>(π*₂p)³</code>.',
-    '📐 <b>Bước 3/4:</b> Kiểm toán tổng electron liên kết <code>Nb = 8</code> và phản liên kết <code>Na = 5</code> trong <code>(σ₂s)²(σ*₂s)²(σ₂p)²(π₂p)⁴(π*₂p)³</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Bậc liên kết của ion <code>O₂⁻</code> bằng <b>(8 − 5) ÷ 2 = 1.5</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ năng lượng Orbital Phân Tử (MO) của cation đioxyl <code>O₂⁺</code> (<code>11</code> electron hóa trị, <code>BO = 2.5</code>) dùng làm mốc chuẩn đối chiếu.',
+    '👣 <b>Bước 1/4:</b> Thêm 1 electron sang phân tử <code>O₂</code> trung hòa (<code>12</code> e hóa trị): xuất hiện <code>2</code> electron độc thân song song trên cặp mức phản liên kết <code>π*₂p (BO = 2.0)</code>.',
+    '🔎 <b>Bước 2/4:</b> Tiếp tục nạp electron thứ <code>13</code> tạo anion superoxit <code>O₂⁻</code> (trong <code>KO₂</code> tàu ngầm): electron điền tiếp vào mức phản liên kết tạo cấu hình <code>(π*₂p)³</code>.',
+    '📐 <b>Bước 3/4:</b> Kiểm toán trên giản đồ MO hóa trị <code>(σ₂s)²(σ*₂s)²(σ₂p)²(π₂p)⁴(π*₂p)³</code>: tổng số electron liên kết là <code>Nb = 8</code> và phản liên kết là <code>Na = 5</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thay vào công thức <code>BO = (Nb − Na) ÷ 2</code> chốt bậc liên kết của ion superoxit <code>O₂⁻</code> bằng <b>(8 − 5) ÷ 2 = 1.5</b>!'
   ];
 
   window.VARIANT_VIZ_REGISTRY['308-2'] = createBoronMixingMOLab;
   window.VARIANT_STAGE_CAPTIONS['308-2'] = {
     title: 'Hiệu Ứng Trộn Lẫn Orbital 2s–2p & Mômen Từ Spin Của Phân Tử Đibo (B₂)',
+    guide: 'Kéo thanh trượt tăng dần cường độ trộn lẫn năng lượng orbital <code>2s–2p</code> để quan sát mức <code>σ₂p</code> bị đẩy vượt lên trên cặp mức suy biến <code>π₂p</code> làm phân tử <code>B₂</code> thuận từ.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Mô hình giả định chưa trộn lẫn <code>2s–2p</code> sẽ đặt <code>σ₂p</code> dưới <code>π₂p</code> và dự đoán sai <code>B₂</code> nghịch từ.',
-      '👣 <b>Bước 1/4:</b> Tương tác đẩy giữa các MO cùng đối xứng <code>σ₂s</code> và <code>σ₂p</code> nâng năng lượng của <code>σ₂p</code> lên cao.',
-      '🔎 <b>Bước 2/4:</b> Cặp orbital liên kết suy biến <code>π₂p_x = π₂p_y</code> trở thành mức nhận <code>2</code> electron ngoài cùng của <code>B₂</code>.',
-      '📐 <b>Bước 3/4:</b> Quy tắc Hund buộc <code>2</code> electron đứng độc thân song song <code>(π₂p_x)¹(π₂p_y)¹ ⇒ n = 2</code>.',
-      '🎯 <b>Bước 4/4:</b> Mômen từ chỉ do spin là <b>μs = √[2(2 + 2)] = √8 ≈ 2.83 μB</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ MO đối chiếu phân tử đibo <code>B₂ (6e hóa trị)</code>: nếu bỏ qua trộn lẫn <code>2s–2p</code> thì <code>σ₂p</code> nằm dưới <code>π₂p</code> và dự đoán sai <code>B₂</code> nghịch từ.',
+      '👣 <b>Bước 1/4:</b> Ở đầu chu kỳ 2 (<code>Z ≤ 7</code>), khoảng cách <code>2s – 2p</code> hẹp khiến các MO cùng đối xứng trục <code>σ₂s</code> và <code>σ₂p</code> đẩy nhau mạnh, nâng mức <code>σ₂p</code> vượt lên trên <code>π₂p</code>!',
+      '🔎 <b>Bước 2/4:</b> Sau khi <code>4</code> electron đầu lấp đầy <code>(σ₂s)²(σ*₂s)²</code>, cặp orbital liên kết suy biến <code>π₂p_x = π₂p_y</code> trở thành mức HOMO tiếp nhận <code>2</code> electron cuối.',
+      '📐 <b>Bước 3/4:</b> Theo quy tắc Hund cực đại bội spin, hai electron phân bố độc thân song song vào hai orbital suy biến <code>(π₂p_x)¹(π₂p_y)¹</code>, cho số electron độc thân <code>n = 2</code>.',
+      '🎯 <b>Bước 4/4:</b> Thay <code>n = 2</code> vào công thức mômen từ spin thuần túy <code>μs = √[n(n + 2)]</code> thu được <b>μs = √8 ≈ 2.83 μB</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['308-3'] = createBornHaberMgOLab;
   window.VARIANT_STAGE_CAPTIONS['308-3'] = {
     title: 'Giản Đồ Bậc Thang Nhiệt Động Born–Haber & Năng Lượng Mạng Lưới Tinh Thể MgO',
+    guide: 'Kéo thanh trượt duyệt từng bậc thang năng lượng của chu trình Born–Haber để quan sát đỉnh thu nhiệt gắn electron thứ hai tạo <code>O²⁻(k)</code> và chiều cao năng lượng mạng lưới <code>MgO</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Mốc chuẩn đơn chất <code>Mg(r) + ½O₂(k)</code> ở <code>0 kJ/mol</code> và tinh thể <code>MgO(r)</code> ở <code>−602 kJ/mol</code>.',
-      '👣 <b>Bước 1/4:</b> Thăng hoa, ion hóa hai nấc <code>Mg → Mg²⁺</code> và cắt <code>½</code> mol liên kết đôi <code>O=O (+249 kJ/mol)</code>.',
-      '🔎 <b>Bước 2/4:</b> Bước gắn electron thứ hai <code>O⁻(k) + e⁻ → O²⁻(k)</code> thu nhiệt rất mạnh (<code>+798 kJ/mol</code>)!',
-      '📐 <b>Bước 3/4:</b> Đỉnh trạng thái ion khí <code>Mg²⁺(k) + O²⁻(k)</code> nằm tại <code>+3243 kJ/mol</code>.',
-      '🎯 <b>Bước 4/4:</b> Năng lượng phân ly mạng lưới của <code>MgO</code> đạt <b>UL = 3243 − (−602) = 3845 kJ/mol</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ bậc thang nhiệt động Born–Haber của gốm chịu lửa <code>MgO(r)</code> lấy trạng thái đơn chất bền <code>Mg(r) + ½O₂(k)</code> làm mốc <code>0 kJ/mol</code> (<code>ΔfH° = −602 kJ/mol</code>).',
+      '👣 <b>Bước 1/4:</b> Cộng các nấc thu nhiệt nguyên tử hóa và ion hóa kim loại: thăng hoa <code>Mg (+148)</code>, <code>I₁ + I₂ (+738 + 1451)</code> và cắt <code>½</code> mol liên kết đôi <code>O=O (+249 kJ/mol)</code>.',
+      '🔎 <b>Bước 2/4:</b> Quan sát nấc nhảy vọt trên đỉnh giản đồ: tuy gắn electron thứ nhất vào <code>O</code> tỏa nhiệt (<code>−141</code>), nhưng ép electron thứ hai vào <code>O⁻</code> đẩy tĩnh điện thu nhiệt mạnh (<code>+798 kJ/mol</code>)!',
+      '📐 <b>Bước 3/4:</b> Tổng hợp độ cao đỉnh trạng thái khí <code>Mg²⁺(k) + O²⁻(k)</code> nằm ở mức <code>148 + 738 + 1451 + 249 − 141 + 798 = +3243 kJ/mol</code>.',
+      '🎯 <b>Bước 4/4:</b> Khoảng chênh từ đáy tinh thể <code>−602 kJ/mol</code> lên đỉnh ion khí chốt năng lượng mạng lưới <b>UL = 3243 − (−602) = 3845 kJ/mol</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['308-4'] = createMgClParadoxLab;
   window.VARIANT_STAGE_CAPTIONS['308-4'] = {
     title: 'Giải Mã Nghịch Lý Nhiệt Động Muối Giả Định MgCl(r) Qua Tự Oxi Hóa – Khử',
+    guide: 'Kéo thanh trượt qua các bước đối chiếu enthalpy để so sánh mức năng lượng của <code>2 mol MgCl(r)</code> giả định với hố thế sâu bền vững của hệ tự phân hủy <code>Mg(r) + MgCl₂(r)</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Khảo sát chu trình Born–Haber ước tính cho tinh thể muối hóa trị một giả định <code>MgCl(r)</code>.',
-      '👣 <b>Bước 1/4:</b> Cộng 5 quá trình thành phần thu được <code>ΔfH°(MgCl, r) = −125 kJ/mol &lt; 0</code> (tỏa nhiệt so với đơn chất!).',
-      '🔎 <b>Bước 2/4:</b> Đặt <code>2 mol MgCl(r) (−250 kJ)</code> cạnh hệ <code>Mg(r) + MgCl₂(r) (−642 kJ)</code> sâu hơn vượt trội.',
-      '📐 <b>Bước 3/4:</b> Tính enthalpy tự phân hủy <code>2MgCl(r) → Mg(r) + MgCl₂(r)</code> theo định luật Hess.',
-      '🎯 <b>Bước 4/4:</b> Phản ứng tỏa nhiệt dữ dội với <b>ΔrH° = −642 − 2×(−125) = −392 kJ/mol</b>!'
+      '🖼️ <b>Bước 0/4:</b> Giản đồ nhiệt động kiểm tra giả thuyết tồn tại của tinh thể muối magie hóa trị một giả định <code>MgCl(r)</code> bằng chu trình Born–Haber ước lượng.',
+      '👣 <b>Bước 1/4:</b> Cộng 5 nấc tạo thành <code>MgCl(r)</code> từ <code>Mg(r) + ½Cl₂(k)</code> thu được <code>ΔfH°(MgCl, r) = −125 kJ/mol &lt; 0</code> — bất ngờ là tỏa nhiệt bền hơn đơn chất!',
+      '🔎 <b>Bước 2/4:</b> Tuy nhiên khi đặt bậc năng lượng của <code>2 mol MgCl(r) (2 × −125 = −250 kJ)</code> cạnh hệ <code>Mg(r) + MgCl₂(r) (0 − 642 = −642 kJ)</code>, hệ hóa trị II nằm sâu hơn hẳn.',
+      '📐 <b>Bước 3/4:</b> Xét phản ứng tự oxi hóa – khử nội tại trong pha rắn <code>2MgCl(r) ⟶ Mg(r) + MgCl₂(r)</code> theo phương trình Định luật Hess: <code>ΔrH° = ΔfH°(MgCl₂) − 2·ΔfH°(MgCl)</code>.',
+      '🎯 <b>Bước 4/4:</b> Quá trình tự phân hủy tỏa nhiệt cực mạnh với <b>ΔrH° = −642 − 2×(−125) = −392 kJ/mol</b> khiến <code>MgCl(r)</code> không thể tồn tại bền!'
     ]
   };
 
@@ -6254,18 +6296,20 @@
   window.VARIANT_VIZ_REGISTRY['407-2'] = createSynDielsAlderStereoLab;
   window.VARIANT_STAGE_CAPTIONS['407-2'] = {
     title: 'Hóa Lập Thể Đóng Vòng Diels–Alder Đồng Bộ Syn & Đối Xứng Trục Quay C₂',
+    guide: 'Kéo thanh trượt thay đổi góc nghiêng phối cảnh lập thể <code>φ</code> để quan sát sự cộng đồng bộ <i>syn</i> khóa cấu hình bốn tâm cacbon trên vòng xiclohexen và tính đối xứng trục quay <code>C₂</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Vòng xiclohexen hình thành từ phản ứng cộng đồng bộ <i>syn</i> giữa đien <code>(E,E) s-cis</code> và fumaronitril <i>trans</i>.',
-      '👣 <b>Bước 1/4:</b> Hai nhóm metyl <i>out–out</i> trên <code>(2E,4E)-hexa-2,4-đien</code> bị khóa chặt ở vị trí <i>cis</i> (cùng hướng lên hoặc cùng hướng xuống).',
-      '🔎 <b>Bước 2/4:</b> Hai nhóm <code>–CN</code> <i>trans</i> giữ nguyên cấu hình ngược phía ở <code>C4, C5</code>, triệt tiêu hoàn toàn mặt phẳng đối xứng gương <code>σ</code>.',
-      '📐 <b>Bước 3/4:</b> Do đienophin có trục đối xứng <code>C₂</code>, hướng <i>endo</i> và <i>exo</i> trùng làm một; tấn công hai mặt cho đúng <code>1</code> cặp đối quang.',
-      '🎯 <b>Bước 4/4:</b> Phản ứng sinh ra chính xác <b>2</b> đồng phân lập thể (hỗn hợp raxemic)!'
+      '🖼️ <b>Hình ban đầu (Khởi đầu):</b> Phối cảnh lập thể vòng xiclohexen hình thành từ phản ứng đóng vòng Diels–Alder đồng bộ <i>syn</i> giữa đien <code>(E,E) s-cis</code> và đienophin <i>trans</i>-fumaronitril.',
+      '👣 <b>Bước 1/4:</b> Theo quy tắc bảo toàn đối xứng quỹ đạo Woodward–Hoffmann, hai nhóm metyl <i>out–out</i> trên <code>(2E,4E)-hexa-2,4-đien</code> bị khóa cứng về cùng một phía (quan hệ <i>cis</i> tại <code>C3, C6</code>).',
+      '🔎 <b>Bước 2/4:</b> Ngược lại, hai nhóm thế <code>–CN</code> vốn ở cấu hình <i>trans</i> trên đienophin vẫn giữ nguyên hướng ngược phía nhau tại <code>C4, C5</code>, phá vỡ hoàn toàn mặt phẳng đối xứng gương <code>σ</code>.',
+      '📐 <b>Bước 3/4:</b> Vì <i>trans</i>-fumaronitril có trục đối xứng quay <code>C₂</code> nên cách xếp <i>endo</i> và <i>exo</i> trùng khít làm một; đien tiếp cận từ mặt trên hoặc mặt dưới sinh đúng <code>1</code> cặp đối quang.',
+      '🎯 <b>Bước 4/4:</b> Phản ứng đóng vòng lập thể đặc hiệu tạo ra hỗn hợp raxemic gồm chính xác <b>2 đồng phân lập thể</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['407-3'] = createRobinsonWMLab;
   window.VARIANT_STAGE_CAPTIONS['407-3'] = {
     title: 'Chuỗi Đóng Vòng Robinson Xúc Tác L-Proline Tổng Hợp Xeton Wieland–Miescher',
+    guide: 'Kéo thanh trượt qua hai chặng phản ứng đóng vòng Robinson (cộng Michael nối tiếp ngưng tụ aldol xúc tác <code>L-proline</code>) để theo dõi lượng mol thu hồi xeton hai vòng Wieland–Miescher.',
     caps: [
       '🖼️ <b>Bước 0/4:</b> Dây chuyền 2 bước biến đổi <code>2-metylxiclohexan-1,3-đion</code> và <code>MVK</code> thành khung tiền chất steroid hai vòng.',
       '👣 <b>Bước 1/4:</b> Khối lượng đầu <code>25.20 g</code> ứng với <code>n₀ = 25.20 ÷ 126.0 = 0.200 mol</code> đion.',
@@ -6278,6 +6322,7 @@
   window.VARIANT_VIZ_REGISTRY['407-4'] = createConvergentSynthLab;
   window.VARIANT_STAGE_CAPTIONS['407-4'] = {
     title: 'Định Lý Cây Tổng Hợp Hội Tụ (Convergent) So Với Dây Chuyền Tuyến Tính 6 Bước',
+    guide: 'Kéo thanh trượt thay đổi hiệu suất đơn lẻ <code>h (%)</code> của mỗi bước phản ứng để so sánh trực quan sự suy giảm lũy thừa bậc 6 trên nhánh tuyến tính với bậc 4 trên cây tổng hợp hội tụ.',
     caps: [
       '🖼️ <b>Bước 0/4:</b> So sánh trực quan sự hao hụt lũy tiến trên chuỗi tuyến tính <code>6</code> bước với kiến trúc nhị phân hội tụ.',
       '👣 <b>Bước 1/4:</b> Mảnh <code>X</code> tổng hợp từ <code>1.00 mol M₁</code> qua <code>3</code> bước (<code>80%/bước</code>) đạt <code>0.80³ = 0.5120 mol</code>.',
@@ -6300,30 +6345,33 @@
   window.VARIANT_VIZ_REGISTRY['408-2'] = createQuartetJLab;
   window.VARIANT_STAGE_CAPTIONS['408-2'] = {
     title: 'Tam Giác Pascal Cụm Quartet 1:3:3:1 & Quy Đổi Hằng Số Ghép J (Hz) Sang Δδ (ppm)',
+    guide: 'Kéo thanh trượt thay đổi tần số từ trường máy đo <code>f₀ (MHz)</code> để quan sát khoảng tách hằng số ghép <code>J (Hz)</code> giữ bất biến trong khi độ rộng quy ra thang <code>Δδ (ppm)</code> co lại.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Cụm <code>4</code> vạch <code>quartet</code> của nhóm <code>–OCH₂–</code> tại <code>4.120 ppm</code> co giãn trên thang <code>ppm</code> khi đổi tần số máy <code>f₀</code>.',
-      '👣 <b>Bước 1/4:</b> Giữa vạch ngoài cùng thứ nhất và vạch ngoài cùng thứ tư có đúng <code>3</code> khoảng tách <code>J</code> (tránh bẫy nhân <code>4</code>!).',
-      '🔎 <b>Bước 2/4:</b> Hiệu tần số hai vạch ngoài cùng là <code>Δν = 3 × 7.2 Hz = 21.6 Hz</code> không đổi trên mọi máy NMR.',
-      '📐 <b>Bước 3/4:</b> Chia cho tần số cộng hưởng <code>f₀ = 400 MHz</code> (<code>1 ppm = 400 Hz</code>).',
-      '🎯 <b>Bước 4/4:</b> Khoảng cách độ dịch chuyển hóa học hai vạch ngoài cùng là <b>Δδ = 21.6 ÷ 400 = 0.054 ppm</b>!'
+      '🖼️ <b>Bước 0/4:</b> Phóng đại cụm <code>4</code> vạch <code>quartet (1:3:3:1)</code> của nhóm <code>–OCH₂–</code> tại tâm <code>δ = 4.120 ppm</code> khi thay đổi tần số từ trường máy đo <code>f₀ (MHz)</code>.',
+      '👣 <b>Bước 1/4:</b> Đếm khoảng trống giữa các đỉnh trên hình: cụm <code>4</code> vạch đối xứng được ngăn cách bởi đúng <b><code>3</code> khoảng tách hằng số ghép <code>J</code></b> (cảnh giác bẫy nhân <code>4</code>!).',
+      '🔎 <b>Bước 2/4:</b> Với hằng số ghép nội tại <code>³J = 7.2 Hz</code>, hiệu tần số tuyệt đối giữa hai vạch rìa ngoài cùng luôn cố định bằng <code>Δν = 3 × 7.2 = 21.6 Hz</code> trên mọi máy NMR.',
+      '📐 <b>Bước 3/4:</b> Trên hệ máy cộng hưởng từ hạt nhân <code>f₀ = 400 MHz</code> (quy ước <code>1.000 ppm = 400 Hz</code>), ta quy đổi khoảng cách tần số sang thang dịch chuyển hóa học <code>Δδ = Δν ÷ f₀</code>.',
+      '🎯 <b>Bước 4/4:</b> Khoảng cách độ dịch chuyển hóa học giữa hai vạch ngoài cùng của cụm quartet là <b>Δδ = 21.6 ÷ 400 = 0.054 ppm</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['408-3'] = createKetoEnolNmrLab;
   window.VARIANT_STAGE_CAPTIONS['408-3'] = {
     title: 'Đo Cân Bằng Tautome Hóa Keto–Enol Của Axetylaxeton Qua Tích Phân ¹H-NMR',
+    guide: 'Kéo thanh trượt thay đổi phần trăm mol dạng <b>Enol</b> vòng chelat nội phân tử để đối chiếu tỉ số diện tích tích phân chuẩn hóa theo số proton giữa vạch <code>5.50 ppm (1H)</code> và <code>3.60 ppm (2H)</code>.',
     caps: [
-      '🖼️ <b>Bước 0/4:</b> Hai tín hiệu đặc trưng trong <code>CDCl₃</code>: dạng <b>Enol</b> vòng chelat ở <code>5.50 ppm (1H)</code> và dạng <b>Keto</b> ở <code>3.60 ppm (2H)</code>.',
-      '👣 <b>Bước 1/4:</b> Xác định trọng số proton: vạch <code>=CH–</code> chỉ đại diện <code>1H</code>, còn vạch <code>–CH₂–</code> đại diện cho <code>2H</code>.',
-      '🔎 <b>Bước 2/4:</b> Quy đổi tích phân thực nghiệm về tỉ lệ mol: <code>n(Enol) : n(Keto) = (17.0 ÷ 1) : (6.0 ÷ 2) = 17.0 : 3.0</code>.',
-      '📐 <b>Bước 3/4:</b> Thiết lập phần trăm mol <code>%Enol = 17.0 ÷ (17.0 + 3.0) × 100%</code>.',
-      '🎯 <b>Bước 4/4:</b> Dạng <b>Enol</b> bền vững chiếm tới <b>85%</b> hỗn hợp cân bằng!'
+      '🖼️ <b>Bước 0/4:</b> Phổ <code>¹H-NMR</code> của axetylaxeton trong <code>CDCl₃</code> hiển thị đồng thời vạch <code>=CH–</code> của dạng <b>Enol</b> vòng chelat ở <code>5.50 ppm (1H)</code> và vạch <code>–CH₂–</code> của dạng <b>Keto</b> ở <code>3.60 ppm (2H)</code>.',
+      '👣 <b>Bước 1/4:</b> Phân biệt rõ hệ số hạt nhân tương đương trên hai công thức cấu tạo: mỗi phân tử <b>Enol</b> chỉ góp <code>1</code> proton vào vạch <code>5.50 ppm</code>, nhưng mỗi phân tử <b>Keto</b> góp <code>2</code> proton vào vạch <code>3.60 ppm</code>.',
+      '🔎 <b>Bước 2/4:</b> Chia diện tích tích phân thực nghiệm cho số proton tương ứng để quy về tỉ lệ số mol phân tử: <code>n(Enol) : n(Keto) = (17.0 ÷ 1) : (6.0 ÷ 2) = 17.0 : 3.0</code>.',
+      '📐 <b>Bước 3/4:</b> Nhờ liên kết hiđro nội phân tử khép vòng 6 cạnh liên hợp bền vững, cân bằng dịch hẳn sang dạng Enol với phân số mol <code>17.0 ÷ (17.0 + 3.0)</code>.',
+      '🎯 <b>Bước 4/4:</b> Tại trạng thái cân bằng tautome hóa, dạng <b>Enol</b> chiếm ưu thế áp đảo với <b>(17.0 ÷ 20.0) × 100% = 85.0%</b>!'
     ]
   };
 
   window.VARIANT_VIZ_REGISTRY['408-4'] = createStyreneAbxLab;
   window.VARIANT_STAGE_CAPTIONS['408-4'] = {
     title: 'Cây Tách Vạch Nhị Cấp Kép Của Kép (dd) Hệ Vinyl ABX Trong Phân Tử Stiren',
+    guide: 'Kéo thanh trượt điều chỉnh hằng số ghép <i>cis</i> <code>³J(cis)</code> trên cây phân tách nhị cấp hệ vinyl <code>ABX</code> của stiren để quan sát khoảng cách tần số giữa hai vạch trung tâm của cụm <code>dd</code>.',
     caps: [
       '🖼️ <b>Bước 0/4:</b> Proton <code>Hₓ</code> của stiren ghép không tương đương với <code>Hₐ (trans)</code> và <code>Hᵦ (cis)</code> tạo cụm <code>4</code> vạch <code>1:1:1:1</code>.',
       '👣 <b>Bước 1/4:</b> Tầng tách thứ nhất bởi <code>³J(trans) = 17.6 Hz</code> đẩy hai nhánh ra vị trí <code>−8.8 Hz</code> và <code>+8.8 Hz</code>.',

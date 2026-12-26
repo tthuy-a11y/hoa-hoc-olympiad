@@ -2668,12 +2668,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['101-2'] = {
     title: 'Cân Bằng Ba Hạt Cơ Bản (p, n, e) Trong Nguyên Tử Kim Loại X',
+    guide: 'Kéo thanh trượt thay đổi số proton <code>p</code> để quan sát cấu trúc vỏ electron – hạt nhân tự cân bằng tổng hạt <code>2p + n = 40</code> và kiểm tra hiệu số hạt trong nhân.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thử nghiệm số hạt proton <code>p</code> để tổng hạt <code>p + n + e = 40</code>.',
-      '👣 <b>Bước 1/4:</b> Nguyên tử trung hòa điện luôn có <code>e = p</code> nên tổng số hạt rút gọn thành <code>2p + n = 40</code>.',
-      '🔎 <b>Bước 2/4:</b> Xét riêng trong hạt nhân (chỉ gồm <code>n</code> và <code>p</code>): kiểm tra điều kiện hiệu số <code>n − p = 1</code>.',
-      '📐 <b>Bước 3/4:</b> Đối chiếu miền bền hạt nhân <code>1 ≤ n ÷ p ≤ 1.5</code> thu hẹp vùng nghiệm quanh <code>p = 13</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> <code>p = 13, n = 14, e = 13</code> (Nhôm <code>Al</code>) ⇒ Số khối hạt nhân <b>A = 27</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mô hình hạt nhân – lớp vỏ nguyên tử kim loại <code>X</code> khi quét thử số proton <code>p</code> dưới ràng buộc tổng hạt <code>p + n + e = 40</code>.',
+      '👣 <b>Bước 1/4:</b> Nguyên tử trung hòa về điện luôn có số electron vỏ bằng số proton nhân (<code>e = p</code>), rút gọn phương trình tổng hạt thành <code>2p + n = 40</code>.',
+      '🔎 <b>Bước 2/4:</b> Quan sát bảng đếm hạt riêng trong vùng hạt nhân (chỉ gồm <code>n</code> và <code>p</code>): kiểm tra điều kiện hạt không mang điện nhiều hơn hạt mang điện <code>n − p = 1</code>.',
+      '📐 <b>Bước 3/4:</b> Giải hệ <code>2p + n = 40</code> và <code>n − p = 1</code> (đồng thời thỏa mãn dải bền đồng vị <code>1 ≤ n ÷ p ≤ 1.5</code>) khóa nghiệm duy nhất tại <code>p = 13</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nguyên tử Nhôm (<code>Al: p = 13, n = 14, e = 13</code>) có số khối hạt nhân bằng <b>A = 13 + 14 = 27</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['101-2'] = (el) => mount101(el, {
@@ -2685,12 +2686,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['101-3'] = {
     title: 'Phổ Đồng Vị Đồng (⁶³Cu / ⁶⁵Cu) & Lượng ⁶⁵Cu Trong Tinh Thể CuSO₄',
+    guide: 'Kéo thanh trượt phần trăm đồng vị nhẹ <code>⁶³Cu</code> để dịch chuyển điểm tựa khối lượng mol trung bình <code>M̄(Cu)</code> khớp vạch phổ của mẫu <code>CuSO₄</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát tỉ lệ hai đồng vị <code>⁶³Cu</code> và <code>⁶⁵Cu</code> của nguyên tố đồng (<code>Z = 29</code>).',
-      '👣 <b>Bước 1/4:</b> Đặt mốc nguyên tử khối trung bình <code>M̄(Cu) = 63.54</code> ⇒ <code>M(CuSO₄) = 159.54 g/mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Cân bằng đòn bẩy <code>Δ₁ = 0.54</code> và <code>Δ₂ = 1.46</code> xác định phần trăm đồng vị <code>⁶⁵Cu</code>.',
-      '⚗️ <b>Bước 3/4:</b> Quy đổi <code>319.08 g CuSO₄</code> thành đúng <code>2.00 mol</code> nguyên tử <code>Cu</code> tổng cộng.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> <code>%(⁶⁵Cu) = 27%</code> ⇒ <code>n(⁶⁵Cu) = 0.54 mol</code> ⇒ Khối lượng <b>m(⁶⁵Cu) = 35.1 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thanh đòn bẩy khối phổ hai đồng vị bền <code>⁶³Cu</code> và <code>⁶⁵Cu</code> của nguyên tố đồng (<code>Z = 29</code>) gắn với mẫu muối khan <code>CuSO₄</code>.',
+      '👣 <b>Bước 1/4:</b> Đọc mốc nguyên tử khối trung bình <code>M̄(Cu) = 63.54</code> trên trục phổ ⇒ Khối lượng mol phân tử chính xác của muối là <code>M(CuSO₄) = 159.54 g/mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Cánh tay đòn từ <code>63</code> tới <code>63.54</code> bằng <code>Δ₁ = 0.54</code> trên tổng khoảng cách <code>2.00 u</code>, xác định phần trăm số nguyên tử <code>%(⁶⁵Cu) = 0.54 ÷ 2 = 27%</code>.',
+      '⚗️ <b>Bước 3/4:</b> Quy đổi mẫu tinh thể <code>319.08 g CuSO₄</code> trên cân phân tích thành số mol nguyên tố đồng: <code>n(Cu) = 319.08 ÷ 159.54 = 2.00 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Với <code>n(⁶⁵Cu) = 2.00 × 27% = 0.54 mol</code>, khối lượng riêng đồng vị <code>⁶⁵Cu</code> là <b>0.54 × 65 = 35.1 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['101-3'] = (el) => mount101(el, {
@@ -2705,12 +2707,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['101-4'] = {
     title: 'Bảng Tổ Hợp Xác Suất & Ba Đỉnh Phổ Khối Lượng Phân Tử Cl₂',
+    guide: 'Kéo thanh trượt tỉ lệ nguyên tử <code>³⁵Cl</code> để quan sát sự biến thiên diện tích 4 ô ma trận tổ hợp xác suất và chiều cao 3 vạch phổ phân tử <code>Cl₂</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Ma trận ghép đôi hai nguyên tử clo tạo ba vạch phân tử khối <code>70, 72, 74</code>.',
-      '👣 <b>Bước 1/4:</b> Phát hiện hai ô chéo <code>(³⁵Cl, ³⁷Cl)</code> và <code>(³⁷Cl, ³⁵Cl)</code> đều đóng góp vào cùng vạch <code>M = 72</code>!',
-      '🔎 <b>Bước 2/4:</b> Kiểm chứng khai triển nhị thức xác suất <code>(p + q)² = p² + 2pq + q² = 100%</code>.',
-      '📊 <b>Bước 3/4:</b> Khi <code>p : q = 3 : 1</code>, ba đỉnh phổ khối lượng lập tỉ lệ cường độ <code>9 : 6 : 1</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Đỉnh phân tử <code>M = 72</code> chiếm chính xác <b>2 × 75% × 25% = 37.5%</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bảng ma trận xác suất <code>2 × 2</code> ghép ngẫu nhiên hai nguyên tử clo tạo ra ba đỉnh phổ khối lượng phân tử <code>Cl₂</code> tại <code>m/z = 70, 72, 74</code>.',
+      '👣 <b>Bước 1/4:</b> Quan sát hai ô đường chéo phụ <code>(³⁵Cl–³⁷Cl)</code> và <code>(³⁷Cl–³⁵Cl)</code> trên ma trận: cả hai hoán vị đều chập vào chung đỉnh phân tử khối <code>M = 72</code>!',
+      '🔎 <b>Bước 2/4:</b> Thiết lập khai triển nhị thức Newton chuẩn hóa cho tổng cường độ ba vạch phổ: <code>(p + q)² = p² + 2pq + q² = 100%</code>.',
+      '📊 <b>Bước 3/4:</b> Khi kéo thanh trượt về đúng tỉ lệ tự nhiên <code>p = 75% (3/4)</code> và <code>q = 25% (1/4)</code>, chiều cao ba đỉnh phổ lập tỉ lệ <code>9 : 6 : 1</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Đỉnh phân tử hỗn tạp <code>³⁵Cl³⁷Cl (M = 72)</code> chiếm chính xác <b>2 × 75% × 25% = 37.5%</b> tổng số phân tử!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['101-4'] = (el) => mount101(el, {
@@ -2737,12 +2740,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['102-2'] = {
     title: 'Hòa Tan Hỗn Hợp (Mg, Fe) Trong HCl & Bảo Toàn Gốc Clorua Tạo Muối',
+    guide: 'Kéo thanh trượt tiến độ hòa tan hỗn hợp <code>(Mg, Fe)</code> trong dung dịch <code>HCl</code> để theo dõi lượng bọt khí <code>H₂</code> thoát ra và lượng gốc <code>Cl⁻</code> chuyển vào muối.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan <code>10.4 g</code> hỗn hợp <code>(Mg, Fe)</code> trong dung dịch <code>HCl</code> giải phóng bọt khí <code>H₂↑</code>.',
-      '👣 <b>Bước 1/4:</b> Bảo toàn nguyên tố H: cứ sinh <code>1 mol H₂</code> đã có đúng <code>2 mol HCl</code> tham gia tạo muối.',
-      '🔎 <b>Bước 2/4:</b> Với <code>0.30 mol H₂</code>, lượng gốc clorua gắn vào kim loại là <code>0.60 mol Cl⁻</code>.',
-      '⚗️ <b>Bước 3/4:</b> Kiểm chứng thành phần hỗn hợp: <code>0.20 mol Mg (4.8 g) + 0.10 mol Fe (5.6 g) = 10.4 g</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng khối lượng muối clorua khan bằng <b>10.4 + 0.60 × 35.5 = 31.7 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Cốc phản ứng hòa tan hoàn toàn <code>10.4 g</code> hỗn hợp bột <code>(Mg, Fe)</code> trong dung dịch <code>HCl</code> dư giải phóng bọt khí <code>H₂↑</code> vào ống thu.',
+      '👣 <b>Bước 1/4:</b> Theo bảo toàn nguyên tố hiđro (<code>2HCl ⟶ H₂↑ + 2Cl⁻</code>), cứ thoát ra <code>1 mol</code> khí <code>H₂</code> thì có đúng <code>2 mol</code> ion <code>Cl⁻</code> đi vào muối kim loại.',
+      '🔎 <b>Bước 2/4:</b> Khi ống đong thu đủ <code>0.30 mol H₂</code>, tổng lượng anion clorua gắn với hai cation <code>Mg²⁺, Fe²⁺</code> trong dung dịch là <code>n(Cl⁻) = 2 × 0.30 = 0.60 mol</code>.',
+      '⚗️ <b>Bước 3/4:</b> Kiểm tra nghiệm thực của hệ kim loại trên bảng hiển thị: <code>0.20 mol Mg (4.8 g) + 0.10 mol Fe (5.6 g) = 10.4 g</code> (cả hai đều dương hợp lí).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cô cạn dung dịch thu được khối lượng muối clorua khan bằng <b>10.4 + 0.60 × 35.5 = 31.7 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['102-2'] = (el) => mount102(el, {
@@ -2754,12 +2758,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['102-3'] = {
     title: 'Đòn Bẩy Tỉ Khối Hỗn Hợp Khí CO – CO₂ Đối Với Khí Hiđro',
+    guide: 'Kéo thanh trượt số mol <code>CO₂</code> trong bình kín để quan sát đòn bẩy khối lượng mol trung bình <code>M̄</code> dịch chuyển giữa hai đầu mút <code>CO (28)</code> và <code>CO₂ (44)</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình kín chứa <code>0.80 mol</code> hỗn hợp <code>(CO, CO₂)</code> đặt trên thước đo khối lượng mol trung bình.',
-      '👣 <b>Bước 1/4:</b> Từ tỉ khối <code>d(X/H₂) = 20</code> xác định vạch đích <code>M̄(X) = 20 × 2 = 40 g/mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Quy tắc đường chéo giữa <code>28 (CO)</code> và <code>44 (CO₂)</code> quanh mốc <code>40</code> cho tỉ lệ mol <code>1 : 3</code>.',
-      '📐 <b>Bước 3/4:</b> Chia tổng <code>0.80 mol</code> theo tỉ lệ <code>1 : 3</code> được <code>n(CO) = 0.20 mol</code> và <code>n(CO₂) = 0.60 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng của riêng khí <code>CO₂</code> bằng <b>0.60 × 44 = 26.4 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình khí kín chứa <code>0.80 mol</code> hỗn hợp <code>X (CO, CO₂)</code> kết nối với thanh đòn bẩy đo khối lượng mol trung bình <code>M̄(X)</code>.',
+      '👣 <b>Bước 1/4:</b> Từ dữ kiện tỉ khối hơi đối với hiđro <code>d(X/H₂) = 20</code>, xác định vạch điểm tựa cân bằng trên trục khối lượng mol tại <code>M̄(X) = 20 × 2 = 40 g/mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Đo khoảng cách từ hai đầu mút <code>CO (28)</code> và <code>CO₂ (44)</code> tới mốc <code>40</code>: quy tắc đường chéo cho tỉ lệ mol <code>n(CO) : n(CO₂) = 4 : 12 = 1 : 3</code>.',
+      '📐 <b>Bước 3/4:</b> Phân bổ tổng lượng khí <code>0.80 mol</code> trong bình theo tỉ lệ <code>1 : 3</code> thu được <code>n(CO) = 0.20 mol</code> và <code>n(CO₂) = 0.60 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nhân số mol với phân tử khối <code>44 g/mol</code> chốt khối lượng riêng khí <code>CO₂</code> bằng <b>0.60 × 44 = 26.4 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['102-3'] = (el) => mount102(el, {
@@ -2771,12 +2776,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['102-4'] = {
     title: 'Quy Đổi Nguyên Tố (Fe, O) Khi Hòa Tan Hỗn Hợp Ba Oxit Sắt Bằng HCl',
+    guide: 'Kéo thanh trượt thể tích dung dịch <code>HCl 2.0 M</code> nhỏ từ buret để theo dõi quá trình ion <code>H⁺</code> kết hợp vừa đủ với nguyên tử oxi trong hỗn hợp ba oxit sắt.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ dung dịch <code>HCl 2.0 M</code> từ buret vào cốc chứa <code>22.4 g</code> hỗn hợp ba oxit sắt.',
-      '👣 <b>Bước 1/4:</b> Tách riêng khối lượng oxi trong hỗn hợp oxit: <code>m(O) = 22.4 − 16.8 = 5.6 g ⇒ 0.35 mol O</code>.',
-      '🔎 <b>Bước 2/4:</b> Bản chất hòa tan vừa đủ mọi oxit sắt thành muối và nước là <code>O(oxit) + 2H⁺ ⟶ H₂O</code>.',
-      '⚗️ <b>Bước 3/4:</b> Tổng số mol axit cần dùng là <code>n(HCl) = 2 × 0.35 = 0.70 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thể tích dung dịch <code>HCl 2.0 M</code> vừa đủ bằng <b>0.70 ÷ 2.0 = 350 mL</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Buret chuẩn độ nhỏ dung dịch <code>HCl 2.0 M</code> xuống cốc chứa <code>22.4 g</code> hỗn hợp ba oxit sắt (được điều chế từ <code>16.8 g Fe</code>).',
+      '👣 <b>Bước 1/4:</b> Áp dụng bảo toàn khối lượng cho giai đoạn đốt sắt trước đó để tách riêng lượng nguyên tử oxi trong hỗn hợp: <code>m(O) = 22.4 − 16.8 = 5.6 g (0.35 mol O)</code>.',
+      '🔎 <b>Bước 2/4:</b> Quan sát sơ đồ quy đổi ion trong cốc: bản chất hòa tan vừa đủ mọi oxit kim loại bằng axit luôn là phản ứng <code>O²⁻(oxit) + 2H⁺ ⟶ H₂O</code>.',
+      '⚗️ <b>Bước 3/4:</b> Bảo toàn nguyên tố O và H cho thấy tổng số mol axit clohiđric phản ứng vừa đủ bằng <code>n(HCl) = n(H⁺) = 2 · n(O) = 2 × 0.35 = 0.70 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Mực chất lỏng trên buret dừng đúng điểm hòa tan hết oxit tại thể tích <b>V(HCl) = 0.70 ÷ 2.0 = 350 mL</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['102-4'] = (el) => mount102(el, {
@@ -2788,11 +2794,11 @@
 
   // --- TOPIC 103 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_103_solub = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Trộn hai dung dịch <code>NaCl 10%</code> và <code>NaCl 25%</code> trên cân đòn bẩy nồng độ (tổng <code>600 g</code>).',
-    '👣 <b>Bước 1/4:</b> Đặt điểm tựa tại nồng độ đích <code>15%</code> ⇒ Hai cánh tay đòn nồng độ là <code>5%</code> và <code>10%</code>.',
-    '🔎 <b>Bước 2/4:</b> Tỉ lệ khối lượng hai dung dịch tỉ lệ nghịch với tay đòn: <code>m(A) : m(B) = 10 : 5 = 2 : 1</code>.',
-    '⚖️ <b>Bước 3/4:</b> Chia tổng khối lượng <code>600 g</code> thành <code>3</code> phần bằng nhau (<code>m(A)</code> chiếm 2 phần).',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng dung dịch <code>NaCl 10%</code> cần lấy là <b>400 g</b> (trộn với <code>200 g</code> dung dịch <code>25%</code>)!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Trộn hai dung dịch <code>NaCl 10%</code> và <code>NaCl 25%</code> trên cân đòn bẩy nồng độ với tổng khối lượng dung dịch khóa ở <code>600 g</code>.',
+    '👣 <b>Bước 1/4:</b> Đặt điểm tựa cân bằng tại nồng độ đích <code>15%</code> trên thước đo ⇒ Hai cánh tay đòn chênh lệch nồng độ là <code>ΔC₁ = 5%</code> và <code>ΔC₂ = 10%</code>.',
+    '🔎 <b>Bước 2/4:</b> Theo quy tắc đường chéo bảo toàn chất tan, khối lượng hai dung dịch tỉ lệ nghịch với tay đòn: <code>m(A) : m(B) = 10 : 5 = 2 : 1</code>.',
+    '⚖️ <b>Bước 3/4:</b> Chia tổng khối lượng <code>600 g</code> trên thanh đòn thành <code>2 + 1 = 3</code> phần bằng nhau, trong đó dung dịch <code>10%</code> chiếm <code>2</code> phần.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng dung dịch <code>NaCl 10%</code> cần lấy là <b>400 g</b> (phối trộn với <code>200 g</code> dung dịch <code>NaCl 25%</code>)!'
   ];
   window.VIZ_REGISTRY.chem_103_solub = (el) => mount103(el, {
     mode: 'mix_lever', subMode: 'two_sol',
@@ -2808,6 +2814,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['103-2'] = {
     title: 'Hòa Tan Thêm Tinh Thể KNO₃ Khan (100%) Vào Dung Dịch KNO₃ 15%',
+    guide: 'Kéo thanh trượt khối lượng tinh thể <code>KNO₃</code> khan thêm vào cốc để quan sát nồng độ phần trăm tăng dần trong khi khối lượng dung môi nước giữ bất biến.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thêm từng lượng nhỏ tinh thể <code>KNO₃</code> khan (<code>C = 100%</code>) vào <code>320 g</code> dung dịch <code>15%</code>.',
       '👣 <b>Bước 1/4:</b> Nhận diện bất biến vàng: khối lượng dung môi nước giữ nguyên <code>320 × 85% = 272 g</code>!',
@@ -2830,6 +2837,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['103-3'] = {
     title: 'Đường Cong Độ Tan KNO₃ & Kết Tinh Muối Khan Khi Hạ Từ 80 °C Về 20 °C',
+    guide: 'Kéo thanh trượt hạ nhiệt độ dung dịch bão hòa dọc theo đường cong độ tan <code>S(T)</code> để quan sát lượng tinh thể <code>KNO₃</code> khan tách ra dưới đáy cốc.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đường cong độ tan dốc đứng của <code>KNO₃</code> từ <code>80 °C (S = 170)</code> xuống vùng nhiệt độ thấp.',
       '👣 <b>Bước 1/4:</b> Ở <code>80 °C</code>, mẫu chuẩn <code>100 + 170 = 270 g</code> gấp đôi lên thành <code>540 g</code> gồm <code>200 g H₂O</code> và <code>340 g KNO₃</code>.',
@@ -2852,12 +2860,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['103-4'] = {
     title: 'Kết Tinh Phèn Xanh Ngậm Nước CuSO₄·5H₂O Khi Hạ Từ 85 °C Về 30 °C',
+    guide: 'Kéo thanh trượt hạ nhiệt độ dung dịch <code>CuSO₄</code> bão hòa để quan sát tinh thể ngậm nước <code>CuSO₄·5H₂O</code> kết tinh đồng thời kéo cả muối lẫn nước khỏi pha lỏng.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Làm lạnh <code>316 g</code> dung dịch <code>CuSO₄</code> bão hòa từ <code>85 °C (S = 58)</code> tách tinh thể xanh <code>CuSO₄·5H₂O</code>.',
-      '👣 <b>Bước 1/4:</b> Ở <code>85 °C</code> (<code>316 = 2 × 158 g</code>): cốc chứa <code>116 g CuSO₄</code> và <code>200 g H₂O</code>.',
-      '🔎 <b>Bước 2/4:</b> Gọi <code>x</code> là số mol <code>CuSO₄·5H₂O (M = 250)</code> tách ra ⇒ Dung dịch mất đồng thời <code>160x g</code> muối và <code>90x g</code> nước!',
-      '❄️ <b>Bước 3/4:</b> Cân bằng bão hòa ở <code>30 °C (S = 25)</code>: <code>(116 − 160x) ÷ (200 − 90x) = 1 ÷ 4 ⇒ x = 0.48 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng phèn xanh <code>CuSO₄·5H₂O</code> kết tinh là <b>0.48 × 250 = 120 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Làm lạnh <code>316 g</code> dung dịch <code>CuSO₄</code> bão hòa từ <code>85 °C (S = 58)</code> xuống <code>30 °C</code> làm tách ra tinh thể xanh lam <code>CuSO₄·5H₂O</code>.',
+      '👣 <b>Bước 1/4:</b> Phân tích thành phần cốc ban đầu ở <code>85 °C</code> (<code>316 g = 2 × 158 g</code> mẫu chuẩn): dung dịch chứa <code>116 g CuSO₄</code> nguyên chất và <code>200 g H₂O</code>.',
+      '🔎 <b>Bước 2/4:</b> Đặt <code>x</code> là số mol tinh thể <code>CuSO₄·5H₂O (M = 250 g/mol)</code> tách ra ở đáy cốc ⇒ Pha lỏng mất đồng thời <code>160x g CuSO₄</code> và <code>90x g H₂O</code>!',
+      '❄️ <b>Bước 3/4:</b> Thiết lập tỉ lệ bão hòa của nước cái ở <code>30 °C (S = 25 g / 100 g H₂O)</code>: <code>(116 − 160x) ÷ (200 − 90x) = 25 ÷ 100 ⇒ x = 0.48 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng tinh thể phèn xanh <code>CuSO₄·5H₂O</code> thu được dưới đáy cốc bằng <b>0.48 × 250 = 120 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['103-4'] = (el) => mount103(el, {
@@ -2874,11 +2883,11 @@
 
   // --- TOPIC 104 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_104_exoendo = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ phản ứng tỏa nhiệt tôi vôi <code>CaO + H₂O</code> (<code>ΔH = −65 kJ/mol</code>) và nhiệt lượng kế cốc xốp.',
-    '👣 <b>Bước 1/4:</b> Mức năng lượng sản phẩm thấp hơn chất đầu ⇒ Hóa năng chuyển thành nhiệt năng truyền vào nước.',
-    '🔎 <b>Bước 2/4:</b> Với <code>5.6 g CaO (M = 56)</code>, số mol phản ứng là <code>0.10 mol</code> ⇒ Tỏa ra <code>Q = 6.5 kJ</code>.',
-    '🌡️ <b>Bước 3/4:</b> Chia nhiệt lượng <code>Q = 6.5 kJ</code> cho nhiệt dung hệ <code>C = 0.50 kJ/°C</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nhiệt độ trong nhiệt lượng kế tăng thêm <b>ΔT = 13 °C</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giản đồ năng lượng phản ứng tỏa nhiệt tôi vôi <code>CaO + H₂O</code> (<code>ΔH = −65 kJ/mol</code>) đặt cạnh mặt cắt nhiệt lượng kế cốc xốp.',
+    '👣 <b>Bước 1/4:</b> Trên giản đồ enthalpy, bậc sản phẩm nằm thấp hơn chất đầu ⇒ Hóa năng giải phóng thành nhiệt năng truyền trực tiếp vào khối nước trong cốc.',
+    '🔎 <b>Bước 2/4:</b> Hòa tan hết <code>5.6 g CaO (M = 56 g/mol)</code> ứng với <code>n = 0.10 mol</code> phản ứng, lượng nhiệt tỏa ra trong cốc xốp là <code>Q = 0.10 × 65 = 6.5 kJ</code>.',
+    '🌡️ <b>Bước 3/4:</b> Quan sát cột thủy ngân nhiệt kế dâng cao: chia nhiệt lượng <code>Q = 6.5 kJ</code> cho tổng nhiệt dung của hệ trong cốc <code>C = 0.50 kJ/°C</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nhiệt kế trong nhiệt lượng kế cốc xốp ghi nhận độ tăng nhiệt độ <b>ΔT = 6.5 ÷ 0.50 = 13 °C</b>!'
   ];
   window.VIZ_REGISTRY.chem_104_exoendo = (el) => mount104(el, {
     mode: 'calorimeter', isExo: true, showDeltaOnly: true, formula: 'CaO', molarMass: 56, dH: -65, heatCapKj: 0.50, t0: 25,
@@ -2894,6 +2903,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['104-2'] = {
     title: 'Giản Đồ Thu Nhiệt & Túi Chườm Lạnh Y Tế NH₄NO₃',
+    guide: 'Kéo thanh trượt khối lượng muối <code>NH₄NO₃</code> hòa tan trong túi chườm để quan sát giản đồ thu nhiệt và mức hạ cột nhiệt kế của dung dịch.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan <code>NH₄NO₃</code> thu nhiệt (<code>ΔH = +25.0 kJ/mol</code>) rút nhiệt từ <code>250 g</code> dung dịch.',
       '👣 <b>Bước 1/4:</b> Mức sản phẩm cao hơn chất đầu ⇒ Quá trình hút nhiệt làm cột nhiệt kế hạ xuống dưới <code>24.0 °C</code>.',
@@ -2916,12 +2926,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['104-3'] = {
     title: 'Động Học Phân Hủy H₂O₂ Có Xúc Tác MnO₂ & Tốc Độ Trung Bình',
+    guide: 'Kéo thanh trượt chọn mốc thời gian đo <code>Δt</code> để đối chiếu độ dốc đường thoát khí <code>O₂</code> với đường tiêu thụ <code>H₂O₂</code> trên đồ thị động học có xúc tác <code>MnO₂</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đo lượng khí <code>O₂</code> thoát ra theo thời gian từ <code>100 mL (0.10 L)</code> dung dịch <code>H₂O₂</code>.',
-      '👣 <b>Bước 1/4:</b> Theo tỉ lượng <code>2H₂O₂ ⟶ 2H₂O + O₂↑</code>, đường tiêu thụ <code>H₂O₂</code> luôn cao gấp đôi đường <code>O₂</code>!',
-      '🔎 <b>Bước 2/4:</b> Chia lượng <code>H₂O₂</code> đã phân hủy cho thể tích <code>V = 0.10 L</code> để quy về độ giảm nồng độ <code>|ΔC|</code>.',
-      '⏱️ <b>Bước 3/4:</b> Tại mốc <code>Δt = 40 s</code>: <code>n(O₂) = 0.030 mol ⇒ n(H₂O₂) = 0.060 mol ⇒ |ΔC| = 0.60 M</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tốc độ trung bình <b>v̄(H₂O₂) = 0.60 ÷ 40 = 0.015 mol/(L·s)</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình phản ứng phân hủy <code>100 mL (0.10 L)</code> dung dịch <code>H₂O₂</code> trên bề mặt xúc tác <code>MnO₂</code> đồng bộ với đồ thị số mol khí <code>O₂(t)</code>.',
+      '👣 <b>Bước 1/4:</b> Theo hệ số tỉ lượng <code>2H₂O₂ ⟶ 2H₂O + O₂↑</code>, độ giảm số mol <code>H₂O₂</code> trên đồ thị luôn gấp đôi số mol bọt khí <code>O₂</code> thu được!',
+      '🔎 <b>Bước 2/4:</b> Chia lượng <code>H₂O₂</code> đã phân hủy cho thể tích dung dịch không đổi <code>V = 0.10 L</code> để quy đổi sang độ giảm nồng độ mol <code>|ΔC(H₂O₂)|</code>.',
+      '⏱️ <b>Bước 3/4:</b> Đọc tọa độ trên đồ thị tại mốc thời gian <code>Δt = 40 s</code>: <code>n(O₂) = 0.030 mol ⇒ n(H₂O₂ pư) = 0.060 mol ⇒ |ΔC| = 0.60 mol/L</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tốc độ trung bình tính theo chất phản ứng <code>H₂O₂</code> trong <code>40 s</code> đầu là <b>v̄ = 0.60 ÷ 40 = 0.015 mol/(L·s)</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['104-3'] = (el) => mount104(el, {
@@ -2933,6 +2944,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['104-4'] = {
     title: 'Giản Đồ Hạ Rào Thế Năng Lượng Hoạt Hóa Khi Có Mặt Xúc Tác Pt',
+    guide: 'Kéo thanh trượt điều chỉnh mức hạ đỉnh rào thế hoạt hóa trên bề mặt xúc tác <code>Pt</code> để so sánh chiều cao rào thế thuận và nghịch quanh mốc <code>ΔH</code> cố định.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đối chiếu đường rào thế chưa xúc tác (nét đứt) và đường có xúc tác <code>Pt</code> (nét liền xanh).',
       '👣 <b>Bước 1/4:</b> Xúc tác không làm dịch chuyển mức năng lượng đầu và cuối ⇒ <code>ΔH = −40 kJ/mol</code> bất biến!',
@@ -2950,11 +2962,11 @@
 
   // --- TOPIC 105 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_105_fuel = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Dây chuyền đốt cháy hiđrocacbon <code>X</code> dẫn lần lượt qua bình <code>H₂SO₄</code> đặc rồi qua bình <code>KOH</code>.',
-    '👣 <b>Bước 1/4:</b> Bình 1 tăng <code>7.2 g</code> là <code>H₂O</code> (<code>0.40 mol</code>); Bình 2 tăng <code>13.2 g</code> là <code>CO₂</code> (<code>0.30 mol</code>).',
-    '🔎 <b>Bước 2/4:</b> Bảo toàn nguyên tố C và H: <code>m(C) = 0.30 × 12 = 3.60 g</code> và <code>m(H) = 2 × 0.40 × 1 = 0.80 g</code>.',
-    '⚖️ <b>Bước 3/4:</b> Tỉ lệ <code>n(C) : n(H) = 0.30 : 0.80 = 3 : 8</code> ⇒ <code>X</code> là propan <code>C₃H₈</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng hiđrocacbon <code>X</code> đem đốt là <b>3.60 + 0.80 = 4.4 g</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Dây chuyền lò đốt cháy hoàn toàn hiđrocacbon <code>X</code> dẫn sản phẩm qua Bình 1 đựng <code>H₂SO₄</code> đặc rồi qua Bình 2 đựng <code>KOH</code>.',
+    '👣 <b>Bước 1/4:</b> Đọc độ tăng khối lượng hai bình hấp thụ: Bình 1 giữ lại <code>7.2 g H₂O (0.40 mol)</code>; Bình 2 giữ lại <code>13.2 g CO₂ (0.30 mol)</code>.',
+    '🔎 <b>Bước 2/4:</b> Bảo toàn nguyên tố C và H chuyển từ <code>X</code> sang sản phẩm: <code>m(C) = 0.30 × 12 = 3.60 g</code> và <code>m(H) = 2 × 0.40 × 1 = 0.80 g</code>.',
+    '⚖️ <b>Bước 3/4:</b> Đối chiếu tỉ lệ mol nguyên tử <code>n(C) : n(H) = 0.30 : 0.80 = 3 : 8</code> trên mô hình phân tử xác nhận <code>X</code> là khí propan <code>C₃H₈</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng khối lượng hai nguyên tố thành phần thu được khối lượng mẫu đem đốt là <b>m(X) = 3.60 + 0.80 = 4.4 g</b>!'
   ];
   window.VIZ_REGISTRY.chem_105_fuel = (el) => mount105(el, {
     stagePreset: [20, 40, 60, 80, 100],
@@ -2980,12 +2992,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['105-2'] = {
     title: 'Lập Công Thức Phân Tử Hiđrocacbon Khí (CH₂)ₙ Từ Tỉ Khối Với CH₄',
+    guide: 'Kéo thanh trượt thử chỉ số bội <code>n</code> của công thức thực nghiệm <code>(CH₂)ₙ</code> để đối chiếu phân tử khối với phép đo tỉ khối hơi so với khí <code>CH₄</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đốt mẫu khí <code>Y</code> thu được <code>17.6 g CO₂</code> và <code>7.2 g H₂O</code>; thử các bội số <code>n</code> của <code>(CH₂)ₙ</code>.',
-      '👣 <b>Bước 1/4:</b> Tính số mol: <code>n(CO₂) = 0.40 mol</code> và <code>n(H₂O) = 0.40 mol ⇒ n(C) : n(H) = 1 : 2</code>.',
-      '🔎 <b>Bước 2/4:</b> Công thức thực nghiệm là <code>(CH₂)ₙ</code> có phân tử khối <code>14n</code>.',
-      '📐 <b>Bước 3/4:</b> Từ tỉ khối <code>d(Y/CH₄) = 3.5</code> suy ra <code>M(Y) = 3.5 × 16 = 56 ⇒ 14n = 56 ⇒ n = 4</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phân tử <code>C₄H₈</code> có tổng cộng <b>4 + 8 = 12 nguyên tử</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Buồng đốt mẫu hiđrocacbon khí <code>Y</code> thu được <code>17.6 g CO₂</code> và <code>7.2 g H₂O</code> đặt cạnh mô hình lắp ghép bội số <code>(CH₂)ₙ</code>.',
+      '👣 <b>Bước 1/4:</b> Quy đổi sản phẩm cháy trên cân phân tích: <code>n(CO₂) = 0.40 mol</code> và <code>n(H₂O) = 0.40 mol ⇒ n(C) : n(H) = 0.40 : 0.80 = 1 : 2</code>.',
+      '🔎 <b>Bước 2/4:</b> Tỉ lệ tối giản <code>1 : 2</code> khóa công thức thực nghiệm của <code>Y</code> ở dạng <code>(CH₂)ₙ</code> với biểu thức phân tử khối <code>M(Y) = 14n (g/mol)</code>.',
+      '📐 <b>Bước 3/4:</b> Đối chiếu cột đo tỉ khối hơi <code>d(Y/CH₄) = 3.5</code> suy ra <code>M(Y) = 3.5 × 16 = 56 g/mol ⇒ 14n = 56 ⇒ n = 4</code> (<code>C₄H₈</code>).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Một phân tử hiđrocacbon <code>C₄H₈</code> chứa tổng cộng <b>4 + 8 = 12 nguyên tử</b> C và H!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['105-2'] = (el) => mount105(el, {
@@ -3011,12 +3024,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['105-3'] = {
     title: 'Đốt Hỗn Hợp Nhiên Liệu Khí CH₄ – C₃H₈ (0.30 mol) & Bảo Toàn Oxi',
+    guide: 'Kéo thanh trượt thay đổi thành phần số mol <code>C₃H₈</code> trong hỗn hợp khí nhiên liệu <code>(CH₄, C₃H₈)</code> để kiểm chứng hiệu số mol <code>n(H₂O) − n(CO₂)</code> và lượng <code>O₂</code> cần đốt.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hỗn hợp <code>0.30 mol (CH₄ + C₃H₈)</code> cháy trong oxi tạo <code>CO₂</code> và <code>H₂O</code>.',
-      '👣 <b>Bước 1/4:</b> Khóa mốc thực nghiệm <code>22.0 g CO₂ ⇒ n(CO₂) = 0.50 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Đẳng thức vàng của mọi ankan: <code>n(H₂O) − n(CO₂) = n(hỗn hợp) = 0.30 ⇒ n(H₂O) = 0.80 mol</code>!',
-      '⚗️ <b>Bước 3/4:</b> Bảo toàn nguyên tố O: <code>n(O₂) = n(CO₂) + 0.5 × n(H₂O) = 0.50 + 0.40</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng khí oxi phản ứng vừa đủ là <b>0.90 mol O₂</b> (ứng với <code>0.20 CH₄ + 0.10 C₃H₈</code>)!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Buồng đốt hỗn hợp nhiên liệu <code>G</code> gồm <code>0.30 mol</code> hai ankan khí <code>(CH₄, C₃H₈)</code> trong luồng oxi tạo <code>CO₂</code> và <code>H₂O</code>.',
+      '👣 <b>Bước 1/4:</b> Đọc đồng hồ hấp thụ sản phẩm cacbon đioxit: khối lượng <code>22.0 g CO₂</code> tương ứng chính xác với <code>n(CO₂) = 22.0 ÷ 44.0 = 0.50 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Áp dụng bất biến đốt cháy của mọi ankan mạch hở <code>CₙH₂ₙ₊₂</code>: <code>n(H₂O) − n(CO₂) = n(ankan) = 0.30 mol ⇒ n(H₂O) = 0.80 mol</code>!',
+      '⚗️ <b>Bước 3/4:</b> Kiểm toán nguyên tử oxi trên sơ đồ dòng cháy (vì ankan không chứa O): <code>2 · n(O₂) = 2 · n(CO₂) + n(H₂O) = 2(0.50) + 0.80 = 1.80 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng khí oxi tiêu thụ vừa đủ là <b>0.90 mol O₂</b> (ứng với thành phần <code>0.20 mol CH₄ + 0.10 mol C₃H₈</code>)!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['105-3'] = (el) => mount105(el, {
@@ -3044,12 +3058,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['105-4'] = {
     title: 'Phân Tích Hợp Chất Hữu Cơ Chứa Oxi (4.40 g Z, M = 88) & Cân Bằng Cháy',
+    guide: 'Kéo thanh trượt thử hệ số cân bằng của phân tử <code>O₂</code> ngoài không khí để kiểm tra bảo toàn nguyên tố oxi khi trong phân tử chất hữu cơ <code>Z</code> đã có sẵn 2 nguyên tử oxi.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đốt cháy <code>4.40 g</code> chất thơm <code>Z (C, H, O)</code> thu được <code>8.80 g CO₂</code> và <code>3.60 g H₂O</code>.',
-      '👣 <b>Bước 1/4:</b> Kiểm toán nguyên tố: <code>m(C) = 2.40 g (0.20 mol)</code>, <code>m(H) = 0.40 g (0.40 mol)</code> ⇒ Còn thiếu <code>1.60 g</code> chính là Oxi trong <code>Z</code>!',
-      '🔎 <b>Bước 2/4:</b> <code>n(O trong Z) = 0.10 mol ⇒ C : H : O = 2 : 4 : 1</code>; kết hợp <code>M = 88 ⇒ C₄H₈O₂</code>.',
-      '⚗️ <b>Bước 3/4:</b> Cân bằng <code>1 C₄H₈O₂ + 5 O₂ ⟶ 4 CO₂ + 4 H₂O</code> (nhớ trừ 2 nguyên tử O nội phân tử!).',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng các hệ số nguyên tối giản <b>1 + 5 + 4 + 4 = 14</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Phân tích đốt cháy <code>4.40 g</code> hợp chất hữu cơ thơm <code>Z (C, H, O)</code> thu được <code>8.80 g CO₂</code> và <code>3.60 g H₂O</code> trên dây chuyền hấp thụ.',
+      '👣 <b>Bước 1/4:</b> Kiểm toán khối lượng nguyên tố: <code>m(C) = 2.40 g (0.20 mol)</code>, <code>m(H) = 0.40 g (0.40 mol)</code> ⇒ Phần hụt <code>4.40 − 2.80 = 1.60 g</code> chính là Oxi trong <code>Z</code>!',
+      '🔎 <b>Bước 2/4:</b> Từ <code>n(O) = 0.10 mol</code> suy ra tỉ lệ <code>C : H : O = 2 : 4 : 1</code>; kết hợp phân tử khối <code>M = 88 g/mol</code> xác định công thức <code>C₄H₈O₂</code>.',
+      '⚗️ <b>Bước 3/4:</b> Cân bằng phương trình đốt cháy <code>1 C₄H₈O₂ + 5 O₂ ⟶ 4 CO₂ + 4 H₂O</code> (vế phải cần <code>12 O</code>, trừ <code>2 O</code> có sẵn trong <code>Z</code> còn <code>5 O₂</code>!).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng toàn bộ hệ số nguyên tối giản của phương trình thu được <b>1 + 5 + 4 + 4 = 14</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['105-4'] = (el) => mount105(el, {
@@ -3075,11 +3090,11 @@
 
   // --- TOPIC 106 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_106_separ = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bản sắc ký giấy với vạch xuất phát bút chì cách mép dưới <code>1.5 cm</code> đang chạy dung môi.',
-    '👣 <b>Bước 1/4:</b> Trừ tọa độ gốc vạch chì <code>1.5 cm</code>: quãng đường dung môi thực chạy là <code>9.5 − 1.5 = 8.0 cm</code>.',
-    '🔎 <b>Bước 2/4:</b> Quãng đường vết <i>diệp lục a</i> thực chạy từ vạch chì là <code>5.1 − 1.5 = 3.6 cm</code>.',
-    '📏 <b>Bước 3/4:</b> Kiểm chứng tính bất biến của tỉ số <code>d(chất) ÷ d(dung môi)</code> dọc suốt quá trình chạy.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Hệ số lưu giữ của <i>diệp lục a</i> là <b>Rf = 3.6 ÷ 8.0 = 0.45</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bản sắc ký giấy đặt trong bình bão hòa hơi dung môi với vạch xuất phát kẻ bút chì nằm cách mép dưới <code>1.5 cm</code>.',
+    '👣 <b>Bước 1/4:</b> Đọc thước đo bên cạnh bản giấy và khấu trừ gốc vạch chì <code>1.5 cm</code>: quãng đường tiền tuyến dung môi thực chạy là <code>9.5 − 1.5 = 8.0 cm</code>.',
+    '🔎 <b>Bước 2/4:</b> Xác định tâm vết xanh lục của <i>diệp lục a</i> trên bản giấy: quãng đường sắc tố thực dịch chuyển từ vạch chì là <code>5.1 − 1.5 = 3.6 cm</code>.',
+    '📏 <b>Bước 3/4:</b> Kiểm chứng trên đồ thị tỉ lệ mao dẫn: thương số <code>d(vết chất) ÷ d(dung môi)</code> luôn giữ không đổi dọc suốt quá trình khai triển.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Hệ số lưu giữ sắc ký của <i>diệp lục a</i> trong hệ dung môi này bằng <b>Rf = 3.6 ÷ 8.0 = 0.45</b>!'
   ];
   window.VIZ_REGISTRY.chem_106_separ = (el) => mount106(el, {
     mode: 'chromatography', baseCm: 1.5, maxRunCm: 8.0, pxPerCm: 14.5,
@@ -3097,12 +3112,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['106-2'] = {
     title: 'Độ Tách Rời Hai Vết Hoạt Chất A (Rf = 0.35) & B (Rf = 0.75)',
+    guide: 'Kéo thanh trượt tiến độ dâng của tiền tuyến dung môi trên bản sắc ký để quan sát khoảng cách tách rời tuyến tính giữa hai vết hoạt chất <code>A</code> và <code>B</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hai vết hoạt chất <code>A</code> và <code>B</code> bắt đầu tách nhau khi tiền tuyến dung môi dâng lên.',
-      '👣 <b>Bước 1/4:</b> Vết <code>A</code> phân cực hơn đi chậm (<code>0.35 × d</code>), vết <code>B</code> ít phân cực đi nhanh (<code>0.75 × d</code>).',
-      '🔎 <b>Bước 2/4:</b> Hiệu hệ số lưu giữ giữa hai hoạt chất là <code>ΔRf = 0.75 − 0.35 = 0.40</code>.',
-      '📏 <b>Bước 3/4:</b> Khi dung môi chạy đủ <code>12.0 cm</code> từ vạch xuất phát: <code>d(A) = 4.2 cm</code> và <code>d(B) = 9.0 cm</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khoảng cách giữa hai tâm vết là <b>9.0 − 4.2 = 4.8 cm</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hai vết dược chất <code>A (Rf = 0.35)</code> và <code>B (Rf = 0.75)</code> xuất phát từ cùng vạch chì bắt đầu tách đôi khi dung môi leo lên.',
+      '👣 <b>Bước 1/4:</b> Quan sát tốc độ di chuyển vi mô: chất <code>A</code> phân cực mạnh bị pha tĩnh giữ lại (<code>0.35 d</code>), còn chất <code>B</code> ít phân cực trôi nhanh theo pha động (<code>0.75 d</code>).',
+      '🔎 <b>Bước 2/4:</b> Độ chênh lệch hệ số lưu giữ <code>ΔRf = Rf(B) − Rf(A) = 0.75 − 0.35 = 0.40</code> quyết định độ mở góc tách giữa hai tâm vết.',
+      '📏 <b>Bước 3/4:</b> Khi tiền tuyến dung môi chạm vạch dừng ở độ cao <code>d = 12.0 cm</code> tính từ vạch xuất phát: <code>d(A) = 4.20 cm</code> và <code>d(B) = 9.00 cm</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khoảng cách phân giải giữa hai tâm vết hoạt chất trên bản sắc ký là <b>9.00 − 4.20 = 4.8 cm</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['106-2'] = (el) => mount106(el, {
@@ -3124,12 +3140,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['106-3'] = {
     title: 'Phễu Chiết Lỏng – Lỏng Nhiều Bậc Tách Iot (KD = 8.0)',
+    guide: 'Kéo thanh trượt thay đổi số bậc chia nhỏ thể tích dung môi hữu cơ trong phễu chiết để so sánh lượng <code>I₂</code> còn sót lại trong pha nước theo cấp số nhân.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> So sánh chiết 1 lần cả <code>100 mL</code> dung môi với việc chia nhỏ thành nhiều lần chiết.',
-      '👣 <b>Bước 1/4:</b> Áp dụng đúng tỉ số nồng độ <code>KD = C(hữu cơ) ÷ C(nước) = 8.0</code> cho <code>100 mL</code> nước và <code>50 mL</code> dung môi.',
-      '🔎 <b>Bước 2/4:</b> Sau Lần chiết 1 (<code>50 mL</code>), phần <code>I₂</code> sót lại trong nước là <code>q = 100 ÷ (100 + 8×50) = 0.20</code> (<code>0.12 g</code>).',
-      '⚗️ <b>Bước 3/4:</b> Lần chiết 2 với <code>50 mL</code> dung môi mới làm lượng sót giảm tiếp còn <code>0.20</code> lần của <code>0.12 g</code>!',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Sau 2 lần chiết × <code>50 mL</code>, lớp nước chỉ còn sót <b>0.024 g I₂</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hai phễu chiết đối chứng tách <code>0.60 g I₂</code> khỏi <code>100 mL</code> nước: chiết gộp 1 lần <code>100 mL</code> so với chia nhỏ nhiều bậc chiết.',
+      '👣 <b>Bước 1/4:</b> Thiết lập cân bằng phân bố Nernst giữa hai pha không trộn lẫn với <code>KD = C(hữu cơ) ÷ C(nước) = 8.0</code> cho <code>100 mL</code> nước và <code>50 mL</code> dung môi.',
+      '🔎 <b>Bước 2/4:</b> Mở khóa xả Lần chiết 1 (<code>50 mL</code>): phân số <code>I₂</code> còn lại trong pha nước là <code>q = 100 ÷ (100 + 8 × 50) = 0.20</code>, tức còn <code>0.120 g</code>.',
+      '⚗️ <b>Bước 3/4:</b> Rót tiếp <code>50 mL</code> dung môi hữu cơ mới tinh khiết vào lắc Lần chiết 2: lượng <code>I₂</code> sót lại tiếp tục giảm còn <code>0.20</code> lần của <code>0.120 g</code>!',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Sau 2 bậc chiết liên tiếp (<code>2 × 50 mL</code>), pha nước nhạt màu chỉ còn sót <b>0.60 × 0.20² = 0.024 g I₂</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['106-3'] = (el) => mount106(el, {
@@ -3141,6 +3158,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['106-4'] = {
     title: 'Chưng Cất Phân Đoạn Rượu Thô (250 g) & Cân Bằng Cặn Sôi Cao Glixerol',
+    guide: 'Kéo thanh trượt khối lượng dịch cất thu sang bình hứng ở <code>≤ 80 °C</code> để theo dõi cân bằng vật chất của cấu tử sôi cao glixerol nằm lại toàn bộ trong bình cầu đun.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chưng cất <code>250 g</code> mẫu rượu thô ở <code>≤ 80 °C</code> thu phân đoạn đẳng phí sang bình hứng.',
       '👣 <b>Bước 1/4:</b> Khi hứng đủ <code>100 g</code> dịch cất, trong bình cầu đun còn lại đúng <code>250 − 100 = 150 g</code> chất lỏng.',
@@ -3158,11 +3176,11 @@
 
   // --- TOPIC 201 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_201_period = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Quét bảng tuần hoàn tìm phi kim <code>R</code> có oxit cao nhất <code>RO₃</code> và khối lượng <code>R</code> gấp <code>16</code> lần khối lượng <code>H</code> trong hiđrua.',
-    '👣 <b>Bước 1/4:</b> Công thức <code>RO₃</code> cho biết hóa trị cao nhất với oxi là <code>6</code> ⇒ <code>R</code> thuộc nhóm <code>VIA</code>.',
-    '🔎 <b>Bước 2/4:</b> Quy tắc bù hóa trị 8: hóa trị với hiđro bằng <code>8 − 6 = 2</code> ⇒ Hợp chất khí là <code>H₂R</code>.',
-    '📐 <b>Bước 3/4:</b> Từ <code>M(R) ÷ 2 = 16 ⇒ M(R) = 32</code> nhận diện Lưu huỳnh (<code>S</code>: <code>1s²2s²2p⁶3s²3p⁴</code>).',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lưu huỳnh có số hiệu nguyên tử <b>Z = 16</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Quét bảng tuần hoàn tìm phi kim <code>R</code> tạo oxit cao nhất <code>RO₃</code> có khối lượng <code>R</code> gấp mười sáu lần khối lượng <code>H</code> trong hiđrua khí.',
+    '👣 <b>Bước 1/4:</b> Quan sát cột nhóm trên bảng tuần hoàn: công thức oxit cao nhất <code>RO₃</code> cho biết hóa trị cao nhất với oxi là <code>6</code> ⇒ <code>R</code> thuộc nhóm <code>VIA</code>.',
+    '🔎 <b>Bước 2/4:</b> Áp dụng quy tắc tổng hóa trị bằng 8 của Mendeleev: hóa trị với hiđro là <code>8 − 6 = 2</code>, khóa công thức hợp chất khí ở dạng <code>H₂R</code>.',
+    '📐 <b>Bước 3/4:</b> Giải tỉ số khối lượng trong phân tử <code>H₂R</code>: <code>M(R) ÷ (2 × 1.0) = 16 ⇒ M(R) = 32 g/mol</code>, định danh Lưu huỳnh (<code>1s²2s²2p⁶3s²3p⁴</code>).',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Ô nguyên tố Lưu huỳnh (<code>S</code>, chu kỳ 3, nhóm VIA) có số hiệu nguyên tử <b>Z = 16</b>!'
   ];
   window.VIZ_REGISTRY.chem_201_period = (el) => mount201(el, {
     highlightSet: [16],
@@ -3181,12 +3199,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['201-2'] = {
     title: 'Hai Nguyên Tố Kế Tiếp Cùng Chu Kỳ (ZA + ZB = 25) & Tổng Electron Phân Lớp p',
+    guide: 'Kéo thanh trượt thử số hiệu nguyên tử <code>Z</code> trên hàng chu kỳ để kiểm tra cặp nguyên tố kế tiếp có tổng điện tích hạt nhân bằng <code>25</code> và đếm electron trên các phân lớp <code>p</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát các cặp nguyên tố đứng kế tiếp nhau trên cùng một hàng chu kỳ.',
-      '👣 <b>Bước 1/4:</b> Kế tiếp cùng chu kỳ cho <code>Z(B) − Z(A) = 1</code>; kết hợp tổng <code>25</code> giải được <code>Z(A) = 12, Z(B) = 13</code>.',
-      '🔎 <b>Bước 2/4:</b> Kiểm tra <code>Mg (12)</code> và <code>Al (13)</code> đều có 3 lớp electron (cùng thuộc chu kỳ 3).',
-      '📐 <b>Bước 3/4:</b> Viết đầy đủ cấu hình phân lớp của <code>B (Al)</code>: <code>1s² 2s² 2p⁶ 3s² 3p¹</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng số electron thuộc các phân lớp <code>p</code> của <code>B</code> là <b>6 + 1 = 7 electron</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thanh trượt quét các cặp ô nguyên tố đứng sát cạnh nhau trên cùng một hàng ngang chu kỳ của bảng tuần hoàn hóa học.',
+      '👣 <b>Bước 1/4:</b> Đứng kế tiếp cùng một chu kỳ cho <code>Z(B) − Z(A) = 1</code>; kết hợp phương trình <code>Z(A) + Z(B) = 25</code> giải được nghiệm duy nhất <code>Z(A) = 12, Z(B) = 13</code>.',
+      '🔎 <b>Bước 2/4:</b> Kiểm tra trên sơ đồ bảng tuần hoàn: <code>Mg (Z = 12)</code> và <code>Al (Z = 13)</code> đều có đúng 3 lớp electron nên cùng nằm ở chu kỳ 3 (không bị nhảy hàng!).',
+      '📐 <b>Bước 3/4:</b> Khai triển cấu hình electron theo mức năng lượng của nguyên tử <code>B (Al, Z = 13)</code> trên hình: <code>1s² 2s² 2p⁶ 3s² 3p¹</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng toàn bộ electron cư trú trên các phân lớp <code>2p⁶</code> và <code>3p¹</code> của <code>Al</code> thu được <b>6 + 1 = 7 electron</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['201-2'] = (el) => mount201(el, {
@@ -3206,12 +3225,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['201-3'] = {
     title: 'Cặp Ion Đẳng Electron X²⁺ và Y⁻ Cùng Có Vỏ Khí Hiếm Argon (Z = 18)',
+    guide: 'Kéo thanh trượt soi cấu hình electron quanh mốc khí hiếm <code>Ar (18e)</code> để xác định nguyên tử nhường electron tạo cation <code>X²⁺</code> và nguyên tử nhận electron tạo anion <code>Y⁻</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Soi tâm đối xứng khí hiếm <code>Ar (Z = 18, 18e)</code> và các nguyên tố lân cận.',
-      '👣 <b>Bước 1/4:</b> Cation <code>X²⁺</code> còn <code>18e</code> sau khi mất <code>2e</code> ⇒ Nguyên tử gốc <code>X</code> có <code>Z = 18 + 2 = 20 (Ca)</code>!',
-      '🔎 <b>Bước 2/4:</b> Anion <code>Y⁻</code> đạt <code>18e</code> sau khi nhận thêm <code>1e</code> ⇒ Nguyên tử gốc <code>Y</code> có <code>Z = 18 − 1 = 17 (Cl)</code>!',
-      '⚗️ <b>Bước 3/4:</b> Ghép công thức hợp chất ion bền vững <code>XY₂</code> chính là muối <code>CaCl₂</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phân tử khối của <code>CaCl₂</code> bằng <b>40 + 2 × 35.5 = 111 g/mol</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Sơ đồ vỏ electron đối xứng lấy nguyên tử khí hiếm <code>Argon (Z = 18, cấu hình 1s²2s²2p⁶3s²3p⁶)</code> làm tâm quy chiếu đẳng electron.',
+      '👣 <b>Bước 1/4:</b> Cation <code>X²⁺</code> còn lại <code>18e</code> sau khi đã nhường đi <code>2e</code> lớp ngoài cùng ⇒ Nguyên tử trung hòa <code>X</code> có <code>Z = 18 + 2 = 20</code> (Canxi, <code>Ca</code>)!',
+      '🔎 <b>Bước 2/4:</b> Anion <code>Y⁻</code> đạt vỏ bền <code>18e</code> sau khi nhận thêm <code>1e</code> vào lớp ngoài cùng ⇒ Nguyên tử trung hòa <code>Y</code> có <code>Z = 18 − 1 = 17</code> (Clo, <code>Cl</code>)!',
+      '⚗️ <b>Bước 3/4:</b> Liên kết tĩnh điện giữa <code>Ca²⁺</code> và hai ion <code>Cl⁻</code> tạo thành mạng tinh thể muối ion bền vững <code>XY₂</code> chính là <code>CaCl₂</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng nguyên tử khối chuẩn xác định khối lượng mol phân tử của <code>CaCl₂</code> bằng <b>40.0 + 2 × 35.5 = 111 g/mol</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['201-3'] = (el) => mount201(el, {
@@ -3230,12 +3250,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['201-4'] = {
     title: 'Quét Chu Kỳ 4 Tìm Đủ Các Nguyên Tố Có Cấu Hình Ngoài Cùng 4s¹',
+    guide: 'Kéo thanh trượt quét dọc 18 nguyên tố thuộc chu kỳ 4 (<code>Z = 19..36</code>) để phát hiện các bước nhảy electron bán bão hòa và bão hòa gấp rút từ <code>4s²</code> sang phân lớp <code>3d</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Quét dọc chu kỳ 4 (<code>Z = 19..36</code>) kiểm tra số electron trên phân lớp ngoài cùng <code>4s</code>.',
-      '👣 <b>Bước 1/4:</b> Nguyên tố đầu tiên mở màn chu kỳ 4 là Kali: <code>K (Z = 19: [Ar] 4s¹)</code>.',
-      '🔎 <b>Bước 2/4:</b> Hiệu ứng bán bão hòa phân lớp <code>3d</code> tạo bước nhảy electron ở Crom: <code>Cr (Z = 24: [Ar] 3d⁵ 4s¹)</code>!',
-      '⚡ <b>Bước 3/4:</b> Hiệu ứng bão hòa phân lớp <code>3d</code> tạo bước nhảy thứ hai ở Đồng: <code>Cu (Z = 29: [Ar] 3d¹⁰ 4s¹)</code>!',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Có đúng 3 nguyên tố thỏa mãn với tổng <b>∑Z = 19 + 24 + 29 = 72</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bộ quét cấu hình electron chạy dọc 18 ô nguyên tố của chu kỳ 4 (<code>Z = 19..36</code>) để lọc các nguyên tử có lớp ngoài cùng <code>4s¹</code>.',
+      '👣 <b>Bước 1/4:</b> Ô mở đầu chu kỳ 4 ở nhóm IA là kim loại kiềm Kali hiển thị cấu hình chuẩn <code>K (Z = 19): [Ar] 4s¹</code> (nghiệm thứ nhất).',
+      '🔎 <b>Bước 2/4:</b> Tại <code>Z = 24</code>, hiệu ứng bền hóa bán bão hòa phân lớp <code>3d⁵</code> hút 1 electron từ <code>4s²</code> vào trong tạo cấu hình Crom <code>Cr: [Ar] 3d⁵ 4s¹</code>!',
+      '⚡ <b>Bước 3/4:</b> Tại <code>Z = 29</code>, hiệu ứng bão hòa kín phân lớp <code>3d¹⁰</code> tạo bước nhảy bất thường thứ hai ở nguyên tử Đồng <code>Cu: [Ar] 3d¹⁰ 4s¹</code>!',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng số hiệu nguyên tử của cả 3 nguyên tố thỏa mãn trong chu kỳ 4 thu được <b>∑Z = 19 + 24 + 29 = 72</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['201-4'] = (el) => mount201(el, {
@@ -3254,11 +3275,11 @@
 
   // --- TOPIC 202 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_202_thermite = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Luồng khí <code>CO</code> dư đi qua ống sứ nung nóng đựng <code>24.0 g (MgO, CuO, Fe₂O₃)</code> rồi sục vào nước vôi trong.',
-    '👣 <b>Bước 1/4:</b> <code>MgO</code> không bị khử; độ giảm khối lượng rắn trong ống sứ là oxi bị lấy đi: <code>24.0 − 19.2 = 4.8 g O</code>.',
-    '🔎 <b>Bước 2/4:</b> Đổi ra số mol nguyên tử oxi: <code>n(O bị tách) = 4.8 ÷ 16 = 0.30 mol</code>.',
-    '⚗️ <b>Bước 3/4:</b> Cứ <code>1 CO</code> lấy <code>1 O</code> sinh <code>1 CO₂</code> ⇒ <code>n(CaCO₃↓) = n(CO₂) = 0.30 mol</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng kết tủa trắng thu được là <b>0.30 × 100 = 30 g CaCO₃</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Luồng khí <code>CO</code> dư đi qua ống sứ nung đỏ đựng <code>24.0 g (MgO, CuO, Fe₂O₃)</code> rồi dẫn khí thoát ra sục vào bình nước vôi trong.',
+    '👣 <b>Bước 1/4:</b> Quan sát trong ống sứ: <code>MgO</code> bền nhiệt không bị khử; độ sụt khối lượng chất rắn chính là nguyên tử oxi bị lấy đi: <code>24.0 − 19.2 = 4.8 g O</code>.',
+    '🔎 <b>Bước 2/4:</b> Quy đổi độ giảm khối lượng rắn trên cân điện tử thành số mol nguyên tử oxi phản ứng: <code>n(O bị tách) = 4.8 ÷ 16.0 = 0.30 mol</code>.',
+    '⚗️ <b>Bước 3/4:</b> Theo bảo toàn nguyên tố oxi qua phản ứng <code>CO + O(oxit) ⟶ CO₂</code>, số mol kết tủa ở bình vôi trong bằng <code>n(CaCO₃↓) = n(CO₂) = 0.30 mol</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Bình nước vôi trong dư thu được khối lượng kết tủa trắng bằng <b>0.30 × 100 = 30 g CaCO₃</b>!'
   ];
   window.VIZ_REGISTRY.chem_202_thermite = (el) => mount202(el, {
     apparatus: 'tube_co',
@@ -3292,12 +3313,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['202-2'] = {
     title: 'Nhiệt Nhôm Hoàn Toàn Al – Fe₂O₃ (34.8 g) Chia Hai Phần Thử NaOH & HCl',
+    guide: 'Kéo thanh trượt giả thiết số mol <code>Fe₂O₃</code> ban đầu trong chén nhiệt nhôm để đối chiếu lượng khí <code>H₂</code> thoát ra ở hai phần thí nghiệm tác dụng riêng rẽ với <code>NaOH</code> và <code>HCl</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chén nhiệt nhôm hoàn toàn thu <code>34.8 g</code> hỗn hợp <code>Y</code> chia làm hai phần bằng nhau (<code>17.4 g/phần</code>).',
-      '👣 <b>Bước 1/4:</b> Phần 1 + <code>NaOH</code> dư thoát <code>0.075 mol H₂</code> ⇒ Còn <code>Al</code> dư nên <code>Fe₂O₃</code> đã hết sạch 100%!',
-      '🔎 <b>Bước 2/4:</b> Phần 2 + <code>HCl</code> dư thoát <code>0.225 mol H₂</code> ⇒ Khí do riêng <code>Fe</code> tạo ra ở 1 phần là <code>0.225 − 0.075 = 0.150 mol</code>.',
-      '⚗️ <b>Bước 3/4:</b> Nhân đôi cho cả 2 phần: tổng <code>n(Fe) = 0.30 mol ⇒ n(Fe₂O₃ đầu) = 0.15 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng <code>Fe₂O₃</code> ban đầu bằng <b>0.15 × 160 = 24 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chén sứ sau phản ứng nhiệt nhôm hoàn toàn thu được <code>34.8 g</code> hỗn hợp rắn <code>Y</code>, đem chia đôi thành hai phần bằng nhau (<code>17.4 g/phần</code>).',
+      '👣 <b>Bước 1/4:</b> Nhỏ dung dịch <code>NaOH</code> dư vào Phần 1 thấy sủi <code>0.075 mol H₂</code> ⇒ Trong <code>Y</code> còn kim loại <code>Al</code> dư nên oxit <code>Fe₂O₃</code> đã bị khử hết sạch 100%!',
+      '🔎 <b>Bước 2/4:</b> Hòa tan Phần 2 bằng <code>HCl</code> dư thu được <code>0.225 mol H₂</code> ⇒ Lượng khí do riêng bột <code>Fe</code> sinh ra ở một nửa hỗn hợp là <code>0.225 − 0.075 = 0.150 mol</code>.',
+      '⚗️ <b>Bước 3/4:</b> Quy ngược lên toàn bộ hai phần hỗn hợp <code>Y</code>: tổng số mol sắt là <code>n(Fe) = 2 × 0.150 = 0.30 mol ⇒ n(Fe₂O₃ ban đầu) = 0.15 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nhân với <code>M(Fe₂O₃) = 160 g/mol</code> xác định khối lượng sắt(III) oxit ban đầu bằng <b>0.15 × 160 = 24 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['202-2'] = (el) => mount202(el, {
@@ -3332,6 +3354,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['202-3'] = {
     title: 'Hiệu Suất Nhiệt Nhôm Không Hoàn Toàn 8Al (0.30) + 3Fe₃O₄ (0.12)',
+    guide: 'Kéo thanh trượt hiệu suất phản ứng nhiệt nhôm <code>H%</code> giữa <code>Al</code> và <code>Fe₃O₄</code> để quan sát lượng <code>Al</code> còn dư giải phóng khí <code>H₂</code> trong dung dịch kiềm.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nung <code>0.30 mol Al</code> với <code>0.12 mol Fe₃O₄</code> đạt hiệu suất <code>H%</code> rồi đo <code>Al</code> dư bằng <code>NaOH</code>.',
       '👣 <b>Bước 1/4:</b> So sánh chất giới hạn: <code>0.30 ÷ 8 = 0.0375 &lt; 0.12 ÷ 3 = 0.0400</code> ⇒ Hiệu suất tính theo <code>Al</code>!',
@@ -3371,12 +3394,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['202-4'] = {
     title: 'Khử (0.10 Fe₂O₃ + 0.20 CuO) Bằng Hỗn Hợp Khí G (CO, H₂) Có Tỉ Khối 6.2',
+    guide: 'Kéo thanh trượt phần trăm số mol <code>H₂</code> trong hỗn hợp khí khử <code>(CO, H₂)</code> để khớp tỉ khối hơi thực nghiệm và theo dõi lượng hơi nước ngưng tụ sau ống sứ.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Dẫn hỗn hợp khí <code>G (CO + H₂)</code> qua ống đựng <code>0.10 mol Fe₂O₃</code> và <code>0.20 mol CuO</code>.',
-      '👣 <b>Bước 1/4:</b> Tổng nguyên tử oxi cần lấy khỏi hai oxit là <code>∑n(O) = 3(0.10) + 1(0.20) = 0.50 mol = n(G)</code>.',
-      '🔎 <b>Bước 2/4:</b> Từ <code>d(G/H₂) = 6.2 ⇒ M̄(G) = 12.4</code>; đường chéo giữa <code>CO (28)</code> và <code>H₂ (2)</code> cho <code>n(CO) : n(H₂) = 2 : 3</code>.',
-      '⚗️ <b>Bước 3/4:</b> Trong <code>0.50 mol G</code> có <code>0.20 mol CO</code> và <code>0.30 mol H₂ ⇒ n(H₂O) = 0.30 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng hơi nước tạo thành là <b>0.30 × 18 = 5.4 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Luồng khí tổng hợp <code>G (CO, H₂)</code> có tỉ khối <code>d(G/H₂) = 6.2</code> đi qua ống sứ nung nóng khử vừa đủ <code>0.10 mol Fe₂O₃</code> và <code>0.20 mol CuO</code>.',
+      '👣 <b>Bước 1/4:</b> Đếm tổng số mol nguyên tử oxi trong hai oxit kim loại: <code>∑n(O) = 3 × 0.10 + 1 × 0.20 = 0.50 mol</code>, bằng đúng tổng số mol khí khử <code>n(G) = 0.50 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Từ <code>M̄(G) = 6.2 × 2 = 12.4 g/mol</code>, sơ đồ đường chéo giữa <code>CO (28)</code> và <code>H₂ (2)</code> cho tỉ lệ số mol <code>n(CO) : n(H₂) = 10.4 : 15.6 = 2 : 3</code>.',
+      '⚗️ <b>Bước 3/4:</b> Chia <code>0.50 mol</code> hỗn hợp khí <code>G</code> theo tỉ lệ <code>2 : 3</code> được <code>0.20 mol CO</code> và <code>0.30 mol H₂</code>; bảo toàn hiđro cho <code>n(H₂O) = n(H₂) = 0.30 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng hơi nước ngưng tụ ở ống sinh hàn sau phản ứng nặng chính xác <b>0.30 × 18.0 = 5.4 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['202-4'] = (el) => mount202(el, {
@@ -3414,11 +3438,11 @@
 
   // --- TOPIC 203 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_203_co2graph = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị tam giác vuông cân khi sục từ từ khí <code>CO₂</code> vào <code>0.25 mol Ca(OH)₂</code>.',
-    '👣 <b>Bước 1/4:</b> Đỉnh cực đại đạt <code>0.25 mol CaCO₃↓</code> tại <code>n(CO₂) = 0.25</code>; kết tủa tan hết về <code>0</code> tại <code>n(OH⁻) = 0.50 mol</code>.',
-    '🔎 <b>Bước 2/4:</b> Kẻ đường ngang <code>n(↓) = 15.0 ÷ 100 = 0.15 mol</code> cắt đồ thị tại 2 điểm đối xứng.',
-    '📐 <b>Bước 3/4:</b> Chọn giao điểm ở nhánh phải (nhánh hòa tan bớt tủa): <code>n(CO₂) = n(OH⁻) − n(↓)</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Số mol <code>CO₂</code> đã sục vào bình là <b>0.50 − 0.15 = 0.35 mol</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị kết tủa dạng tam giác vuông cân đối xứng khi sục từ từ khí <code>CO₂</code> vào dung dịch chứa <code>0.25 mol Ca(OH)₂</code>.',
+    '👣 <b>Bước 1/4:</b> Đỉnh tam giác đạt cực đại <code>0.25 mol CaCO₃↓</code> tại <code>n(CO₂) = 0.25 mol</code> và kết tủa tan sạch về <code>0</code> tại mốc <code>n(OH⁻) = 0.50 mol</code>.',
+    '🔎 <b>Bước 2/4:</b> Kẻ đường chuẩn nằm ngang ở mức <code>n(↓) = 15.0 ÷ 100 = 0.15 mol</code> cắt hai sườn tam giác tại hai hoành độ đối xứng nhau.',
+    '📐 <b>Bước 3/4:</b> Đối chiếu điều kiện lượng khí lớn nhất (nhánh phải đang hòa tan kết tủa thành <code>Ca(HCO₃)₂</code>): áp dụng <code>n(CO₂) = n(OH⁻) − n(CaCO₃↓)</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Hoành độ giao điểm bên phải xác định lượng khí đã sục vào bình là <b>0.50 − 0.15 = 0.35 mol CO₂</b>!'
   ];
   window.VIZ_REGISTRY.chem_203_co2graph = (el) => mountGraphTitration(el, {
     graphTitle: 'Đồ Thị Tam Giác Cân n(CaCO₃↓) Theo n(CO₂)',
@@ -3439,12 +3463,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['203-2'] = {
     title: 'Đồ Thị Hình Thang Cân Khi Sục CO₂ Vào Hỗn Hợp Ba(OH)₂ & NaOH',
+    guide: 'Kéo thanh trượt số mol khí <code>CO₂</code> sục vào hỗn hợp kiềm <code>Ba(OH)₂ + NaOH</code> để quan sát điểm chạy dọc ba miền của đồ thị kết tủa hình thang cân.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị hình thang cân của <code>0.15 mol Ba(OH)₂ + 0.20 mol NaOH</code> (tổng <code>n(OH⁻) = 0.50 mol</code>).',
-      '👣 <b>Bước 1/4:</b> Đỉnh phẳng hình thang kéo dài từ <code>0.15</code> đến <code>0.50 − 0.15 = 0.35 mol CO₂</code>.',
-      '🔎 <b>Bước 2/4:</b> Tại <code>n(CO₂) = 0.42 mol</code> (nằm trên sườn dốc xuống <code>0.35 → 0.50</code>): <code>n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol</code>.',
-      '⚗️ <b>Bước 3/4:</b> So sánh <code>min(n(Ba²⁺), n(CO₃²⁻)) = min(0.15, 0.08) = 0.08 mol BaCO₃↓</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng kết tủa thu được là <b>0.08 × 197 = 15.76 g BaCO₃</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị kết tủa hình thang cân đặc trưng khi sục khí <code>CO₂</code> từ từ vào bình chứa <code>0.15 mol Ba(OH)₂</code> và <code>0.20 mol NaOH</code> (<code>∑OH⁻ = 0.50 mol</code>).',
+      '👣 <b>Bước 1/4:</b> Quan sát ba đoạn trên đồ thị: kết tủa đạt đỉnh <code>0.15 mol</code> tại <code>0.15 mol CO₂</code> và giữ thềm phẳng ngang suốt tới <code>0.50 − 0.15 = 0.35 mol CO₂</code> (nhờ <code>NaOH</code> đệm!).',
+      '🔎 <b>Bước 2/4:</b> Tại hoành độ <code>n(CO₂) = 0.42 mol</code> nằm trên sườn dốc xuống (<code>0.35 → 0.50</code>), lượng ion cacbonat còn lại là <code>n(CO₃²⁻) = 0.50 − 0.42 = 0.08 mol</code>.',
+      '⚗️ <b>Bước 3/4:</b> Đối chiếu chất giới hạn tạo tủa trong bình giữa <code>Ba²⁺ (0.15 mol)</code> và <code>CO₃²⁻ (0.08 mol)</code> cho <code>n(BaCO₃↓) = min(0.15, 0.08) = 0.08 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nhân với khối lượng mol <code>M(BaCO₃) = 197 g/mol</code> thu được lượng kết tủa trắng là <b>0.08 × 197 = 15.76 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['203-2'] = (el) => mountGraphTitration(el, {
@@ -3466,12 +3491,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['203-3'] = {
     title: 'Đồ Thị Có Đoạn Trễ Khi Nhỏ Từ Từ HCl Vào (0.20 Na₂CO₃ + 0.15 NaHCO₃)',
+    guide: 'Kéo thanh trượt số mol <code>HCl</code> nhỏ rất từ từ vào cốc chứa hỗn hợp <code>CO₃²⁻</code> và <code>HCO₃⁻</code> để quan sát đoạn trễ không thoát khí và giai đoạn sủi bọt <code>CO₂</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ rất từ từ từng giọt <code>HCl</code> vào hỗn hợp <code>0.20 mol CO₃²⁻</code> và <code>0.15 mol HCO₃⁻</code>.',
-      '👣 <b>Bước 1/4:</b> Đoạn trễ <code>0 → 0.20 mol HCl</code> hoàn toàn chưa có bọt khí vì <code>H⁺ + CO₃²⁻ ⟶ HCO₃⁻</code>!',
-      '🔎 <b>Bước 2/4:</b> Hết nấc 1, cốc chứa tổng <code>0.20 + 0.15 = 0.35 mol HCO₃⁻</code>.',
-      '⚗️ <b>Bước 3/4:</b> Từ <code>0.20</code> đến <code>0.35 mol HCl</code>, phần axit dư <code>0.35 − 0.20 = 0.15 mol</code> đẩy khí <code>CO₂↑</code> tỉ lệ <code>1 : 1</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Số mol khí <code>CO₂</code> thoát ra là <b>0.15 mol</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Buret nhỏ rất từ từ từng giọt axit <code>HCl</code> kèm khuấy đều vào cốc chứa hỗn hợp muối cacbonat (<code>0.20 mol CO₃²⁻</code>) và hiđrocacbonat ban đầu.',
+      '👣 <b>Bước 1/4:</b> Quan sát đoạn trễ nằm ngang <code>0 → 0.20 mol HCl</code> trên đồ thị: chưa hề có bọt khí thoát ra vì <code>H⁺</code> ưu tiên chuyển <code>CO₃²⁻</code> thành <code>HCO₃⁻</code>!',
+      '🔎 <b>Bước 2/4:</b> Kết thúc giai đoạn chuyển hóa nấc một tại mốc <code>0.20 mol HCl</code>, toàn bộ muối trong cốc đã quy tụ thành tổng cộng <code>0.20 + 0.15 = 0.35 mol HCO₃⁻</code>.',
+      '⚗️ <b>Bước 3/4:</b> Nhỏ tiếp từ mốc <code>0.20</code> tới hết <code>0.35 mol HCl</code>, phần axit còn lại <code>0.35 − 0.20 = 0.15 mol H⁺</code> phản ứng tỉ lệ <code>1 : 1</code> giải phóng bọt khí <code>CO₂↑</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Đồ thị thể tích khí chạm mốc cuối với tổng lượng khí cacbon đioxit thoát ra bằng <b>0.15 mol CO₂</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['203-3'] = (el) => mountGraphTitration(el, {
@@ -3494,6 +3520,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['203-4'] = {
     title: 'So Sánh Hai Đường Đồ Thị Đảo Chiều: HCl Vào X (Nét Đứt) vs X Vào HCl (Nét Liền)',
+    guide: 'Kéo thanh trượt số mol <code>HCl</code> để đối chiếu trực tiếp hai đường đồ thị thoát khí <code>CO₂</code> khi đảo ngược thứ tự nhỏ giọt giữa dung dịch axit và hỗn hợp muối cacbonat.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đối chiếu trực tiếp hai cơ chế: TN1 nối tiếp có đoạn trễ (tím đứt) và TN2 đồng thời từ gốc O (xanh liền).',
       '👣 <b>Bước 1/4:</b> Từ TN1 (<code>0.30 mol HCl</code> cho <code>0.14 mol CO₂</code>, còn <code>HCO₃⁻</code>) giải ra <code>a = 0.30 − 0.14 = 0.16 mol K₂CO₃</code>.',
@@ -3523,11 +3550,11 @@
 
   // --- TOPIC 204 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_204_al3graph = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị tam giác lệch <code>3 : 1</code> khi nhỏ từ từ dung dịch <code>NaOH</code> vào <code>0.20 mol AlCl₃</code>.',
-    '👣 <b>Bước 1/4:</b> Nhánh trái tăng chậm đến đỉnh <code>0.20 mol ↓</code> tại <code>0.60 mol OH⁻</code>; nhánh phải tan dốc đứng về <code>0</code> tại <code>0.80 mol OH⁻</code>.',
-    '🔎 <b>Bước 2/4:</b> Kẻ đường ngang ứng với <code>11.7 ÷ 78 = 0.15 mol Al(OH)₃↓</code>.',
-    '📐 <b>Bước 3/4:</b> Ở nhánh hòa tan một phần kết tủa: <code>n(NaOH) = 4 × n(Al³⁺) − n(↓) = 0.80 − 0.15</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng kiềm đã dùng ở nhánh phải là <b>0.65 mol NaOH</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị tam giác lệch tỉ lệ độ dốc <code>3 : 1</code> khi nhỏ từ từ dung dịch kiềm <code>NaOH</code> vào cốc chứa <code>0.20 mol AlCl₃</code>.',
+    '👣 <b>Bước 1/4:</b> Nhánh trái tăng thoải tới đỉnh <code>0.20 mol ↓</code> tại <code>0.60 mol OH⁻</code>; nhánh phải hòa tan dốc đứng về <code>0</code> tại <code>4 × 0.20 = 0.80 mol OH⁻</code>.',
+    '🔎 <b>Bước 2/4:</b> Đổi khối lượng kết tủa keo trắng <code>11.7 g ÷ 78 g/mol = 0.15 mol Al(OH)₃↓</code> rồi kẻ đường ngang cắt hai sườn đồ thị.',
+    '📐 <b>Bước 3/4:</b> Tại giao điểm nhánh phải (đã tạo phức tan <code>[Al(OH)₄]⁻</code> một phần), áp dụng hệ thức <code>n(NaOH) = 4 · n(Al³⁺) − n(Al(OH)₃↓)</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lượng kiềm cực đại trên nhánh hòa tan để còn <code>11.7 g</code> kết tủa là <b>0.80 − 0.15 = 0.65 mol NaOH</b>!'
   ];
   window.VIZ_REGISTRY.chem_204_al3graph = (el) => mountGraphTitration(el, {
     graphTitle: 'Đồ Thị Tam Giác Lệch 3 : 1 n(Al(OH)₃↓) Theo n(NaOH)',
@@ -3548,12 +3575,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['204-2'] = {
     title: 'Đồ Thị Dịch Pha Khi Nhỏ NaOH 2.0 M Vào (0.12 HCl + 0.18 AlCl₃)',
+    guide: 'Kéo thanh trượt số mol <code>NaOH</code> nhỏ vào dung dịch <code>(HCl + AlCl₃)</code> để quan sát đoạn trễ trung hòa axit đầu tiên và sự dịch pha toàn bộ tam giác kết tủa lưỡng tính sang phải.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đoạn phẳng đầu <code>0 → 0.12 mol NaOH</code> dùng để trung hòa hết axit <code>HCl</code> trước khi tạo tủa.',
-      '👣 <b>Bước 1/4:</b> Toàn bộ tam giác lệch <code>3 : 1</code> của <code>0.18 mol Al³⁺</code> được tịnh tiến sang phải <code>+0.12 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Để lượng <code>NaOH</code> lớn nhất mà còn <code>0.10 mol ↓</code>, chọn giao điểm ở nhánh dốc bên phải.',
-      '⚡ <b>Bước 3/4:</b> Bảo toàn điện tích: <code>n(Na⁺) = n(Cl⁻) + n(AlO₂⁻) = (0.12 + 0.54) + (0.18 − 0.10) = 0.74 mol</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Thể tích lớn nhất của <code>NaOH 2.0 M</code> là <b>0.74 ÷ 2.0 = 370 mL</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị kết tủa có đoạn trễ phẳng đầu tiên <code>0 → 0.12 mol NaOH</code> do kiềm phải trung hòa hết axit mạnh <code>HCl</code> trước khi gặp <code>Al³⁺</code>.',
+      '👣 <b>Bước 1/4:</b> Toàn bộ hình tam giác lệch tỉ lệ <code>3 : 1</code> của <code>0.18 mol AlCl₃</code> trên hệ trục tọa độ bị tịnh tiến nguyên vẹn sang bên phải một đoạn <code>+0.12 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Để thể tích <code>NaOH</code> đạt giá trị cực đại mà vẫn thu được <code>0.10 mol Al(OH)₃↓</code>, gióng đường ngang chọn giao điểm nằm trên sườn hòa tan bên phải.',
+      '⚡ <b>Bước 3/4:</b> Kiểm chứng bằng bảo toàn điện tích dung dịch sau lọc: <code>n(Na⁺) = n(Cl⁻) + n([Al(OH)₄]⁻) = (0.12 + 3×0.18) + (0.18 − 0.10) = 0.74 mol</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chia tổng số mol kiềm cho nồng độ <code>2.0 M</code> chốt thể tích lớn nhất cần dùng là <b>0.74 ÷ 2.0 = 370 mL</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['204-2'] = (el) => mountGraphTitration(el, {
@@ -3575,12 +3603,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['204-3'] = {
     title: 'Đồ Thị Lật Gương 1 : 3 Khi Nhỏ HCl Vào (0.10 NaOH + 0.24 NaAlO₂)',
+    guide: 'Kéo thanh trượt số mol <code>HCl</code> nhỏ vào hỗn hợp <code>(NaOH + NaAlO₂)</code> để quan sát đồ thị tam giác lật gương với sườn tạo tủa dốc <code>1:1</code> và sườn hòa tan thoải <code>3:1</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ axit <code>HCl</code> vào kiềm và muối aluminat: sườn tăng rất dốc (<code>1:1</code>), sườn tan thoải dài (<code>3:1</code>)!',
-      '👣 <b>Bước 1/4:</b> Trung hòa <code>0.10 mol NaOH</code> trước, sau đó lên đỉnh cực đại <code>0.24 mol ↓</code> tại <code>0.10 + 0.24 = 0.34 mol HCl</code>.',
-      '🔎 <b>Bước 2/4:</b> Đổi <code>12.48 g Al(OH)₃ = 0.16 mol ↓</code> (đã tan bớt <code>0.24 − 0.16 = 0.08 mol ↓</code>).',
-      '📐 <b>Bước 3/4:</b> Hòa tan mỗi mol <code>Al(OH)₃</code> tốn tới <b><code>3 mol H⁺</code></b> ⇒ Tốn thêm <code>3 × 0.08 = 0.24 mol HCl</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Số mol <code>HCl</code> lớn nhất là <b>0.34 + 0.24 = 0.58 mol</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị khi nhỏ axit <code>HCl</code> vào hỗn hợp <code>(0.10 NaOH + 0.24 NaAlO₂)</code> có dạng lật gương: sườn tạo tủa dốc <code>1:1</code>, sườn tan thoải <code>3:1</code>!',
+      '👣 <b>Bước 1/4:</b> Axit trung hòa <code>0.10 mol NaOH</code> ở đoạn trễ đầu, rồi đẩy kết tủa vọt lên đỉnh cực đại <code>0.24 mol Al(OH)₃↓</code> tại mốc <code>0.10 + 0.24 = 0.34 mol HCl</code>.',
+      '🔎 <b>Bước 2/4:</b> Đổi lượng kết tủa mục tiêu <code>12.48 g ÷ 78 = 0.16 mol ↓</code>; trên nhánh phải, phần kết tủa đã bị axit hòa tan bớt là <code>0.24 − 0.16 = 0.08 mol</code>.',
+      '📐 <b>Bước 3/4:</b> Theo phương trình <code>Al(OH)₃ + 3H⁺ ⟶ Al³⁺ + 3H₂O</code>, hòa tan <code>0.08 mol</code> kết tủa tiêu tốn thêm <code>3 × 0.08 = 0.24 mol HCl</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng lượng axit chạm đỉnh với lượng axit hòa tan bớt tủa cho giá trị lớn nhất <b>n(HCl) = 0.34 + 0.24 = 0.58 mol</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['204-3'] = (el) => mountGraphTitration(el, {
@@ -3602,12 +3631,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['204-4'] = {
     title: 'Đồ Thị Khối Lượng Kết Tủa Kép BaSO₄ + Al(OH)₃ Khi Nhỏ Ba(OH)₂ Vào Al₂(SO₄)₃',
+    guide: 'Kéo thanh trượt số mol <code>Ba(OH)₂</code> thêm vào dung dịch <code>Al₂(SO₄)₃</code> để theo dõi sự chồng chập giữa nền kết tủa bền <code>BaSO₄</code> và đỉnh kết tủa lưỡng tính <code>Al(OH)₃</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát tổng khối lượng hai kết tủa <code>m(BaSO₄ + Al(OH)₃)</code> theo số mol <code>Ba(OH)₂</code>.',
-      '👣 <b>Bước 1/4:</b> Đỉnh khối lượng đạt <code>85.50 g</code> tại <code>0.30 mol Ba(OH)₂</code> (khi vừa đủ cả <code>0.30 BaSO₄</code> lẫn <code>0.20 Al(OH)₃</code>).',
-      '🔎 <b>Bước 2/4:</b> Từ <code>0.30 → 0.40 mol Ba(OH)₂</code>: <code>BaSO₄ (69.90 g)</code> giữ nguyên bất diệt, còn <code>Al(OH)₃</code> bị <code>OH⁻</code> dư hòa tan dần!',
-      '⚗️ <b>Bước 3/4:</b> Tại <code>0.36 mol Ba(OH)₂ (0.72 mol OH⁻)</code>: <code>n(Al(OH)₃ còn) = 4(0.20) − 0.72 = 0.08 mol (6.24 g)</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng khối lượng kết tủa bằng <b>69.90 + 6.24 = 76.14 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đồ thị tổ hợp tổng khối lượng kết tủa kép <code>m(BaSO₄ + Al(OH)₃)</code> biến thiên theo số mol <code>Ba(OH)₂</code> nhỏ vào <code>0.10 mol Al₂(SO₄)₃</code>.',
+      '👣 <b>Bước 1/4:</b> Đường tổng khối lượng chạm đỉnh cao nhất <code>85.50 g</code> tại <code>0.30 mol Ba(OH)₂</code>, nơi tạo đồng thời cực đại <code>0.30 mol BaSO₄</code> và <code>0.20 mol Al(OH)₃</code>.',
+      '🔎 <b>Bước 2/4:</b> Trong miền <code>0.30 → 0.40 mol Ba(OH)₂</code>, nền kết tủa <code>BaSO₄ (69.90 g)</code> trơ với kiềm giữ phẳng, chỉ riêng phần <code>Al(OH)₃</code> bị <code>OH⁻</code> hòa tan dần!',
+      '⚗️ <b>Bước 3/4:</b> Tại vạch <code>0.36 mol Ba(OH)₂ (0.72 mol OH⁻)</code>, lượng hiđroxit nhôm còn lại là <code>n(Al(OH)₃) = 4 × 0.20 − 0.72 = 0.08 mol (6.24 g)</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cộng hai pha rắn không tan trong cốc thu được tổng khối lượng kết tủa bằng <b>69.90 + 6.24 = 76.14 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['204-4'] = (el) => mountGraphTitration(el, {
@@ -3634,11 +3664,11 @@
 
   // --- TOPIC 205 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_205_ester = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thử nghiệm cắt liên kết các đồng phân este <code>C₄H₈O₂ (0.15 mol)</code> bằng <code>0.20 mol NaOH</code>.',
-    '👣 <b>Bước 1/4:</b> Xà phòng hóa este đơn chức của ancol tỉ lệ <code>1 : 1</code>, không sinh nước tự do: <code>E + NaOH ⟶ RCOONa + R′OH</code>.',
-    '🔎 <b>Bước 2/4:</b> Chất rắn khan <code>14.3 g</code> gộp cả muối <code>RCOONa (0.15 mol)</code> lẫn <code>NaOH</code> dư (<code>0.05 mol = 2.0 g</code>).',
-    '⚖️ <b>Bước 3/4:</b> Bảo toàn khối lượng: <code>m(ancol) = 13.2 + 0.20 × 40 − 14.3 = 6.9 g</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phân tử khối ancol bằng <b>6.9 ÷ 0.15 = 46 g/mol</b> (<code>C₂H₅OH</code>)!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mô phỏng đun hồi lưu cắt liên kết este của <code>13.2 g C₄H₈O₂ (0.15 mol)</code> bằng dung dịch chứa <code>0.20 mol NaOH</code> lấy dư.',
+    '👣 <b>Bước 1/4:</b> Phản ứng xà phòng hóa este đơn chức mạch hở diễn ra tỉ lệ <code>1 : 1</code> không sinh nước: <code>RCOOR′ + NaOH ⟶ RCOONa + R′OH</code>.',
+    '🔎 <b>Bước 2/4:</b> Quan sát chén cô cạn: <code>14.3 g</code> chất rắn khan chứa đồng thời <code>0.15 mol</code> muối <code>RCOONa</code> và <code>0.05 mol NaOH</code> còn dư (<code>2.0 g</code>).',
+    '⚖️ <b>Bước 3/4:</b> Áp dụng Định luật Bảo toàn Khối lượng toàn hệ: <code>m(ancol R′OH) = m(este) + m(NaOH ban đầu) − m(rắn khan) = 13.2 + 8.0 − 14.3 = 6.9 g</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chia cho <code>0.15 mol</code> este phản ứng thu được khối lượng mol ancol là <b>M(R′OH) = 6.9 ÷ 0.15 = 46 g/mol</b> (<code>C₂H₅OH</code>)!'
   ];
   window.VIZ_REGISTRY.chem_205_ester = (el) => mount205(el, {
     labHeading: 'Thủy Phân Este C₄H₈O₂ (13.2 g = 0.15 mol) Với 0.20 mol NaOH',
@@ -3678,12 +3708,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['205-2'] = {
     title: 'Xà Phòng Hóa Chất Béo Triglixerit (44.5 g) Tỉ Lệ 1 : 3 Tạo Glixerol',
+    guide: 'Kéo thanh trượt tiến độ xà phòng hóa phân tử triglixerit bằng dung dịch <code>NaOH</code> để quan sát quá trình cắt đồng thời 3 liên kết este giải phóng glixerol và muối xà phòng.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Cắt đồng thời 3 liên kết este trong phân tử chất béo <code>(RCOO)₃C₃H₅</code> bằng dung dịch <code>NaOH</code>.',
-      '👣 <b>Bước 1/4:</b> Từ <code>4.60 g</code> glixerol (<code>M = 92</code>) tìm được <code>n(glixerol) = 0.050 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Hệ số tỉ lượng bắt buộc của trieste: <code>n(NaOH) = 3 × n(glixerol) = 0.150 mol (6.00 g)</code>!',
-      '⚖️ <b>Bước 3/4:</b> Bảo toàn khối lượng: <code>m(muối) = 44.5 + 6.00 − 4.60</code> (hoặc tăng giảm khối lượng <code>+28 × 0.050</code>).',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng muối xà phòng khan là <b>45.9 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bình đun xà phòng hóa cắt đồng thời ba nhóm chức este của <code>44.5 g</code> chất béo trung tính <code>(RCOO)₃C₃H₅</code> bằng lượng vừa đủ <code>NaOH</code>.',
+      '👣 <b>Bước 1/4:</b> Đọc lượng ancol đa chức tách ra ở lớp dưới: <code>4.60 g</code> glixerol <code>C₃H₅(OH)₃ (M = 92.0 g/mol)</code> tương ứng với <code>n(glixerol) = 0.050 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Theo hợp thức bắt buộc <code>1 : 3</code> của phân tử triglixerit, số mol kiềm đã phản ứng vừa đủ là <code>n(NaOH) = 3 × 0.050 = 0.150 mol (6.00 g)</code>!',
+      '⚖️ <b>Bước 3/4:</b> Áp dụng Định luật Bảo toàn Khối lượng cho toàn nồi xà phòng: <code>m(muối) = m(chất béo) + m(NaOH) − m(glixerol) = 44.5 + 6.00 − 4.60</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Cô cạn hỗn hợp sau phản ứng thu được khối lượng muối xà phòng khan bằng <b>45.9 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['205-2'] = (el) => mount205(el, {
@@ -3716,12 +3747,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['205-3'] = {
     title: 'Bộ Sưu Tập Đầy Đủ Các Đồng Phân Đơn Chức Mạch Hở C₄H₈O₂ Tác Dụng NaOH',
+    guide: 'Kéo thanh trượt mở khóa lần lượt các khung mạch cacbon và vị trí nhóm chức <code>–COOH / –COO–</code> của <code>C₄H₈O₂</code> có khả năng phản ứng với dung dịch <code>NaOH</code> đun nóng.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Duyệt từng cấu tạo mạch cacbon và vị trí nhóm chức của <code>C₄H₈O₂ (k = 1)</code>.',
-      '👣 <b>Bước 1/4:</b> Họ Axit cacboxylic <code>C₃H₇−COOH</code> có <b>2</b> đồng phân (mạch thẳng butanoic và mạch nhánh isobutyric).',
-      '🔎 <b>Bước 2/4:</b> Họ Este fomat <code>H−COO−C₃H₇</code> cũng có <b>2</b> đồng phân tương ứng với 2 gốc propyl.',
-      '📐 <b>Bước 3/4:</b> Dịch tiếp nhóm <code>−COO−</code> sang phải có thêm <b>1</b> axetat (<code>CH₃COOC₂H₅</code>) và <b>1</b> propionat (<code>C₂H₅COOCH₃</code>).',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Có tổng cộng <b>2 + 4 = 6 đồng phân</b> cấu tạo thỏa mãn!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bảng phân loại đồng phân cấu tạo mở khóa lần lượt các mạch cacbon đơn chức mạch hở của <code>C₄H₈O₂ (DBE = 1)</code> tác dụng được với <code>NaOH</code>.',
+      '👣 <b>Bước 1/4:</b> Nhóm thứ nhất là họ axit cacboxylic <code>C₃H₇–COOH</code>: gốc propyl có <b>2</b> dạng mạch (thẳng <i>n-propyl</i> và nhánh <i>isopropyl</i>) cho <b>2</b> axit.',
+      '🔎 <b>Bước 2/4:</b> Nhóm thứ hai bắt đầu họ este với đầu fomat <code>H–COO–C₃H₇</code>: gốc ancol <code>C₃H₇–</code> cũng phân nhánh thành <b>2</b> đồng phân este fomat.',
+      '📐 <b>Bước 3/4:</b> Dịch chuyển nhóm chức <code>–COO–</code> sang giữa mạch cacbon thu thêm <b>1</b> este axetat (<code>CH₃COOC₂H₅</code>) và <b>1</b> este propionat (<code>C₂H₅COOCH₃</code>).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng hợp cả hai họ axit và este mạch hở thu được chính xác <b>2 + 4 = 6 đồng phân</b> cấu tạo!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['205-3'] = (el) => mount205(el, {
@@ -3758,12 +3790,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['205-4'] = {
     title: 'Xà Phòng Hóa Este Của Phenol CH₃COOC₆H₅ (Tỉ Lệ 1 : 2 Sinh 2 Muối + H₂O)',
+    guide: 'Kéo thanh trượt số mol <code>NaOH</code> tác dụng với phenyl axetat để quan sát hai nấc phản ứng liên tiếp tạo hai muối hữu cơ kèm sự tách phân tử <code>H₂O</code> bay hơi khi cô cạn.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đun <code>0.15 mol</code> phenyl axetat <code>CH₃COOC₆H₅ (M = 136)</code> với <code>0.40 mol NaOH</code>.',
-      '👣 <b>Bước 1/4:</b> Nhát cắt thứ nhất tiêu tốn <code>0.15 mol NaOH</code> tạo <code>CH₃COONa</code> và giải phóng phenol <code>C₆H₅OH</code>.',
-      '🔎 <b>Bước 2/4:</b> Phenol sinh ra trung hòa tiếp <code>0.15 mol NaOH</code> thứ hai tạo <code>C₆H₅ONa</code> và <b><code>0.15 mol H₂O</code></b>!',
-      '⚖️ <b>Bước 3/4:</b> Khi cô cạn, <code>0.15 mol H₂O (2.7 g)</code> bay hơi đi mất! Còn lại hai muối và <code>0.10 mol NaOH</code> dư.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng rắn khan bằng <b>20.4 + 16.0 − 2.7 = 33.7 g</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mô phỏng đun nóng <code>0.15 mol</code> este thơm phenyl axetat <code>CH₃COOC₆H₅ (M = 136 g/mol, nặng 20.4 g)</code> với dung dịch chứa <code>0.40 mol NaOH</code>.',
+      '👣 <b>Bước 1/4:</b> Nấc cắt este đầu tiên tiêu thụ <code>0.15 mol NaOH</code> tạo ra muối natri axetat <code>CH₃COONa</code> và giải phóng vòng phenol tự do <code>C₆H₅OH</code>.',
+      '🔎 <b>Bước 2/4:</b> Vì phenol có tính axit yếu, nó phản ứng ngay lập tức với <code>0.15 mol NaOH</code> thứ hai tạo muối <code>C₆H₅ONa</code> kèm theo <b><code>0.15 mol H₂O</code></b>!',
+      '⚖️ <b>Bước 3/4:</b> Khi cô cạn chén sứ, <code>0.15 mol H₂O (2.70 g)</code> bay hơi thoát khỏi hệ, để lại hai muối hữu cơ cùng <code>0.40 − 0.30 = 0.10 mol NaOH</code> dư.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Bảo toàn khối lượng cho lượng chất rắn khan thu được là <b>20.4 + 0.40×40 − 2.7 = 33.7 g</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['205-4'] = (el) => mount205(el, {
@@ -3797,11 +3830,11 @@
 
   // --- TOPIC 206 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_206_ident = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Ma trận phản ứng chéo <code>4 × 4</code> của 4 ống nghiệm mất nhãn <code>(I), (II), (III), (IV)</code>.',
-    '👣 <b>Bước 1/4:</b> Trong bộ <code>{Na₂CO₃, HCl, BaCl₂, NaCl}</code>, chỉ có 2 phản ứng sinh hiện tượng là <code>CO₂↑</code> và <code>BaCO₃↓</code>.',
-    '🔎 <b>Bước 2/4:</b> Ống <code>(I)</code> là nút giao duy nhất sở hữu đồng thời <b>cả bọt khí <code>↑</code> lẫn kết tủa trắng <code>↓</code></b>!',
-    '🧪 <b>Bước 3/4:</b> Định danh toàn bảng: <code>(I) = Na₂CO₃</code>, <code>(II) = HCl</code>, <code>(III) = BaCl₂</code>, <code>(IV) = NaCl</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Phân tử khối của <code>Na₂CO₃</code> trong ống <code>(I)</code> bằng <b>106 g/mol</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bảng ma trận nhỏ chéo <code>4 × 4</code> giữa bốn ống nghiệm mất nhãn <code>(I), (II), (III), (IV)</code> không dùng thêm thuốc thử ngoài.',
+    '👣 <b>Bước 1/4:</b> Trong tập chất <code>{Na₂CO₃, HCl, BaCl₂, NaCl}</code>, chỉ có hai cặp tương tác tạo dấu hiệu quan sát được là sủi bọt <code>CO₂↑</code> và kết tủa trắng <code>BaCO₃↓</code>.',
+    '🔎 <b>Bước 2/4:</b> Dò hàng ngang của ống <code>(I)</code> trên bảng ma trận: đây là hàng duy nhất xuất hiện đồng thời <b>cả ô sủi khí <code>↑</code> lẫn ô kết tủa trắng <code>↓</code></b>!',
+    '🧪 <b>Bước 3/4:</b> Khóa danh tính từng lọ từ hàng <code>(I)</code>: <code>(I) = Na₂CO₃</code>, lọ sủi khí <code>(II) = HCl</code>, lọ tạo tủa <code>(III) = BaCl₂</code> và lọ trơ <code>(IV) = NaCl</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Muối <code>Na₂CO₃</code> trong ống nghiệm <code>(I)</code> có khối lượng mol phân tử bằng <b>2×23 + 12 + 3×16 = 106 g/mol</b>!'
   ];
   window.VIZ_REGISTRY.chem_206_ident = (el) => mount206(el, {
     mode: 'matrix',
@@ -3826,12 +3859,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['206-2'] = {
     title: 'Phân Tích Nhiệt Tách Nước Tinh Thể Muối Epsom MgSO₄·nH₂O (24.6 g → 12.0 g)',
+    guide: 'Kéo thanh trượt thử chỉ số phân tử nước kết tinh <code>n</code> bao quanh mạng lưới <code>MgSO₄</code> để khớp đồng thời khối lượng tinh thể muối Epsom trước và sau khi sấy khan.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thử nghiệm số phân tử nước kết tinh <code>n</code> bao quanh đơn vị muối khan <code>MgSO₄</code>.',
-      '👣 <b>Bước 1/4:</b> Lượng muối khan còn lại sau sấy <code>250 °C</code> là <code>12.0 g MgSO₄ (M = 120) ⇒ 0.10 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Lượng nước kết tinh bay hơi là <code>24.6 − 12.0 = 12.6 g H₂O ⇒ 12.6 ÷ 18 = 0.70 mol</code>.',
-      '📐 <b>Bước 3/4:</b> Lập tỉ số tỉ lượng tinh thể <code>n = n(H₂O) ÷ n(MgSO₄) = 0.70 ÷ 0.10</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chỉ số nước kết tinh là <b>n = 7</b> (<code>MgSO₄·7H₂O</code>)!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chén sứ nung <code>24.6 g</code> tinh thể muối Epsom <code>MgSO₄·nH₂O</code> ở <code>250 °C</code> làm các phân tử nước kết tinh tách khỏi mạng tinh thể.',
+      '👣 <b>Bước 1/4:</b> Cân điện tử hiển thị bã rắn khan không đổi ở <code>12.0 g MgSO₄ (M = 120 g/mol)</code>, xác định số mol muối khan <code>n(MgSO₄) = 12.0 ÷ 120 = 0.10 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Bảo toàn khối lượng xác định lượng hơi nước đã thoát ra khỏi chén nung: <code>m(H₂O) = 24.6 − 12.0 = 12.6 g ⇒ n(H₂O) = 12.6 ÷ 18.0 = 0.70 mol</code>.',
+      '📐 <b>Bước 3/4:</b> Đối chiếu tỉ số hợp thức giữa số mol nước kết tinh và số mol phân tử muối khan: <code>n = n(H₂O) ÷ n(MgSO₄) = 0.70 ÷ 0.10</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tinh thể muối Epsom có chỉ số nước kết tinh nguyên bằng <b>n = 7</b> (công thức <code>MgSO₄·7H₂O</code>)!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['206-2'] = (el) => mount206(el, {
@@ -3860,12 +3894,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['206-3'] = {
     title: 'Ma Trận 5 × 5 & Phép Thử Bậc 2 Phá Đối Xứng Cặp (Na₂CO₃, H₂SO₄)',
+    guide: 'Kéo thanh trượt duyệt qua 5 lọ mất nhãn trên bảng ma trận phản ứng chéo <code>5 × 5</code> để phân tích chữ ký hiện tượng sơ cấp và phép thử axit hóa kết tủa bậc hai.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Ma trận <code>5 × 5</code> cho thấy lọ <code>(B)</code> và <code>(C)</code> có cùng chữ ký sơ cấp <code>(1↓ + 1↑ không mùi)</code>!',
-      '👣 <b>Bước 1/4:</b> Nhận diện ngay lọ <code>(A)</code> là <code>Ba(OH)₂</code> nhờ chữ ký độc nhất <code>1(↓+↑khai) + 2(↓)</code>.',
-      '🔎 <b>Bước 2/4:</b> Hai kết tủa trắng của <code>(B), (C)</code> với <code>Ba(OH)₂</code> là <code>BaCO₃↓</code> và <code>BaSO₄↓</code>.',
-      '🧪 <b>Bước 3/4:</b> Kết tủa của <code>(A)+(B)</code> sủi khí tan trong dung dịch <code>(C)</code> ⇒ Kết tủa là <code>BaCO₃</code>, vậy <code>(B)=Na₂CO₃</code> và <code>(C)=H₂SO₄</code>!',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Lọ <code>(C)</code> chứa <code>H₂SO₄</code> có phân tử khối <b>98 g/mol</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bảng ma trận nhỏ chéo <code>5 × 5</code> làm lộ diện cặp lọ đối xứng <code>(B)</code> và <code>(C)</code> có cùng thống kê sơ cấp <code>(1 kết tủa ↓ + 1 khí không mùi ↑)</code>!',
+      '👣 <b>Bước 1/4:</b> Tách ngay được lọ <code>(A) = Ba(OH)₂</code> nhờ hàng hiện tượng duy nhất có ô vừa kết tủa trắng vừa bốc khí mùi khai <code>NH₃↑</code> với <code>(NH₄)₂SO₄</code>.',
+      '🔎 <b>Bước 2/4:</b> Hai kết tủa trắng sinh ra khi cho <code>(A)</code> lần lượt gặp cặp lọ trùng chữ ký <code>(B), (C)</code> chính là <code>BaCO₃↓</code> và <code>BaSO₄↓</code>.',
+      '🧪 <b>Bước 3/4:</b> Thực hiện phép thử bậc hai: gạn lấy kết tủa của cặp <code>(A)+(B)</code> nhỏ dung dịch <code>(C)</code> vào thấy sủi bọt tan trong suốt ⇒ Tủa là <code>BaCO₃</code>, nên <code>(B) = Na₂CO₃, (C) = H₂SO₄</code>!',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chất tan <code>H₂SO₄</code> đựng trong lọ <code>(C)</code> có khối lượng mol phân tử bằng <b>2×1 + 32 + 4×16 = 98 g/mol</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['206-3'] = (el) => mount206(el, {
@@ -3892,12 +3927,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['206-4'] = {
     title: 'Giải Mã Tinh Thể Phèn Chua KAl(SO₄)₂·xH₂O (23.70 g) Qua Kết Tủa Lưỡng Tính',
+    guide: 'Kéo thanh trượt thử chỉ số nước kết tinh <code>x</code> trong công thức phèn chua <code>KAl(SO₄)₂·xH₂O</code> để khớp số mol ion <code>Al³⁺</code> suy ra từ thí nghiệm kết tủa lưỡng tính.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Thử nghiệm chỉ số nước kết tinh <code>x</code> của tinh thể phèn <code>KAl(SO₄)₂·xH₂O</code>.',
-      '👣 <b>Bước 1/4:</b> Từ nhánh hòa tan kết tủa với <code>0.16 mol NaOH</code> còn <code>3.12 g (0.040 mol) Al(OH)₃↓</code>, tìm số mol <code>Al³⁺</code>.',
-      '🔎 <b>Bước 2/4:</b> Giải <code>0.16 = 4 × n(Al³⁺) − 0.040 ⇒ n(Al³⁺) = 0.050 mol = n(phèn)</code>.',
-      '📐 <b>Bước 3/4:</b> Phân tử khối phèn <code>M = 23.70 ÷ 0.050 = 474 g/mol</code>; trừ <code>M(KAl(SO₄)₂) = 258</code> còn <code>216</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Số phân tử nước kết tinh là <b>x = 216 ÷ 18 = 12</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Sơ đồ hòa tan <code>23.70 g</code> tinh thể phèn chua <code>KAl(SO₄)₂·xH₂O</code> vào nước rồi chuẩn độ tạo kết tủa keo lưỡng tính bằng <code>0.16 mol NaOH</code>.',
+      '👣 <b>Bước 1/4:</b> Lọc cân lượng kết tủa còn lại ở nhánh hòa tan kiềm dư: <code>3.12 g Al(OH)₃ (M = 78 g/mol)</code> ứng với <code>n(Al(OH)₃↓) = 0.040 mol</code>.',
+      '🔎 <b>Bước 2/4:</b> Áp dụng phương trình nhánh phải <code>n(OH⁻) = 4 · n(Al³⁺) − n(↓) ⇒ 0.16 = 4 · n(Al³⁺) − 0.040</code>, giải ra <code>n(Al³⁺) = 0.050 mol = n(phèn)</code>.',
+      '📐 <b>Bước 3/4:</b> Tính khối lượng mol toàn tinh thể phèn: <code>M = 23.70 ÷ 0.050 = 474.0 g/mol</code>; trừ phần muối khan <code>M(KAl(SO₄)₂) = 258.0</code> còn <code>216.0 g/mol</code> nước.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Chia phần khối lượng nước cho <code>18.0 g/mol</code> chốt chỉ số kết tinh của phèn chua là <b>x = 216.0 ÷ 18.0 = 12</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['206-4'] = (el) => mount206(el, {
@@ -5051,11 +5087,11 @@
 
   // --- TOPIC 107 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_107_phind = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ từng lượng <code>HCl</code> dịch vị vào cốc chứa viên kháng axit (<code>290 mg Mg(OH)₂ + 420 mg NaHCO₃</code>) có chỉ thị bắp cải tím anthocyanin.',
-    '👣 <b>Bước 1/4:</b> Đổi khối lượng sang milimol: <code>n(Mg(OH)₂) = 290 ÷ 58.0 = 5.0 mmol</code>.',
-    '🔎 <b>Bước 2/4:</b> Tương tự, lượng natri hiđrocacbonat là <code>n(NaHCO₃) = 420 ÷ 84.0 = 5.0 mmol</code>.',
-    '⚗️ <b>Bước 3/4:</b> Phân biệt hóa trị trung hòa: mỗi <code>Mg(OH)₂</code> nhận <code>2H⁺</code>, còn mỗi <code>NaHCO₃</code> nhận <code>1H⁺</code> sinh <code>CO₂↑</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng lượng <code>HCl</code> tối đa được trung hòa là <b>2 × 5.0 + 1 × 5.0 = 15 mmol</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhỏ dung dịch <code>HCl</code> dịch vị vào cốc chứa viên kháng axit (<code>290 mg Mg(OH)₂ + 420 mg NaHCO₃</code>) có mặt chỉ thị bắp cải tím anthocyanin.',
+    '👣 <b>Bước 1/4:</b> Quy đổi hoạt chất kiềm thứ nhất trên bảng hiển thị số mol: <code>n(Mg(OH)₂) = 290 mg ÷ 58.0 mg/mmol = 5.0 mmol</code>.',
+    '🔎 <b>Bước 2/4:</b> Quy đổi tiếp thành phần muối hiđrocacbonat thứ hai trong viên thuốc: <code>n(NaHCO₃) = 420 mg ÷ 84.0 mg/mmol = 5.0 mmol</code>.',
+    '⚗️ <b>Bước 3/4:</b> Quan sát bọt khí <code>CO₂</code> và đổi màu chỉ thị: mỗi phân tử <code>Mg(OH)₂</code> trung hòa <code>2H⁺</code>, còn mỗi <code>NaHCO₃</code> trung hòa <code>1H⁺</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng dung lượng axit dịch vị <code>HCl</code> được trung hòa tối đa là <b>2 × 5.0 + 1 × 5.0 = 15 mmol</b>!'
   ];
   window.VIZ_REGISTRY.chem_107_phind = (el) => mount107(el, {
     mode: 'antacid',
@@ -5077,12 +5113,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['107-2'] = {
     title: 'Thang Logarit pH & So Màu Anthocyanin Giữa Mưa Sạch (5.6) Và Mưa Axit (3.6)',
+    guide: 'Kéo thanh trượt độ <code>pH</code> của mẫu nước mưa khu công nghiệp để quan sát sự đổi màu chỉ thị anthocyanin bắp cải tím và tỉ số bậc lũy thừa 10 của nồng độ <code>[H⁺]</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đối chiếu màu chỉ thị anthocyanin giữa nước mưa tự nhiên sạch (<code>pH₁ = 5.6</code>, tím hồng) và mẫu mưa khu công nghiệp.',
-      '👣 <b>Bước 1/4:</b> Theo định nghĩa logarit Sorensen: nồng độ proton tỉ lệ hàm mũ <code>[H⁺] = 10⁻ᵖᴴ mol/L</code>.',
-      '🔎 <b>Bước 2/4:</b> Độ tụt bậc axit từ <code>pH₁ = 5.6</code> xuống <code>pH₂ = 3.6</code> là <code>ΔpH = 5.6 − 3.6 = 2.0</code> đơn vị.',
-      '📊 <b>Bước 3/4:</b> Cứ giảm <code>1.0</code> đơn vị <code>pH</code> thì <code>[H⁺]</code> gấp <code>10</code> lần (không phải gấp đôi!).',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Giảm <code>2.0</code> đơn vị <code>pH</code> làm nồng độ <code>[H⁺]</code> cao gấp <b>10 × 10 = 100 lần</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hai ống nghiệm so màu chỉ thị anthocyanin bắp cải tím giữa nước mưa sạch (<code>pH₁ = 5.6</code>, tím hồng) và mẫu mưa axit khu công nghiệp.',
+      '👣 <b>Bước 1/4:</b> Theo định nghĩa thang logarit thập phân Sørensen, nồng độ ion hiđro biến thiên theo hàm mũ <code>[H⁺] = 10⁻ᵖᴴ (mol/L)</code>.',
+      '🔎 <b>Bước 2/4:</b> Khi mẫu mưa axit chuyển chỉ thị sang đỏ hồng tại <code>pH₂ = 3.6</code>, độ sụt giảm trên thang đo là <code>ΔpH = 5.6 − 3.6 = 2.0</code> đơn vị.',
+      '📊 <b>Bước 3/4:</b> Quan sát trục logarit trên hình: cứ mỗi <code>1.0</code> đơn vị <code>pH</code> giảm xuống tương ứng với nồng độ <code>[H⁺]</code> tăng lên gấp <code>10</code> lần (tránh bẫy nhân 2!).',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Độ giảm <code>2.0</code> đơn vị <code>pH</code> chứng tỏ độ axit <code>[H⁺]</code> của mưa khu công nghiệp cao gấp <b>10² = 100 lần</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['107-2'] = (el) => mount107(el, {
@@ -5105,6 +5142,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['107-3'] = {
     title: 'Pha Loãng Axit Mạnh HCl (10.0 mL, pH = 1.0) Thành 1000 mL Trong Bình Định Mức',
+    guide: 'Kéo thanh trượt thể tích nước cất thêm vào bình định mức để quan sát sự giảm nồng độ ion <code>[H⁺]</code> và bước dịch chuyển tương ứng trên thang logarit <code>pH</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Cho <code>10.0 mL</code> dung dịch <code>HCl</code> (<code>pH = 1.0</code>) vào bình định mức và thêm dần nước cất tinh khiết tới vạch <code>1000 mL</code>.',
       '👣 <b>Bước 1/4:</b> Từ <code>pH₀ = 1.0</code> suy ra nồng độ proton ban đầu là <code>[H⁺]₀ = 10⁻¹·⁰ = 0.10 mol/L</code>.',
@@ -5133,12 +5171,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['107-4'] = {
     title: 'Xử Lý Hồ Nước Ngọt Bắc Âu Nhiễm Axit (2.0 × 10⁷ L, pH = 4.0) Bằng Bột Đá Vôi CaCO₃',
+    guide: 'Kéo thanh trượt khối lượng bột đá vôi <code>CaCO₃</code> rải xuống hồ nước ngọt nhiễm axit để theo dõi phản ứng trung hòa ion <code>H⁺</code> dư và sự phục hồi pH sinh thái.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Rải bột đá vôi tinh khiết <code>CaCO₃</code> xuống hồ nước ngọt Bắc Âu (<code>V = 2.0 × 10⁷ L</code>, <code>pH = 4.0</code>) để khử lượng ion <code>H⁺</code> dư.',
-      '👣 <b>Bước 1/4:</b> Tại <code>pH = 4.0</code>, mỗi lít nước hồ chứa <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>.',
-      '🔎 <b>Bước 2/4:</b> Nhân với thể tích toàn hồ: <code>n(H⁺) = 2.0 × 10⁷ × 1.0 × 10⁻⁴ = 2000 mol</code>.',
-      '⚖️ <b>Bước 3/4:</b> Phương trình <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code> cho thấy <code>1 mol CaCO₃</code> khử đúng <code>2 mol H⁺</code> ⇒ cần <code>1000 mol CaCO₃</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Khối lượng đá vôi tối thiểu cần rải là <b>1000 × 0.100 kg/mol = 100 kg</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Tàu rải bột đá vôi mịn <code>CaCO₃</code> xuống hồ nước ngọt Bắc Âu (<code>V = 2.0 × 10⁷ L</code>, đang bị axit hóa ở <code>pH = 4.0</code>) để phục hồi hệ sinh thái.',
+      '👣 <b>Bước 1/4:</b> Đọc nồng độ ion hiđro tự do trong nước hồ từ đầu đo <code>pH = 4.0</code>: mỗi lít nước hồ đang chứa <code>[H⁺] = 1.0 × 10⁻⁴ mol/L</code>.',
+      '🔎 <b>Bước 2/4:</b> Nhân nồng độ với toàn bộ dung tích hồ <code>2.0 × 10⁷ L</code> thu được tổng lượng axit cần xử lý là <code>n(H⁺) = 2.0 × 10⁷ × 10⁻⁴ = 2000 mol</code>.',
+      '⚖️ <b>Bước 3/4:</b> Theo phản ứng khử chua <code>CaCO₃ + 2H⁺ ⟶ Ca²⁺ + CO₂↑ + H₂O</code>, mỗi mol đá vôi tiêu thụ <code>2 mol H⁺</code> nên cần <code>2000 ÷ 2 = 1000 mol CaCO₃</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Với <code>M(CaCO₃) = 100 g/mol = 0.100 kg/mol</code>, khối lượng đá vôi tối thiểu cần rải là <b>1000 × 0.100 = 100 kg</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['107-4'] = (el) => mount107(el, {
@@ -5187,12 +5226,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['108-2'] = {
     title: 'Cơ Chế Bung Túi Khí Ô Tô Hai Giai Đoạn Từ 130 g NaN₃ Và KNO₃ Dư',
+    guide: 'Kéo thanh trượt khối lượng thuốc phóng <code>NaN₃</code> nạp trong mô-đun an toàn để quan sát hai giai đoạn phản ứng nối tiếp bơm căng khí <code>N₂</code> vào túi khí ô tô.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Kíp nổ kích hoạt thuốc phóng <code>NaN₃</code> kèm <code>KNO₃</code> khử kim loại <code>Na</code> nóng chảy để bơm căng túi khí bằng <code>N₂</code>.',
-      '👣 <b>Bước 1/4:</b> Quy đổi lượng natri azit nạp vào: <code>n(NaN₃) = 130 ÷ 65.0 = 2.00 mol</code>.',
-      '🔎 <b>Bước 2/4:</b> Phản ứng sơ cấp <code>2NaN₃ ⟶ 2Na + 3N₂↑</code> giải phóng <code>3.00 mol N₂</code> và để lại <code>2.00 mol Na</code>.',
-      '⚗️ <b>Bước 3/4:</b> Phản ứng thứ cấp <code>10Na + 2KNO₃ ⟶ K₂O + 5Na₂O + N₂↑</code> tiêu hủy hết <code>2.00 mol Na</code> và sinh thêm <code>0.20 mol N₂</code> nữa!',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng thể tích <code>N₂</code> ở <code>25 °C, 1 atm</code> là <b>(3.00 + 0.20) × 24.5 = 78.4 L</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Cảm biến va chạm kích hoạt kíp nổ đốt hỗn hợp rắn <code>NaN₃ + KNO₃</code> trong bộ sinh khí để bơm căng túi khí bảo vệ bằng khí <code>N₂</code>.',
+      '👣 <b>Bước 1/4:</b> Đổi khối lượng thuốc phóng chính nạp trong buồng đốt sang số mol: <code>n(NaN₃) = 130 g ÷ 65.0 g/mol = 2.00 mol</code> natri azit.',
+      '🔎 <b>Bước 2/4:</b> Giai đoạn nổ sơ cấp <code>2NaN₃ ⟶ 2Na + 3N₂↑</code> bung ra <code>3.00 mol N₂</code> đồng thời sinh ra <code>2.00 mol</code> kim loại <code>Na</code> nóng chảy nguy hiểm.',
+      '⚗️ <b>Bước 3/4:</b> Giai đoạn khóa an toàn <code>10Na + 2KNO₃ ⟶ K₂O + 5Na₂O + N₂↑</code> chuyển hết <code>2.00 mol Na</code> thành oxit rắn và cộng thêm <code>0.20 mol N₂</code> nữa!',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Tổng cộng <code>3.20 mol N₂</code> giãn nở ở <code>25 °C, 1 atm (24.5 L/mol)</code> bơm túi đạt thể tích <b>3.20 × 24.5 = 78.4 L</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['108-2'] = (el) => mount108(el, {
@@ -5215,6 +5255,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['108-3'] = {
     title: 'Giãn Nở Khí Quyển Bóng Thám Không Heli Từ Mặt Đất Lên Tầng Bình Lưu',
+    guide: 'Kéo thanh trượt giảm áp suất khí quyển theo độ cao để quan sát sự giãn nở thể tích của bóng thám không khí heli theo phương trình trạng thái khí lý tưởng <code>PV/T = const</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Bóng khí tượng bơm <code>V₁ = 4.00 m³</code> khí heli ở mặt đất (<code>100 kPa, 300 K</code>) bay cao dần vào vùng áp suất thấp.',
       '👣 <b>Bước 1/4:</b> Vỏ bóng kín không rò rỉ khí nên tỉ số <code>P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂</code> được bảo toàn.',
@@ -5243,12 +5284,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['108-4'] = {
     title: 'Trộn Đẳng Nhiệt Hai Bình Cầu Cứng Qua Khóa K (3.0 L N₂ & 5.0 L Ar)',
+    guide: 'Kéo thanh trượt tiến độ khuếch tán khí qua khóa <code>K</code> giữa hai bình cầu cứng đẳng nhiệt để theo dõi sự san bằng áp suất riêng phần theo Định luật Dalton.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Mở khóa <code>K</code> nối bình <code>A (3.0 L N₂, 4.0 atm)</code> với bình <code>B (5.0 L Ar, 1.6 atm)</code> trong bể điều nhiệt giữ <code>T</code> không đổi.',
-      '👣 <b>Bước 1/4:</b> Vì hai khí trơ không phản ứng và <code>T = const</code>, tổng tích số <code>P·V = n·R·T</code> trước và sau khi mở khóa bằng nhau.',
-      '🔎 <b>Bước 2/4:</b> Tính tổng lượng <code>P·V</code>: <code>4.0 × 3.0 + 1.6 × 5.0 = 12.0 + 8.0 = 20.0 L·atm</code>.',
-      '📐 <b>Bước 3/4:</b> Sau khi mở khóa, mỗi khí đều chiếm toàn bộ thể tích chung <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Áp suất cân bằng của hệ bằng <b>20.0 ÷ 8.0 = 2.50 atm</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hai bình cầu thủy tinh cứng <code>A (3.0 L N₂, 4.0 atm)</code> và <code>B (5.0 L Ar, 1.6 atm)</code> nối qua khóa <code>K</code> đặt ngập trong bể điều nhiệt đẳng nhiệt.',
+      '👣 <b>Bước 1/4:</b> Vì hai khí hiếm – trơ không phản ứng hóa học và nhiệt độ tuyệt đối <code>T</code> giữ không đổi, tổng tích số <code>P·V = n·R·T</code> của toàn hệ được bảo toàn.',
+      '🔎 <b>Bước 2/4:</b> Cộng lượng <code>P·V</code> tích trữ trong hai bình trước khi mở khóa: <code>P₁V₁ + P₂V₂ = 4.0 × 3.0 + 1.6 × 5.0 = 12.0 + 8.0 = 20.0 L·atm</code>.',
+      '📐 <b>Bước 3/4:</b> Khi mở thông khóa <code>K</code>, hai khí khuếch tán đan xen choán đầy toàn bộ thể tích thông nhau <code>V<sub>tổng</sub> = 3.0 + 5.0 = 8.0 L</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Áp kế tổng ở trạng thái cân bằng đẳng nhiệt chỉ chính xác <b>P = 20.0 ÷ 8.0 = 2.50 atm</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['108-4'] = (el) => mount108(el, {
@@ -5271,11 +5313,11 @@
 
   // --- TOPIC 207 ---
   window.VIZ_STAGE_CAPTIONS_EXT.chem_207_beer = [
-    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chùm sáng đơn sắc lục <code>λ = 525 nm</code> chiếu qua cuvette thạch anh <code>l = 1.00 cm</code> chứa dung dịch tím <code>KMnO₄</code> và đường chuẩn <code>A(c)</code>.',
-    '👣 <b>Bước 1/4:</b> Điểm chuẩn <code>c₀ = 200 μM</code> cho độ hấp thụ <code>A₀ = 0.480</code> xác định đường thẳng đi qua gốc tọa độ.',
-    '🔎 <b>Bước 2/4:</b> Theo định luật Beer–Lambert <code>A = ε·l·c</code> (cùng <code>λ</code> và <code>l = 1.00 cm</code>), độ hấp thụ <code>A</code> tỉ lệ thuận bậc nhất với nồng độ <code>c</code>.',
-    '📊 <b>Bước 3/4:</b> Mẫu chưa biết đo được <code>Aₓ = 0.360</code> ⇒ lập tỉ số <code>cₓ ÷ 200 = 0.360 ÷ 0.480 = 0.75</code>.',
-    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ mẫu <code>KMnO₄</code> bằng <b>cₓ = 200 × 0.75 = 150 μM</b>!'
+    '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Chùm sáng đơn sắc lục <code>λ = 525 nm</code> chiếu qua cuvette <code>l = 1.00 cm</code> chứa dung dịch tím <code>KMnO₄</code> đồng bộ với đồ thị đường chuẩn <code>A(c)</code>.',
+    '👣 <b>Bước 1/4:</b> Dung dịch chuẩn <code>c₀ = 200 μM</code> cho độ hấp thụ <code>A₀ = 0.480</code>, xác lập đường chuẩn tuyến tính đi qua gốc tọa độ <code>(0, 0)</code>.',
+    '🔎 <b>Bước 2/4:</b> Theo định luật Beer–Lambert <code>A = ε · l · c</code> (giữ cố định <code>λ</code> và <code>l = 1.00 cm</code>), độ hấp thụ quang tỉ lệ thuận bậc nhất với nồng độ mol.',
+    '📊 <b>Bước 3/4:</b> Gióng ngang giá trị đo của mẫu <code>Aₓ = 0.360</code> cắt đường chuẩn rồi hạ vuông góc xuống trục nồng độ: <code>cₓ ÷ 200 = 0.360 ÷ 0.480 = 0.75</code>.',
+    '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ dung dịch <code>KMnO₄</code> chưa biết xác định từ đường chuẩn bằng <b>cₓ = 200 × 0.75 = 150 μM</b>!'
   ];
   window.VIZ_REGISTRY.chem_207_beer = (el) => mount207(el, {
     mode: 'beer_cal',
@@ -5297,6 +5339,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['207-2'] = {
     title: 'Bẫy Phi Tuyến Độ Truyền Qua T% Khi Tăng Bề Dày Cuvette Từ 1.00 cm Lên 3.00 cm',
+    guide: 'Kéo thanh trượt tăng bề dày quang trình cuvette <code>l (cm)</code> để quan sát sự tăng tuyến tính của độ hấp thụ <code>A</code> và sự suy giảm hàm mũ cơ số mười của độ truyền qua <code>T%</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Khảo sát cường độ chùm sáng truyền qua dung dịch phức <code>Cu²⁺</code> khi thay đổi bề dày cuvette <code>l</code> (biết ở <code>1.00 cm</code> thì <code>T₁ = 50.0%</code>).',
       '👣 <b>Bước 1/4:</b> Tránh bẫy cộng tuyến tính vào <code>T%</code>: đại lượng tỉ lệ thuận với <code>l</code> là độ hấp thụ <code>A = −log₁₀(T) = ε·l·c</code>!',
@@ -5325,6 +5368,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['207-3'] = {
     title: 'Định Lượng Phần Trăm Mangan Trong Mẫu Thép Qua Pha Loãng Nối Tiếp & UV–Vis',
+    guide: 'Kéo thanh trượt thử hàm lượng phần trăm mangan trong mẫu thép hợp kim để theo dõi chuỗi pha loãng định mức nối tiếp và tín hiệu hấp thụ quang ở bước sóng <code>525 nm</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Hòa tan <code>0.550 g</code> thép, oxi hóa mangan thành <code>MnO₄⁻</code> định mức <code>250.0 mL</code>, rồi hút <code>25.0 mL</code> pha thành <code>100.0 mL</code> đem đo quang ở <code>525 nm</code>.',
       '👣 <b>Bước 1/4:</b> Từ <code>A = 0.240</code> với <code>ε = 2400 L·mol⁻¹·cm⁻¹</code> và <code>l = 1.00 cm</code>, nồng độ bình đo là <code>c₂ = 0.240 ÷ 2400 = 1.00 × 10⁻⁴ M</code>.',
@@ -5353,12 +5397,13 @@
 
   window.VARIANT_STAGE_CAPTIONS['207-4'] = {
     title: 'Giải Hệ Phương Trình Quang Phổ Hấp Thụ Hai Cấu Tử (X, Y) Tại 420 nm & 560 nm',
+    guide: 'Kéo thanh trượt thay đổi nồng độ cấu tử <code>X</code> trong cuvette hỗn hợp hai phẩm màu để quan sát tổng độ hấp thụ cộng tính Beer–Lambert tại hai bước sóng <code>420 nm</code> và <code>560 nm</code>.',
     caps: [
-      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Đo hỗn hợp hai phẩm màu độc lập <code>X</code> và <code>Y</code> ở hai bước sóng cực đại <code>420 nm</code> (<code>A = 0.950</code>) và <code>560 nm</code> (<code>A = 0.550</code>).',
-      '👣 <b>Bước 1/4:</b> Tính cộng tính độ hấp thụ tại <code>420 nm</code> (<code>l = 1.00 cm</code>): <code>4.00·c(X) + 1.00·c(Y) = 0.950</code> (1).',
-      '🔎 <b>Bước 2/4:</b> Tính cộng tính độ hấp thụ tại <code>560 nm</code>: <code>0.50·c(X) + 3.00·c(Y) = 0.550</code> (2).',
-      '📐 <b>Bước 3/4:</b> Khử <code>c(Y)</code> bằng cách lấy <code>3 × (1) − (2)</code>: <code>(12.00 − 0.50)·c(X) = 2.850 − 0.550 ⇒ 11.50·c(X) = 2.300</code>.',
-      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Nồng độ mol của chất <code>X</code> bằng <b>2.300 ÷ 11.50 = 0.20 mM</b>!'
+      '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Máy quang phổ quét cuvette <code>l = 1.00 cm</code> chứa hỗn hợp hai phẩm màu độc lập <code>(X, Y)</code> tại hai cực đại <code>420 nm (A = 0.950)</code> và <code>560 nm (A = 0.550)</code>.',
+      '👣 <b>Bước 1/4:</b> Áp dụng tính cộng tính độ hấp thụ Beer–Lambert tại bước sóng <code>420 nm</code>: <code>4.00 · c(X) + 1.00 · c(Y) = 0.950</code> (phương trình 1, tính theo <code>mM</code>).',
+      '🔎 <b>Bước 2/4:</b> Thiết lập tiếp phương trình cộng tính quang phổ thứ hai tại bước sóng <code>560 nm</code>: <code>0.50 · c(X) + 3.00 · c(Y) = 0.550</code> (phương trình 2).',
+      '📐 <b>Bước 3/4:</b> Khử ẩn <code>c(Y)</code> bằng tổ hợp tuyến tính <code>3 × (1) − (2)</code>: <code>(12.00 − 0.50) · c(X) = 2.850 − 0.550 ⇒ 11.50 · c(X) = 2.300</code>.',
+      '🎯 <b>Đáp án cuối (Bước 4/4):</b> Giải hệ phương trình trắc quang hai bước sóng thu được nồng độ cấu tử <code>X</code> bằng <b>2.300 ÷ 11.50 = 0.20 mM</b>!'
     ]
   };
   window.VARIANT_VIZ_REGISTRY['207-4'] = (el) => mount207(el, {
@@ -5407,6 +5452,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['208-2'] = {
     title: 'Tách Nước Phân Bậc Tinh Thể Phèn Xanh CuSO₄·5H₂O Trên Thềm TGA 115 °C',
+    guide: 'Kéo thanh trượt thử số phân tử nước bền còn giữ lại <code>y</code> ở thềm đẳng nhiệt <code>115 °C</code> để đối chiếu với đường cong mất khối lượng trên vi cân nhiệt <code>TGA</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Giữ đẳng nhiệt <code>25.00 g</code> tinh thể <code>CuSO₄·5H₂O</code> (<code>M = 250.0 g/mol</code>) ở <code>115 °C</code> thấy khối lượng dừng ổn định tại thềm <code>17.80 g</code>.',
       '👣 <b>Bước 1/4:</b> Quy đổi lượng mẫu ban đầu: <code>n(CuSO₄·5H₂O) = 25.00 ÷ 250.0 = 0.100 mol</code>.',
@@ -5435,6 +5481,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['208-3'] = {
     title: 'Thí Nghiệm Núi Lửa Hóa Học (NH₄)₂Cr₂O₇ Đối Chiếu Với Muối Bay Hơi Hết NH₄NO₃',
+    guide: 'Kéo thanh trượt tiến độ nhiệt phân ở <code>260 °C</code> để quan sát sự tương phản giữa muối <code>NH₄NO₃</code> bay hơi sạch và thí nghiệm núi lửa <code>(NH₄)₂Cr₂O₇</code> để lại tro lục <code>Cr₂O₃</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nhiệt phân song song ở <code>260 °C</code> muối trắng <code>A (NH₄NO₃)</code> và <code>12.60 g</code> muối da cam <code>B ((NH₄)₂Cr₂O₇, M = 252.0)</code>.',
       '👣 <b>Bước 1/4:</b> Muối <code>A</code> phân hủy thành <code>N₂O↑ + 2H₂O↑</code> không để lại cặn; muối <code>B</code> tự oxi hóa – khử nội phân tử tạo <code>N₂↑ + 4H₂O↑ + Cr₂O₃(r)</code>.',
@@ -5463,6 +5510,7 @@
 
   window.VARIANT_STAGE_CAPTIONS['208-4'] = {
     title: 'Giản Đồ TGA Hai Thềm Tách Khí CO₂ Của Mẫu Khoáng Dolomit (MgCO₃ + CaCO₃)',
+    guide: 'Kéo thanh trượt quét nhiệt độ lò nung <code>TGA</code> từ <code>200 °C</code> lên <code>900 °C</code> để quan sát rõ hai thềm phân hủy tách biệt của <code>MgCO₃ (550 °C)</code> và <code>CaCO₃ (900 °C)</code>.',
     caps: [
       '🖼️ <b>Hình ban đầu (Bước 0/4):</b> Nung <code>18.40 g</code> mẫu khoáng <code>(MgCO₃, CaCO₃)</code> tới thềm thứ nhất <code>550 °C</code> (chỉ <code>MgCO₃</code> phân hủy) thấy còn <code>14.00 g</code> rắn.',
       '👣 <b>Bước 1/4:</b> Độ giảm ở <code>550 °C</code> là <code>18.40 − 14.00 = 4.40 g CO₂ (0.100 mol) ⇒ n(MgCO₃) = 0.100 mol</code>.',
