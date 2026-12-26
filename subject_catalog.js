@@ -1,6 +1,6 @@
 /* ==========================================================================
    HÓA HỌC OLYMPIAD STUDIO v3.0 — GLOBAL WORLD ARCHIVE EDITION
-   42 Core Topics (168 Problems & 168 5-Stage SVG Virtual Labs) • 16 Exam Sets
+   52 Core Topics (208 Problems & 208 5-Stage SVG Virtual Labs) • 20 Exam Sets
    8 Global Traditions • 20 World Organizations & Open Archives •
    20 Classic Textbooks • 22 International Chemistry Competitions
    ========================================================================== */
@@ -60,32 +60,32 @@ window.TRADITION_CATALOG_V15 = [
 window.LEVEL_METADATA = {
   1: {
     grade: 1,
-    baseTitle: 'Cấp Độ 1 (Lớp 6–7) — Toàn Diện Hóa Học Thiếu Niên Đầu Cấp: Đồng Vị, Hóa Trị – Phân Bón NPK, Chất Dư – Hiệu Suất, Chuyển Thể – Khuếch Tán Graham, Độ Tan, pH, Khí, Sắc Ký & Oxy Không Khí – Nước Cứng',
+    baseTitle: 'Cấp Độ 1 (Lớp 6–7) — Toàn Diện Hóa Học Thiếu Niên Đầu Cấp: Đồng Vị, Hóa Trị – NPK, Chất Dư – Hiệu Suất, Chuyển Thể – Graham, C% ↔ C_M Bình Định Mức, Độ Tan, pH, Khí, Sắc Ký & Oxy Không Khí – Nước Cứng',
     sub: 'Nguồn chuẩn: KHTN GDPT 2018 • ANCQ Junior (RACI Úc) • CEF You Be The Chemist (Mỹ) • RSC Salters & Top of the Bench (Anh) • Chemie – die stimmt! (Đức) • Vanda Global',
     color: '#10b981'
   },
   2: {
     grade: 2,
-    baseTitle: 'Cấp Độ 2 (Lớp 8–9) — Đỉnh Cao Thiếu Niên THCS, Vào 10 Chuyên Hóa & IJSO: Bảng Tuần Hoàn, Thanh Kim Loại Δm, Nhiệt Nhôm, Thang H₃PO₄ – Nitrat, Đồ Thị CO₂/Al³⁺, Oleum, Anken–Ankin, Độ Rượu – Lên Men – Tráng Bạc, Tinh Chế Khí, TGA & Beer–Lambert',
+    baseTitle: 'Cấp Độ 2 (Lớp 8–9) — Đỉnh Cao Thiếu Niên THCS, Vào 10 Chuyên Hóa & IJSO: Bảng Tuần Hoàn, Thanh Kim Loại Δm, Hỗn Hợp Na–Ba–Al–Zn, Nhiệt Nhôm, Thang H₃PO₄ – Nitrat, Đồ Thị CO₂/Al³⁺, Oleum, Anken–Ankin, Độ Rượu – Lên Men – Tráng Bạc, Tinh Chế Khí, TGA & Beer–Lambert',
     sub: 'Nguồn chuẩn: Vào 10 Chuyên Hóa (KHTN, ĐHSP, PTNK, Ams) • IJSO Quốc tế • Vseros 8–9 (Nga) • SJChO Singapore • EOES Châu Âu • Chemická olympiáda D/C (Séc) • OBQJr Brazil',
     color: '#d97706'
   },
   3: {
     grade: 3,
-    baseTitle: 'Cấp Độ 3 (Lớp 10–11) — Chuyên THPT & Quốc Gia Các Cường Quốc: Tinh Thể, Orbital Phân Tử MO – Born–Haber, Quy Đổi e, Đệm pH, Tính Chất Tập Hợp & Lập Thể',
+    baseTitle: 'Cấp Độ 3 (Lớp 10–11) — Chuyên THPT & Quốc Gia Các Cường Quốc: Tinh Thể, MO – Born–Haber, Quy Đổi e, Halogen, Bom Nhiệt Lượng Kế ΔU↔ΔH & Kirchhoff, Tính Chất Tập Hợp, Đệm & Phân Số α(pH), Lập Thể, Thế Thơm SE_Ar – Aldol – Haloform & Chuẩn Độ Winkler',
     sub: 'Nguồn chuẩn: Olympic 30/4 & Duyên Hải • USNCO (ACS Mỹ) • Waterloo Chem 13 & Avogadro (Canada) • UKChO & Cambridge C3L6 (Anh) • CChO (Trung Quốc) • Kagaku GP (Nhật) • INChO (Ấn Độ)',
     color: '#0d9488'
   },
   4: {
     grade: 4,
-    baseTitle: 'Cấp Độ 4 (Lớp 11–12) — Đỉnh Cao VChO, Mendeleev, Lục Địa Âu & IChO: Phức Chất, Điện Hóa, Động Học, Ksp, Đóng Vòng Diels–Alder & Phổ MS/IR/¹H-NMR',
+    baseTitle: 'Cấp Độ 4 (Lớp 11–12) — Đỉnh Cao VChO, Mendeleev & IChO: Phức Chất CFSE, Nhiễu Xạ Tia X Bragg & Wüstite Fe₁₋ₓO, Động Học, Điện Hóa Nernst, Giản Đồ Frost – Pourbaix & Pin Nhiên Liệu, Ksp, Chuẩn Độ EDTA – Trao Đổi Ion, Peptit, Điểm Đẳng Điện pI – Cơ Kim Grignard – Ozon Phân – Baeyer–Villiger, Diels–Alder & Phổ MS/IR/¹H-NMR',
     sub: 'Nguồn chuẩn: VChO & TST Việt Nam • Mendeleev (IMChO) • Olimpiada Chemiczna (Ba Lan) • Chemická olympiáda A (Séc) • BChO/NChO • OIAQ • IChO Preparatory & Official',
     color: '#7c3aed'
   }
 };
 
 window.SUBJECT_SYLLABUS_BLUEPRINT = [
-  /* CẤP 1 (L6–7 — 12 Chuyên đề • 48 Bài) */
+  /* CẤP 1 (L6–7 — 13 Chuyên đề • 52 Bài) */
   { id: 101, grade: 1, domain: 'atom', rank: 1, vizId: 'chem_101_atom', traditions: ['vn', 'asia'], shortTitle: 'Hạt Cơ Bản (p, n, e), Đồng Vị & Nguyên Tử Khối Trung Bình' },
   { id: 109, grade: 1, domain: 'atom', rank: 2, vizId: 'chem_109_valence', traditions: ['vn', 'asia', 'us'], shortTitle: 'Quy Tắc Hóa Trị, Công Thức Khoáng Vật & Độ Dinh Dưỡng Phân Bón NPK' },
   { id: 102, grade: 1, domain: 'inorg', rank: 3, vizId: 'chem_102_masslaw', traditions: ['vn', 'asia'], shortTitle: 'Bảo Toàn Khối Lượng, Mol & Tỉ Khối Hỗn Hợp Khí' },
@@ -93,47 +93,57 @@ window.SUBJECT_SYLLABUS_BLUEPRINT = [
   { id: 111, grade: 1, domain: 'phys', rank: 5, vizId: 'chem_111_phase_diff', traditions: ['uk_eu', 'us', 'asia'], shortTitle: 'Đồ Thị Chuyển Thể Rắn–Lỏng–Khí (Nhiệt Ẩn) & Định Luật Khuếch Tán Graham' },
   { id: 108, grade: 1, domain: 'phys', rank: 6, vizId: 'chem_108_gaslaw', traditions: ['eu_cont', 'us', 'asia'], shortTitle: 'Định Luật Khí Boyle–Charles, Túi Khí NaN₃ & Thu Khí Đẩy Nước' },
   { id: 104, grade: 1, domain: 'phys', rank: 7, vizId: 'chem_104_exoendo', traditions: ['asia', 'us'], shortTitle: 'Phản Ứng Tỏa Nhiệt – Thu Nhiệt & Các Yếu Tố Tốc Độ' },
-  { id: 103, grade: 1, domain: 'analyt', rank: 8, vizId: 'chem_103_solub', traditions: ['vn', 'ru_eu'], shortTitle: 'Pha Trộn Dung Dịch Đường Chéo & Độ Tan Kết Tinh Muối' },
-  { id: 107, grade: 1, domain: 'analyt', rank: 9, vizId: 'chem_107_phind', traditions: ['us', 'uk_eu', 'eu_cont'], shortTitle: 'Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit' },
-  { id: 105, grade: 1, domain: 'org', rank: 10, vizId: 'chem_105_fuel', traditions: ['asia', 'uk_eu'], shortTitle: 'Đốt Cháy Hiđrocacbon Cơ Bản & Lập Công Thức Thực Nghiệm' },
-  { id: 106, grade: 1, domain: 'lab', rank: 11, vizId: 'chem_106_separ', traditions: ['asia', 'uk_eu'], shortTitle: 'Chiết, Chưng Cất, Kết Tinh & Hệ Số Rf Sắc Ký Giấy' },
-  { id: 112, grade: 1, domain: 'lab', rank: 12, vizId: 'chem_112_air_water', traditions: ['uk_eu', 'eu_cont', 'vn'], shortTitle: 'Thực Nghiệm Đo Oxy Không Khí, Ăn Mòn Gỉ Sắt, Nước Cứng & Bột Nở NaHCO₃' },
+  { id: 113, grade: 1, domain: 'analyt', rank: 8, vizId: 'chem_113_molar_dilute', traditions: ['vn', 'uk_eu', 'us'], shortTitle: 'Nồng Độ Mol (C_M), Cầu Nối C% ↔ C_M Theo Khối Lượng Riêng D & Pha Chế Bình Định Mức' },
+  { id: 103, grade: 1, domain: 'analyt', rank: 9, vizId: 'chem_103_solub', traditions: ['vn', 'ru_eu'], shortTitle: 'Pha Trộn Dung Dịch Đường Chéo & Độ Tan Kết Tinh Muối' },
+  { id: 107, grade: 1, domain: 'analyt', rank: 10, vizId: 'chem_107_phind', traditions: ['us', 'uk_eu', 'eu_cont'], shortTitle: 'Thang pH, Chỉ Thị Bắp Cải Tím Anthocyanin & Trung Hòa Kháng Axit' },
+  { id: 105, grade: 1, domain: 'org', rank: 11, vizId: 'chem_105_fuel', traditions: ['asia', 'uk_eu'], shortTitle: 'Đốt Cháy Hiđrocacbon Cơ Bản & Lập Công Thức Thực Nghiệm' },
+  { id: 106, grade: 1, domain: 'lab', rank: 12, vizId: 'chem_106_separ', traditions: ['asia', 'uk_eu'], shortTitle: 'Chiết, Chưng Cất, Kết Tinh & Hệ Số Rf Sắc Ký Giấy' },
+  { id: 112, grade: 1, domain: 'lab', rank: 13, vizId: 'chem_112_air_water', traditions: ['uk_eu', 'eu_cont', 'vn'], shortTitle: 'Thực Nghiệm Đo Oxy Không Khí, Ăn Mòn Gỉ Sắt, Nước Cứng & Bột Nở NaHCO₃' },
 
-  /* CẤP 2 (L8–9 — 14 Chuyên đề • 56 Bài) */
+  /* CẤP 2 (L8–9 — 15 Chuyên đề • 60 Bài) */
   { id: 201, grade: 2, domain: 'atom', rank: 1, vizId: 'chem_201_period', traditions: ['vn', 'ru_eu'], shortTitle: 'Cấu Hình Electron & Biện Luận Vị Trí Bảng Tuần Hoàn' },
   { id: 202, grade: 2, domain: 'inorg', rank: 2, vizId: 'chem_202_thermite', traditions: ['vn', 'ru_eu'], shortTitle: 'Phản Ứng Nhiệt Nhôm & Khử Oxit Kim Loại Bằng CO / H₂' },
   { id: 209, grade: 2, domain: 'inorg', rank: 3, vizId: 'chem_209_metal_plate', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Dãy Hoạt Động Kim Loại, Tăng Giảm Thanh Kim Loại (Δm) & Hỗn Hợp Đẩy Muối' },
-  { id: 208, grade: 2, domain: 'inorg', rank: 4, vizId: 'chem_208_tga', traditions: ['eu_cont', 'ru_eu', 'uk_eu', 'vn'], shortTitle: 'Phân Tích Nhiệt Trọng Lượng Đa Nấc (TGA) & Ô Chữ Muối Vô Cơ' },
-  { id: 214, grade: 2, domain: 'inorg', rank: 5, vizId: 'chem_214_h3po4_nitrate', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Thang Ba Nấc Tỉ Số T (H₃PO₄ + Kiềm), Phản Ứng Muối Axit & Nhiệt Phân Muối Nitrat' },
-  { id: 203, grade: 2, domain: 'analyt', rank: 6, vizId: 'chem_203_co2graph', traditions: ['vn', 'asia'], shortTitle: 'Đồ Thị Sục CO₂ Vào Dung Dịch Kiềm & Nhỏ Từ Từ H⁺ Vào CO₃²⁻' },
-  { id: 204, grade: 2, domain: 'analyt', rank: 7, vizId: 'chem_204_al3graph', traditions: ['vn', 'ru_eu'], shortTitle: 'Đồ Thị Kết Tủa Lưỡng Tính Al(OH)₃ & Bảo Toàn Điện Tích' },
-  { id: 210, grade: 2, domain: 'analyt', rank: 8, vizId: 'chem_210_oleum_acid', traditions: ['vn', 'ru_eu', 'eu_cont'], shortTitle: 'Pha Chế Oleum (H₂SO₄·nSO₃), Kim Loại – Oxit Với H₂SO₄ Đặc & Bảo Toàn Axit' },
-  { id: 211, grade: 2, domain: 'org', rank: 9, vizId: 'chem_211_unsat_hc', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Hiđrocacbon Không No (Anken–Ankin), Crăckinh, Bảo Toàn Liên Kết π & Kết Tủa Ag₂C₂' },
-  { id: 212, grade: 2, domain: 'org', rank: 10, vizId: 'chem_212_etoh_gluco', traditions: ['vn', 'asia', 'eu_cont'], shortTitle: 'Độ Rượu (Tác Dụng Na), Lên Men Tinh Bột–Glucozơ, Tráng Bạc & Cân Bằng Este Hóa' },
-  { id: 205, grade: 2, domain: 'org', rank: 11, vizId: 'chem_205_ester', traditions: ['vn', 'uk_eu'], shortTitle: 'Biện Luận Este – Chất Béo & Bảo Toàn Khối Lượng Xà Phòng Hóa' },
-  { id: 206, grade: 2, domain: 'lab', rank: 12, vizId: 'chem_206_ident', traditions: ['vn', 'ru_eu'], shortTitle: 'Ma Trận Nhận Biết Không Thuốc Thử Ngoài & Muối Ngậm Nước' },
-  { id: 213, grade: 2, domain: 'lab', rank: 13, vizId: 'chem_213_gas_purify', traditions: ['vn', 'eu_cont', 'uk_eu'], shortTitle: 'Dây Chuyền Điều Chế – Rửa Khí – Làm Khô Khí & Tách Tinh Khiết Hỗn Hợp Vô Cơ' },
-  { id: 207, grade: 2, domain: 'lab', rank: 14, vizId: 'chem_207_beer', traditions: ['asia', 'eu_cont', 'uk_eu'], shortTitle: 'Định Luật Quang Phổ Hấp Thụ Beer–Lambert (A = ε·l·c) & Đường Chuẩn' },
+  { id: 215, grade: 2, domain: 'inorg', rank: 4, vizId: 'chem_215_amphoteric_zn_al', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Hỗn Hợp Na–Ba–Al–Zn Vào Nước vs Kiềm Dư & Quy Đổi Nguyên Tử {Na, Ba, O}' },
+  { id: 208, grade: 2, domain: 'inorg', rank: 5, vizId: 'chem_208_tga', traditions: ['eu_cont', 'ru_eu', 'uk_eu', 'vn'], shortTitle: 'Phân Tích Nhiệt Trọng Lượng Đa Nấc (TGA) & Ô Chữ Muối Vô Cơ' },
+  { id: 214, grade: 2, domain: 'inorg', rank: 6, vizId: 'chem_214_h3po4_nitrate', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Thang Ba Nấc Tỉ Số T (H₃PO₄ + Kiềm), Phản Ứng Muối Axit & Nhiệt Phân Muối Nitrat' },
+  { id: 203, grade: 2, domain: 'analyt', rank: 7, vizId: 'chem_203_co2graph', traditions: ['vn', 'asia'], shortTitle: 'Đồ Thị Sục CO₂ Vào Dung Dịch Kiềm & Nhỏ Từ Từ H⁺ Vào CO₃²⁻' },
+  { id: 204, grade: 2, domain: 'analyt', rank: 8, vizId: 'chem_204_al3graph', traditions: ['vn', 'ru_eu'], shortTitle: 'Đồ Thị Kết Tủa Lưỡng Tính Al(OH)₃ & Bảo Toàn Điện Tích' },
+  { id: 210, grade: 2, domain: 'analyt', rank: 9, vizId: 'chem_210_oleum_acid', traditions: ['vn', 'ru_eu', 'eu_cont'], shortTitle: 'Pha Chế Oleum (H₂SO₄·nSO₃), Kim Loại – Oxit Với H₂SO₄ Đặc & Bảo Toàn Axit' },
+  { id: 211, grade: 2, domain: 'org', rank: 10, vizId: 'chem_211_unsat_hc', traditions: ['vn', 'ru_eu', 'asia'], shortTitle: 'Hiđrocacbon Không No (Anken–Ankin), Crăckinh, Bảo Toàn Liên Kết π & Kết Tủa Ag₂C₂' },
+  { id: 212, grade: 2, domain: 'org', rank: 11, vizId: 'chem_212_etoh_gluco', traditions: ['vn', 'asia', 'eu_cont'], shortTitle: 'Độ Rượu (Tác Dụng Na), Lên Men Tinh Bột–Glucozơ, Tráng Bạc & Cân Bằng Este Hóa' },
+  { id: 205, grade: 2, domain: 'org', rank: 12, vizId: 'chem_205_ester', traditions: ['vn', 'uk_eu'], shortTitle: 'Biện Luận Este – Chất Béo & Bảo Toàn Khối Lượng Xà Phòng Hóa' },
+  { id: 206, grade: 2, domain: 'lab', rank: 13, vizId: 'chem_206_ident', traditions: ['vn', 'ru_eu'], shortTitle: 'Ma Trận Nhận Biết Không Thuốc Thử Ngoài & Muối Ngậm Nước' },
+  { id: 213, grade: 2, domain: 'lab', rank: 14, vizId: 'chem_213_gas_purify', traditions: ['vn', 'eu_cont', 'uk_eu'], shortTitle: 'Dây Chuyền Điều Chế – Rửa Khí – Làm Khô Khí & Tách Tinh Khiết Hỗn Hợp Vô Cơ' },
+  { id: 207, grade: 2, domain: 'lab', rank: 15, vizId: 'chem_207_beer', traditions: ['asia', 'eu_cont', 'uk_eu'], shortTitle: 'Định Luật Quang Phổ Hấp Thụ Beer–Lambert (A = ε·l·c) & Đường Chuẩn' },
 
-  /* CẤP 3 (L10–11 — 8 Chuyên đề • 32 Bài) */
+  /* CẤP 3 (L10–11 — 12 Chuyên đề • 48 Bài) */
   { id: 301, grade: 3, domain: 'atom', rank: 1, vizId: 'chem_301_vsepr', traditions: ['us', 'uk_eu', 'vn'], shortTitle: 'Hình Học Phân Tử VSEPR, Lai Hóa & Ô Mạng Tinh Thể Lập Phương' },
   { id: 308, grade: 3, domain: 'atom', rank: 2, vizId: 'chem_308_moborn', traditions: ['asia', 'uk_eu', 'intl'], shortTitle: 'Giản Đồ Orbital Phân Tử (MO), Từ Tính & Chu Trình Nhiệt Born–Haber' },
   { id: 302, grade: 3, domain: 'inorg', rank: 3, vizId: 'chem_302_redox', traditions: ['vn', 'ru_eu'], shortTitle: 'Bảo Toàn Electron Hỗn Hợp Quy Đổi Fe–Cu–O–S Với HNO₃' },
-  { id: 304, grade: 3, domain: 'phys', rank: 4, vizId: 'chem_304_thermo', traditions: ['us', 'uk_eu', 'vn'], shortTitle: 'Chu Trình Hess, Năng Lượng Tự Do Gibbs ΔG° & Cân Bằng Kp / Kc' },
-  { id: 307, grade: 3, domain: 'phys', rank: 5, vizId: 'chem_307_collig', traditions: ['us', 'asia', 'eu_cont'], shortTitle: 'Tính Chất Tập Hợp Dung Dịch (ΔTf, Π), Hệ Số Van \'t Hoff & Đime Hóa' },
-  { id: 303, grade: 3, domain: 'analyt', rank: 6, vizId: 'chem_303_titrat', traditions: ['us', 'vn', 'asia'], shortTitle: 'Dung Dịch Đệm Henderson–Hasselbalch & Đường Cong Chuẩn Độ pH' },
-  { id: 305, grade: 3, domain: 'org', rank: 7, vizId: 'chem_305_stereo', traditions: ['uk_eu', 'vn', 'intl'], shortTitle: 'Đồng Phân Lập Thể (E/Z, R/S) & Cơ Chế Phản Ứng SN1 – SN2 – AE' },
-  { id: 306, grade: 3, domain: 'lab', rank: 8, vizId: 'chem_306_redoxtit', traditions: ['asia', 'us', 'intl'], shortTitle: 'Chuẩn Độ KMnO₄ & Đo Oxy Hòa Tan Winkler (Iot – Thiosunfat)' },
+  { id: 309, grade: 3, domain: 'inorg', rank: 4, vizId: 'chem_309_halogen_hno3', traditions: ['vn', 'ru_eu', 'us'], shortTitle: 'Nhóm Halogen: Tự Oxi Hóa–Khử Cl₂/KOH, Đẩy Halogenua Δm, Clorua Vôi & Nước Clo' },
+  { id: 304, grade: 3, domain: 'phys', rank: 5, vizId: 'chem_304_thermo', traditions: ['us', 'uk_eu', 'vn'], shortTitle: 'Chu Trình Hess, Năng Lượng Tự Do Gibbs ΔG° & Cân Bằng Kp / Kc' },
+  { id: 310, grade: 3, domain: 'phys', rank: 6, vizId: 'chem_310_carnot_calorim', traditions: ['us', 'uk_eu', 'vn', 'intl'], shortTitle: 'Nhiệt Lượng Kế Bom Đẳng Tích (ΔU ↔ ΔH), Định Luật Kirchhoff & Năng Lượng Liên Kết' },
+  { id: 307, grade: 3, domain: 'phys', rank: 7, vizId: 'chem_307_collig', traditions: ['us', 'asia', 'eu_cont'], shortTitle: "Tính Chất Tập Hợp Dung Dịch (ΔTf, Π), Hệ Số Van 't Hoff & Đime Hóa" },
+  { id: 303, grade: 3, domain: 'analyt', rank: 8, vizId: 'chem_303_titrat', traditions: ['us', 'vn', 'asia'], shortTitle: 'Dung Dịch Đệm Henderson–Hasselbalch & Đường Cong Chuẩn Độ pH' },
+  { id: 311, grade: 3, domain: 'analyt', rank: 9, vizId: 'chem_311_polyprotic_alpha', traditions: ['vn', 'us', 'ru_eu', 'intl'], shortTitle: 'Axit Đa Nấc, Phân Số Nồng Độ α(pH), Muối Lưỡng Tính, Ostwald & Tách Sunfua' },
+  { id: 305, grade: 3, domain: 'org', rank: 10, vizId: 'chem_305_stereo', traditions: ['uk_eu', 'vn', 'intl'], shortTitle: 'Đồng Phân Lập Thể (E/Z, R/S) & Cơ Chế Phản Ứng SN1 – SN2 – AE' },
+  { id: 312, grade: 3, domain: 'org', rank: 11, vizId: 'chem_312_aromatic_carbonyl', traditions: ['uk_eu', 'us', 'vn', 'intl'], shortTitle: 'Thế Thơm SE_Ar (Hệ Số f_p), Ngưng Tụ Aldol, Phản Ứng Haloform CHI₃ & Chiết pKa' },
+  { id: 306, grade: 3, domain: 'lab', rank: 12, vizId: 'chem_306_redoxtit', traditions: ['asia', 'us', 'intl'], shortTitle: 'Chuẩn Độ KMnO₄ & Đo Oxy Hòa Tan Winkler (Iot – Thiosunfat)' },
 
-  /* CẤP 4 (L11–12 — 8 Chuyên đề • 32 Bài) */
+  /* CẤP 4 (L11–12 — 12 Chuyên đề • 48 Bài) */
   { id: 401, grade: 4, domain: 'atom', rank: 1, vizId: 'chem_401_complex', traditions: ['ru_eu', 'intl'], shortTitle: 'Thuyết Trường Tinh Thể Phức Chất (Δo, Từ Tính) & Động Học Phóng Xạ' },
-  { id: 403, grade: 4, domain: 'phys', rank: 2, vizId: 'chem_403_kinetics', traditions: ['us', 'uk_eu', 'intl'], shortTitle: 'Động Học Phản Ứng Bậc 1–2, Phương Trình Arrhenius & Trạng Thái Dừng' },
-  { id: 402, grade: 4, domain: 'phys', rank: 3, vizId: 'chem_402_electro', traditions: ['vn', 'us', 'intl'], shortTitle: 'Pin Điện Hóa Nernst & Đồ Thị Điện Phân Hỗn Hợp Theo Thời Gian' },
-  { id: 404, grade: 4, domain: 'analyt', rank: 4, vizId: 'chem_404_ksp', traditions: ['vn', 'ru_eu', 'intl'], shortTitle: 'Tích Số Tan Ksp, Kết Tủa Phân Đoạn & Cân Bằng Tạo Phức' },
-  { id: 405, grade: 4, domain: 'org', rank: 5, vizId: 'chem_405_peptid', traditions: ['vn', 'uk_eu', 'intl'], shortTitle: 'Thủy Phân Peptit, Vòng Haworth Đường & Tổng Hợp Hữu Cơ Đa Bước' },
-  { id: 407, grade: 4, domain: 'org', rank: 6, vizId: 'chem_407_diels', traditions: ['eu_cont', 'uk_eu', 'intl'], shortTitle: 'Đóng Vòng Diels–Alder [4+2] Endo/Exo, Robinson & Tổng Hợp Hội Tụ' },
-  { id: 406, grade: 4, domain: 'lab', rank: 7, vizId: 'chem_406_spec', traditions: ['uk_eu', 'us', 'intl'], shortTitle: 'Giải Mã Phổ Khối MS – Hồng Ngoại IR & Độ Bất Bão Hòa DBE' },
-  { id: 408, grade: 4, domain: 'lab', rank: 8, vizId: 'chem_408_nmr', traditions: ['intl', 'ru_eu', 'latam', 'vn'], shortTitle: 'Giải Mã Phổ Cộng Hưởng Từ ¹H-NMR & ¹³C-NMR (δ ppm, Tách Vạch & J)' }
+  { id: 409, grade: 4, domain: 'atom', rank: 2, vizId: 'chem_409_solid_xray_defect', traditions: ['asia', 'ru_eu', 'vn', 'intl'], shortTitle: 'Nhiễu Xạ Tia X Bragg, Tinh Thể Ion (ZnS, Perovskite) & Sai Hỏng Wüstite Fe₁₋ₓO' },
+  { id: 403, grade: 4, domain: 'phys', rank: 3, vizId: 'chem_403_kinetics', traditions: ['us', 'uk_eu', 'intl'], shortTitle: 'Động Học Phản Ứng Bậc 1–2, Phương Trình Arrhenius & Trạng Thái Dừng' },
+  { id: 402, grade: 4, domain: 'phys', rank: 4, vizId: 'chem_402_electro', traditions: ['vn', 'us', 'intl'], shortTitle: 'Pin Điện Hóa Nernst & Đồ Thị Điện Phân Hỗn Hợp Theo Thời Gian' },
+  { id: 410, grade: 4, domain: 'phys', rank: 5, vizId: 'chem_410_frost_pourbaix', traditions: ['uk_eu', 'us', 'vn', 'intl'], shortTitle: 'Giản Đồ Frost (N·E°), Giản Đồ Thế–pH Pourbaix & Nhiệt Động Pin Nhiên Liệu' },
+  { id: 404, grade: 4, domain: 'analyt', rank: 6, vizId: 'chem_404_ksp', traditions: ['vn', 'ru_eu', 'intl'], shortTitle: 'Tích Số Tan Ksp, Kết Tủa Phân Đoạn & Cân Bằng Tạo Phức' },
+  { id: 411, grade: 4, domain: 'analyt', rank: 7, vizId: 'chem_411_edta_ionex', traditions: ['eu_cont', 'us', 'vn', 'intl'], shortTitle: "Chuẩn Độ Complexon EDTA (Hằng Số Điều Kiện K', Che Phức) & Sắc Ký Trao Đổi Ion" },
+  { id: 405, grade: 4, domain: 'org', rank: 8, vizId: 'chem_405_peptid', traditions: ['vn', 'uk_eu', 'intl'], shortTitle: 'Thủy Phân Peptit, Vòng Haworth Đường & Tổng Hợp Hữu Cơ Đa Bước' },
+  { id: 412, grade: 4, domain: 'org', rank: 9, vizId: 'chem_412_amino_pI_organomet', traditions: ['intl', 'uk_eu', 'us', 'vn'], shortTitle: 'Điểm Đẳng Điện pI, Cơ Kim Grignard Zerewitinoff, Ozon Phân & Baeyer–Villiger' },
+  { id: 407, grade: 4, domain: 'org', rank: 10, vizId: 'chem_407_diels', traditions: ['eu_cont', 'uk_eu', 'intl'], shortTitle: 'Đóng Vòng Diels–Alder [4+2] Endo/Exo, Robinson & Tổng Hợp Hội Tụ' },
+  { id: 406, grade: 4, domain: 'lab', rank: 11, vizId: 'chem_406_spec', traditions: ['uk_eu', 'us', 'intl'], shortTitle: 'Giải Mã Phổ Khối MS – Hồng Ngoại IR & Độ Bất Bão Hòa DBE' },
+  { id: 408, grade: 4, domain: 'lab', rank: 12, vizId: 'chem_408_nmr', traditions: ['intl', 'ru_eu', 'latam', 'vn'], shortTitle: 'Giải Mã Phổ Cộng Hưởng Từ ¹H-NMR & ¹³C-NMR (δ ppm, Tách Vạch & J)' }
 ];
 
 window.CURRICULUM_TAXONOMY_V15 = {};
@@ -156,7 +166,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'IUPAC Color Books (Gold Book từ điển thuật ngữ, Blue Book danh pháp hữu cơ, Red Book danh pháp vô cơ, Green Book đại lượng – đơn vị hóa lý SI) và Bảng Tuần Hoàn Khối Lượng Nguyên Tử Chuẩn.',
     howToUse: 'Dùng để chuẩn hóa tuyệt đối ký hiệu nhiệt động (ΔrH°, ΔrG°), quy ước dấu công – nhiệt, tên gọi lập thể (R/S, E/Z) và hằng số vật lý trước mọi kỳ thi Quốc gia & Quốc tế.',
     sampleTopicIds: [101, 304, 305],
-    sampleExamSetId: 'chem_exam_16'
+    sampleExamSetId: 'chem_exam_18'
   },
   {
     code: 'IChO-Archive',
@@ -168,8 +178,8 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     officialUrl: 'https://www.icho-official.org/',
     openResources: 'Trọn bộ đề thi Lý thuyết (Theoretical), Thực hành (Practical) và đặc biệt là Tập Bài Toán Chuẩn Bị (Preparatory Problems, 25–35 bài/năm kèm lời giải của nước đăng cai Thụy Sĩ, Nhật Bản, Trung Quốc, Pháp, Ả Rập Xê Út, UAE...).',
     howToUse: 'Tập Preparatory Problems hàng năm tiết lộ chính xác các chủ đề tiên tiến (xúc tác bất đối xứng, qNMR, MOFs, điện hóa pin nhiên liệu) sẽ xuất hiện trong đề chính thức.',
-    sampleTopicIds: [401, 405, 407, 408],
-    sampleExamSetId: 'chem_exam_16'
+    sampleTopicIds: [409, 410, 411, 412, 408],
+    sampleExamSetId: 'chem_exam_18'
   },
   {
     code: 'RSC-UK',
@@ -234,7 +244,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'Kho đề tiếng Anh & tiếng Nga của IMChO (Vòng 1 bắt buộc + Vòng 2 tự chọn 5 phân môn Vô cơ / Phân tích / Hóa lý / Hữu cơ / Khoa học sự sống + Thực hành), cùng đề Vseros từ Lớp 8 đến Lớp 11 trên Chem.msu.ru.',
     howToUse: 'Kho tài liệu số 1 thế giới về các bài toán "ô chữ vô cơ định lượng % khối lượng", phức chất kim loại chuyển tiếp và tổng hợp dược chất đa bước.',
     sampleTopicIds: [209, 210, 214, 401, 408],
-    sampleExamSetId: 'chem_exam_16'
+    sampleExamSetId: 'chem_exam_18'
   },
   {
     code: 'GDCH-IPN-DE',
@@ -259,8 +269,8 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     officialUrl: 'https://olympiada.vscht.cz/',
     openResources: 'Hệ thống 60+ năm đề lý thuyết & thực hành chia 4 bậc rõ rệt: Hạng D & C (THCS Lớp 8–9), Hạng B (Lớp 10–11) và Hạng A (Quốc gia Lớp 11–12) kèm tài liệu tự học đầu năm.',
     howToUse: 'Đặc trưng bởi giản đồ phân tích nhiệt trọng lượng (TGA), hóa học khoáng vật, cân bằng tạo phức – kết tủa và định danh chất vô cơ chưa biết.',
-    sampleTopicIds: [206, 208, 404, 407],
-    sampleExamSetId: 'chem_exam_15'
+    sampleTopicIds: [208, 311, 404, 411],
+    sampleExamSetId: 'chem_exam_17'
   },
   {
     code: 'PTCHEM-PL',
@@ -273,7 +283,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'Lưu trữ trọn vẹn hơn 70 kỳ Olimpiada Chemiczna (Thư mục Bài toán Chuẩn bị Folder Wstępny, Vòng I, II, III Lý thuyết & Thực hành phân tích – tổng hợp).',
     howToUse: 'Chuẩn mực vàng của Châu Âu về lập thể hóa học, đóng vòng pericyclic Diels–Alder, phân tích ngược tổng hợp hữu cơ (retrosynthesis) và phổ cộng hưởng từ NMR.',
     sampleTopicIds: [305, 404, 407, 408],
-    sampleExamSetId: 'chem_exam_15'
+    sampleExamSetId: 'chem_exam_17'
   },
   {
     code: 'SCF-ONC-FR',
@@ -299,7 +309,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'Tuyển tập hơn 30 năm đề thi tiếng Anh chính thức của Baltic Chemistry Olympiad (6 bài lý thuyết cao cấp + 2 bài thực hành) và Nordic Chemistry Olympiad.',
     howToUse: 'Đề viết sẵn bằng tiếng Anh chuẩn quốc tế, nổi tiếng ngắn gọn nhưng cực sắc bén về động học trạng thái dừng, hóa học môi trường Bắc Âu và tổng hợp hội tụ.',
     sampleTopicIds: [107, 403, 407],
-    sampleExamSetId: 'chem_exam_15'
+    sampleExamSetId: 'chem_exam_17'
   },
   {
     code: 'CCS-CCHO-CN',
@@ -311,7 +321,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     officialUrl: 'https://www.chemsoc.org.cn/',
     openResources: 'Đề thi CChO Vòng sơ loại toàn quốc (Tháng 9) và Vòng chung kết mùa đông (10–12 bài lớn) — một trong những hệ thống đề có hàm lượng Hóa cấu tạo & Tinh thể tia X sâu nhất thế giới.',
     howToUse: 'Đặc biệt mạnh để rèn mảng Ô mạng tinh thể nâng cao, Giản đồ Orbital Phân Tử (MO), đối xứng nhóm điểm, nhiệt động phức chất và cơ chế hữu cơ hiện đại.',
-    sampleTopicIds: [301, 307, 308, 401],
+    sampleTopicIds: [301, 310, 409, 410],
     sampleExamSetId: 'chem_exam_13'
   },
   {
@@ -390,7 +400,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'Kho đề mở từ năm 1995–nay của OIAQ, đề Hóa học trẻ OBQJr (Lớp 8–9) và OBQ Fase III–IV (THPT), nổi bật với hóa học sản phẩm thiên nhiên nhiệt đới, khoáng sản và phổ học.',
     howToUse: 'Bổ sung nguồn bài toán định lượng qNMR, điện hóa ăn mòn kim loại, hóa học môi trường rừng nhiệt đới và chuẩn độ phức chất EDTA rất giàu bản sắc.',
     sampleTopicIds: [208, 402, 404, 408],
-    sampleExamSetId: 'chem_exam_15'
+    sampleExamSetId: 'chem_exam_17'
   },
   {
     code: 'LIBRE-MIT-ICHTO',
@@ -403,7 +413,7 @@ window.GLOBAL_ORGANIZATIONS_AND_ARCHIVES = [
     openResources: 'Thư viện giáo trình mở lớn nhất thế giới Chemistry LibreTexts, bài giảng & đề thi MIT OCW (5.111/5.112/5.12/5.13) và bộ đề mở không đáp án có sẵn của giải tranh biện IChTo (ichto.org).',
     howToUse: 'Tra cứu sâu mọi chứng minh cơ chế, giản đồ MO/trường tinh thể từ gốc đại học và tập thiết kế giải pháp sáng tạo cho các bài toán nghiên cứu mở.',
     sampleTopicIds: [308, 401, 407, 408],
-    sampleExamSetId: 'chem_exam_16'
+    sampleExamSetId: 'chem_exam_18'
   }
 ];
 
@@ -419,7 +429,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [1, 2],
     focus: 'Quy tắc hóa trị – phân bón NPK, chất dư – hiệu suất, tăng giảm khối lượng thanh kim loại, pha chế oleum, thang 3 nấc H₃PO₄, nhiệt phân muối nitrat, bảo toàn liên kết π anken–ankin, độ rượu – lên men – tráng bạc và sơ đồ tinh chế khí phòng thí nghiệm.',
     whyGreat: 'Hệ thống hóa trọn vẹn mọi dạng bài tập cốt lõi và bẫy thực nghiệm dành riêng cho lứa tuổi thiếu niên (11–15 tuổi) từ KHTN nâng cao đến kỳ thi tuyển sinh vào lớp 10 Chuyên Hóa trên toàn quốc.',
-    sampleIds: [109, 110, 209, 210, 211, 212, 213, 214]
+    sampleIds: [109, 113, 209, 210, 211, 212, 214, 215]
   },
   {
     badge: '🇻🇳 Tủ Sách Chuyên Hóa Việt Nam (THCS – THPT)',
@@ -449,7 +459,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [3, 4],
     focus: 'Nhiệt động lực học từ vi mô đến vĩ mô (Entropy, Gibbs ΔG°, cân bằng Kp/Kc), phương trình Nernst, động học phản ứng và cấu trúc lượng tử.',
     whyGreat: 'Cuốn sách nền tảng số 1 được khuyến nghị cho vòng Quốc gia USNCO, UKChO, VChO và đội tuyển IChO toàn thế giới.',
-    sampleIds: [304, 307, 402, 403]
+    sampleIds: [304, 310, 402, 410, 403]
   },
   {
     badge: '🇺🇸 Hóa Đại Cương Chuẩn USNCO Bắc Mỹ',
@@ -469,7 +479,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [3, 4],
     focus: 'Cơ chế mũi tên cong (curved-arrow mechanism), tương tác orbital biên HOMO–LUMO, lập thể học, đóng vòng Diels–Alder, Robinson, tautome hóa và phổ ¹H/¹³C-NMR.',
     whyGreat: 'Dạy học sinh tư duy như nhà nghiên cứu tổng hợp hữu cơ thực thụ thay vì học vẹt danh sách phản ứng rời rạc.',
-    sampleIds: [305, 405, 407, 408]
+    sampleIds: [305, 312, 407, 412, 408]
   },
   {
     badge: '🇬🇧🇺🇸 Nền Tảng Cơ Chế & Phản Xạ Hữu Cơ',
@@ -489,7 +499,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [3, 4],
     focus: 'Giản đồ Orbital Phân Tử (MO), chu trình nhiệt mạng lưới Born–Haber (nghịch lý MgCl), ô mạng lập phương, thuyết trường tinh thể CFSE và giản đồ Latimer – Frost.',
     whyGreat: 'Nguồn tham khảo chuẩn mực đứng sau hàng loạt bài toán Vô cơ và Cấu tạo chất trong đề C3L6, UKChO, CChO và IChO.',
-    sampleIds: [301, 308, 401, 402]
+    sampleIds: [301, 309, 401, 409, 410]
   },
   {
     badge: '🇺🇸 Chuẩn Hóa Học Phân Tích Định Lượng',
@@ -499,7 +509,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [2, 3, 4],
     focus: 'Đường cong chuẩn độ axit–bazơ đa nấc (Warder), chuẩn độ oxy hóa–khử (Winkler, KMnO₄, Iodometry), chuẩn độ kết tủa Mohr (Ksp) và quang phổ hấp thụ Beer–Lambert.',
     whyGreat: 'Cung cấp nền tảng sai số thực nghiệm, hệ số pha loãng và cân bằng điện tích/khối lượng chính xác tuyệt đối cho cả thi Lý thuyết lẫn Thực hành.',
-    sampleIds: [207, 303, 306, 404]
+    sampleIds: [113, 303, 311, 404, 411]
   },
   {
     badge: '🇺🇸🇪🇺 Tứ Trụ Phổ Học Giải Cấu Trúc Phân Tử',
@@ -569,7 +579,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [2, 3, 4],
     focus: 'Xử lý bảng số liệu thực nghiệm mới (đime hóa liên kết hiđro trong benzen, pin điện hóa hiện đại, động học xúc tác dị thể).',
     whyGreat: 'Huấn luyện kỹ năng đọc hiểu giả thiết khoa học mới ngay trong phòng thi — năng lực sống còn ở các kỳ IChO hiện đại.',
-    sampleIds: [304, 307, 402, 403]
+    sampleIds: [304, 310, 402, 410, 403]
   },
   {
     badge: '🇮🇳🇦🇺🇸🇬 Tuyển Tập Tiếng Anh Châu Á – Úc',
@@ -609,7 +619,7 @@ window.WORLD_OLYMPIAD_LIBRARY_V15 = [
     grades: [3, 4],
     focus: 'Điểm đẳng điện pI và giải trình tự peptit bằng cắt đặc hiệu enzyme (Trypsin, Chymotrypsin, Edman), động học enzyme Michaelis–Menten và cấu trúc vòng đường Haworth.',
     whyGreat: 'Giải quyết trọn vẹn mảng Hóa sinh luôn chiếm 10–15% số điểm trong đề thi VChO, IMChO Mendeleev và IChO.',
-    sampleIds: [403, 405]
+    sampleIds: [403, 405, 412]
   },
   {
     badge: '🌍 Đỉnh Cao Đề Chuẩn Bị & Chính Thức IChO',
